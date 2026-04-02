@@ -1,0 +1,15 @@
+{
+    "Koakuma_Library": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "Koakuma",
+        "SkinName": "红色图书馆的恶魔-小恶魔",
+        "SkinDesc": "小恶魔在图书馆工作时的工作服。\n对知识的探索心很强，也热衷于学习。虽然有点笨手笨脚，失败也很多，但态度转换很快，让人无从憎恨。\n“今日图书馆依然很忙碌。但是请放心，魔法书的整理就交给我吧！”",
+        "FaceSprite": "Koakuma_Library\\Koakuma_LibraryBattleFace.png",
+        "CampSD": [
+            "Koakuma_Maid\\Koakuma_MaidCampSD0.png",
+            "Koakuma_Maid\\Koakuma_MaidCampSD1.png",
+            "Koakuma_Maid\\Koakuma_MaidCampSD2.png",
+            "Koakuma_Maid\\Koakuma_MaidCampSD3.png"
+        ]
+    }
+}

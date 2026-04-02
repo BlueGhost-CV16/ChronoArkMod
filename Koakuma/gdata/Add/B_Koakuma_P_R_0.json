@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_P_R_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Koakuma.B_Koakuma_P_R_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "青金石的幻想图书馆",
+        "Description": "揭露所有进入手中的<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>的真名。",
+        "Icon": "B_Koakuma_P_R_0\\B_Koakuma_P_R_0_Icon.png"
+    }
+}

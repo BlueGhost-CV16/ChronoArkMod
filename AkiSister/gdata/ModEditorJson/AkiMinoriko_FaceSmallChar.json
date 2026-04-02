@@ -1,0 +1,23 @@
+{
+    "myKey": "AkiMinoriko",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "AkiMinoriko\\AkiMinorikoFaceSmallChar.png",
+        "pivot": {
+            "x": 0.6205549,
+            "y": 0.806597
+        },
+        "offsetMin": {
+            "x": -407.653961,
+            "y": -732.799561
+        },
+        "offsetMax": {
+            "x": 245.9899,
+            "y": 168.7781
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

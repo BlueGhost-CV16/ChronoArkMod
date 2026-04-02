@@ -1,0 +1,39 @@
+{
+    "S_Koakuma_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "ally",
+        "Name": "书符「魔法书整理」",
+        "Description": "如果抽牌堆中存在<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>，将其中的1本置于牌库顶。\r\n进行1次<color=#46E178>阅读</color>。\r\n\r\n<color=#1E8C62>解读</color>：使用后，随机解除目标的2个减益。",
+        "UseAp": 1,
+        "User": "Koakuma",
+        "Effect_Target": "SE_T_S_Koakuma_0",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_0"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_MagicBook",
+            "Koakuma_Read",
+            "Koakuma_Readed"
+        ],
+        "Image_0": "S_Koakuma_0\\S_Koakuma_0_Image_0.png",
+        "Image_1": "S_Koakuma_0\\S_Koakuma_0_Image_1.png",
+        "Image_2": "S_Koakuma_0\\S_Koakuma_0_Image_2.png"
+    }
+}

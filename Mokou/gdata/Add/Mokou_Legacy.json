@@ -1,0 +1,13 @@
+{
+    "Mokou_Legacy": {
+        "_gdeSchema": "Item_Passive",
+        "name": "绀珠之药",
+        "Description": "当友军在濒死的情况下受到伤害时，免疫此次伤害，将体力值恢复至1点。（每场战斗中，每个友方最多触发1次）\n\n<color=#919191>模糊了生与死的界限的危险药物，过多使用会丧失对死亡的畏惧感，因此严苛地限制了使用次数。</color>",
+        "Off": false,
+        "NoDrop": true,
+        "LastAreaNoDrop": true,
+        "LastBattleNoDrop": true,
+        "image": "Assets/Images/Item/Mokou_Legacy_image.png",
+        "passive_script": "Mokou.Mokou_Legacy"
+    }
+}

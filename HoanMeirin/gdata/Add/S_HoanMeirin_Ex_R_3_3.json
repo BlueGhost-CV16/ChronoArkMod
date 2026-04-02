@@ -1,0 +1,34 @@
+{
+    "S_HoanMeirin_Ex_R_3_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/IronHeart/IronHeart_new_2",
+        "Rare": true,
+        "Target": "enemy",
+        "NoDrop": true,
+        "IgnoreTaunt": true,
+        "Fatal": true,
+        "Description": "该技能的基础伤害值基于炽击「大鹏坠击拳」-铁山靠。\n倒计时期间不可行动并受到伤害变为0。\n如果指向目标的体力值不足20%，将目标体力值变为0。",
+        "UseAp": 2,
+        "Counting": 1,
+        "Effect_Target": "SE_T_S_HoanMeirin_Ex_R_3_3",
+        "Image_0": "S_HoanMeirin_Ex_R_3_3\\S_HoanMeirin_Ex_R_3_3_Image_0.png",
+        "Image_1": "S_HoanMeirin_Ex_R_3_3\\S_HoanMeirin_Ex_R_3_3_Image_1.png",
+        "Image_2": "S_HoanMeirin_Ex_R_3_3\\S_HoanMeirin_Ex_R_3_3_Image_2.png",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_Ex_R_3_3"
+        ],
+        "Name": "炽击「大鹏坠击拳」-冲天炮",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

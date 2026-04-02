@@ -1,0 +1,17 @@
+{
+    "B_Daiyousei_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>",
+        "Description": "受到&a的治疗时，如果自身体力值未满，消耗1层此增益使治疗量增加&b（&a的39%治疗力）点。",
+        "MaxStack": 3,
+        "LifeTime": 2,
+        "Icon": "B_Daiyousei_0\\B_Daiyousei_0_Icon.png"
+    }
+}

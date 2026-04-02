@@ -1,0 +1,31 @@
+{
+    "S_Daiyousei_7": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Joey/Joey_3",
+        "Rare": false,
+        "Target": "all_ally",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "水符「雾之湖的粼粼波光」",
+        "Description": "",
+        "UseAp": 2,
+        "Effect_Target": "SE_T_S_Daiyousei_7",
+        "User": "Daiyousei",
+        "Image_0": "S_Daiyousei_7\\S_Daiyousei_7_Image_0.png",
+        "Image_1": "S_Daiyousei_7\\S_Daiyousei_7_Image_1.png",
+        "Image_2": "S_Daiyousei_7\\S_Daiyousei_7_Image_2.png"
+    }
+}

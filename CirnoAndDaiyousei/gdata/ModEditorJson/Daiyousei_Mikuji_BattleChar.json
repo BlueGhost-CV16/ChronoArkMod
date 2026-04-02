@@ -1,0 +1,23 @@
+{
+    "myKey": "Daiyousei_Mikuji",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Daiyousei_Mikuji\\Daiyousei_MikujiBattleChar.png",
+        "offsetMax": {
+            "x": 450.78244,
+            "y": 373.108765
+        },
+        "offsetMin": {
+            "x": -573.7377,
+            "y": -1266.12341
+        },
+        "pivot": {
+            "x": 0.560006261,
+            "y": 0.7723881
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "myKey": "Boss_AkiMinoriko",
+    "myField": "BattleObject",
+    "myValues": {
+        "path": "Boss_AkiMinoriko\\Boss_AkiMinorikoMainImage.png",
+        "Animation": "None",
+        "Pivot": {
+            "x": 0.493459433,
+            "y": 0.0134961307
+        },
+        "Head": {
+            "x": 0.5396384,
+            "y": 0.8243389
+        },
+        "Center": {
+            "x": 0.543040037,
+            "y": 0.59908
+        },
+        "UI": {
+            "x": 0.470297843,
+            "y": 0.01572144
+        }
+    },
+    "MyChangeType": "EnemyBattleObject",
+    "myKeys": [
+        
+    ]
+}

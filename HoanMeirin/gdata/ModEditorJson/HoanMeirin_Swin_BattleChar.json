@@ -1,0 +1,23 @@
+{
+    "myKey": "HoanMeirin_Swin",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "HoanMeirin_Swin\\HoanMeirin_SwinBattleChar.png",
+        "offsetMax": {
+            "x": 872.426453,
+            "y": 612.7063
+        },
+        "offsetMin": {
+            "x": -950.141541,
+            "y": -1209.86169
+        },
+        "pivot": {
+            "x": 0.5213202,
+            "y": 0.663822532
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

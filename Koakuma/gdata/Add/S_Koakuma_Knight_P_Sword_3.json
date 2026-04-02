@@ -1,0 +1,40 @@
+{
+    "S_Koakuma_Knight_P_Sword_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Trisha/Trisha_new_3",
+        "Target": "enemy",
+        "Name": "剑技「曾被称为■■■的剑舞」",
+        "Description": "可以从放逐牌库中选择1个非稀有技能，将其放回弃牌库。\n<color=#ED8B9A>魔力3</color>：生成1个“剑技「曾被称为■■■的剑舞」”，附带放逐、费用消耗降低2点。",
+        "UseAp": 2,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": true,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_Sword_3"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Magic"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_Sword"
+        ],
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_Sword_3",
+        "Image_0": "S_Koakuma_Knight_P_Sword_3\\S_Koakuma_Knight_P_Sword_3_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_Sword_3\\S_Koakuma_Knight_P_Sword_3_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_Sword_3\\S_Koakuma_Knight_P_Sword_3_Image_2.png"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "SE_Komachi_0": {
+        "_gdeSchema": "SkillExtended",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "Name": "本回合内，在计算距离时，额外视为处于该技能消耗的费用的2倍的距离。",
+        "Drop": true,
+        "EnforceString": "",
+        "NeedCharacter": "Komachi",
+        "ClassName": "Komachi.SE_Komachi_0"
+    }
+}

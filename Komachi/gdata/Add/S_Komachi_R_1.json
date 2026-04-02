@@ -1,0 +1,37 @@
+{
+    "S_Komachi_R_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Hein/Hein_new_1",
+        "Rare": true,
+        "Target": "enemy",
+        "NotCount": false,
+        "Disposable": false,
+        "IgnoreTaunt": false,
+        "NoBasicSkill": false,
+        "Name": "断魂之镰",
+        "Description": "<color=#FF1493>距离0~5</color>：额外造成相当于目标已损失生命值20%的伤害（最大不超过自身攻击力的800%）。\r\n<color=#FF1493>距离6~10</color>：额外造成相当于目标当前生命值20%的伤害（最大不超过自身攻击力的800%）。",
+        "UseAp": 2,
+        "Effect_Target": "SE_T_S_Komachi_R_1",
+        "Track": true,
+        "User": "Komachi",
+        "SkillExtended": [
+            "Komachi.S_Komachi_R_1"
+        ],
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "NoDrop": false,
+        "Except": false,
+        "Basic": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Image_0": "S_Komachi_R_1\\S_Komachi_R_1_Image_0.png",
+        "Image_1": "S_Komachi_R_1\\S_Komachi_R_1_Image_1.png",
+        "Image_2": "S_Komachi_R_1\\S_Komachi_R_1_Image_2.png",
+        "PlusKeyWords": [
+            "Komachi_Distance"
+        ]
+    }
+}

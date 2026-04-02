@@ -1,0 +1,13 @@
+{
+    "SE_T_S_HoanMeirin_Knife_0": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "Buffs": [
+            "B_HoanMeirin_Knife"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ],
+        "DMG_Per": 60
+    }
+}

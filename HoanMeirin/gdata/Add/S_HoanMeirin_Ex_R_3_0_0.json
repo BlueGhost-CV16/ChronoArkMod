@@ -1,0 +1,17 @@
+{
+    "S_HoanMeirin_Ex_R_3_0_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Public/hitorange",
+        "Rare": true,
+        "Target": "enemy",
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Fatal": false,
+        "Name": "击符「大鹏拳」",
+        "Effect_Target": "SE_T_S_HoanMeirin_Ex_R_3_0_0",
+        "Image_0": "S_HoanMeirin_Ex_R_3_0_0\\S_HoanMeirin_Ex_R_3_0_0_Image_0.png",
+        "Image_1": "S_HoanMeirin_Ex_R_3_0_0\\S_HoanMeirin_Ex_R_3_0_0_Image_1.png",
+        "Image_2": "S_HoanMeirin_Ex_R_3_0_0\\S_HoanMeirin_Ex_R_3_0_0_Image_2.png"
+    }
+}

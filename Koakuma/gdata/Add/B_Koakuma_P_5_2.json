@@ -1,0 +1,11 @@
+{
+    "B_Koakuma_P_5_2": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Koakuma.B_Koakuma_P_5_2",
+        "BuffTag": "null",
+        "Description": "攻击时造成伤害的30%转化为体力值。\n自身的所有技能可以在无法行动状态下使用。\n每回合开始时，如果自身血量大于0，将自身的血量降低为0。\r",
+        "Name": "芙蓉石的终焉轮回",
+        "Icon": "B_Koakuma_P_5_2\\B_Koakuma_P_5_2_Icon.png",
+        "Cantdisable": true
+    }
+}

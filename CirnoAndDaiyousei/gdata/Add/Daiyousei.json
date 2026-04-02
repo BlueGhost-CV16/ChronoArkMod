@@ -1,0 +1,130 @@
+{
+    "Daiyousei": {
+        "_gdeSchema": "Character",
+        "Role": "Role_Support",
+        "PassiveClassName": "CirnoAndDaiyousei.P_Daiyousei",
+        "PassiveUnlockLV1": false,
+        "name": "大妖精",
+        "SelectInfo": "雾之湖的妖精公主，与琪露诺等妖精在雾之湖过着平静祥和的生活。温柔善良，善解人意，长期为琪露诺的各种笨蛋行为善后。\n被神秘势力所劫持，在被琪露诺救出后，跟随着琪露诺进入了方舟。会为其他调查员提供各种各样的援助，受到了大家的喜爱。\n\n大妖精可以通过技能施加独特增益“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”以增加治疗量，并在友方受到攻击以后立即对其进行治疗；还可以回收弃牌堆中的技能以再次使用，是一个拥有强大治疗能力与支援能力的支援角色。",
+        "face": "Daiyousei\\DaiyouseiBattleFace.png",
+        "Gender": 1,
+        "MAXHP": {
+            "x": 19,
+            "y": 39
+        },
+        "ATK": {
+            "x": 12,
+            "y": 24
+        },
+        "DODGE": {
+            "x": 8,
+            "y": 18
+        },
+        "HIT": {
+            "x": 100,
+            "y": 120
+        },
+        "RES_DOT": {
+            "x": 9,
+            "y": 58
+        },
+        "RES_DEBUFF": {
+            "x": 9,
+            "y": 39
+        },
+        "RES_CC": {
+            "x": 9,
+            "y": 39
+        },
+        "HIT_CC": {
+            "x": 0,
+            "y": 40
+        },
+        "HIT_DEBUFF": {
+            "x": 9,
+            "y": 51
+        },
+        "HIT_DOT": {
+            "x": 0,
+            "y": 40
+        },
+        "Lock": true,
+        "UnlockString": "使用琪露诺在妖精之家事件中救出大妖精。\n（如果仍未解锁大妖精，且队伍中存在琪露诺，1-2必定出现该事件。）",
+        "SkinName": "自然的妖精",
+        "SkinDesc": "大妖精在幻想乡中平时的样子。\n“有什么我能帮上忙的地方吗？”",
+        "PassiveName": "自然的妖精",
+        "PassiveDes": "所有友方在受到攻击后，大妖精会立即对其进行一次10%治疗力的治疗。",
+        "PassiveIcon": "Daiyousei\\DaiyouseiPassiveIcon.png",
+        "CollectionSprite_Cover": "Daiyousei\\DaiyouseiCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "Daiyousei\\DaiyouseiCollectionSprite_SkillFace.png",
+        "StatView_Heal": 3,
+        "StatView_Atk": 1,
+        "StatView_Sup": 3,
+        "StatView_Debuff": 1,
+        "StatView_Def": 1,
+        "StatView_Difficult": 1,
+        "CRI": {
+            "x": 0,
+            "y": 0
+        },
+        "REG": {
+            "x": 10,
+            "y": 22
+        },
+        "CampSD": [
+            "Daiyousei\\DaiyouseiCampSD0.png",
+            "Daiyousei\\DaiyouseiCampSD1.png",
+            "Daiyousei\\DaiyouseiCampSD2.png",
+            "Daiyousei\\DaiyouseiCampSD3.png"
+        ],
+        "CampSelectWord": "要，要选我吗？我会加油的……",
+        "FirstSkill": "S_Daiyousei_0",
+        "Text_Battle_Start": [
+            "哇哇，别挡路~。快让开！"
+        ],
+        "Text_Battle_ND": [
+            "大家，对不起......让我先休息一会。"
+        ],
+        "Text_Battle_AllyND": [
+            "没，没事吧……"
+        ],
+        "Text_Field_Idle": [
+            "像这样悠闲度日也是挺愉快的。"
+        ],
+        "Text_Battle_Kill": [
+            "不会让你逃走的哦！"
+        ],
+        "Text_Battle_Cri": [
+            "这样如何！"
+        ],
+        "Text_Battle_Idle": [
+            "嗯……好像还有敌人啊！"
+        ],
+        "Text_Field_GetItem": [
+            "这就是所谓的自然的恩惠吗？"
+        ],
+        "Text_PharosLeader": [
+            "总感觉有力量涌出来了！",
+            "呜呜，我是不是拖后腿了......对不起。",
+            "这就是大自然的力量！"
+        ],
+        "Text_Battle_Healed": [
+            "谢，谢谢你！"
+        ],
+        "Text_Field_Potion_P": [
+            "呼......好想吃什么甜的东西啊~"
+        ],
+        "Text_Witch": [
+            "诅，诅咒？虽然不懂什么东西，不过交给我吧。",
+            "呜呜，你还要继续给我塞诅咒吗？"
+        ],
+        "Text_MasterTarget": "为了保护大家，我是不会害怕的！",
+        "GoodGift": [
+            "Drink_Milk",
+            "Gift_Cake",
+            "Gift_Doll",
+            "Gift_Art"
+        ],
+        "CanFriendShip": true
+    }
+}

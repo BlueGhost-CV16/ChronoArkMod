@@ -1,0 +1,26 @@
+{
+    "S_Youmu_Ex_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Ilya/Ilya_0",
+        "Target": "enemy",
+        "NotCount": true,
+        "Except": true,
+        "Name": "拔刀术",
+        "Description": "使用后，获得一次等待次数。",
+        "UseAp": 1,
+        "User": "",
+        "Effect_Target": "SE_T_S_Youmu_Ex_0",
+        "SkillExtended": [
+            "Youmu.S_Youmu_Ex_0"
+        ],
+        "Image_0": "Assets/Images/Skill/S_Youmu_Ex_0/S_Youmu_Ex_0_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_Ex_0/S_Youmu_Ex_0_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_Ex_0/S_Youmu_Ex_0_Image_2.png",
+        "IgnoreTaunt": false,
+        "Rare": false,
+        "NoDrop": true,
+        "Track": false,
+        "NoBasicSkill": false
+    }
+}

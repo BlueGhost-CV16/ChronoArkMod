@@ -1,0 +1,12 @@
+{
+    "SkillEn_Youmu_1": {
+        "_gdeSchema": "SkillExtended",
+        "Drop": true,
+        "EnforceString": "",
+        "NeedCharacter": "Youmu",
+        "Name": "妖梦每消耗1层符卡层数，费用消耗降低1点。使用时刷新妖梦的固定能力。",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "ClassName": "Youmu.SkillEn_Youmu_1"
+    }
+}

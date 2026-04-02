@@ -1,0 +1,34 @@
+{
+    "S_Koakuma_R_P_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Rare": false,
+        "Target": "skill",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": true,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "契约「使魔与魔女」",
+        "Description": "战斗开始时置于牌库顶。\n只有小恶魔能使用本技能，只能指向持有者为帕秋莉的技能。\n放逐指向的技能，优先抽取1个帕秋莉的技能，给予帕秋莉[魔女契约]增益。\n将1本「青金石之书」置入手中。\r\n\r\n<i><color=#919191>啊啦~小恶魔，你想干什么啊~</color></i>",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_R_P_2"
+        ],
+        "PlusSkillView": "S_Koakuma_P_R",
+        "Image_0": "S_Koakuma_R_P_2\\S_Koakuma_R_P_2_Image_0.png",
+        "Image_1": "S_Koakuma_R_P_2\\S_Koakuma_R_P_2_Image_1.png",
+        "Image_2": "S_Koakuma_R_P_2\\S_Koakuma_R_P_2_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_R_P_2",
+        "Effect_Self": "SE_S_S_Koakuma_R_P_2"
+    }
+}

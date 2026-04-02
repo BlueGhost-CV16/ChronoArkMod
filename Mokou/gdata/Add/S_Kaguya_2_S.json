@@ -1,0 +1,30 @@
+{
+    "S_Kaguya_2_S": {
+        "_gdeSchema": "Skill",
+        "Category": "LucySkill",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "EnemyPreview": false,
+        "NotCount": true,
+        "NotChuck": true,
+        "Except": true,
+        "NoBasicSkill": true,
+        "User": "",
+        "LucyPartyDraw": "",
+        "Name": "难题「佛御石之钵 -不碎的意志-」",
+        "Description": "本阶段内，回合开始时随机指定一名角色，按下回合结束按钮时，如果其本回合内没有使用过<b>手中的</b>技能，下一回合开始时回复1点法力值，抽取1个技能；反之，下一回合开始时法力值减少1点，随机丢弃1个手中的技能。",
+        "AutoDelete": 1,
+        "PlusKeyWords": [
+            "conundrum"
+        ],
+        "Image_0": "Assets/Images/Skill/S_Kaguya_2_S/S_Kaguya_2_S_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Kaguya_2_S/S_Kaguya_2_S_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Kaguya_2_S/S_Kaguya_2_S_Image_2.png",
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Mokou.S_Kaguya_2_S"
+        ],
+        "NoDrop": true,
+        "Rare": true
+    }
+}

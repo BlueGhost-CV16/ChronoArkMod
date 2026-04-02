@@ -1,0 +1,1700 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|e:\\steamlibrary\\steamapps\\common\\chrono ark\\mod\\mod projects\\mokou\\buff\\b_kaguya_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\ex_ability\\mokousave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:ex_ability\\mokousave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\ex_ability\\mokousavemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:ex_ability\\mokousavemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\ex_ability\\ex_ability_mokou.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:ex_ability\\ex_ability_mokou.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\mokou_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:mokou_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\friendship\\mokou_friendshipplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:friendship\\mokou_friendshipplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\character\\p_mokou.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:character\\p_mokou.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skillextended\\skillen_s_mokou_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skillextended\\skillen_s_mokou_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skillextended\\skillen_mokou_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skillextended\\skillen_mokou_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\sp_kaguya_changephase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\sp_kaguya_changephase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_1_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_1_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_lucyrare_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_lucyrare_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_lucyrare_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_lucyrare_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_lucy_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_lucy_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_lucy_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_lucy_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_end_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_end_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_end_2_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_end_2_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_end_1_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_end_1_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_difficulty_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_difficulty_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_changephase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_changephase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_basic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_basic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_3_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_3_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_2_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_2_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_2_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_2_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_2_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_2_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_1_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_1_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_1_right.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_1_right.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_1_left.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_1_left.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\randomevent\\bamboo_forest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:randomevent\\bamboo_forest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\item_passive\\mokou_legacy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:item_passive\\mokou_legacy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\item_equip\\mokou_plume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:item_equip\\mokou_plume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\friendship\\mokouevent_mastersdmap1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:friendship\\mokouevent_mastersdmap1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\ex_ability\\bv_kaguya_lucyrare_record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:ex_ability\\bv_kaguya_lucyrare_record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\ex_ability\\bv_kaguya_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:ex_ability\\bv_kaguya_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\enemy\\kaguya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:enemy\\kaguya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_s_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_s_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_p_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_p_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_lucyrare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_lucyrare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_lucyrare_record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_lucyrare_record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_mokou_t_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_mokou_t_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_mokou_s_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_mokou_s_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_end_4_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_end_4_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_5_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_5_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_5_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_5_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_5_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_5_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_5_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_5_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_4_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_4_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_4_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_4_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_4_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_4_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_4_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_4_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_3_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_3_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\mokou_moditemkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:mokou_moditemkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_lucy_hp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_lucy_hp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_s_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_s_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_lucy_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_lucy_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_lucy_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_lucy_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_lucy_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_lucy_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_lucy_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_lucy_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_lucy_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_lucy_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_trace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_trace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_3_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_3_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_mokou_s_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_mokou_s_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_mokou_t_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_mokou_t_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_mokou_s_r_2_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_mokou_s_r_2_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_mokou_s_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_mokou_s_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_mokou_s_r_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_mokou_s_r_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_mokoumode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_mokoumode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_lucy_def.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_lucy_def.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_lucyd_2_bad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_lucyd_2_bad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_lucy_dod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_lucy_dod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skillextended\\skillen_mokou_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skillextended\\skillen_mokou_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_mokou_t_r_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_mokou_t_r_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_mokou_s_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_mokou_s_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_s_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_s_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_lucyd_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_lucyd_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_s_6_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_s_6_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_mokou_s_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_mokou_s_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_lunatic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_lunatic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_lucyrare_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_lucyrare_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_8_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_8_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_mokou_t_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_mokou_t_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_mokou_s_5_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_mokou_s_5_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_mokou_s_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_mokou_s_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_mokou_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_mokou_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\skill\\s_kaguya_lucyrare_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:skill\\s_kaguya_lucyrare_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_s_4_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_s_4_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_mokou_legacy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_mokou_legacy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_t_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_t_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_t_5_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_t_5_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_s_fail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_s_fail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_lucyd_2_good.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_lucyd_2_good.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\buff\\b_kaguya_s_achieve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1BF166-F794-4E0C-B0CE-1DFB034A9940}|Mokou.csproj|solutionrelative:buff\\b_kaguya_s_achieve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou_\u9001\u793C\u5BF9\u8BDD\\Dialogue_Mokou.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "S_Mokou_1_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_1_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_1_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_1_0.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_1_0.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAuwC8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-08T17:52:15.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SkillEn_S_Mokou_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\SkillExtended\\SkillEn_S_Mokou_R_3.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SkillEn_S_Mokou_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\SkillExtended\\SkillEn_S_Mokou_R_3.cs",
+              "RelativeToolTip": "SkillExtended\\SkillEn_S_Mokou_R_3.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAACAAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-18T09:50:54.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "P_Mokou.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Character\\P_Mokou.cs",
+              "RelativeDocumentMoniker": "Character\\P_Mokou.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Character\\P_Mokou.cs",
+              "RelativeToolTip": "Character\\P_Mokou.cs",
+              "ViewState": "AQIAAFkAAAAAAAAAAAAiwHMAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-08T17:42:28.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "B_Kaguya_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_P.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_P.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_P.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAAwBcAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T08:52:33.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Mokou_Plugin.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Mokou_Plugin.cs",
+              "RelativeDocumentMoniker": "Mokou_Plugin.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Mokou_Plugin.cs",
+              "RelativeToolTip": "Mokou_Plugin.cs",
+              "ViewState": "AQIAAEYBAAAAAAAAAAAAAGMBAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T13:53:24.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EX_ability_Mokou.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\EX_ability\\EX_ability_Mokou.cs",
+              "RelativeDocumentMoniker": "EX_ability\\EX_ability_Mokou.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\EX_ability\\EX_ability_Mokou.cs",
+              "RelativeToolTip": "EX_ability\\EX_ability_Mokou.cs",
+              "ViewState": "AQIAAKgAAAAAAAAAAAAswMsAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T06:20:17.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MokouSave.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\EX_ability\\MokouSave.cs",
+              "RelativeDocumentMoniker": "EX_ability\\MokouSave.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\EX_ability\\MokouSave.cs",
+              "RelativeToolTip": "EX_ability\\MokouSave.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAADwvxcAAABPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T06:20:29.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MokouSaveManager.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\EX_ability\\MokouSaveManager.cs",
+              "RelativeDocumentMoniker": "EX_ability\\MokouSaveManager.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\EX_ability\\MokouSaveManager.cs",
+              "RelativeToolTip": "EX_ability\\MokouSaveManager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T06:20:28.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Mokou_FriendShipPlugin.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Friendship\\Mokou_FriendShipPlugin.cs",
+              "RelativeDocumentMoniker": "Friendship\\Mokou_FriendShipPlugin.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Friendship\\Mokou_FriendShipPlugin.cs",
+              "RelativeToolTip": "Friendship\\Mokou_FriendShipPlugin.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAPAAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T16:32:06.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SkillEn_Mokou_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\SkillExtended\\SkillEn_Mokou_0.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SkillEn_Mokou_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\SkillExtended\\SkillEn_Mokou_0.cs",
+              "RelativeToolTip": "SkillExtended\\SkillEn_Mokou_0.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAD4vzMAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-11T08:41:40.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SP_Kaguya_ChangePhase.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\SP_Kaguya_ChangePhase.cs",
+              "RelativeDocumentMoniker": "Skill\\SP_Kaguya_ChangePhase.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\SP_Kaguya_ChangePhase.cs",
+              "RelativeToolTip": "Skill\\SP_Kaguya_ChangePhase.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAqwB0AAABhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-25T08:08:52.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "S_Mokou_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_1.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_1.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAtwDgAAABYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-08T17:49:05.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "S_Kaguya_LucyRare_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_LucyRare_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_LucyRare_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_LucyRare_1.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_LucyRare_1.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAswEUAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-03T17:02:39.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "S_Kaguya_LucyRare_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_LucyRare_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_LucyRare_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_LucyRare_0.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_LucyRare_0.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAkwLoAAABgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-30T08:47:22.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "S_Kaguya_Lucy_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_Lucy_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_Lucy_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_Lucy_1.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_Lucy_1.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAuwBgAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T18:41:19.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "S_Kaguya_Lucy_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_Lucy_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_Lucy_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_Lucy_0.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_Lucy_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T18:44:47.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "S_Kaguya_End_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_End_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_End_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_End_5.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_End_5.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAqwBMAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-29T15:57:43.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "S_Kaguya_End_2_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_End_2_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_End_2_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_End_2_1.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_End_2_1.cs",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAowHoAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-29T15:08:09.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "S_Kaguya_End_1_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_End_1_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_End_1_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_End_1_1.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_End_1_1.cs",
+              "ViewState": "AQIAAEAAAAAAAAAAAAAkwD4AAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-29T14:42:18.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "S_Kaguya_Difficulty_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_Difficulty_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_Difficulty_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_Difficulty_2.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_Difficulty_2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-07T14:26:54.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "S_Kaguya_ChangePhase.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_ChangePhase.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_ChangePhase.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_ChangePhase.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_ChangePhase.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADEAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-05T12:32:39.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "S_Kaguya_Basic.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_Basic.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_Basic.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_Basic.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_Basic.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAADwvwkAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T08:56:01.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "S_Kaguya_3_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_3_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_3_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_3_1.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_3_1.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAADwv1gAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-26T17:31:14.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "S_Kaguya_2_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_2_S.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_2_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_2_S.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_2_S.cs",
+              "ViewState": "AQIAAC4AAAAAAAAAAAAvwDwAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-26T09:29:36.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "S_Kaguya_2_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_2_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_2_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_2_2.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_2_2.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAAAQwCQAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-02T17:59:37.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "S_Kaguya_2_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_2_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_2_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_2_1.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_2_1.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAADwv0QAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-26T12:58:37.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "S_Kaguya_1_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_1_S.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_1_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_1_S.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_1_S.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAA5wDwAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-25T14:47:16.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "S_Kaguya_1_Right.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_1_Right.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_1_Right.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_1_Right.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_1_Right.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAIwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T16:32:27.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "S_Kaguya_1_Left.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_1_Left.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_1_Left.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_1_Left.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_1_Left.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvwAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T16:32:26.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Mokou_Legacy.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Item_Passive\\Mokou_Legacy.cs",
+              "RelativeDocumentMoniker": "Item_Passive\\Mokou_Legacy.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Item_Passive\\Mokou_Legacy.cs",
+              "RelativeToolTip": "Item_Passive\\Mokou_Legacy.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAzwDIAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-24T10:20:12.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Mokou_Plume.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Item_Equip\\Mokou_Plume.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\Mokou_Plume.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Item_Equip\\Mokou_Plume.cs",
+              "RelativeToolTip": "Item_Equip\\Mokou_Plume.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAmwCwAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-11T18:02:27.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MokouEvent_MasterSDMap1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Friendship\\MokouEvent_MasterSDMap1.cs",
+              "RelativeDocumentMoniker": "Friendship\\MokouEvent_MasterSDMap1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Friendship\\MokouEvent_MasterSDMap1.cs",
+              "RelativeToolTip": "Friendship\\MokouEvent_MasterSDMap1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T17:54:52.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Bamboo_Forest.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\RandomEvent\\Bamboo_Forest.cs",
+              "RelativeDocumentMoniker": "RandomEvent\\Bamboo_Forest.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\RandomEvent\\Bamboo_Forest.cs",
+              "RelativeToolTip": "RandomEvent\\Bamboo_Forest.cs",
+              "ViewState": "AQIAAHAAAAAAAAAAAAAIwHUAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-04T02:25:21.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BV_Kaguya_LucyRare_Record.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\EX_ability\\BV_Kaguya_LucyRare_Record.cs",
+              "RelativeDocumentMoniker": "EX_ability\\BV_Kaguya_LucyRare_Record.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\EX_ability\\BV_Kaguya_LucyRare_Record.cs",
+              "RelativeToolTip": "EX_ability\\BV_Kaguya_LucyRare_Record.cs",
+              "ViewState": "AQIAACwAAAAAAAAAAAAQwA4AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-25T04:48:34.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BV_Kaguya_EX.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\EX_ability\\BV_Kaguya_EX.cs",
+              "RelativeDocumentMoniker": "EX_ability\\BV_Kaguya_EX.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\EX_ability\\BV_Kaguya_EX.cs",
+              "RelativeToolTip": "EX_ability\\BV_Kaguya_EX.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAMAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-05T12:38:01.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Kaguya.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Enemy\\Kaguya.cs",
+              "RelativeDocumentMoniker": "Enemy\\Kaguya.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Enemy\\Kaguya.cs",
+              "RelativeToolTip": "Enemy\\Kaguya.cs",
+              "ViewState": "AQIAAOEBAAAAAAAAAADwv8MBAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-25T12:20:46.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "S_Mokou_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_3.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_3.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAB0AAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-09T09:52:47.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "S_Mokou_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_4.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_4.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAQwFMAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-09T12:51:23.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "B_Kaguya_S_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_S_5.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_S_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_S_5.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_S_5.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAAAEoAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-28T14:04:00.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "B_Kaguya_P_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_P_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_P_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_P_1.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_P_1.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAAACIAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-26T05:57:49.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "S_Kaguya_LucyRare.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_LucyRare.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_LucyRare.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_LucyRare.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_LucyRare.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAABIwBkAAABYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-30T08:10:47.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "B_Kaguya_LucyRare_Record.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_LucyRare_Record.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_LucyRare_Record.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_LucyRare_Record.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_LucyRare_Record.cs",
+              "ViewState": "AQIAAEAAAAAAAAAAAAAAwFQAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-30T09:15:22.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "B_Mokou_T_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_T_2.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Mokou_T_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_T_2.cs",
+              "RelativeToolTip": "Buff\\B_Mokou_T_2.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAADgvyMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-09T09:10:42.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "B_Mokou_S_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_2.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Mokou_S_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_2.cs",
+              "RelativeToolTip": "Buff\\B_Mokou_S_2.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAABIwCEAAABcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-09T09:22:44.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "S_Mokou_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_2.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_2.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAABIwCYAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T03:28:07.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "S_Kaguya_End_4_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_End_4_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_End_4_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_End_4_1.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_End_4_1.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAQwBIAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-29T15:18:12.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "S_Kaguya_5_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_5_S.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_5_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_5_S.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_5_S.cs",
+              "ViewState": "AQIAAIMAAAAAAAAAAAAuwKEAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-28T09:06:58.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "S_Kaguya_5_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_5_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_5_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_5_4.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_5_4.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAABIwBMAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-28T13:41:50.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "S_Kaguya_5_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_5_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_5_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_5_3.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_5_3.cs",
+              "ViewState": "AQIAAE8AAAAAAAAAAAAmwGkAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-28T13:32:52.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "S_Kaguya_5_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_5_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_5_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_5_1.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_5_1.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAgwC0AAABYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-28T12:45:10.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "S_Kaguya_4_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_4_S.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_4_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_4_S.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_4_S.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAABIwCgAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T09:01:07.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "S_Kaguya_4_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_4_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_4_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_4_2.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_4_2.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAowEEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-02T18:29:04.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "S_Kaguya_4_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_4_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_4_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_4_1.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_4_1.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAYwBMAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T14:20:02.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "S_Kaguya_4_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_4_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_4_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_4_0.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_4_0.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAiwCsAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T13:38:34.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "S_Kaguya_3_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_3_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_3_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_3_2.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_3_2.cs",
+              "ViewState": "AQIAAF8AAAAAAAAAAAAowHMAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-26T18:08:41.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Mokou_ModItemKeys.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Mokou_ModItemKeys.cs",
+              "RelativeDocumentMoniker": "Mokou_ModItemKeys.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Mokou_ModItemKeys.cs",
+              "RelativeToolTip": "Mokou_ModItemKeys.cs",
+              "ViewState": "AQIAACAGAAAAAAAAAADgv0AGAAChAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-01T14:38:58.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "B_Kaguya_Lucy_HP.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_HP.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_Lucy_HP.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_HP.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_Lucy_HP.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAwCIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T18:16:09.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "B_Kaguya_S_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_S_6.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_S_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_S_6.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_S_6.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAcwIoAAABmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-29T09:14:19.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "B_Kaguya_Lucy_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_Lucy_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_3.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_Lucy_3.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAswBkAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-03T03:26:31.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "B_Kaguya_Lucy_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_5.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_Lucy_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_5.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_Lucy_5.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAqwBkAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-03T07:02:03.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "B_Kaguya_Lucy_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_Lucy_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_1.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_Lucy_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-03T02:59:50.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "B_Kaguya_Lucy_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_2.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_Lucy_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_2.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_Lucy_2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABYwBgAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-03T03:11:47.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "B_Kaguya_Lucy_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_4.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_Lucy_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_4.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_Lucy_4.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAuwBsAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-03T06:20:19.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "B_Kaguya_Trace.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Trace.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_Trace.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Trace.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_Trace.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABIwBIAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T04:27:27.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "S_Kaguya_3_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_3_S.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_3_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_3_S.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_3_S.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAMBbwB8AAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-26T16:08:36.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "B_Mokou_T_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_T_R_3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Mokou_T_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_T_R_3.cs",
+              "RelativeToolTip": "Buff\\B_Mokou_T_R_3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-06T18:02:50.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "B_Mokou_S_R_2_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_R_2_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Mokou_S_R_2_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_R_2_1.cs",
+              "RelativeToolTip": "Buff\\B_Mokou_S_R_2_1.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAiwBcAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T12:26:14.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "B_Mokou_S_R_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_R_2.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Mokou_S_R_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_R_2.cs",
+              "RelativeToolTip": "Buff\\B_Mokou_S_R_2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABYwBcAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T12:36:30.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "B_Mokou_S_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_R_3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Mokou_S_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_R_3.cs",
+              "RelativeToolTip": "Buff\\B_Mokou_S_R_3.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAqwBQAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T13:22:55.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "B_Mokou_S_R_EX.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_R_EX.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Mokou_S_R_EX.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_R_EX.cs",
+              "RelativeToolTip": "Buff\\B_Mokou_S_R_EX.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAswBYAAACPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-26T17:00:09.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "B_Kaguya_MokouMode.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_MokouMode.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_MokouMode.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_MokouMode.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_MokouMode.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAQwDMAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-25T16:19:55.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "B_Kaguya_LucyD_2_Bad.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_LucyD_2_Bad.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_LucyD_2_Bad.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_LucyD_2_Bad.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_LucyD_2_Bad.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAswBoAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-26T12:16:13.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "B_Kaguya_Lucy_DEF.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_DEF.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_Lucy_DEF.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_DEF.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_Lucy_DEF.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAABiwCQAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T17:57:07.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "B_Kaguya_Lucy_DOD.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_DOD.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_Lucy_DOD.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lucy_DOD.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_Lucy_DOD.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAABiwBcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T18:12:18.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "SkillEn_Mokou_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\SkillExtended\\SkillEn_Mokou_1.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SkillEn_Mokou_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\SkillExtended\\SkillEn_Mokou_1.cs",
+              "RelativeToolTip": "SkillExtended\\SkillEn_Mokou_1.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAowB0AAABkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-11T08:51:14.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "B_Mokou_T_R_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_T_R_4.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Mokou_T_R_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_T_R_4.cs",
+              "RelativeToolTip": "Buff\\B_Mokou_T_R_4.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAswDYAAACPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-18T07:45:22.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "S_Mokou_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_R_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_R_3.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_R_3.cs",
+              "ViewState": "AQIAAEUAAAAAAAAAAAAuwE4AAABkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T13:03:20.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "B_Mokou_S_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_6.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Mokou_S_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_6.cs",
+              "RelativeToolTip": "Buff\\B_Mokou_S_6.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAYwBcAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T03:56:47.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "B_Kaguya_S_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_S_4.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_S_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_S_4.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_S_4.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAowCsAAAB/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T09:17:59.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "S_Mokou_LucyD_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_LucyD_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_LucyD_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_LucyD_1.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_LucyD_1.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAOBjwCgAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T14:35:02.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "B_Kaguya_P_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_P_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_P_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_P_0.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_P_0.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAABYwBUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-24T13:39:12.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "S_Mokou_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_5.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_5.cs",
+              "ViewState": "AQIAADIAAAAAAAAAAAAgwEUAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T03:57:50.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "S_Mokou_R_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_R_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_R_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_R_2.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_R_2.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAABYwBkAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T12:14:19.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "S_Mokou_R_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_R_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_R_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_R_1.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_R_1.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAABYwBcAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T11:49:40.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "B_Kaguya_S_6_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_S_6_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_S_6_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_S_6_0.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_S_6_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-29T12:00:26.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "B_Mokou_S_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Mokou_S_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_3.cs",
+              "RelativeToolTip": "Buff\\B_Mokou_S_3.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAApwCEAAABaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-09T10:11:26.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "B_Kaguya_Lunatic.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lunatic.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_Lunatic.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_Lunatic.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_Lunatic.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAABYwBsAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-03T12:33:27.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "S_Kaguya_LucyRare_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_LucyRare_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_LucyRare_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_LucyRare_3.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_LucyRare_3.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAIwFIAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-03T19:33:44.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "S_Mokou_8_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_8_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_8_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_8_0.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_8_0.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAABYwBkAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T08:49:06.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "S_Mokou_8.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_8.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_8.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_8.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_8.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAADgvxUAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T08:41:13.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "S_Mokou_9.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_9.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_9.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_9.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_9.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAADgvyQAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T09:16:39.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "S_Mokou_7.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_7.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_7.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_7.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_7.cs",
+              "ViewState": "AQIAADUAAAAAAAAAAAAQwE4AAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T07:48:07.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "B_Mokou_T_9.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_T_9.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Mokou_T_9.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_T_9.cs",
+              "RelativeToolTip": "Buff\\B_Mokou_T_9.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAYwBUAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T04:47:28.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "B_Mokou_S_5_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_5_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Mokou_S_5_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_5_0.cs",
+              "RelativeToolTip": "Buff\\B_Mokou_S_5_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T04:12:37.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "B_Mokou_S_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_5.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Mokou_S_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_S_5.cs",
+              "RelativeToolTip": "Buff\\B_Mokou_S_5.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAADwvx0AAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T03:49:40.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "S_Mokou_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_6.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Mokou_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Mokou_6.cs",
+              "RelativeToolTip": "Skill\\S_Mokou_6.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABYwBAAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T08:10:51.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "S_Kaguya_LucyRare_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_LucyRare_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Kaguya_LucyRare_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Skill\\S_Kaguya_LucyRare_2.cs",
+              "RelativeToolTip": "Skill\\S_Kaguya_LucyRare_2.cs",
+              "ViewState": "AQIAAEMAAAAAAAAAAAAuwFkAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-03T19:11:09.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "B_Kaguya_S_4_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_S_4_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_S_4_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_S_4_0.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_S_4_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABIwBYAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T10:14:38.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "B_Mokou_Legacy.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_Legacy.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Mokou_Legacy.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Mokou_Legacy.cs",
+              "RelativeToolTip": "Buff\\B_Mokou_Legacy.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-01T12:41:11.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "B_Kaguya_T_7.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_T_7.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_T_7.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_T_7.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_T_7.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-26T12:46:14.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "B_Kaguya_T_5_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_T_5_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_T_5_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_T_5_0.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_T_5_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-28T12:25:09.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "B_Kaguya_S_Fail.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_S_Fail.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_S_Fail.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_S_Fail.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_S_Fail.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-26T06:51:30.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "B_Kaguya_LucyD_2_Good.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_LucyD_2_Good.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_LucyD_2_Good.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_LucyD_2_Good.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_LucyD_2_Good.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABIwBMAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-26T12:13:44.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "B_Kaguya_S_Achieve.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_S_Achieve.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Kaguya_S_Achieve.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou\\Buff\\B_Kaguya_S_Achieve.cs",
+              "RelativeToolTip": "Buff\\B_Kaguya_S_Achieve.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABIwBUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-26T06:51:20.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "Dialogue_Mokou.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou_\u9001\u793C\u5BF9\u8BDD\\Dialogue_Mokou.cs",
+              "RelativeDocumentMoniker": "..\\Mokou_\u9001\u793C\u5BF9\u8BDD\\Dialogue_Mokou.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Mokou_\u9001\u793C\u5BF9\u8BDD\\Dialogue_Mokou.cs",
+              "RelativeToolTip": "..\\Mokou_\u9001\u793C\u5BF9\u8BDD\\Dialogue_Mokou.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAA0AAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-03T19:37:55.056Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

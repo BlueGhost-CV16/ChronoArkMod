@@ -1,0 +1,122 @@
+Key,Type,Desc,Korean,English,Japanese,Chinese,Chinese-TW [zh-tw]
+Battle/Description/B_Koakuma_Boss_0_0,Text,,,1. All skills in hand gain Countdown 1; using Quick skills also advances countdown.,,1、手中的所有技能获得倒计时1，使用迅速技能时也会推进倒计时。,1、手中的所有技能獲得倒計時1，使用迅速技能時也會推進倒計時。
+Battle/Description/B_Koakuma_Boss_0_1,Text,,,2. All investigators' healing gauge cannot exceed 4 points.,,2、所有调查员拥有的体力极限不会超过4点。,2、所有調查員擁有的體力極限不會超過4點。
+Battle/Description/B_Koakuma_Boss_0_2,Text,,,"3. After using an Overload skill, reduce Overload by 1 layer, but no shuffling occurs this turn.",,3、使用过载技能后降低1层过载，但是本回合内不会触发洗牌。,3、使用過載技能後降低1層過載，但是本回合內不會觸發洗牌。
+Battle/Description/B_Koakuma_Boss_0_3,Text,,,"4. This turn, after taking damage, heal yourself for 33% of damage taken.",,4、本回合内，受到伤害后，治疗自身受到伤害量的1/3。,4、本回合內，受到傷害後，治療自身受到傷害量的1/3。
+Battle/Description/B_Koakuma_Boss_0_4,Text,,,"5. All enemies additionally release Countdown 2 'Mysterious Magic Book' once, drawing 1 skill.",,5、所有的敌人追加释放1次倒计时为2的「谜之魔法书」，抽取1个技能。,5、所有的敵人追加釋放1次倒計時爲2的「謎之魔法書」，抽取1個技能。
+Battle/Description/B_Koakuma_Boss_0_5,Text,,,6. All attacks cannot trigger Critical or Dodge.,,6、所有的攻击均不会触发暴击与闪避。,6、所有的攻擊均不會觸發暴擊與閃避。
+Battle/Description/B_Koakuma_Boss_0_6,Text,,,"7. All skills gain 'Discard after 7 turns'; after using a skill in hand, reduce the turn count of 'Discard after X turns' for all skills by 1.",,7、所有技能获得7回合后弃牌，使用手中的技能后，所有技能的X回合后弃牌的回合计数将减少1。,7、所有技能獲得7回合後棄牌，使用手中的技能後，所有技能的X回合後棄牌的回合計數將減少1。
+Battle/Description/B_Koakuma_Boss_0_7,Text,,,"8. This turn, all attribute effects of buffs and debuffs held by all units are reduced by 50%.",,8、本回合内，所有单位持有的所有增益和减益的属性效果减少50%。,8、本回合內，所有單位持有的所有增益和減益的屬性效果減少50%。
+Battle/Description/B_Koakuma_GhostBook_P_0,Text,,,"When taking damage, deal 15% of damage taken as Agony damage to the damage source.",,受到伤害时，对伤害来源造成伤害量15%的痛苦伤害。,受到傷害時，對傷害來源造成傷害量15%的痛苦傷害。
+Battle/Description/B_Koakuma_GhostBook_P_1,Text,,,Most attribute effects on self increase by 20%.,,自身的大部分属性效果增加20%。,自身的大部分屬性效果增加20%。
+Battle/Description/B_Koakuma_P_2_1_0,Text,,,Dim,薄暗い,暗淡的,暗淡的
+Battle/Description/B_Koakuma_P_2_1_1,Text,,,Faint,微弱な,微弱的,微弱的
+Battle/Description/B_Koakuma_P_2_1_2,Text,,,Dazzling,眩しい,耀眼的,耀眼的
+Battle/Description/B_Koakuma_P_2_1_3,Text,,,Brilliant,素晴らしい,璀璨的,璀璨的
+Battle/Description/B_Koakuma_P_2_1_4,Text,,,"Whenever an enemy targets an ally, heal the targeted ally before that enemy acts.",敵が味方を対象にしたとき、その敵が行動する前に対象にされた味方を回復する。,每当敌人瞄准友军时，抢先在敌人行动前进行治疗，恢复被指向的友军,每當敵人瞄準友軍時，搶先在敵人行動前進行治療，恢復被指向的友軍
+Battle/Description/B_Koakuma_P_2_1_5,Text,,,(50% of Healing Power) HP.,(治癒力の50%)回復する。,（50%治疗力）点体力值。,（50%治療力）點體力值。
+Battle/Description/B_Koakuma_P_2_1_6,Text,,,"(80% of Healing Power) HP.
+At turn end, <color=#ED8B9A>Magic 6</color>: Extend this duration by 1 turn.","(治癒力の80%)回復する。
+ターン終了時、<color=#ED8B9A>魔力6</color>：この持続時間を1ターン延長する。","（80%治疗力）点体力值。
+回合结束时，<color=#ED8B9A>魔力6</color>：延长该增益1回合。","（80%治療力）點體力值。
+回合結束時，<color=#ED8B9A>魔力6</color>：延長該增益1回合。"
+Battle/Description/Koakuma_MagicBook_Add,Text,,,Choose 1 Magic Book and add it to your hand.,魔法書を1つ選んで手札に加える。,选择1本魔法书，将其加入手中。,選擇1本魔法書，將其加入手中。
+Battle/Description/Koakuma_MagicBook_AddDeck,Text,,,Choose 1 Magic Book and add it to your deck.,魔法書を1つ選んでデッキに加える。,选择1本魔法书，将其加入牌库中。,選擇1本魔法書，將其加入牌庫中。
+Battle/Description/Koakuma_MagicBook_Collect,Text,,,"Magic Book Collection: View 7 random skills from Exile deck, select and remove up to 3 of them.",魔法書収集：除外デッキにあるランダムなスキルを7枚提示し、最大3枚まで選んで削除する。,魔法书收集：查看放逐牌库随机7张牌，可以选择并移除其中3张。,魔法書收集：查看放逐牌庫隨機7張牌，可以選擇並移除其中3張。
+Battle/Description/Koakuma_MagicBook_Collect_0,Text,,,"Magic Book Collection - Follow-up: Choose 1 Magic Book, shuffle it into draw deck.",魔法書収集-後半：魔法書を1つ選んでデッキに加えシャッフルする。,魔法书收集-后续：选择1本魔法书，将其洗入抽牌库中。,魔法書收集-後續：選擇1本魔法書，將其洗入抽牌庫中。
+Battle/Description/Koakuma_Read,Text,,,"Reading: View top 3 skills of deck, choose to add 1 to hand.(You can on choose !)",閲覧：デッキの上から3枚のスキルを提示し、その中から1つ選んで手札に加えるかを選ぶ。,阅读：查看牌库上方3张牌，可以选择并抽取1张。（可以选择不抽取）,閱讀：查看牌庫上方3張牌，可以選擇並抽取1張。（可以選擇不抽取）
+Battle/Description/Koakuma_Read_0,Text,,,"Reading - Follow-up: Choose 1 skill in hand, place it at bottom of draw deck.",閲覧-後半：手札のスキルを1枚選んでデッキの一番下に戻す。,阅读-后续：选择手中的1张牌，将其置入抽牌库底。,閱讀-後續：選擇手中的1張牌，將其置入抽牌庫底。
+Battle/Description/LibraryTurn_Des,Text,,,This is the Fantasy Library; black fog neither exists nor is needed here.,,这里是幻想图书馆，这里不存在也不需要黑雾。,這裏是幻想圖書館，這裏不存在也不需要黑霧。
+Battle/Description/P_Koakuma,Text,,,Choose a Contract,契約を選ぶ,选择一项契约,選擇一項契約
+Battle/Description/P_Koakuma_Knight,Text,,,,,选择一个特殊技能。,
+Battle/Description/S_Koakuma_Knight_Lucy_0_FakeMagic,Text,,,,,可以选择并放逐手中的1个技能，抽取2个技能。,
+Battle/Description/S_Koakuma_Knight_Lucy_0_MagicCard,Text,,,,,令指向的友军召唤1个「亡灵之书」。,
+Battle/Description/S_Koakuma_Knight_Lucy_0_MagicDevice,Text,,,,,展示放逐牌库中的所有技能，可以从中选择并抽取1个技能。,
+Battle/Description/S_Koakuma_Knight_Lucy_0_Music,Text,,,,,刷新全队的固定能力。,
+Battle/Description/S_Koakuma_Knight_Lucy_0_Sword,Text,,,,,使指向的友军以倒计时2释放“剑技「迅捷剑技」”。,
+Battle/Description/S_Koakuma_P_R,Text,,,<color=#919191>This book rejected you.</color>,<color=#919191>この魔法書はあなたを拒絶しました。</color>,<color=#919191>这本书拒绝了你。</color>,<color=#919191>這本書拒絕了你。</color>
+Battle/Description/S_Koakuma_P_R_0,Text,,,<color=#919191>The pages emit a strange glow... What was this book called?</color>,,<color=#919191>书页发出来奇异的光芒……这本书叫什么来着？</color>,<color=#919191>書頁發出來奇異的光芒……這本書叫什麼來著？</color>
+Battle/Keyword/Koakuma_Knight_P_FakeMagic,Text,,,,,<color=#FFD700>仿魔技能</color>,
+Battle/Keyword/Koakuma_Knight_P_FakeMagic_Color,Text,,FFD700FF,FFD700FF,FFD700FF,FFD700FF,FFD700FF
+Battle/Keyword/Koakuma_Knight_P_FakeMagic_Desc,Text,,,,,此类技能擅长实现各种奇思妙想的效果，还会消耗<color=#87CEFA>[协奏]</color>增益进一步强化技能。,
+Battle/Keyword/Koakuma_Knight_P_MagicCard,Text,,,,,<color=#8A2BE2>魔符技能</color>,
+Battle/Keyword/Koakuma_Knight_P_MagicCard_Color,Text,,8A2BE2FF,8A2BE2FF,8A2BE2FF,8A2BE2FF,8A2BE2FF
+Battle/Keyword/Koakuma_Knight_P_MagicCard_Desc,Text,,,,,此类技能擅长与「亡灵之书」协同作战，被放逐时还会产生额外的效果。,
+Battle/Keyword/Koakuma_Knight_P_MagicDevice,Text,,,,,<color=#800080>魔导技能</color>,
+Battle/Keyword/Koakuma_Knight_P_MagicDevice_Color,Text,,800080FF,800080FF,800080FF,800080FF,800080FF
+Battle/Keyword/Koakuma_Knight_P_MagicDevice_Desc,Text,,,,,此类技能擅长强力地输出与削弱敌人，还会消耗<color=#ED8B9A>魔力</color>与<color=#87CEFA>[协奏]</color>增益造成更高的伤害。,
+Battle/Keyword/Koakuma_Knight_P_Music,Text,,,,,<color=#90EE90>乐曲技能</color>,
+Battle/Keyword/Koakuma_Knight_P_Music_Color,Text,,90EE90FF,90EE90FF,90EE90FF,90EE90FF,90EE90FF
+Battle/Keyword/Koakuma_Knight_P_Music_Desc,Text,,,,,此类技能擅长治疗和辅助队伍，还会获得额外的<color=#87CEFA>[协奏]</color>增益。,
+Battle/Keyword/Koakuma_Knight_P_Sword,Text,,,,,<color=#FF4500>剑技技能</color>,
+Battle/Keyword/Koakuma_Knight_P_Sword_Color,Text,,FF4500FF,FF4500FF,FF4500FF,FF4500FF,FF4500FF
+Battle/Keyword/Koakuma_Knight_P_Sword_Desc,Text,,,,,此类技能擅长调度放逐牌库中的技能并连段输出，还会消耗<color=#ED8B9A>魔力</color>获得额外的效果。,
+Battle/Keyword/Koakuma_MagicBook,Text,,<color=#4876FF>마법서</color>,<color=#4876FF>MagicBook</color>,<color=#4876FF>魔法の本</color>,<color=#4876FF>魔法书</color>,<color=#4876FF>魔法書</color>
+Battle/Keyword/Koakuma_MagicBook_Color,Text,,4876FFFF,4876FFFF,4876FFFF,4876FFFF,4876FFFF
+Battle/Keyword/Koakuma_MagicBook_Desc,Text,,"특수 효과가 있는 스킬 종류입니다.
+그 본명을 알게 되면 더 강한 힘을 보여줄 수 있다.","A type of skill with special effects.
+Learning its true name unlocks greater power.","特殊な効果を持つスキルの一種。
+真名を知ることで、より強力な力を発揮する。","拥有特殊效果的一类技能。
+知晓了它的真名后，可以展现出更强大的力量。","擁有特殊效果的一類技能。
+知曉了它的真名後，可以展現出更强大的力量。"
+Battle/S_Koakuma_Boss_P_12/Waste,Text,,,Discard &a additional skills.,,额外丢弃&a个技能。,額外丟棄&a個技能。
+Battle/SkillSelect/Used_Deck_Add,Text,,,,,将选择的技能置入弃牌库中。,
+BattleDia/KoakumaMode/FogDia_0,Text,,,Why are you still resisting……,,为什么还要反抗呢……,爲什麼還要反抗呢……
+BattleDia/KoakumaMode/FogDia_1,Text,,,Just obediently hand everything over to me!,,乖乖地把你的一切都交给我就好了！,乖乖地把你的一切都交給我好了！
+BattleDia/KoakumaMode/FogDia_2,Text,,,"Careful, she seems corrupted by magic books!",,小心，她看起来像是被魔法书侵蚀了！,小心，她看起來像是被魔法書侵蝕了！
+BattleDia/KoakumaMode/FogDia_3,Text,,,End this quickly!,,速战速决！,速戰速決！
+BattleDia/KoakumaMode/Start_0,Text,,,Ah... it's 'me' from another cycle.,,啊……是另一个循环的“我”呢。,啊……是另一個循環的「我」呢。
+BattleDia/KoakumaMode/Start_1,Text,,,"In your timeline, Lady Patchouli is still alive...",,在你的时间线，帕秋莉大人还活着吧……,在你的時間線，帕秋莉大人還活着吧……
+BattleDia/KoakumaMode/Start_2,Text,,,"——! What does this mean, could it be...",,——！这是什么意思，难道……,——！這是什麼意思，難道……
+BattleDia/KoakumaMode/Start_3,Text,,,I'm so jealous... jealous enough to go mad...!,,真羡慕你啊……羡慕得简直让人发疯……！,真羨慕你啊……羨慕得簡直讓人發瘋……！
+BattleDia/KoakumaMode/Start_4,Text,,,"...I'll kill you, replace you, and go to that person's side...!",,……我要杀了你、然后代替你、去那位大人身边……！,……我要殺了你、然後代替你、去那位大人身邊……！
+BattleDia/KoakumaMode/Start_5,Text,,,Ugh...?!,,咕……？！,咕……？！
+BattleDia/NormalMode/EndDia_0,Text,,,No choice... we must retreat now!,,没办法了……现在只能逃了！,沒辦法了……現在只能逃了！
+BattleDia/NormalMode/FogDia_0,Text,,,Why are you still here...,,为什么你们还在这里……,爲什麼你們還在這裡……
+BattleDia/NormalMode/FogDia_1,Text,,,Get out of my library!,,滚出我的图书馆！,滾出我的圖書館！
+BattleDia/NormalMode/FogDia_2,Text,,,"Careful, her condition is clearly abnormal!",,小心，她的状态明显不太对劲！,小心，她的狀態明顯不太對勁！
+BattleDia/NormalMode/FogDia_3,Text,,,Let's end this quickly!,,速战速决吧！,速戰速決吧！
+BattleDia/NormalMode/LastHitDia_0,Text,,,"Now, it ends!",,这下，就要结束了！,這下，就要結束了！
+BattleDia/NormalMode/Start_0,Text,,,...Humans.,,……是人类啊。,……是人類啊。
+BattleDia/NormalMode/Start_1,Text,,,How long has it been since anyone came to this library...,,已经有多久没有人来到过这座图书馆了呢？,已經有多久沒有人來到過這座圖書館了呢？
+BattleDia/NormalMode/Start_2,Text,,,I could make tea and entertain you...,,虽然也可以泡杯茶、好好招待招待你们……,雖然也可以泡杯茶、好好招待招待你們……
+BattleDia/NormalMode/Start_3,Text,,,"...But sadly, I lost that mood after that person left.",,……但很遗憾，那位大人离开之后我就没有那种心情了。,……但很遺憾，那位大人離開之後我就沒有那種心情了。
+BattleDia/NormalMode/Start_4,Text,,,Get out. Don't dirty that person's library...,,快滚吧。不要弄脏那位大人的图书馆……,快滾吧。不要弄髒那位大人的圖書館……
+BattleDia/PatchouliMode/FogDia_0,Text,,,Why are you still resisting...,,为什么还要反抗呢……,爲什麼還要反抗呢……
+BattleDia/PatchouliMode/FogDia_1,Text,,,Stay here obediently and accompany me forever!,,乖乖地留着这里，永远地陪伴着我吧！,乖乖地留著這裏，永遠地陪伴著我吧！
+BattleDia/PatchouliMode/FogDia_2,Text,,,Are you satisfied drowning in false past and non-existent hope forever?,,沉溺于虚假的过去，永远醉倒在不存在的希望之中，这样你就能满足了么？,沉溺於虛假的過去，永遠醉倒在不存在希望之中，這樣你就能滿足了麼？
+BattleDia/PatchouliMode/FogDia_3,Text,,,Though I'm not 'her'... she would surely do the same.,,尽管我不是「她」……但她一定会做同样的事。,儘管我不是「她」……但她一定會做同樣的事。
+BattleDia/PatchouliMode/FogDia_4,Text,,,I'll pull you out of that library! By any means necessary!,,我要把你从那座图书馆里拉出来！不论任何手段！,我要把你從那座圖書館裏拉出來！不論任何手段！
+BattleDia/PatchouliMode/Start_0,Text,,,"Pa, Patchouli-sama?!... I see, so it's Patchouli-sama from another cycle.",,帕、帕秋莉大人？！……原来如此，是另一个循环的帕秋莉大人吗。,帕、帕秋莉大人？！……原來如此，是另一個循環的帕秋莉大人嗎。
+BattleDia/PatchouliMode/Start_1,Text,,,Hm...? What's this 'alien' magical sensation... who are you?,,嗯……？怎么回事，这种“异质”的魔力感……你是谁？,嗯……？怎麼回事，這種「異質」的魔力感……你是誰？
+BattleDia/PatchouliMode/Start_10,Text,,,In that case... I'll personally make you stay here forever!,,既然如此……那我就只能亲自动手，将您永远留在这里了！,既然如此……那我就只能親自動手，將您永遠留在這裏了！
+BattleDia/PatchouliMode/Start_2,Text,,,"Ah, who I am doesn't matter... Lady Patchouli, see, your library, I clean it spotless every day.",,啊啊，我是谁并不重要……帕秋莉大人，看啊，您的图书馆，我每天都打扫得干干净净呢。,啊啊，我是誰並不重要……帕秋莉大人，看啊，您的圖書館，我每天都打掃得乾乾淨淨呢。
+BattleDia/PatchouliMode/Start_3,Text,,,"These magic books are precious like gems to me, I treat them carefully as if serving you...",,这些魔法书对我来说就像宝石一样珍贵，我就像侍奉您一样，仔细地对待她们……,這些魔法書對我來說就像寶石一樣珍貴，我就像侍奉您一樣，仔細地對待她們……
+BattleDia/PatchouliMode/Start_4,Text,,,Hmm...,,哼嗯……,哼嗯……
+BattleDia/PatchouliMode/Start_5,Text,,,"...But this library lacks only the most brilliant, dazzling gem.",,……但是呢，这座图书馆，唯独缺少了最璀璨、最耀眼的那颗宝石。,……但是呢，這座圖書館，唯獨缺少了最璀璨、最耀眼的那顆寶石。
+BattleDia/PatchouliMode/Start_6,Text,,,"That's you! Lady Patchouli! Quick, return to this library, forever, stay here with me forever...",,那就是您啊！帕秋莉大人！快，回到这座图书馆吧，永远、永远地和我一起待在这里……,那就是您啊！帕秋莉大人！快，回到這座圖書館吧，永遠、永遠地和我一起待在這裏……
+BattleDia/PatchouliMode/Start_7,Text,,,...Truly broken. Have you been immersed in these magic books' magic too long? 'Little Demon',,……果然是坏掉了呢。是浸染在这些魔法书中的魔力太久了吗？「小恶魔」,……果然是壞掉了呢。是浸染在這些魔法書中的魔力太久了吗？「小惡魔」
+BattleDia/PatchouliMode/Start_8,Text,,,"Sadly, I cannot linger here again. I choose to advance until reaching knowledge's end.",,很遗憾，我不可能再驻足于此。我会选择前进，直到前往知识的尽头为止。,……很遺憾，我不可能再駐足於此。我會選擇前進，直到前往知識的盡頭爲止。
+BattleDia/PatchouliMode/Start_9,Text,,,"Ah, as I thought, as I thought...",,啊啊，果然如此、果然如此……,啊啊，果然如此、果然如此……
+BattleDia/TrueEndMode/FogDia_0,Text,,,"Go quickly... as you've sensed, this library is about to collapse...",,快走吧……你们也感觉到了吧，这座图书馆，已经快要倒塌了……,快走吧……你們也感覺到了吧，這座圖書館，已經快要倒塌了……
+BattleDia/TrueEndMode/FogDia_1,Text,,,"When the books fall, I will die...",,繁书倒下之时，我就会死……,繁書倒下之時，我就會死……
+BattleDia/TrueEndMode/FogDia_2,Text,,,"Lady Patchouli, I... what should we do...",,帕秋莉大人，我……我们该怎么办……,帕秋莉大人，我……我們該怎麼辦……
+BattleDia/TrueEndMode/FogDia_3,Text,,,Take this... you're the key to saving everything!,,拿着这个……你才是能拯救这一切的关键！,拿著這個……你纔是能拯救這一切的關鍵！
+BattleDia/TrueEndMode/FogDia_4,Text,,,"Lucy, hold on! Buy enough time for Little Devil!",,露西，坚持住！给小恶魔拖延足够久的时间！,露西，堅持住！給小惡魔拖延足夠久的時間！
+BattleDia/TrueEndMode/LastHitDia_0,Text,,,"Now, is it really ending...",,这下，真的要结束了吗……,這下，真的要結束了嗎……
+BattleDia/TrueEndMode/LastHitDia_1,Text,,,"Don't give up, 'Little Demon'!",,不要放弃啊，「小恶魔」！,不要放棄啊，「小惡魔」！
+BattleDia/TrueEndMode/LastHitDia_2,Text,,,"Just a little more... endure this attack, Lucy!",,还差一点点……撑过这次攻击，露西！,還差一點點……撐過這次攻擊，露西！
+BattleDia/TrueEndMode/Start_0,Text,,,Lady Patchouli! Be careful!,,帕秋莉大人！小心！,帕秋莉大人！小心！
+BattleDia/TrueEndMode/Start_1,Text,,,"Hmm... are you alright, Little Demon?",,哼嗯……没事吗，小恶魔？,哼嗯……沒事嗎，小惡魔？
+BattleDia/TrueEndMode/Start_10,Text,,,Do you know how I... sob... wuuu...,,您知道吗，我……呜……呜呜呜……,您知道嗎，我……嗚……嗚嗚嗚……
+BattleDia/TrueEndMode/Start_11,Text,,,"...Ah, well...",,……啊，那个……,……啊，那個……
+BattleDia/TrueEndMode/Start_12,Text,,,"...Little Demon, Lady Patchouli. I'm trapped in this library.",,……小恶魔，帕秋莉大人。我被这座图书馆困住了。,……小惡魔，帕秋莉大人。我被這座圖書館困住了。
+BattleDia/TrueEndMode/Start_13,Text,,,"Please, kill me. Let me go to my Lady...",,求求你们，请杀了我吧。请让我前往我的那位大人身边……,求求你們，請殺了我吧。請讓我前往我的那位大人身邊……
+BattleDia/TrueEndMode/Start_2,Text,,,I'm fine... but what is this...?,,我没事……但是，这到底是……？,我沒事……但是，這到底是……？
+BattleDia/TrueEndMode/Start_3,Text,,,"...Once, that Lady and I were as close as you two.",,……曾几何时，我和那位大人也像你们一样亲密无间。,……曾幾何時，我和那位大人也像你們一樣親密無間。
+BattleDia/TrueEndMode/Start_4,Text,,,Eh?! 'Me'?!,,欸？！是“我”？！,欸？！是「我」？！
+BattleDia/TrueEndMode/Start_5,Text,,,"She's already corrupted by black fog. Probably another cycle's you, like 'that Narhan'.",,她已经被黑雾侵蚀了。恐怕是另一个循环的你吧，就像“那个纳尔汗”一样。,她已經被黑霧侵蝕了。恐怕是另一個循環的你吧，就像「那個納爾汗」一樣。
+BattleDia/TrueEndMode/Start_6,Text,,,"Probably... after I unfortunately died in that timeline, she kept absorbing magic from this library's books, becoming an 'alien entity'.",,恐怕……在那个时间线的我不幸离世之后，一直在吸收这座图书馆中魔法书的魔力，成为了“异质的存在”吧。,恐怕……在那個時間線的我不幸離世之後，一直在吸收這座圖書館中魔法書的魔力，成爲了「異質的存在」吧。
+BattleDia/TrueEndMode/Start_7,Text,,,"Hahaha... as expected of Lady Patchouli whom I admire, you saw through everything.",,哈哈哈……不愧是我所敬仰的帕秋莉大人，全部都被您看出来了呐。,哈哈哈……不愧是我所敬仰的帕秋莉大人，全部都被您看出來了吶。
+BattleDia/TrueEndMode/Start_8,Text,,,"Do you know how many nights I dreamed of you alive like before, only to wake to emptiness and tears...",,您知道吗，多少个夜晚，我梦见您像从前一样活着，醒来后却徒剩空虚和泪水……,您知道嗎，多少個夜晚，我夢見您像從前一樣活着，醒來後卻徒剩空虛和淚水……
+BattleDia/TrueEndMode/Start_9,Text,,,"Do you know how many days and nights I carefully cleaned these magic books like before, waiting for someone who wouldn't return...",,您知道吗，多少个日夜，我都像从前一样，仔细地清理着这些魔法书，等待着不存在的人回来……,您知道嗎，多少個日夜，我都像從前一樣，仔細地清理着這些魔法書，等待着不存在的人回來……

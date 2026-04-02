@@ -1,0 +1,12 @@
+{
+    "B_HoanMeirin_6_T": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_6_T",
+        "BuffTag": "null",
+        "Name": "梦乡",
+        "Icon": "B_HoanMeirin_6_T\\B_HoanMeirin_6_T_Icon.png",
+        "Description": "<color=#D1EEEE>沉睡</color>将要解除时，改为解除1层该增益。",
+        "MaxStack": 5,
+        "IsFieldBuff": true
+    }
+}

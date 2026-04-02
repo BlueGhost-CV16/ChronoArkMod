@@ -1,0 +1,25 @@
+{
+    "S_HoanMeirin_Ex_10": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/SnowGiant_1",
+        "Target": "enemy",
+        "IgnoreTaunt": true,
+        "NoBasicSkill": true,
+        "Fatal": true,
+        "UseAp": 3,
+        "Rare": false,
+        "NoDrop": true,
+        "Name": "星气「星脉地转弹」",
+        "Image_0": "S_HoanMeirin_Ex_10\\S_HoanMeirin_Ex_10_Image_0.png",
+        "Image_1": "S_HoanMeirin_Ex_10\\S_HoanMeirin_Ex_10_Image_1.png",
+        "Image_2": "S_HoanMeirin_Ex_10\\S_HoanMeirin_Ex_10_Image_2.png",
+        "Effect_Target": "SE_T_S_HoanMeirin_Ex_10",
+        "Description": "该技能可以在无法行动状态下使用。\n如果暴击，额外施加一层[震星]。\n倒计时期间敌人行动倒计时变为0时，向其施放星气「星脉地转弹」。\n命中时，敌人身上每有1层[震星]，自身获得1层[地转]。",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_Ex_10"
+        ],
+        "NotCount": false,
+        "Counting": 3
+    }
+}

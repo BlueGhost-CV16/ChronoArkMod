@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_Boss_P_3": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Boss_P_3",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "紫水晶的怪异传说",
+        "Description": "闪避下1次攻击。\n触发后解除。\n\n<color=#919191>发着幽幽紫光的紫水晶。\n<i>我本可以忍受黑暗，如果我不曾见过光明。</i></color>",
+        "LifeTime": 0,
+        "Icon": "B_Koakuma_P_3_1\\B_Koakuma_P_3_1_Icon.png"
+    }
+}

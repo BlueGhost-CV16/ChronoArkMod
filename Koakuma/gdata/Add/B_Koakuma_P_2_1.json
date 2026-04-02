@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_P_2_1": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Koakuma.B_Koakuma_P_2_1",
+        "BuffTag": "null",
+        "Name": "蓝宝石的存在证明",
+        "Description": "造成的治疗效果增加&a%。\n对友军进行治疗后，强化该增益。\r\n&b\r\n<color=#919191>蓝宝石散发着&c光芒。</color>",
+        "LifeTime": 3,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_Koakuma_P_2_1\\B_Koakuma_P_2_1_Icon.png"
+    }
+}

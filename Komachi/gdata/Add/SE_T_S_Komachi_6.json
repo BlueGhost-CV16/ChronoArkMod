@@ -1,0 +1,13 @@
+{
+    "SE_T_S_Komachi_6": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 115,
+        "Buffs": [
+            "B_Komachi_6"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

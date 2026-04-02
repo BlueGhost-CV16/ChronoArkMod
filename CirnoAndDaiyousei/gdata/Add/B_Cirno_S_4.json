@@ -1,0 +1,16 @@
+{
+    "B_Cirno_S_4": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": true,
+        "Cantdisable": false,
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_S_4",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "冰冻刀刃",
+        "Description": "攻击命中后若目标仍然存活，则对目标施加<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益[&a%]。\n成功施加<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益时减少1层。",
+        "MaxStack": 6,
+        "Icon": "B_Cirno_S_4\\B_Cirno_S_4_Icon.png"
+    }
+}

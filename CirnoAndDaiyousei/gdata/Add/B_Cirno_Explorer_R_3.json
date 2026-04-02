@@ -1,0 +1,15 @@
+{
+    "B_Cirno_Explorer_R_3": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_Explorer_R_3",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "「不懈探索」",
+        "Description": "每次交换或弃牌前，先进行一次<color=#6A5ACD>探底</color>。\n每回合结束时，如果本回合内<color=#6A5ACD>探底</color>的次数不少于3次，消耗所有“<color=#1E90FF>勇气</color>”增益层数并根据消耗的层数使手中的技能从上到下依次费用消耗减少1点。\n如果以此方式让至少9个不同的技能减少了费用，进行世纪的大发现！",
+        "Icon": "B_Cirno_Explorer_R_3\\B_Cirno_Explorer_R_3_Icon.png"
+    }
+}

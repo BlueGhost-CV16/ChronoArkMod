@@ -1,0 +1,24 @@
+{
+    "S_Daiyousei_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "self",
+        "NotCount": true,
+        "Name": "无名「无名之种的萌芽」",
+        "Description": "给予所有不拥有“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”的友军1层“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”。\n<color=#6A5ACD>再起</color>：所有友军均不具有“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”。",
+        "User": "Daiyousei",
+        "Effect_Self": "SE_S_S_Daiyousei_2",
+        "Image_0": "S_Daiyousei_2\\S_Daiyousei_2_Image_0.png",
+        "Image_1": "S_Daiyousei_2\\S_Daiyousei_2_Image_1.png",
+        "Image_2": "S_Daiyousei_2\\S_Daiyousei_2_Image_2.png",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Daiyousei_2"
+        ],
+        "HealSkill": false,
+        "NoBasicSkill": false,
+        "PlusKeyWords": [
+            "Redraw_End"
+        ]
+    }
+}

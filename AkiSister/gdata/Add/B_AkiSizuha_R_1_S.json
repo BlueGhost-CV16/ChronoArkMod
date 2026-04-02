@@ -1,0 +1,15 @@
+{
+    "B_AkiSizuha_R_1_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_AkiSizuha_R_1_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "秋意渐浓",
+        "Description": "自身施加的<color=#FF3030>[秋意]</color>每层将提供8%的闪避率。\n回合结束时，令拥有<color=#FF3030>[秋意]</color>的所有友军，延长其拥有的[秋月]持续时间1回合。",
+        "Icon": "B_AkiSizuha_R_1_S\\B_AkiSizuha_R_1_S_Icon.png"
+    }
+}

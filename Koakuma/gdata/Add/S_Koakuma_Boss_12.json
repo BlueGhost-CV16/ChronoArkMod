@@ -1,0 +1,34 @@
+{
+    "S_Koakuma_Boss_12": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/Reaper_PlusHit",
+        "Rare": false,
+        "Target": "all_enemy",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "「击落苍天的附页」",
+        "Description": "使用后将我方全体的血量变为一半。",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Boss_12"
+        ],
+        "Image_0": "S_Koakuma_Boss_12\\S_Koakuma_Boss_12_Image_0.png",
+        "Image_1": "S_Koakuma_Boss_12\\S_Koakuma_Boss_12_Image_1.png",
+        "Image_2": "S_Koakuma_Boss_12\\S_Koakuma_Boss_12_Image_2.png",
+        "Counting": 666,
+        "Effect_Target": "SE_T_S_Koakuma_Boss_12",
+        "UseAp": 666
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "B_AkiMinoriko_R_1_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_AkiMinoriko_R_1_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_AkiMinoriko_R_1_S\\B_AkiMinoriko_R_1_S_Icon.png",
+        "Name": "香气渐醇",
+        "Description": "自身施加的<color=#FFA500>[香气]</color>每层将提供8%的受到治疗量提升。\n回合结束时，令拥有<color=#FFA500>[香气]</color>的所有友军，延长其拥有的[秋日]持续时间1回合。"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "B_Aki_R_2_1": {
+        "_gdeSchema": "Buff",
+        "ClassName": "AkiSister.B_Aki_R_2_1",
+        "BuffTag": "null",
+        "Name": "秋月的逝去",
+        "Icon": "B_Aki_R_2_1\\B_Aki_R_2_1_Icon.png",
+        "Description": "如果自身拥有[秋月]，自身施加<color=#42417B>[凋零]</color>时，额外施加1层<color=#42417B>[枯萎]</color>。"
+    }
+}

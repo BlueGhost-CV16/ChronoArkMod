@@ -1,0 +1,22 @@
+{
+    "S_Yuyuko_R_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/ProgramMaster/Master_0",
+        "Target": "enemy",
+        "Name": "「反魂蝶 -一分咲-」",
+        "Image_0": "Assets/Images/Skill/S_Yuyuko_R_0/S_Yuyuko_R_0_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Yuyuko_R_0/S_Yuyuko_R_0_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Yuyuko_R_0/S_Yuyuko_R_0_Image_2.png",
+        "Effect_Self": "null",
+        "EnemyPreview": true,
+        "NoDrop": true,
+        "Description": "同时对目标的左右造成50%的溅射伤害。",
+        "Effect_Target": "SE_T_S_Yuyuko_R_0",
+        "SkillExtended": [
+            "Youmu.S_Yuyuko_R_0"
+        ],
+        "UseAp": 0,
+        "Rare": true
+    }
+}

@@ -1,0 +1,106 @@
+{
+    "P_Operator_1": {
+        "Name": "清算",
+        "ClassName": "OperatorBossMod_Remake.P_Operator_1",
+        "Icon": "Assets/Operator_BossMod-ModtheArk/P_Operator_1_New.png",
+        "Description": "每回合开始时，清算病毒。",
+        "_gdeSchema": "Buff"
+    },
+    "B_Operator_P_1_Alpha_Boss": {
+        "Name": "α病毒",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_P_1_Alpha_Boss",
+        "Icon": "B_Operator_P_1_Alpha_Boss/B_Operator_P_1_Alpha_Boss_Icon.png",
+        "Description": "回合结束时将该状态复制至最后从手中打出攻击技能的角色: &target。 ",
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false
+    },
+    "B_Operator_P_1_Alpha": {
+        "Debuff": true,
+        "Name": "α病毒",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_P_1_Virus",
+        "LifeTime": 3,
+        "Icon": "B_Operator_P_1_Alpha/B_Operator_P_1_Alpha_Icon.png",
+        "Description": "回合开始时将被清算。",
+        "Cantdisable": true,
+        "BuffTag": "DOT",
+        "_gdeSchema": "Buff"
+    },
+    "B_Operator_P_1_Alpha_Ally": {
+        "Debuff": true,
+        "Name": "α病毒（未激活）",
+        "Icon": "B_Operator_P_1_Alpha_Ally/B_Operator_P_1_Alpha_Ally_Icon.png",
+        "Description": "回合结束时将获得α病毒。",
+        "Cantdisable": true,
+        "_gdeSchema": "Buff",
+        "ClassName": "",
+        "BuffTag": "null",
+        "UseSkillDebuff": true
+    },
+    "B_Operator_P_1_Beta_Boss": {
+        "Name": "β病毒",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_P_1_Beta_Boss",
+        "Icon": "B_Operator_P_1_Beta_Boss/B_Operator_P_1_Beta_Boss_Icon.png",
+        "Description": "回合结束时将该状态复制至手牌在最底部的角色: &target。 ",
+        "_gdeSchema": "Buff",
+        "Cantdisable": false,
+        "BuffTag": "null"
+    },
+    "B_Operator_P_1_Beta": {
+        "Debuff": true,
+        "Name": "β病毒",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_P_1_Virus",
+        "LifeTime": 3,
+        "Icon": "B_Operator_P_1_Beta/B_Operator_P_1_Beta_Icon.png",
+        "Description": "回合开始时将被清算。",
+        "Cantdisable": true,
+        "BuffTag": "DOT",
+        "_gdeSchema": "Buff"
+    },
+    "B_Operator_P_1_Beta_Ally": {
+        "Debuff": true,
+        "Name": "β病毒（未激活）",
+        "Icon": "B_Operator_P_1_Beta_Ally/B_Operator_P_1_Beta_Ally_Icon.png",
+        "Description": "回合结束时将获得β病毒。",
+        "Cantdisable": true,
+        "_gdeSchema": "Buff",
+        "ClassName": "",
+        "BuffTag": "null",
+        "UseSkillDebuff": true
+    },
+    "B_Operator_P_1_Gamma_Boss": {
+        "Name": "γ病毒",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_P_1_Gamma_Boss",
+        "Icon": "B_Operator_P_1_Gamma_Boss/B_Operator_P_1_Gamma_Boss_Icon.png",
+        "Description": "回合结束时将该状态复制至本回合最先打出手中技能最多的角色：\n&target",
+        "_gdeSchema": "Buff",
+        "Cantdisable": false,
+        "BuffTag": "null"
+    },
+    "B_Operator_P_1_Gamma": {
+        "Debuff": true,
+        "Name": "γ病毒",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_P_1_Virus",
+        "LifeTime": 3,
+        "Icon": "B_Operator_P_1_Gamma/B_Operator_P_1_Gamma_Icon.png",
+        "Description": "回合开始时将被清算。",
+        "Cantdisable": true,
+        "BuffTag": "DOT",
+        "_gdeSchema": "Buff"
+    },
+    "B_Operator_P_1_Gamma_Ally": {
+        "Debuff": true,
+        "Name": "γ病毒（未激活）",
+        "Icon": "B_Operator_P_1_Gamma_Ally/B_Operator_P_1_Gamma_Ally_Icon.png",
+        "Description": "回合结束时将获得γ病毒。",
+        "Cantdisable": true,
+        "_gdeSchema": "Buff",
+        "ClassName": "",
+        "BuffTag": "null",
+        "UseSkillDebuff": true
+    }
+}

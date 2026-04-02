@@ -1,0 +1,38 @@
+{
+    "S_Youmu_R_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Rare": true,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": true,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "炯眼剑",
+        "Description": "<color=#EfC0CB>符卡升级：5——空观剑「六根清净斩」</color>\n倒计时内如果指向的敌方使用的技能的目标包括妖梦及其左右角色时，使该技能伤害变为0并造成&a（攻击力130%）点伤害。\n倒计时期间妖梦不可行动。\n如果成功格挡攻击，获得一层符卡层数，并在下一回合开始时将这张牌抽回手中。",
+        "UseAp": 2,
+        "Counting": 2,
+        "Image_0": "Assets/Images/Skill/S_Youmu_R_2/S_Youmu_R_2_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_R_2/S_Youmu_R_2_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_R_2/S_Youmu_R_2_Image_2.png",
+        "PlusSkillView": "S_Youmu_Ex_R_2",
+        "SkillExtended": [
+            "Youmu.S_Youmu_R_2"
+        ],
+        "User": "Youmu",
+        "PlusKeyWords": [
+            "Card"
+        ]
+    }
+}

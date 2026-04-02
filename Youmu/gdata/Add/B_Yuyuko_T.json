@@ -1,0 +1,18 @@
+{
+    "B_Yuyuko_T": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Yuyuko_T",
+        "BuffTag": "null",
+        "Name": "死亡的边界",
+        "Description": "直接击杀拥有超过25层该减益的角色。",
+        "Debuff": true,
+        "TagPer": 0,
+        "Cantdisable": true,
+        "MaxStack": 25,
+        "Icon": "Assets/Images/Buff/Yuyuko/B_Yuyuko_T_Icon.png",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

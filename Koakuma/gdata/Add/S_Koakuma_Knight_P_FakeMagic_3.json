@@ -1,0 +1,40 @@
+{
+    "S_Koakuma_Knight_P_FakeMagic_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Shield",
+        "Target": "all_ally",
+        "Name": "仿魔「完美的诺亚的大洪水」",
+        "Description": "手中拥有此技能以外的技能时才能使用。\n使用时展示手中此技能以外的所有技能，选择并放逐其中的1个技能。\n解除目标的随机2个减益。\n每解除1个减益，额外使目标获得&a保护罩<color=#ABD553>（治疗力的20%）</color>。\n<color=#87CEFA>协奏</color>：改为解除目标的所有减益。",
+        "UseAp": 2,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_FakeMagic_3"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Knight_Concerto"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_FakeMagic"
+        ],
+        "Image_0": "S_Koakuma_Knight_P_FakeMagic_3\\S_Koakuma_Knight_P_FakeMagic_3_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_FakeMagic_3\\S_Koakuma_Knight_P_FakeMagic_3_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_FakeMagic_3\\S_Koakuma_Knight_P_FakeMagic_3_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_FakeMagic_3"
+    }
+}

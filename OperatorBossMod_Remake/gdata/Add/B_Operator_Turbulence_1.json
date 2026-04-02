@@ -1,0 +1,15 @@
+{
+    "B_Operator_Turbulence_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "殊死搏斗",
+        "Icon": "B_Operator_Turbulence_1/B_Operator_Turbulence_1_Icon.png",
+        "Description": "所有角色、怪物的攻击力提升20%。"
+    }
+}

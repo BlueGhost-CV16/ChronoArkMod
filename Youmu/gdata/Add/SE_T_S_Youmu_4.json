@@ -1,0 +1,13 @@
+{
+    "SE_T_S_Youmu_4": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 75,
+        "Buffs": [
+            "B_Youmu_Hakurouken"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

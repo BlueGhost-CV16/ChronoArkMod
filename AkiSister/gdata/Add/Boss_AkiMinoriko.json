@@ -1,0 +1,36 @@
+{
+    "Boss_AkiMinoriko": {
+        "_gdeSchema": "Enemy",
+        "hit": 100,
+        "name": "秋穰子",
+        "Boss": true,
+        "NotCursed": true,
+        "maxhp": 168,
+        "atk": 14,
+        "reg": 13,
+        "dodge": 8,
+        "cri": 2,
+        "RES_CC": 15,
+        "RES_DEBUFF": 15,
+        "RES_DOT": 15,
+        "spd": 1,
+        "PlusActCount": [
+            1
+        ],
+        "Passives": [
+            "B_AkiMinoriko_Boss_P"
+        ],
+        "Skills": [
+            "S_AkiMinoriko_Boss_1",
+            "S_AkiMinoriko_Boss_2",
+            "S_AkiMinoriko_Boss_3",
+            "S_AkiMinoriko_Boss_4",
+            "S_AkiMinoriko_Boss_5",
+            "S_AkiMinoriko_Boss_6"
+        ],
+        "AI": "AkiSister.Boss_AkiMinoriko",
+        "CollactionEnemy": 2,
+        "SubName": "丰裕与收成的象征",
+        "CollactionSprite_Cover": "Boss_AkiMinoriko\\Boss_AkiMinorikoCollactionSprite_Cover.png"
+    }
+}

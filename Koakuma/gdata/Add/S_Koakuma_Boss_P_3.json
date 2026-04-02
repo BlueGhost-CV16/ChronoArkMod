@@ -1,0 +1,34 @@
+{
+    "S_Koakuma_Boss_P_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Rare": false,
+        "Target": "self",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "「紫水晶的怪异传说」",
+        "Description": "同时对小恶魔剑士释放。\n\n<color=#919191>想要填补欠缺的东西，却什么都没有填补。\n然而时间慢慢逝去，日常在继续。\n\n在灰色的故事中自称彼方色，\n然后幻想图书馆慢慢添加新的色彩。</color>",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Boss_P_3"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Image_0": "S_Koakuma_P_3_1\\S_Koakuma_P_3_1_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png",
+        "Effect_Target": "SE_T_S_Koakuma_Boss_P_3"
+    }
+}

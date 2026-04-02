@@ -1,0 +1,23 @@
+{
+    "myKey": "Daiyousei_Hope",
+    "myField": "FaceOriginChar",
+    "myValues": {
+        "path": "Daiyousei_Hope\\Daiyousei_HopeFaceOriginChar.png",
+        "pivot": {
+            "x": 0.473841548,
+            "y": 0.8037291
+        },
+        "offsetMin": {
+            "x": -486.8602,
+            "y": -1469.99353
+        },
+        "offsetMax": {
+            "x": 537.6599,
+            "y": 352.286377
+        }
+    },
+    "MyChangeType": "FaceOriginChar",
+    "myKeys": [
+        
+    ]
+}

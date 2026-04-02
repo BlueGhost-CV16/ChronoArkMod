@@ -1,0 +1,30 @@
+{
+    "S_Komachi_P_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Charon/ShadowPriest_9_0",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": true,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "灵符「无惑而生的人灵」",
+        "Description": "",
+        "Effect_Target": "SE_T_S_Komachi_P_0",
+        "PlusSkillView": "S_Komachi_P_1",
+        "Image_0": "S_Komachi_P_0\\S_Komachi_P_0_Image_0.png",
+        "Image_1": "S_Komachi_P_0\\S_Komachi_P_0_Image_1.png",
+        "Image_2": "S_Komachi_P_0\\S_Komachi_P_0_Image_2.png"
+    }
+}

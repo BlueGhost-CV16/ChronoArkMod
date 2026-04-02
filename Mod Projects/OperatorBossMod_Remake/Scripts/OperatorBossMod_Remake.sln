@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34723.18
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OperatorBossMod_Remake", "OperatorBossMod_Remake.csproj", "{5A5512C0-2C41-4907-80C6-4F82C77813C5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5A5512C0-2C41-4907-80C6-4F82C77813C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A5512C0-2C41-4907-80C6-4F82C77813C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C7A19D42-1625-4AF1-9401-D61EE9819359}
+	EndGlobalSection
+EndGlobal

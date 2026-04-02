@@ -1,0 +1,15 @@
+{
+    "B_AkiMinoriko_Boss_P": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "AkiSister.B_AkiMinoriko_Boss_P",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "丰裕与收成的象征",
+        "Icon": "B_AkiMinoriko_Boss_P\\B_AkiMinoriko_Boss_P_Icon.png",
+        "Description": "每回合开始时，向牌库底置入1张<color=#D1EEEE>「悲秋·收实者的梨樱草」</color>。\r\n<Hard>战斗开始时，向牌库底置入1张<color=#D1EEEE>「悲秋·收实者的梨樱草」</color>。</Hard>\n每回合开始时，为手中最下面的技能添加<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>（2回合后弃牌）。（若目标技能已附带<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>则向上顺延）"
+    }
+}

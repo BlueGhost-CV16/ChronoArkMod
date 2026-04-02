@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_R_P_0_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Koakuma.B_Koakuma_R_P_0_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "使魔契约",
+        "Description": "自身或魔女受到伤害时，获得1点<color=#ED8B9A>魔力</color>。",
+        "Icon": "B_Koakuma_R_P_0_0\\B_Koakuma_R_P_0_0_Icon.png"
+    }
+}

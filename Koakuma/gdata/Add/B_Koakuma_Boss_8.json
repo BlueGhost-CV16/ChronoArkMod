@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_Boss_8": {
+        "_gdeSchema": "Buff",
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Boss_8",
+        "BuffTag": "null",
+        "Caution": false,
+        "Name": "标记",
+        "Description": "代表着buff拥有者已经被魔导「岩融转化魔动炸裂」击中过了",
+        "Hide": true,
+        "LifeTime": 1,
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7icon/1_7 (1)",
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false
+    }
+}

@@ -1,0 +1,248 @@
+{
+    "CampDial_Youmu_Hein": {
+        "CharA": "Youmu",
+        "CharB": "Hein",
+        "Dialogues": [
+            "[B]让我们把那些戴着面具的家伙都粉碎吧！",
+            "[A]当然，这把楼观剑所斩不断的东西是不存在的！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Joey": {
+        "CharA": "Youmu",
+        "CharB": "Joey",
+        "Dialogues": [
+            "[A]你调配的药水，对我也能有效吗？",
+            "[B]你还有一半是人类吧，是人类我的药就不可能失效！",
+            "[A]乔伊你好厉害啊"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Sizz": {
+        "CharA": "Youmu",
+        "CharB": "Sizz",
+        "Dialogues": [
+            "[B]妖梦小姐，我能碰碰你的半灵吗？",
+            "[A]嗯？当然可以啊。",
+            "[B]摸起来好软啊，和我的伊芙一样可爱呢！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Trisha": {
+        "CharA": "Youmu",
+        "CharB": "Trisha",
+        "Dialogues": [
+            "[B]敏捷的身手可以保障自己在战斗中的生存。",
+            "[A]要论速度的话我可是不会认输的！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Miss": {
+        "CharA": "Youmu",
+        "CharB": "MissChain",
+        "Dialogues": [
+            "[B]妖梦小姐，能不能控制你的半灵来我这里？",
+            "[A]嗯？可以是可以，你要做什么？",
+            "[B]让我来给它打扮得漂漂亮亮的吧！",
+            "[A]还……还是算了吧……"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Azar": {
+        "CharA": "Youmu",
+        "CharB": "Azar",
+        "Dialogues": [
+            "[A]幻影剑……这不就是弹幕嘛！",
+            "[A]只是放出剑气的话，我也是做得到的。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Lian": {
+        "CharA": "Youmu",
+        "CharB": "Lian",
+        "Dialogues": [
+            "[B]格挡，然后反击，这就是我的战斗风格。",
+            "[A]比起格挡，果然还是躲开攻击要更加轻松吧。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Pheonix": {
+        "CharA": "Youmu",
+        "CharB": "Pheonix",
+        "Dialogues": [
+            "[B]我饿了！妖梦你会做什么好吃的点心吗~",
+            "[A]嗯……这是我做的樱饼，你要吃吗？",
+            "[B]看着好好吃，我开动了！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Priest": {
+        "CharA": "Youmu",
+        "CharB": "Priest",
+        "Dialogues": [
+            "[B]主啊，今天也请保佑我们……",
+            "[A]普瑞塞斯小姐看起来对你的信仰深信不疑呢。",
+            "[A]不过肯定比不过我对幽幽子大人的忠心~"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Iron": {
+        "CharA": "Youmu",
+        "CharB": "Prime",
+        "Dialogues": [
+            "[B]我是团队的盾牌，就由我来保护调查团的安全。",
+            "[A]我可是冥界最硬的盾牌，我也不会认输的！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Charon": {
+        "CharA": "Youmu",
+        "CharB": "ShadowPriest",
+        "Dialogues": [
+            "[B]我在收集灵魂，妖梦小姐把你的半灵给我好不好~",
+            "[A]半灵也是我的一半啊！怎么可能给你。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_SilverStein": {
+        "CharA": "Youmu",
+        "CharB": "SilverStein",
+        "Dialogues": [
+            "[B]除了近身格斗，精准的远程攻击也能很好地消灭敌人。",
+            "[A]遇到敌人总之先砍了再说！",
+            "[B]……好吧。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Huz": {
+        "CharA": "Youmu",
+        "CharB": "Queen",
+        "Dialogues": [
+            "[B]我该抽你的半灵还是抽你本身呢……",
+            "[A]为什么一定要抽我啊！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Red": {
+        "CharA": "Youmu",
+        "CharB": "TW_Red",
+        "Dialogues": [
+            "[B]我和赛琳娜，你和你的半灵，都是一对呢。",
+            "[A]你们是两个人，我是半个人半个灵，不一样的吧。",
+            "[B]两个都是形影不离的这一点是一样的呢。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Blue": {
+        "CharA": "Youmu",
+        "CharB": "TW_Blue",
+        "Dialogues": [
+            "[A]月亮，具有令人发狂的力量……",
+            "[B]欸？我的月之力没有这种力量啊……",
+            "[A]这种虚伪的月亮，就由我来斩开……什么的，当然是开玩笑啦。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Narhan": {
+        "CharA": "Youmu",
+        "CharB": "Control",
+        "Dialogues": [
+            "[B]你和你的半灵，我感受不到区别呢",
+            "[A]毕竟我都说了，我是半人半灵嘛。半人是我，半灵也是我",
+            "[B]呵呵呵，真是有趣的体质呢。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Johan": {
+        "CharA": "Youmu",
+        "CharB": "Mement",
+        "Dialogues": [
+            "[B]我的箭，未尝不利。",
+            "[A]这种程度的箭，我随随便便都可以斩开。",
+            "[B]哦？那要来试一试吗？",
+            "[A]求之不得！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Ilya": {
+        "CharA": "Youmu",
+        "CharB": "Ilya",
+        "Dialogues": [
+            "[B]你也有两把刀啊，看起来比我的刀要厉害多了。",
+            "[A]我的刀所斩断不了的东西是不存在的！",
+            "[B]真好啊，拥有这么强大的实力。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Leryn": {
+        "CharA": "Youmu",
+        "CharB": "Leryn",
+        "Dialogues": [
+            "[B]半人半灵？我从来没见过这样的人，难道你也是“异常”吗？"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Momori": {
+        "CharA": "Youmu",
+        "CharB": "Momori",
+        "Dialogues": [
+            "[B]妖梦~☆给我玩玩你的半灵好不好啊？☆",
+            "[A]我不要，你看起来会对我的半灵做不好的事。",
+            "[B]欸！☆我可不是这种人啊，最多拿它当抱枕用☆",
+            "[A]容我拒绝。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Mokou": {
+        "CharA": "Youmu",
+        "CharB": "Mokou",
+        "Dialogues": [
+            "[B]上次真是一场酣畅淋漓的战斗呢。",
+            "[A]我们都被辉夜那家伙蒙得团团转呢。",
+            "[B]下次碰到她我一定要好好收拾她。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_Patchouli": {
+        "CharA": "Youmu",
+        "CharB": "Patchouli",
+        "Dialogues": [
+            "[A]上次被骗到红魔馆，被蕾米揍了一顿呢……",
+            "[B]你们在我的大图书馆里战斗，把我的书都弄乱啦。",
+            "[A]找蕾米去啦，我也是受害者呢。",
+            "[B]嘛，因为我也被揍了一顿呢。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_RemiliaScarlet": {
+        "CharA": "Youmu",
+        "CharB": "RemiliaScarlet",
+        "Dialogues": [
+            "[A]上次被骗到红魔馆来，被莫名揍了一顿呢。",
+            "[B]是咲夜的错啦，咲夜她抓错人的问题。",
+            "[A]你指使咲夜乱抓人也有问题啊！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_FlandreScarlet": {
+        "CharA": "Youmu",
+        "CharB": "FlandreScarlet",
+        "Dialogues": [
+            "[A]上次被骗到红魔馆来，被莫名揍了一顿呢。",
+            "[B]是咲夜的错啦，咲夜她抓错人的问题。",
+            "[A]你指使咲夜乱抓人也有问题啊！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Youmu_KirisameMarisa": {
+        "CharA": "Youmu",
+        "CharB": "KirisameMarisa",
+        "Dialogues": [
+            "[A]魔理沙，你之前做的料理是真的好吃呢！",
+            "[A]能不能也教教我啊，我也想给幽幽子大人做一份。",
+            "[B]啊……那份料理的配方是秘密，不能告诉你。",
+            "[A]欸~怎么这么小气。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "B_Koakuma_Knight_P_FakeMagic_5_1": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Koakuma.B_Koakuma_Knight_P_FakeMagic_5_1",
+        "BuffTag": "null",
+        "Name": "此身为剑",
+        "LifeTime": 2,
+        "Icon": "Image/Buff/Skill_Icon_Pack/yellow/yellow_41",
+        "Description": "受到攻击时，由&a对目标释放1次剑技「迅捷剑技」<color=#FF7A33>（攻击力的77%）</color>。"
+    }
+}

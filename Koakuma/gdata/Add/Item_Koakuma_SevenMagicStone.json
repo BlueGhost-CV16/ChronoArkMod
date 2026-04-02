@@ -1,0 +1,14 @@
+{
+    "Item_Koakuma_SevenMagicStone": {
+        "_gdeSchema": "Item_Consume",
+        "itemClass": "Legendary",
+        "active_battle": false,
+        "active_field": true,
+        "Stack": 777,
+        "Price": 777,
+        "name": "七曜精粹",
+        "Description": "使用时可在下列道具中选择一项获得：\n·七曜元素之书\n·绯月之下的恶魔之剑\n·磷灰石\n·虚拟数据\n·黄金技能书\n·无限技能书*3\n\n<color=#919191>-在图书馆中随手拣的发光石头，拿在手上能感觉到魔力的流动。\n-未使用时可以保存至下一次调查。</color>",
+        "image": "Item\\Item_Koakuma_SevenMagicStone_image.png",
+        "FieldUse": "Koakuma.Item_Koakuma_SevenMagicStone"
+    }
+}

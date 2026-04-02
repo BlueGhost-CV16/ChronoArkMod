@@ -1,0 +1,37 @@
+{
+    "S_Koakuma_Knight_P_MagicCard_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "enemy",
+        "Name": "魔符「笑面的魔鬼」",
+        "Description": "改变目标的嘲讽状态。\n召唤1个「亡灵之书」。\n这个技能进入放逐牌库后，召唤1个「亡灵之书」。",
+        "UseAp": 1,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": true,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_MagicCard_4"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_MagicCard"
+        ],
+        "Image_0": "S_Koakuma_Knight_P_MagicCard_4\\S_Koakuma_Knight_P_MagicCard_4_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_MagicCard_4\\S_Koakuma_Knight_P_MagicCard_4_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_MagicCard_4\\S_Koakuma_Knight_P_MagicCard_4_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_MagicCard_4"
+    }
+}

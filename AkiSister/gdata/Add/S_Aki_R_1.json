@@ -1,0 +1,41 @@
+{
+    "S_Aki_R_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": true,
+        "Target": "all_ally",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "秋符「平淡秋季与少女闲暇」",
+        "Description": "<color=#919191>同时学习秋符「悲寂秋月与少女之情」与秋符「无常秋日与少女的心」后，在战斗开始时置入牌库底。</color>",
+        "UseAp": 2,
+        "PlusKeyWords": [
+            "EX_AkiSizuha_Leaves",
+            "EX_AkiMinoriko_Potatoes"
+        ],
+        "SKillExtendedItem": [
+            "SE_AkiSizuha_P",
+            "SE_AkiMinoriko_P"
+        ],
+        "Image_0": "S_Aki_R_1\\S_Aki_R_1_Image_0.png",
+        "Image_1": "S_Aki_R_1\\S_Aki_R_1_Image_1.png",
+        "Image_2": "S_Aki_R_1\\S_Aki_R_1_Image_2.png",
+        "Effect_Target": "SE_T_S_Aki_R_1",
+        "SkillExtended": [
+            "AkiSister.S_Aki_R_1"
+        ]
+    }
+}

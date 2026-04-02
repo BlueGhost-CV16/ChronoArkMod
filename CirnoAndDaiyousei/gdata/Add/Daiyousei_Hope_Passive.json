@@ -1,0 +1,12 @@
+{
+    "Daiyousei_Hope_Passive": {
+        "_gdeType_Moded": "Bool",
+        "aModed": true,
+        "_gdeIsList_Sprites": 1,
+        "_gdeType_Sprites": "Sprite",
+        "Sprites": [
+            "Daiyousei_HopePassive/Daiyousei_HopePassiveIcon.png"
+        ],
+        "_gdeSchema": "ImageDatas"
+    }
+}

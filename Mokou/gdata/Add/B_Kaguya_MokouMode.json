@@ -1,0 +1,15 @@
+{
+    "B_Kaguya_MokouMode": {
+        "_gdeSchema": "Buff",
+        "Cantdisable": true,
+        "ClassName": "Mokou.B_Kaguya_MokouMode",
+        "BuffTag": "null",
+        "Icon": "Assets/Images/Buff/Kaguya/B_Kaguya_MokouMode_Icon.png",
+        "Name": "妹红-不死鸟形态",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "赤魂层数上限变为4，每经过5回合，赤魂层数-1。\n战斗开始时，将一张「这不知是第几次的生命，燃烧殆尽吧」加入手牌，并从另外三张妹红的稀有技能中挑选一张加入手牌。仅在本场战斗中，装备一件[不死鸟之尾]。"
+    }
+}

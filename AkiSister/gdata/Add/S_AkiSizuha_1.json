@@ -1,0 +1,42 @@
+{
+    "S_AkiSizuha_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Public/Public_33",
+        "Target": "enemy",
+        "NotCount": false,
+        "Except": false,
+        "Name": "秋符「秋霞的芳彩」",
+        "Description": "为手中最上面的技能添加<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>。\r\n若目标技能已附带<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>则向下顺延。",
+        "IgnoreTaunt": true,
+        "User": "AkiSizuha",
+        "PlusSkillView": "S_AkiSizuha_P",
+        "SKillExtendedItem": [
+            "SE_AkiSizuha_P"
+        ],
+        "Effect_Target": "SE_T_S_AkiSizuha_1",
+        "SkillExtended": [
+            "AkiSister.S_AkiSizuha_1"
+        ],
+        "UseAp": 1,
+        "Image_0": "S_AkiSizuha_1\\S_AkiSizuha_1_Image_0.png",
+        "Image_1": "S_AkiSizuha_1\\S_AkiSizuha_1_Image_1.png",
+        "Image_2": "S_AkiSizuha_1\\S_AkiSizuha_1_Image_2.png",
+        "PlusKeyWords": [
+            "EX_AkiSizuha_Leaves"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "NoBasicSkill": false,
+        "Basic": true,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Effect_Self": "null"
+    }
+}

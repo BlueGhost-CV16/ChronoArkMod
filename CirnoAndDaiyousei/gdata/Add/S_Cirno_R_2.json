@@ -1,0 +1,32 @@
+{
+    "S_Cirno_R_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "all_ally",
+        "NotCount": true,
+        "NoBasicSkill": true,
+        "User": "Cirno",
+        "Name": "冻符「Perfect Freeze」",
+        "Description": "",
+        "Disposable": true,
+        "UseAp": 1,
+        "Effect_Self": "SE_S_S_Cirno_R_2",
+        "Effect_Target": "SE_T_S_Cirno_R_2",
+        "Image_0": "S_Cirno_R_2\\S_Cirno_R_2_Image_0.png",
+        "Image_1": "S_Cirno_R_2\\S_Cirno_R_2_Image_1.png",
+        "Image_2": "S_Cirno_R_2\\S_Cirno_R_2_Image_2.png",
+        "Rare": true,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

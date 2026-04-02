@@ -1,0 +1,23 @@
+{
+    "myKey": "HoanMeirin_Swin",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "HoanMeirin_Swin\\HoanMeirin_SwinFaceSmallChar.png",
+        "offsetMax": {
+            "x": 612.885742,
+            "y": 359.7687
+        },
+        "offsetMin": {
+            "x": -631.952637,
+            "y": -885.069641
+        },
+        "pivot": {
+            "x": 0.506026,
+            "y": 0.7065013
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

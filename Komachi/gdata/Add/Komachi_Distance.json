@@ -1,0 +1,7 @@
+{
+    "Komachi_Distance": {
+        "_gdeSchema": "SkillKeyword",
+        "Name": "<color=#FF1493>距离X~Y</color>",
+        "Desc": "当自身的<color=#FF1493>距离</color>位于X与Y之间时（包括X和Y），触发后续的额外效果。"
+    }
+}

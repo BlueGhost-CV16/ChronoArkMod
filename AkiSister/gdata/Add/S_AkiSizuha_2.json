@@ -1,0 +1,41 @@
+{
+    "S_AkiSizuha_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Lian/Lian_7",
+        "Target": "all_enemy",
+        "NotCount": true,
+        "IgnoreTaunt": false,
+        "Name": "秋符「秋叶的连契」",
+        "Description": "随机为2个手中的技能添加<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>。\n使用时，向其它所有友军施加1层<color=#FF3030>[秋意]</color>。",
+        "User": "AkiSizuha",
+        "UseAp": 2,
+        "NoBasicSkill": true,
+        "SKillExtendedItem": [
+            "SE_AkiSizuha_P"
+        ],
+        "Effect_Target": "SE_T_S_AkiSizuha_2",
+        "Effect_Self": "SE_S_S_AkiSizuha_2",
+        "SkillExtended": [
+            "AkiSister.S_AkiSizuha_2"
+        ],
+        "Image_0": "S_AkiSizuha_2\\S_AkiSizuha_2_Image_0.png",
+        "Image_1": "S_AkiSizuha_2\\S_AkiSizuha_2_Image_1.png",
+        "Image_2": "S_AkiSizuha_2\\S_AkiSizuha_2_Image_2.png",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "Except": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "PlusKeyWords": [
+            "EX_AkiSizuha_Leaves"
+        ]
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "S_Operator_Turbulence_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "Name": "同心合力",
+        "Description": "所有角色、怪物将无法闪避。\n牌库将对你可见。（点击露西身上的增益时，按顺序查看牌库中剩余的所有技能。）",
+        "Image_0": "S_Operator_Turbulence_3/S_Operator_Turbulence_3_Image_0.png"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_P_5_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_P_5_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "攻击时造成伤害的15%转化为体力值。",
+        "Name": "芙蓉石的加护",
+        "LifeTime": 2,
+        "Icon": "B_Koakuma_P_5_0\\B_Koakuma_P_5_0_Icon.png"
+    }
+}

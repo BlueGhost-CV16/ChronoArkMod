@@ -1,0 +1,40 @@
+{
+    "S_Koakuma_Knight_P_Sword_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/LastBoss/S_LBoss_Summons_0_0",
+        "Target": "enemy",
+        "Name": "剑技「迅捷剑技」",
+        "Description": "非「亡灵之书」使用的该技能命中时，<color=#ED8B9A>魔力2</color>：使所有的「亡灵之书」也对目标释放1次剑技「迅捷剑技」。",
+        "UseAp": 1,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_Sword_1"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Magic"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_Sword"
+        ],
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_Sword_1",
+        "Image_0": "S_Koakuma_Knight_P_Sword_1\\S_Koakuma_Knight_P_Sword_1_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_Sword_1\\S_Koakuma_Knight_P_Sword_1_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_Sword_1\\S_Koakuma_Knight_P_Sword_1_Image_2.png"
+    }
+}

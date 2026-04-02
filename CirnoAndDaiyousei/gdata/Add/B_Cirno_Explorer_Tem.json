@@ -1,0 +1,15 @@
+{
+    "B_Cirno_Explorer_Tem": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_Explorer_Tem",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "勇气之心",
+        "Description": "暂时获得被动[凝聚的勇气之力]。",
+        "Icon": "B_Cirno_Explorer_Tem\\B_Cirno_Explorer_Tem_Icon.png"
+    }
+}

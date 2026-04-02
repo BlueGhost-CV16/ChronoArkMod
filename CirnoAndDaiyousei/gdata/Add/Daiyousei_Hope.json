@@ -1,0 +1,49 @@
+{
+    "Daiyousei_Hope": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "Daiyousei",
+        "_gdeType_Character": "Character",
+        "_gdeType_SkinName": "String",
+        "SkinName": "超幻想乡级的希望",
+        "SkinDesc": "在某条时间线中大妖精成长以后的模样。为了守护琪露诺、守护大家、守护希望，她将挥舞手中的利刃。\n“请好好感受一下吧，这颗充满希望的温暖之心。”",
+        "FaceSprite": "Daiyousei_Hope\\Daiyousei_HopeBattleFace.png",
+        "CollectionSprite_Cover": "Daiyousei_Hope\\Daiyousei_HopeCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "Daiyousei_Hope\\Daiyousei_HopeCollectionSprite_SkillFace.png",
+        "CampSD": [
+            "Daiyousei_Hope\\Daiyousei_HopeCampSD0.png",
+            "Daiyousei_Hope\\Daiyousei_HopeCampSD1.png",
+            "Daiyousei_Hope\\Daiyousei_HopeCampSD2.png",
+            "Daiyousei_Hope\\Daiyousei_HopeCampSD3.png"
+        ],
+        "UnlockString": "???"
+    },
+    "Daiyousei_Hope_0": {
+        "_gdeType_Particle": "GameObject",
+        "_gdeIsList_SkillImage": 1,
+        "_gdeType_SkillImage": "Sprite",
+        "Name": "希望「灼热的希望之力」",
+        "Description": "使用时如果自身有“<color=#00FA9A>希望</color>”增益，消耗1层并连锁治疗自己&a（39%治疗力）点体力。\n<color=#6A5ACD>再起</color>：本回合内，自身获得的“<color=#00FA9A>希望</color>”增益层数不少于2层。",
+        "SkillImage": [
+            "S_Daiyousei_Hope_0\\S_Daiyousei_Hope_0_Image_0.png",
+            "S_Daiyousei_Hope_0\\S_Daiyousei_Hope_0_Image_1.png",
+            "S_Daiyousei_Hope_0\\S_Daiyousei_Hope_0_Image_2.png"
+        ],
+        "MySkill": "S_Daiyousei_0",
+        "_gdeType_MySkill": "Skill",
+        "_gdeSchema": "VFXSkill"
+    },
+    "Daiyousei_Hope_R_3": {
+        "_gdeType_Particle": "GameObject",
+        "Particle": "Particle/Buff",
+        "_gdeIsList_SkillImage": 1,
+        "_gdeType_SkillImage": "Sprite",
+        "SkillImage": [
+            "S_Daiyousei_Hope_R_3\\S_Daiyousei_Hope_R_3_Image_0.png",
+            "S_Daiyousei_Hope_R_3\\S_Daiyousei_Hope_R_3_Image_1.png",
+            "S_Daiyousei_Hope_R_3\\S_Daiyousei_Hope_R_3_Image_2.png"
+        ],
+        "MySkill": "S_Daiyousei_R_3",
+        "_gdeType_MySkill": "Skill",
+        "_gdeSchema": "VFXSkill"
+    }
+}

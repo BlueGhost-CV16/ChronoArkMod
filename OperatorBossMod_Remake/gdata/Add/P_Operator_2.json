@@ -1,0 +1,9 @@
+{
+    "P_Operator_2": {
+        "Name": "最后的审判",
+        "ClassName": "OperatorBossMod_Remake.P_Operator_2",
+        "Icon": "Assets/Operator_BossMod-ModtheArk/P_Operator_2_New.png",
+        "Description": "所有的病毒都不会消失。（仍然可被杀毒消除）\n每当时间停止模块达到6层时，如果场上没有狩猎系统，召唤一个狩猎系统。",
+        "_gdeSchema": "Buff"
+    }
+}

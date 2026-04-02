@@ -1,0 +1,23 @@
+{
+    "myKey": "Boss_AkiSizuha",
+    "myField": "Face",
+    "myValues": {
+        "path": "Boss_AkiSizuha\\Boss_AkiSizuhaFace.png",
+        "pivot": {
+            "x": 0.539805233,
+            "y": 0.8541193
+        },
+        "offsetMin": {
+            "x": -430.745361,
+            "y": -1057.86475
+        },
+        "offsetMax": {
+            "x": 363.454651,
+            "y": 174.135284
+        }
+    },
+    "MyChangeType": "Face",
+    "myKeys": [
+        
+    ]
+}

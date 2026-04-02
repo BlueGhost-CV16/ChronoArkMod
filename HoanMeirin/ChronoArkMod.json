@@ -1,0 +1,17 @@
+{
+    "id": "HoanMeirin",
+    "Uploader": "BlueGhost",
+    "Visibility": "Public",
+    "Title": "【CN/JP/EN/KR】红美铃 ~ 东方红魔乡",
+    "DefaultAssetBundlePath": "meirin_main",
+    "Author": "BlueGhost",
+    "Version": "1.2.0",
+    "Cover": "HoanMeirinCover.png",
+    "Description": "红美铃，来自系列作品《东方project》。她是中国妖怪，身穿中国风的服装，使用中国武术，担任着红魔馆的门卫。\r\n虽然她的种族为妖怪，但她的外表和谈吐与人类没有任何区别。性格开朗率直，有些热血。偶尔会偷懒和发牢骚。",
+    "ChangeNote": "1.2.0\n给红师傅新增了一个泳装皮肤。",
+    "TagList": [
+        "Characters"
+    ],
+    "WorkShopId": "3340670336",
+    "OnlyUploadFiles": true
+}

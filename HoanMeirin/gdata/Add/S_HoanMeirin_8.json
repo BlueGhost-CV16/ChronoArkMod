@@ -1,0 +1,38 @@
+{
+    "S_HoanMeirin_8": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Target": "self",
+        "NotCount": true,
+        "Disposable": false,
+        "NoBasicSkill": true,
+        "Description": "该技能只能在<color=#D1EEEE>沉睡</color>状态下使用。\n抽取一个自己的技能。（牌库没有则不抽取）\n<color=#EE3B3B>蓄势</color>：将该技能变为未<color=#EE3B3B>蓄势</color>状态，并变为幻影连携。",
+        "UseAp": 0,
+        "Effect_Target": "SE_T_S_HoanMeirin_8",
+        "User": "HoanMeirin",
+        "PlusKeyWords": [
+            "Charged"
+        ],
+        "Image_0": "S_HoanMeirin_8\\S_HoanMeirin_8_Image_0.png",
+        "Image_1": "S_HoanMeirin_8\\S_HoanMeirin_8_Image_1.png",
+        "Image_2": "S_HoanMeirin_8\\S_HoanMeirin_8_Image_2.png",
+        "Name": "幻影步法",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_8"
+        ],
+        "NoDrop": false,
+        "PlusSkillView": "S_HoanMeirin_Ex_8",
+        "Fatal": false,
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "Basic": false,
+        "Track": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

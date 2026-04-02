@@ -1,0 +1,30 @@
+{
+    "S_Youmu_R_EX": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": true,
+        "Target": "self",
+        "NotCount": true,
+        "NoBasicSkill": true,
+        "Name": "<color=red>「流 刃 似 火」</color>",
+        "NoDrop": true,
+        "Description": "<color=#919191>即使历经生死轮回，守护的心仍旧不灭，手中的剑仍为了守护之人挥舞。</color>",
+        "Image_0": "Assets/Images/Skill/S_Youmu_R_EX/S_Youmu_R_EX_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_R_EX/S_Youmu_R_EX_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_R_EX/S_Youmu_R_EX_Image_2.png",
+        "Effect_Self": "SE_S_S_Youmu_R_EX",
+        "UseAp": 1,
+        "Except": true,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "IgnoreTaunt": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

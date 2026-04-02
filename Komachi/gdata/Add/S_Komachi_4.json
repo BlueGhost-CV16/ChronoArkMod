@@ -1,0 +1,27 @@
+{
+    "S_Komachi_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Priest/Priest_new_1",
+        "Target": "enemy",
+        "IgnoreTaunt": true,
+        "Track": false,
+        "Fatal": false,
+        "Description": "<color=#FF1493>距离3~5</color>：指向所有敌人。",
+        "Name": "无间之道",
+        "UseAp": 2,
+        "Effect_Target": "SE_T_S_Komachi_4",
+        "NoBasicSkill": true,
+        "User": "Komachi",
+        "SkillExtended": [
+            "Komachi.S_Komachi_4"
+        ],
+        "NoDrop": false,
+        "Image_0": "S_Komachi_4\\S_Komachi_4_Image_0.png",
+        "Image_1": "S_Komachi_4\\S_Komachi_4_Image_1.png",
+        "Image_2": "S_Komachi_4\\S_Komachi_4_Image_2.png",
+        "PlusKeyWords": [
+            "Komachi_Distance"
+        ]
+    }
+}

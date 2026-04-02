@@ -1,0 +1,23 @@
+{
+    "S_Cirno_Lucy2": {
+        "_gdeSchema": "Skill",
+        "Category": "LucySkill",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "NotChuck": false,
+        "Name": "冬憩",
+        "Description": "抽取3个技能，并<color=#00BFFF>冻结</color>抽到的技能的拥有者。",
+        "User": "LucyDraw",
+        "LucyPartyDraw": "Cirno",
+        "UseAp": 1,
+        "NotCount": true,
+        "Image_0": "S_Cirno_Lucy2\\S_Cirno_Lucy2_Image_0.png",
+        "Image_1": "S_Cirno_Lucy2\\S_Cirno_Lucy2_Image_1.png",
+        "Image_2": "S_Cirno_Lucy2\\S_Cirno_Lucy2_Image_2.png",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Cirno_Lucy2"
+        ],
+        "Rare": false,
+        "Basic": false
+    }
+}

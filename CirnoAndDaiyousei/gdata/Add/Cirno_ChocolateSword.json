@@ -1,0 +1,11 @@
+{
+    "Cirno_ChocolateSword": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Rare",
+        "name": "巧克力刀",
+        "image": "Item\\Cirno_ChocolateSword_image.png",
+        "Description": "在篝火处与<color=#96B9FF>稀有</color>及以上品质的装备合成时升级为<color=#FFB900>中奖剑</color>。\n\n<color=#919191>正义使者手持的巧克力长刀，拿在手里瞬间感觉燃起来了！</color>",
+        "Equip_Script": "CirnoAndDaiyousei.Cirno_ChocolateSword",
+        "NoDrop": true
+    }
+}

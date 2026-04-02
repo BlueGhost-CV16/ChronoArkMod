@@ -1,0 +1,42 @@
+{
+    "Koakuma_Queue": {
+        "_gdeSchema": "EnemyQueue",
+        "CustomBGM": false,
+        "UseCustomPosition": true,
+        "Pos": [
+            {
+                "x": 0.0,
+                "y": 0.0,
+                "z": -1.0
+            },
+            {
+                "x": 5.0,
+                "y": 6.0,
+                "z": 0.0
+            },
+            {
+                "x": -5.0,
+                "y": 6.0,
+                "z": 0.0
+            },
+            {
+                "x": 3.5,
+                "y": 10.5,
+                "z": 0.5
+            },
+            {
+                "x": -3.5,
+                "y": 10.5,
+                "z": 0.5
+            }
+        ],
+        "CustomeFogTurn": 12,
+        "Enemys": [
+            "Koakuma_Boss",
+            "Enemy_Koakuma_GhostBook",
+            "Enemy_Koakuma_GhostBook",
+            "Enemy_Koakuma_GhostBook",
+            "Enemy_Koakuma_GhostBook"
+        ]
+    }
+}

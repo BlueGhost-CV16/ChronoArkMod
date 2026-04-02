@@ -1,0 +1,18 @@
+{
+    "B_HoanMeirin_7_0_T": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_7_0_T",
+        "BuffTag": "Debuff",
+        "Name": "震地",
+        "LifeTime": 2,
+        "Debuff": true,
+        "TagPer": 120,
+        "Icon": "B_HoanMeirin_7_0_T\\B_HoanMeirin_7_0_T_Icon.png",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": ""
+    }
+}

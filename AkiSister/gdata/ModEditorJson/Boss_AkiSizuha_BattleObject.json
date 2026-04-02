@@ -1,0 +1,28 @@
+{
+    "myKey": "Boss_AkiSizuha",
+    "myField": "BattleObject",
+    "myValues": {
+        "path": "Boss_AkiSizuha\\Boss_AkiSizuhaMainImage.png",
+        "Animation": "None",
+        "Pivot": {
+            "x": 0.5329824,
+            "y": 0.0310310125
+        },
+        "Head": {
+            "x": 0.5385817,
+            "y": 0.844309866
+        },
+        "Center": {
+            "x": 0.472738922,
+            "y": 0.6119927
+        },
+        "UI": {
+            "x": 0.527468,
+            "y": 0.0174855
+        }
+    },
+    "MyChangeType": "EnemyBattleObject",
+    "myKeys": [
+        
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "B_Yuyuko_S_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Youmu.B_Yuyuko_S_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "-彷徨的灵魂-",
+        "Description": "本回合内生命值不会低于20。\n回合结束时解除。",
+        "Icon": "Assets/Images/Buff/Yuyuko/B_Yuyuko_S_0_Icon.png",
+        "LifeTime": 0
+    }
+}

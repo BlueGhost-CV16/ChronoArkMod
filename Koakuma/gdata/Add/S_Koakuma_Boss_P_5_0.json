@@ -1,0 +1,31 @@
+{
+    "S_Koakuma_Boss_P_5_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/Reaper_0",
+        "Rare": false,
+        "Target": "all_enemy",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "「芙蓉石的终焉轮回」",
+        "Description": "<color=#919191>这是，孤独的吸血鬼，求而不得的悲恋故事。</color>",
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Image_0": "S_Koakuma_P_5_2\\S_Koakuma_P_5_2_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png",
+        "Effect_Target": "SE_T_S_Koakuma_Boss_P_5_0"
+    }
+}

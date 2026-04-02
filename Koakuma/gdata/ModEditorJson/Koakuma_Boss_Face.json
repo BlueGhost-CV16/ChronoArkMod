@@ -1,0 +1,23 @@
+{
+    "myKey": "Koakuma_Boss",
+    "myField": "Face",
+    "myValues": {
+        "path": "Koakuma_Boss\\Koakuma_BossFace.png",
+        "offsetMax": {
+            "x": 567.2201,
+            "y": 167.669678
+        },
+        "offsetMin": {
+            "x": -475.57135,
+            "y": -1222.719
+        },
+        "pivot": {
+            "x": 0.454107374,
+            "y": 0.8753878
+        }
+    },
+    "MyChangeType": "Face",
+    "myKeys": [
+        
+    ]
+}

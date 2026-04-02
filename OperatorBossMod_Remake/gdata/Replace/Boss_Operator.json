@@ -1,0 +1,42 @@
+{
+    "LastBoss_MasterBattle_1": {
+        "Enemys": [
+            "Boss_Operator",
+            "Operator_Pillar_0",
+            "Operator_Pillar_1",
+            "Operator_Pillar_2",
+            "Operator_Pillar_3"
+        ],
+        "Pos": [
+            {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 3.0
+            },
+            {
+                "x": -9.0,
+                "y": 0.0,
+                "z": -4.0
+            },
+            {
+                "x": 9.0,
+                "y": 0.0,
+                "z": -4.0
+            },
+            {
+                "x": 10.0,
+                "y": 0.0,
+                "z": 10.0
+            },
+            {
+                "x": -10.0,
+                "y": 0.0,
+                "z": 10.0
+            }
+        ],
+        "UseCustomPosition": true,
+        "CustomeFogTurn": 21,
+        "_gdeSchema": "EnemyQueue",
+        "CustomBGM": true
+    }
+}

@@ -1,0 +1,133 @@
+{
+    "AkiSizuha": {
+        "_gdeSchema": "Character",
+        "Role": "Role_Tank",
+        "PassiveClassName": "AkiSister.P_AkiSizuha",
+        "PassiveUnlockLV1": false,
+        "name": "秋静叶",
+        "Gender": 1,
+        "face": "AkiSizuha\\AkiSizuhaBattleFace.png",
+        "SelectInfo": "秋静叶是掌管幻想乡秋天的八百万神之一，掌管着红叶，是红叶之神。作为寂寞与终焉的象征，性格比较悲观，总是发愁年末马上就要到来。\n\n秋静叶是擅长运用飘飞的红叶进行闪避的防御型角色。她会战斗中生成特殊技能<color=#D1EEEE>「牧凋人的杏棠花」</color>并为手牌赋予<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>。\r\n<color=#D1EEEE>「牧凋人的杏棠花」</color>可以向队友施加<color=#FF3030>[秋意]</color>或对敌人施加<color=#42417B>[凋零]</color>。而<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>虽然会导致手中的技能无法长时间留存，但是通过合理的运用，可以大幅强化秋静叶自己和队友的闪避能力。\r\n判断战斗的局势，通过灵活运用这两种能力，在扭曲之地举办一场如这漫天的红叶一般华丽的祭典吧！\r\n\r\n作为强大的闪避能力的代价，秋静叶会影响手中的技能的留存，并大幅拖慢牌库的运转速度，因此要特别注意提升卡组的运转能力哦！",
+        "MAXHP": {
+            "x": 25,
+            "y": 43
+        },
+        "ATK": {
+            "x": 13,
+            "y": 25
+        },
+        "CRI": {
+            "x": 0,
+            "y": 10
+        },
+        "DODGE": {
+            "x": 12,
+            "y": 32
+        },
+        "DEF": {
+            "x": -5,
+            "y": -5
+        },
+        "HIT_DOT": {
+            "x": 12,
+            "y": 52
+        },
+        "HIT_DEBUFF": {
+            "x": 0,
+            "y": 40
+        },
+        "RES_DOT": {
+            "x": 5,
+            "y": 45
+        },
+        "RES_DEBUFF": {
+            "x": 0,
+            "y": 40
+        },
+        "RES_CC": {
+            "x": 5,
+            "y": 45
+        },
+        "HIT_CC": {
+            "x": 5,
+            "y": 45
+        },
+        "HIT": {
+            "x": 98,
+            "y": 118
+        },
+        "REG": {
+            "x": 9,
+            "y": 15
+        },
+        "SkinName": "秋静叶",
+        "SkinDesc": "秋静叶的日常穿着。收身的红衬衣配上红叶图案的裙子。\n“即使秋日短暂，也还是享受这漫天飘飞的红叶吧~”",
+        "PassiveName": "寂寞与终焉的象征",
+        "PassiveDes": "每回合抽取技能前，向牌库顶置入1张<color=#D1EEEE>「牧凋人的杏棠花」</color>，获得1次等待次数，为手中最上面的技能添加<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>（2回合后弃牌）。（若目标技能已附带<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>则向下顺延）\r\n使用带有<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>的技能后，获得1层[零落成泥]（回合结束时，根据该增益的层数，将弃牌库底相应数量的技能洗入牌库底，随后解除该增益）。\r\n当交换或丢弃带有<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>的技能时，向随机友军施加1层<color=#FF3030>[秋意]</color>（若自身<color=#FF3030>[秋意]</color>未达到最大层数，优先选择自身）。\r\n<color=#919191>-等级达到5级后，展现自己的决心。</color>",
+        "PassiveIcon": "AkiSizuha\\AkiSizuhaPassiveIcon.png",
+        "CollectionSprite_Cover": "AkiSizuha\\AkiSizuhaCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "AkiSizuha\\AkiSizuhaCollectionSprite_SkillFace.png",
+        "StatView_Dot": 2,
+        "StatView_Sup": 2,
+        "StatView_Def": 2,
+        "StatView_Difficult": 3,
+        "StatView_CC": 1,
+        "StatView_Atk": 1,
+        "CampSelectWord": "虽然秋叶令人伤感，不过遇到你，应该算是件让人开心的事情吧。",
+        "CampSD": [
+            "AkiSizuha\\AkiSizuhaCampSD0.png",
+            "AkiSizuha\\AkiSizuhaCampSD1.png",
+            "AkiSizuha\\AkiSizuhaCampSD2.png",
+            "AkiSizuha\\AkiSizuhaCampSD3.png"
+        ],
+        "GoodGift": [
+            "Gift_Art",
+            "Drink_Sa",
+            "Gift_Mugwort",
+            "Gift_Novel"
+        ],
+        "FirstSkill": "S_AkiSizuha_1",
+        "Text_Field_Idle": [
+            "夜风和秋风，一样萧索呢。是因为都代表着寂寞和终焉吗……",
+            "现在这个时节，去妖怪之山的山顶，你会看到最美的风景哦~"
+        ],
+        "Text_Battle_Start": [
+            "你也喜欢这飘舞摇曳的落叶吗？"
+        ],
+        "Text_Battle_Kill": [
+            "凋零……枯萎……正如这漫天的红叶一样……"
+        ],
+        "Text_Battle_Cri": [
+            "落叶，让人感到哀伤呢……"
+        ],
+        "Text_Battle_ND": [
+            "啊……我也要凋零了吗……"
+        ],
+        "Text_Field_GetItem": [
+            "这片飘舞的落叶……就由你收下吧。"
+        ],
+        "Text_Battle_Healed": [
+            "谢…谢谢你……"
+        ],
+        "Text_Field_Potion_P": [
+            "好甜啊，让我想起了我的妹妹。"
+        ],
+        "Text_Battle_Idle": [
+            "在夜空中飞舞的落叶，它们到底想表达什么呢……",
+            "你也在欣赏这漫天的红叶吗。"
+        ],
+        "Text_Battle_AllyND": [
+            "就让我用这漫天的红叶，遮蔽你的行踪吧。"
+        ],
+        "Text_PharosLeader": [
+            "为什么……为什么你会受到这么多人的喜爱！",
+            "唉，结果，我还是没有人气吗……",
+            "我也想，也想变得受欢迎啊！"
+        ],
+        "Text_Witch": [
+            "你敢诅咒我的话，小心被红叶吞没哦。",
+            "能让这一片片落叶代替我承受吗……"
+        ],
+        "Text_MasterTarget": "这最后一片红叶，就留给你了……"
+    }
+}

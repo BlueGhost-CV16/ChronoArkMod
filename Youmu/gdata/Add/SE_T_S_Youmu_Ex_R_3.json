@@ -1,0 +1,15 @@
+{
+    "SE_T_S_Youmu_Ex_R_3": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 150,
+        "CRI": 20,
+        "DMG_Per": 1024,
+        "DMG_Base": 0,
+        "Buffs": [
+            "B_Youmu_Limit"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

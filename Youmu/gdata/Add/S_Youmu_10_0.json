@@ -1,0 +1,21 @@
+{
+    "S_Youmu_10_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Lucy/LucyC_1_0",
+        "Target": "enemy",
+        "Name": "普通反击",
+        "Description": "",
+        "Effect_Target": "SE_T_S_Youmu_10_0",
+        "Image_0": "Assets/Images/Skill/S_Youmu_10_0/S_Youmu_10_0_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_10_0/S_Youmu_10_0_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_10_0/S_Youmu_10_0_Image_2.png",
+        "NotCount": true,
+        "NoDrop": true,
+        "Rare": false,
+        "IgnoreTaunt": true,
+        "NoBasicSkill": false,
+        "Track": false,
+        "Fatal": false
+    }
+}

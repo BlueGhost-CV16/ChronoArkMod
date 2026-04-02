@@ -1,0 +1,66 @@
+{
+    "BattleTestPreset2": {
+        "_gdeSchema": "Preset",
+        "PartySkills": [
+            [
+                "S_Leryn_7",
+                "S_Leryn_7",
+                "S_Priest_9"
+            ],
+            [
+                "S_Trisha_5",
+                "S_Trisha_5",
+                "S_Priest_9"
+            ],
+            [
+                "S_Koakuma_1",
+                "S_Koakuma_1"
+            ],
+            [
+                "S_Koakuma_Knight_P_Music_0",
+                "S_Koakuma_Knight_P_Music_1",
+                "S_Koakuma_Knight_P_Music_2",
+                "S_Koakuma_Knight_P_Music_3",
+                "S_Koakuma_Knight_P_Music_4",
+                "S_Koakuma_Knight_P_Music_5",
+                "S_Koakuma_Knight_P_Sword_0",
+                "S_Koakuma_Knight_P_Sword_1",
+                "S_Koakuma_Knight_P_Sword_2",
+                "S_Koakuma_Knight_P_Sword_3",
+                "S_Koakuma_Knight_P_Sword_4",
+                "S_Koakuma_Knight_P_Sword_5"
+            ]
+        ],
+        "Party": [
+            "Sizz",
+            "ShadowPriest",
+            "Koakuma_GhostBook_Ally",
+            "Koakuma_Knight"
+        ],
+        "PartyBasicSkill": [
+            "S_TW_Blue_1",
+            "S_Lian_2",
+            "S_Koakuma_0",
+            "S_Koakuma_Knight_P_FakeMagic_2"
+        ],
+        "PartyEquip": [
+            [
+                "Torch_FanaticBoss",
+                "Guitar"
+            ],
+            [
+                "ShieldBadge"
+            ],
+            [
+                "Equip_Koakuma_GhostBook"
+            ],
+            [
+                "Equip_Koakuma_SevenMagicBook",
+                "Equip_Koakuma_SevenMagicBook"
+            ]
+        ],
+        "LucySkill": [
+            
+        ]
+    }
+}

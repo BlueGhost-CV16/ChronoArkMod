@@ -1,0 +1,19 @@
+{
+    "B_Youmu_Hakurouken": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Youmu_Hakurouken",
+        "BuffTag": "Debuff",
+        "Name": "破甲",
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_Hakurouken_Icon.png",
+        "Description": "受到的痛苦伤害根据自身所带有的减益的“防御力降低”效果提升。",
+        "MaxStack": 5,
+        "LifeTime": 3,
+        "Debuff": true,
+        "TagPer": 100,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "S_HoanMeirin_Ex_R_3_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Public/hitorange",
+        "Rare": true,
+        "Target": "enemy",
+        "IgnoreTaunt": true,
+        "Fatal": true,
+        "Name": "炽击「大鹏坠击拳」",
+        "Description": "使用时立即给自身施加霸体，倒计时期间自身不可行动。\n释放后以倒计时1的形式释放炽击「大鹏坠击拳」-铁山靠。",
+        "UseAp": 2,
+        "NoDrop": true,
+        "Effect_Target": "SE_T_S_HoanMeirin_Ex_R_3_1",
+        "Counting": 1,
+        "Image_0": "S_HoanMeirin_Ex_R_3_1\\S_HoanMeirin_Ex_R_3_1_Image_0.png",
+        "Image_1": "S_HoanMeirin_Ex_R_3_1\\S_HoanMeirin_Ex_R_3_1_Image_1.png",
+        "Image_2": "S_HoanMeirin_Ex_R_3_1\\S_HoanMeirin_Ex_R_3_1_Image_2.png",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_Ex_R_3_1"
+        ],
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "PlusSkillView": "S_HoanMeirin_Ex_R_3_2"
+    }
+}

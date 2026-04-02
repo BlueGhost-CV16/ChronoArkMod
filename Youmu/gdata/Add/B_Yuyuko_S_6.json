@@ -1,0 +1,15 @@
+{
+    "B_Yuyuko_S_6": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Yuyuko_S_6",
+        "BuffTag": "null",
+        "Name": "幽蝶「Ghost Spot　- 樱花 -」",
+        "Description": "每经过3回合，额外释放一次“寿命「通向无寿国的期票」”。\n<Hard>释放“寿命「通向无寿国的期票」”的回合，攻击力增加25%。",
+        "Icon": "Assets/Images/Buff/Yuyuko/B_Yuyuko_S_6_Icon.png",
+        "Cantdisable": false,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

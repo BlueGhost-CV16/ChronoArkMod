@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_P_1_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_P_1_1",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "红宝石的天作之合",
+        "Description": "所有属性均变为拥有该增益的友军的对应属性最高值。",
+        "LifeTime": 3,
+        "Icon": "B_Koakuma_P_1_1\\B_Koakuma_P_1_1_Icon.png"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "B_Yuyuko_P": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Youmu.B_Yuyuko_P",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "亡灵公主",
+        "Description": "自身体力值第一次低于10时，恢复至最大体力值，释放幽蝶「Ghost Spot　- 樱花 -」并切换形态。\r\n自身体力值第二次低于10时，恢复至15%最大体力值并释放樱符「完全墨染的樱花 -开花-」。\r\n当前形态：&a",
+        "Icon": "Assets/Images/Buff/Yuyuko/B_Yuyuko_P_Icon.png",
+        "Tick": "null"
+    }
+}

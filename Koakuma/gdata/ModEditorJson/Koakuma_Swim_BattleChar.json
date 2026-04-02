@@ -1,0 +1,23 @@
+{
+    "myKey": "Koakuma_Swim",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Koakuma_Swim\\Koakuma_SwimBattleChar.png",
+        "offsetMax": {
+            "x": 432.8006,
+            "y": 392.7122
+        },
+        "offsetMin": {
+            "x": -483.904968,
+            "y": -962.025146
+        },
+        "pivot": {
+            "x": 0.527873933,
+            "y": 0.7101193
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

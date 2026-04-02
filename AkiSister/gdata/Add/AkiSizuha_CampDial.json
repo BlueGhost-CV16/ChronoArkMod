@@ -1,0 +1,156 @@
+{
+    "CampDial_AkiSizuha_Hein": {
+        "CharA": "AkiSizuha",
+        "CharB": "Hein",
+        "Dialogues": [
+            "[B]你说你是神明？那我可要看看你有什么样的力量了！",
+            "[A]我只是一个弱小的神明，没什么力量的啦。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_Sizz": {
+        "CharA": "AkiSizuha",
+        "CharB": "Sizz",
+        "Dialogues": [
+            "[B]好漂亮的红叶！我能拿来给伊芙装扮吗？",
+            "[A]当然！我还有很多呢~"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_Miss": {
+        "CharA": "AkiSizuha",
+        "CharB": "MissChain",
+        "Dialogues": [
+            "[B]把这些叶子都收集起来，是生火的好材料啊。",
+            "[A]虽然这也是落叶的用途嘛……"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_Azar": {
+        "CharA": "AkiSizuha",
+        "CharB": "Azar",
+        "Dialogues": [
+            "[A]随风起舞吧，幻影の刃！就像这漫天飘飞的红叶！",
+            "[B]？"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_Iron": {
+        "CharA": "AkiSizuha",
+        "CharB": "Prime",
+        "Dialogues": [
+            "[B]我会像一面坚实的盾牌，挡在队伍前面。",
+            "[A]那就让我用红叶迷乱敌人的视线吧。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_Charon": {
+        "CharA": "AkiSizuha",
+        "CharB": "ShadowPriest",
+        "Dialogues": [
+            "[B]神明的话，也会有灵魂吗？",
+            "[A]我也不懂哦。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_SilverStein": {
+        "CharA": "AkiSizuha",
+        "CharB": "SilverStein",
+        "Dialogues": [
+            "[B]乱飘的叶子……有点妨碍射击视线了呢。",
+            "[A]对面也打不到我们的，都差不多啦。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_Huz": {
+        "CharA": "AkiSizuha",
+        "CharB": "Queen",
+        "Dialogues": [
+            "[B]抽神明吗……这可真是难得的体验呢。",
+            "[A]我和普通人没什么区别啦。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_Johan": {
+        "CharA": "AkiSizuha",
+        "CharB": "Mement",
+        "Dialogues": [
+            "[B]这飘来飘去的叶子，正好能练练我射箭的准头呢。",
+            "[A]怎么就没有一个人懂得欣赏这红叶的美呢……。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_Ilya": {
+        "CharA": "AkiSizuha",
+        "CharB": "Ilya",
+        "Dialogues": [
+            "[B]啊……这凋零的叶子，是不被树需要的，就像我一样……"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_Leryn": {
+        "CharA": "AkiSizuha",
+        "CharB": "Leryn",
+        "Dialogues": [
+            "[B]神明吗……这个世界上真的有神存在啊。",
+            "[A]我只是一个弱小的神明啦。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_AkiMinoriko": {
+        "CharA": "AkiSizuha",
+        "CharB": "AkiMinoriko",
+        "Dialogues": [
+            "[A]妹妹啊，分我一点信仰好不好啊……",
+            "[B]你自己去收集啦，大家也很喜欢你的啦。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_HakureiReimu": {
+        "CharA": "AkiSizuha",
+        "CharB": "HakureiReimu",
+        "Dialogues": [
+            "[B]上次的事情，真是帮大忙了。",
+            "[A]偶然路过而已，倒是你要管好跟班啊。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_Daiyousei": {
+        "CharA": "AkiSizuha",
+        "CharB": "Daiyousei",
+        "Dialogues": [
+            "[B]秋静叶小姐上次做的笋汤，很好喝呢。",
+            "[A]呵呵，你们喜欢就好。",
+            "[B]能不能教教我怎么做的？我也想学。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_IzayoiSakuya": {
+        "CharA": "AkiSizuha",
+        "CharB": "IzayoiSakuya",
+        "Dialogues": [
+            "[B]虽然红叶是很漂亮啦……",
+            "[B]但是秋天时打扫花园总是一件难事呢。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_Mokou": {
+        "CharA": "AkiSizuha",
+        "CharB": "Mokou",
+        "Dialogues": [
+            "[B]好多叶子啊……真想一把火全烧了。",
+            "[A]能不能好好欣赏一下这漂亮的景色啊！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiSizuha_Youmu": {
+        "CharA": "AkiSizuha",
+        "CharB": "Youmu",
+        "Dialogues": [
+            "[B]秋静叶小姐，你之前做的笋汤真美味呢。",
+            "[B]幽幽子大人喝了以后赞不绝口，能不能教教我怎么做的？",
+            "[A]嘛~乐意至极！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    }
+}

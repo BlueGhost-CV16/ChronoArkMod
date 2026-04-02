@@ -1,0 +1,24 @@
+{
+    "S_Cirno_Lucy3": {
+        "_gdeSchema": "Skill",
+        "Category": "LucySkill",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "NotChuck": false,
+        "Name": "冰符「Perfect Glacialist」",
+        "Image_0": "S_Cirno_Lucy3\\S_Cirno_Lucy3_Image_0.png",
+        "Image_1": "S_Cirno_Lucy3\\S_Cirno_Lucy3_Image_1.png",
+        "Image_2": "S_Cirno_Lucy3\\S_Cirno_Lucy3_Image_2.png",
+        "Description": "<color=#6A5ACD>探底</color>1次，那之后抽取2个技能。",
+        "User": "LucyDraw",
+        "LucyPartyDraw": "Cirno",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Cirno_Lucy3"
+        ],
+        "NotCount": false,
+        "UseAp": 0,
+        "PlusKeyWords": [
+            "Dredge"
+        ]
+    }
+}

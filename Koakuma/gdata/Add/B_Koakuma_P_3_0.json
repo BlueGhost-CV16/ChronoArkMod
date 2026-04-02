@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_P_3_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_P_3_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "紫水晶的加护",
+        "Description": "闪避下一次攻击。\n触发后解除。",
+        "Icon": "B_Koakuma_P_3_0\\B_Koakuma_P_3_0_Icon.png"
+    }
+}

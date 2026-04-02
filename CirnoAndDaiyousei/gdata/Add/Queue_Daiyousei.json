@@ -1,0 +1,30 @@
+{
+    "Queue_Daiyousei": {
+        "_gdeSchema": "EnemyQueue",
+        "CustomBGM": true,
+        "UseCustomPosition": true,
+        "Pos": [
+            {
+                "x": -5.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "x": 5.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 1.0
+            }
+        ],
+        "Enemys": [
+            "Boss_Daiyousei_Blue",
+            "Boss_Daiyousei_Pink",
+            "Boss_Daiyousei"
+        ],
+        "CustomeFogTurn": 8
+    }
+}

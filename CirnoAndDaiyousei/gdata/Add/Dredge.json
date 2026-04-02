@@ -1,0 +1,7 @@
+{
+    "Dredge": {
+        "_gdeSchema": "SkillKeyword",
+        "Name": "<color=#6A5ACD>探底</color>",
+        "Desc": "查看抽牌库中最下面的3个技能，然后可以选择其中1个放在牌库的最上方。"
+    }
+}

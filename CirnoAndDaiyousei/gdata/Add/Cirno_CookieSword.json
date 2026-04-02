@@ -1,0 +1,11 @@
+{
+    "Cirno_CookieSword": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Common",
+        "name": "饼干剑",
+        "image": "Item\\Cirno_CookieSword_image.png",
+        "Description": "在篝火处与普通及以上品质的装备合成时升级为<color=#74FF3E>西瓜刀</color>。\n\n<color=#919191>看起来很好吃，实际上由于被原使用者的正义感所浸染而变得坚硬无比。</color>",
+        "Equip_Script": "CirnoAndDaiyousei.Cirno_CookieSword",
+        "NoDrop": true
+    }
+}

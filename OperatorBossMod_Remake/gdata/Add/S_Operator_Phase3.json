@@ -1,0 +1,86 @@
+{
+    "S_Operator_Phase3": {
+        "Target": "all_enemy",
+        "Particle": "Particle/Impact",
+        "Name": "吸入主体",
+        "SkillExtended": [
+            "OperatorBossMod_Remake.S_Operator_Phase3"
+        ],
+        "_gdeSchema": "Skill"
+    },
+    "S_Operator_Phase3_Choice": {
+        "Target": "Misc",
+        "Particle": "Particle/Impact",
+        "Description": "生成2个该角色的技能，该角色进入封闭空间。\n封闭空间内的角色不会受到其他角色的伤害与治疗效果, 且只能对惩罚系统造成伤害。",
+        "Image_0": "S_Operator_Phase3_Choice/S_Operator_Phase3_Choice_Image_0.png",
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    },
+    "S_Operator_Phase3Ex_Inside": {
+        "Target": "enemy",
+        "Particle": "Particle/Impact",
+        "Effect_Target": "SE_Operator_Phase3Ex_Inside",
+        "Name": "劈砍",
+        "SkillExtended": [
+            "OperatorBossMod_Remake.S_Operator_Phase3Ex_Inside"
+        ],
+        "_gdeSchema": "Skill"
+    },
+    "SE_Operator_Phase3Ex_Inside": {
+        "DMG_Per": 150,
+        "Buffs": [
+            "B_Operator_Phase3Ex_T"
+        ],
+        "HIT": 100,
+        "BuffPlusTagPer": [
+            100
+        ],
+        "_gdeSchema": "SkillEffect"
+    },
+    "S_Operator_Phase3Ex_Outside": {
+        "Target": "all_enemy",
+        "Particle": "Particle/Impact",
+        "Effect_Target": "SE_Operator_Phase3Ex_Outside",
+        "Name": "横扫",
+        "SkillExtended": [
+            "OperatorBossMod_Remake.S_Operator_Phase3Ex_Outside"
+        ],
+        "_gdeSchema": "Skill"
+    },
+    "SE_Operator_Phase3Ex_Outside": {
+        "DMG_Per": 100,
+        "Buffs": [
+            "B_Operator_Phase3Ex_T"
+        ],
+        "HIT": 100,
+        "BuffPlusTagPer": [
+            100
+        ],
+        "_gdeSchema": "SkillEffect"
+    },
+    "B_Operator_Phase3Ex_T": {
+        "Debuff": true,
+        "Name": "划痕",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_Phase3Ex_T",
+        "LifeTime": 3,
+        "MaxStack": 4,
+        "Icon": "Assets/Operator_BossMod-ModtheArk/B_Operator_Phase3Ex_T.png",
+        "BuffTag": "Debuff",
+        "_gdeSchema": "Buff"
+    }
+}

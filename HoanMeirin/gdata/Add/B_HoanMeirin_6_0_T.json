@@ -1,0 +1,14 @@
+{
+    "B_HoanMeirin_6_0_T": {
+        "_gdeSchema": "Buff",
+        "IsFieldBuff": false,
+        "ClassName": "HoanMeirin.B_HoanMeirin_6_0_T",
+        "BuffTag": "Debuff",
+        "Icon": "B_HoanMeirin_6_0_T\\B_HoanMeirin_6_0_T_Icon.png",
+        "Name": "措手不及",
+        "Description": "行动后解除。",
+        "LifeTime": 2,
+        "Debuff": true,
+        "TagPer": 120
+    }
+}

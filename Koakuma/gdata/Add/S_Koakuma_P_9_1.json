@@ -1,0 +1,33 @@
+{
+    "S_Koakuma_P_9_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Rare": false,
+        "Target": "skill",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "「绿幽灵水晶的命运连锁」",
+        "Description": "不能指向露西的技能。\n放逐指向的技能，从所有队伍成员（不包括指向技能的拥有者）的技能中，检索所有同类型的技能（攻击技能，治疗技能，其他）。\n随机展示其中的5个（不足5个则同时从通用技能中检索），从中选择3个生成（持有者为放逐技能的持有者），附带随机强化。",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_P_9_1"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Image_0": "S_Koakuma_P_9_1\\S_Koakuma_P_9_1_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png"
+    }
+}

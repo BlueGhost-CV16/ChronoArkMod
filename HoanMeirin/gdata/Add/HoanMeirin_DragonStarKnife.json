@@ -1,0 +1,10 @@
+{
+    "HoanMeirin_DragonStarKnife": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Unique",
+        "name": "赝品-<color=#F8F8FF>龙星</color>匕首",
+        "image": "Item\\HoanMeirin_DragonStarKnife_image.png",
+        "Description": "成功闪避后反击攻击者（50%攻击力）。\n\n<color=#919191>-仿照着真品-龙星匕首做出的赝品。虽然是赝品，但也拥有着与真品相媲美的质量。</color>",
+        "Equip_Script": "HoanMeirin.HoanMeirin_DragonStarKnife"
+    }
+}

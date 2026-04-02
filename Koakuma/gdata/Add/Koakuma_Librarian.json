@@ -1,0 +1,15 @@
+{
+    "Koakuma_Librarian": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "Koakuma",
+        "SkinName": "大图书馆的司书-小恶魔",
+        "SkinDesc": "小恶魔外出时穿的正装，象征着小恶魔的司书身份。\n如果你有什么书找不到了，不妨去向她求助？\n“哦？这位客人找我有什么事情呢~”",
+        "FaceSprite": "Koakuma_Librarian\\Koakuma_LibrarianBattleFace.png",
+        "CampSD": [
+            "Koakuma_Maid\\Koakuma_MaidCampSD0.png",
+            "Koakuma_Maid\\Koakuma_MaidCampSD1.png",
+            "Koakuma_Maid\\Koakuma_MaidCampSD2.png",
+            "Koakuma_Maid\\Koakuma_MaidCampSD3.png"
+        ]
+    }
+}

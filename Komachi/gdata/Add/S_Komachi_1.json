@@ -1,0 +1,37 @@
+{
+    "S_Komachi_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Hein/S_Hein_0",
+        "Target": "enemy",
+        "Name": "反击架势",
+        "User": "Komachi",
+        "UseAp": 1,
+        "Effect_Target": "SE_T_S_Komachi_1",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Description": "同时攻击所有行动倒计时为0或1的敌人。\r\r\n<color=#FF1493>距离0~3</color>：该技能在手中，敌人进行攻击时，可以选择支付相当于该技能消耗的法力值（不计入过载），对其释放该技能（不产生过载）。",
+        "SkillExtended": [
+            "Komachi.S_Komachi_1"
+        ],
+        "Image_0": "S_Komachi_1\\S_Komachi_1_Image_0.png",
+        "Image_1": "S_Komachi_1\\S_Komachi_1_Image_1.png",
+        "Image_2": "S_Komachi_1\\S_Komachi_1_Image_2.png",
+        "PlusKeyWords": [
+            "Komachi_Distance"
+        ]
+    }
+}

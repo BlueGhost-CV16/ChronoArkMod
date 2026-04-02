@@ -1,0 +1,11 @@
+{
+    "Cirno_WatermelonSword": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "UnCommon",
+        "name": "西瓜刀",
+        "Description": "在篝火处与<color=#74FF3E>高级</color>及以上品质的装备合成时升级为<color=#96B9FF>巧克力刀</color>。\n\n<color=#919191>名副其实的西瓜模样的刀，持有者会感觉充满正义感。</color>",
+        "image": "Item\\Cirno_WatermelonSword_image.png",
+        "Equip_Script": "CirnoAndDaiyousei.Cirno_WatermelonSword",
+        "NoDrop": true
+    }
+}

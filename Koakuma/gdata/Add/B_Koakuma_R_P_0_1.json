@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_R_P_0_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Koakuma.B_Koakuma_R_P_0_1",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "魔女契约",
+        "Description": "获得可以解除的干扰减益时，如果使魔不处于无法行动状态，解除自身的干扰减益，并将其施加给使魔。\n自身使用费用消耗为0的技能后，尝试消耗使魔2点<color=#ED8B9A>魔力</color>，恢复1点法力值。",
+        "Icon": "B_Koakuma_R_P_0_1\\B_Koakuma_R_P_0_1_Icon.png"
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "Yuyuko_Queue": {
+        "_gdeSchema": "EnemyQueue",
+        "CustomBGM": true,
+        "UseCustomPosition": true,
+        "BattleExtended": "CrimsonBattle",
+        "Pos": [
+            {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "CustomeFogTurn": 12,
+        "Enemys": [
+            "Yuyuko"
+        ]
+    }
+}

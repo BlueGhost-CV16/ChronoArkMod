@@ -1,0 +1,15 @@
+{
+    "B_Operator_TimeCore_1": {
+        "_gdeSchema": "Buff",
+        "Hide": true,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "OperatorBossMod_Remake.B_Operator_TimeCore_1",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "击杀奖励：夺取控制权技能",
+        "Description": "击杀奖励：夺取控制权技能。",
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7_buff (15)"
+    }
+}

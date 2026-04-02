@@ -1,0 +1,38 @@
+{
+    "S_HoanMeirin_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Public/hitorange",
+        "Target": "enemy",
+        "NotCount": false,
+        "IgnoreTaunt": false,
+        "Name": "烈虹拳",
+        "Description": "额外造成两次&a（25%攻击力）点伤害。\n三次伤害中，如果造成了暴击，以倒计时1的形式释放烈虹拳-里拳。\n<color=#EE3B3B>蓄势</color>：升级为虹符「烈虹真拳」。",
+        "User": "HoanMeirin",
+        "UseAp": 2,
+        "Image_0": "S_HoanMeirin_4\\S_HoanMeirin_4_Image_0.png",
+        "Image_1": "S_HoanMeirin_4\\S_HoanMeirin_4_Image_1.png",
+        "Image_2": "S_HoanMeirin_4\\S_HoanMeirin_4_Image_2.png",
+        "Effect_Target": "SE_T_S_HoanMeirin_4",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_4"
+        ],
+        "PlusSkillView": "S_HoanMeirin_4_0",
+        "NoDrop": false,
+        "Disposable": false,
+        "NoBasicSkill": false,
+        "PlusKeyWords": [
+            "Charged"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Except": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

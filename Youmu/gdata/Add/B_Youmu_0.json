@@ -1,0 +1,16 @@
+{
+    "B_Youmu_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Youmu.B_Youmu_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "屏息凝神",
+        "MaxStack": 2,
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_0_Icon.png",
+        "Description": "叠到2层时，解除该增益。并且如果手中没有拔刀术，将一张拔刀术加入手牌。"
+    }
+}

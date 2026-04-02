@@ -1,0 +1,19 @@
+{
+    "S_Komachi_P_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Charon/ShadowPriest_9_0",
+        "Target": "enemy",
+        "NotCount": true,
+        "NoDrop": true,
+        "Except": true,
+        "Fatal": false,
+        "Name": "灵符「寂寞之人的紧缚灵」",
+        "Description": "",
+        "Effect_Target": "SE_T_S_Komachi_P_3",
+        "PlusSkillView": "S_Komachi_P_0",
+        "Image_0": "S_Komachi_P_3\\S_Komachi_P_3_Image_0.png",
+        "Image_1": "S_Komachi_P_3\\S_Komachi_P_3_Image_1.png",
+        "Image_2": "S_Komachi_P_3\\S_Komachi_P_3_Image_2.png"
+    }
+}

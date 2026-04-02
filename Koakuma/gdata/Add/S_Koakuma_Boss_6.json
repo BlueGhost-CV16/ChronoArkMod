@@ -1,0 +1,32 @@
+{
+    "S_Koakuma_Boss_6": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Joey/Joey_new_1",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "魔导「极阻对空制退构筑」",
+        "Description": "优先攻击输出位角色，如果队伍中不存在输出位角色则对所有敌人释放。\n攻击后，若目标不是濒死状态，则再次攻击目标，这次额外的攻击将造成痛苦伤害。",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Boss_6"
+        ],
+        "Image_0": "S_Koakuma_Boss_6\\S_Koakuma_Boss_6_Image_0.png",
+        "Image_1": "S_Koakuma_Boss_6\\S_Koakuma_Boss_6_Image_1.png",
+        "Image_2": "S_Koakuma_Boss_6\\S_Koakuma_Boss_6_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_Boss_6"
+    }
+}

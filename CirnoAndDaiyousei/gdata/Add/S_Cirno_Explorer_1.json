@@ -1,0 +1,39 @@
+{
+    "S_Cirno_Explorer_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Control/Control_2",
+        "Target": "enemy",
+        "Name": "探符「探测分析」",
+        "Description": "按顺序猜测牌库顶三张牌的费用，并根据正确的次数依次执行以下效果。\n0次：进行1次<color=#6A5ACD>探底</color>，如果选择的技能的拥有者为自己，抽取该技能。\n1次：消耗1层“<color=#1E90FF>勇气</color>”增益，抽取1个技能。\n2次：消耗1层“<color=#1E90FF>勇气</color>”增益，给予指向的敌人1层“探测！”。\n3次：选择牌库中一个技能，使其费用变为0并加入手牌。",
+        "Image_0": "S_Cirno_Explorer_1\\S_Cirno_Explorer_1_Image_0.png",
+        "Image_1": "S_Cirno_Explorer_1\\S_Cirno_Explorer_1_Image_1.png",
+        "Image_2": "S_Cirno_Explorer_1\\S_Cirno_Explorer_1_Image_2.png",
+        "UseAp": 0,
+        "NotCount": true,
+        "Effect_Target": "null",
+        "Effect_Self": "null",
+        "NoBasicSkill": true,
+        "IgnoreTaunt": true,
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Cirno_Explorer_1"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "Except": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "PlusKeyWords": [
+            "Dredge"
+        ],
+        "User": "",
+        "PlusSkillView": "S_Cirno_9"
+    }
+}

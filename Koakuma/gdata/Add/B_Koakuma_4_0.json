@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_4_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_4_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "绯红的月夜",
+        "Description": "施加减益时，有&a%（&user治疗力的2倍）的概率额外施加1层。",
+        "LifeTime": 2,
+        "Icon": "B_Koakuma_4_0\\B_Koakuma_4_0_Icon.png"
+    }
+}

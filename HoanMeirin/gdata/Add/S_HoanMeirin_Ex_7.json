@@ -1,0 +1,22 @@
+{
+    "S_HoanMeirin_Ex_7": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/Golem_2",
+        "Target": "all_enemy",
+        "NotCount": true,
+        "Disposable": true,
+        "NoBasicSkill": false,
+        "UseAp": 1,
+        "NoDrop": true,
+        "Effect_Target": "SE_T_S_HoanMeirin_Ex_7",
+        "Name": "彩华「虹色太极拳」",
+        "Description": "如果暴击，延长目标所有弱化减益2回合并额外施加[眩晕]。",
+        "Image_0": "S_HoanMeirin_Ex_7\\S_HoanMeirin_Ex_7_Image_0.png",
+        "Image_1": "S_HoanMeirin_Ex_7\\S_HoanMeirin_Ex_7_Image_1.png",
+        "Image_2": "S_HoanMeirin_Ex_7\\S_HoanMeirin_Ex_7_Image_2.png",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_Ex_7"
+        ]
+    }
+}

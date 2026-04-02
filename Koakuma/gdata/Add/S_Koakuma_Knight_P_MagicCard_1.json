@@ -1,0 +1,37 @@
+{
+    "S_Koakuma_Knight_P_MagicCard_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/S_TheLight_2",
+        "Target": "all_enemy",
+        "Name": "魔符「焰源地狱魔女」",
+        "Description": "每有1个「亡灵之书」队友，额外施加1层[魔力烧灼]。\n这个技能进入放逐牌库后，对所有敌人施加2层[魔力烧灼]。",
+        "UseAp": 1,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_MagicCard_1"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_MagicCard"
+        ],
+        "Image_0": "S_Koakuma_Knight_P_MagicCard_1\\S_Koakuma_Knight_P_MagicCard_1_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_MagicCard_1\\S_Koakuma_Knight_P_MagicCard_1_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_MagicCard_1\\S_Koakuma_Knight_P_MagicCard_1_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_MagicCard_1"
+    }
+}

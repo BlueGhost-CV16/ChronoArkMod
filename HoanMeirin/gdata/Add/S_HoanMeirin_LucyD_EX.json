@@ -1,0 +1,17 @@
+{
+    "S_HoanMeirin_LucyD_EX": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "ally",
+        "NoDrop": true,
+        "Name": "偷懒",
+        "Description": "使红美铃获得<color=#D1EEEE>沉睡</color>，并优先抽取其的3个技能。\n使小町获得偷懒，并恢复4点法力值。\n\n<color=#919191>我们是！偷懒同盟！</color>",
+        "User": "",
+        "LucyPartyDraw": "",
+        "Image_0": "S_HoanMeirin_LucyD\\S_HoanMeirin_LucyD_Image_0.png",
+        "Image_1": "S_HoanMeirin_LucyD\\S_HoanMeirin_LucyD_Image_1.png",
+        "Image_2": "S_HoanMeirin_LucyD\\S_HoanMeirin_LucyD_Image_2.png",
+        "Effect_Target": "SE_T_S_HoanMeirin_LucyD_EX"
+    }
+}

@@ -1,0 +1,84 @@
+{
+    "Operator_Queue": {
+        "Enemys": [
+            "Boss_Operator",
+            "Operator_Pillar_0",
+            "Operator_Pillar_1",
+            "Operator_Pillar_2",
+            "Operator_Pillar_3"
+        ],
+        "Pos": [
+            {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 7.0
+            },
+            {
+                "x": -10.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "x": 10.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            {
+                "x": 10.0,
+                "y": 0.0,
+                "z": 14.0
+            },
+            {
+                "x": -10.0,
+                "y": 0.0,
+                "z": 14.0
+            }
+        ],
+        "UseCustomPosition": true,
+        "CustomeFogTurn": 26,
+        "_gdeSchema": "EnemyQueue",
+        "CustomBGM": true
+    },
+    "Operator_Queue_Phase3Ex": {
+        "Enemys": [
+            "Operator_Phase3Ex_Inside",
+            "Operator_Phase3Ex_Outside"
+        ],
+        "Pos": [
+            {
+                "x": -8,
+                "y": 0,
+                "z": -2
+            },
+            {
+                "x": 8,
+                "y": 0,
+                "z": -2
+            }
+        ],
+        "UseCustomPosition": true,
+        "CustomeFogTurn": 20,
+        "_gdeSchema": "EnemyQueue"
+    },
+    "Operator_Queue_Phase3Ex_LastBoss": {
+        "Enemys": [
+            "Operator_Phase3Ex_Inside",
+            "Operator_Phase3Ex_Outside"
+        ],
+        "Pos": [
+            {
+                "x": -8,
+                "y": 0,
+                "z": 3
+            },
+            {
+                "x": 8,
+                "y": 0,
+                "z": 3
+            }
+        ],
+        "UseCustomPosition": true,
+        "CustomeFogTurn": 20,
+        "_gdeSchema": "EnemyQueue"
+    }
+}

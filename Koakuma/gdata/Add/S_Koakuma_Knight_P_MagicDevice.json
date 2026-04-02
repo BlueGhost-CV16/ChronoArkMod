@@ -1,0 +1,19 @@
+{
+    "S_Koakuma_Knight_P_MagicDevice": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "Name": "魔导技能",
+        "Description": "此类技能擅长强力地输出与削弱敌人，还会消耗<color=#ED8B9A>魔力</color>与<color=#87CEFA>[协奏]</color>增益造成更高的伤害。",
+        "NotCount": true,
+        "NoDrop": true,
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_MagicDevice"
+        ],
+        "PlusSkillView": "S_Koakuma_Knight_P_MagicDevice_0",
+        "Image_0": "S_Koakuma_Knight_P_MagicDevice\\S_Koakuma_Knight_P_MagicDevice_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_MagicDevice\\S_Koakuma_Knight_P_MagicDevice_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_MagicDevice\\S_Koakuma_Knight_P_MagicDevice_Image_2.png"
+    }
+}

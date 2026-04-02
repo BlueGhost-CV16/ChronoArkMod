@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_Knight_0_7": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Knight_0_7",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "荣誉",
+        "Description": "自身获得的增益效果的持续时间延长1回合。",
+        "Icon": "Image/Buff/Skill_Icon_Pack/violet/violet_16",
+        "LifeTime": 2
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "B_Cirno_Explorer_0": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_Explorer_0",
+        "BuffTag": "null",
+        "Name": "<color=#1E90FF>勇气</color>",
+        "Icon": "B_Cirno_Explorer_0\\B_Cirno_Explorer_0_Icon.png",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "LifeTime": 2,
+        "MaxStack": 5
+    }
+}

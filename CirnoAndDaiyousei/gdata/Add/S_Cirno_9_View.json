@@ -1,0 +1,35 @@
+{
+    "S_Cirno_9_View": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Lian/Lian_7",
+        "Target": "all",
+        "Name": "妖符「妖精的恶作剧！」",
+        "Description": "对所有敌人施加1层“发怒！”。\n对除自己以外的所有友军施加1层“恶作剧！”。",
+        "Image_0": "S_Cirno_9\\S_Cirno_9_Image_0.png",
+        "Image_1": "S_Cirno_9\\S_Cirno_9_Image_1.png",
+        "Image_2": "S_Cirno_9\\S_Cirno_9_Image_2.png",
+        "UseAp": 1,
+        "NotCount": true,
+        "Effect_Target": "SE_T_S_Cirno_9",
+        "Effect_Self": "null",
+        "NoBasicSkill": true,
+        "IgnoreTaunt": false,
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Cirno_9"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "Except": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "PlusKeyWords": null
+    }
+}

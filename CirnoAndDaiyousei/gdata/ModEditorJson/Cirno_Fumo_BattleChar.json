@@ -1,0 +1,23 @@
+{
+    "myKey": "Cirno_Fumo",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Cirno_Fumo\\Cirno_FumoBattleChar.png",
+        "offsetMax": {
+            "x": 504.597443,
+            "y": 189.4246
+        },
+        "offsetMin": {
+            "x": -505.402557,
+            "y": -1010.57538
+        },
+        "pivot": {
+            "x": 0.5003986,
+            "y": 0.842146158
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "S_Daiyousei_R_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "Name": "自然「四季轮回」",
+        "Description": "展示弃牌堆中的所有技能，可以从中选择1个技能，将其置于牌库底。\n抽取1个技能。\n给予所有友军1层“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”。\n将这个技能置于牌库底。\n<color=#6A5ACD>再起</color>：本回合内，触发了至少3次“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”。\n该技能可以从牌库中<color=#6A5ACD>再起</color>。",
+        "UseAp": 1,
+        "NotCount": true,
+        "User": "Daiyousei",
+        "Rare": true,
+        "PlusKeyWords": [
+            "Redraw_End"
+        ],
+        "Image_0": "S_Daiyousei_R_1\\S_Daiyousei_R_1_Image_0.png",
+        "Image_1": "S_Daiyousei_R_1\\S_Daiyousei_R_1_Image_1.png",
+        "Image_2": "S_Daiyousei_R_1\\S_Daiyousei_R_1_Image_2.png",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Daiyousei_R_1"
+        ],
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": true,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

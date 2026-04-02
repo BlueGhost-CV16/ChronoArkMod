@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_Boss_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Koakuma.B_Koakuma_Boss_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "从以下效果中随机生效&a个效果，每回合开始时重新随机：&b\n自身每损失25%的生命值，额外生效1个随机效果。",
+        "Icon": "B_Koakuma_Boss_0\\B_Koakuma_Boss_0_Icon.png",
+        "Name": "另一个世界的魔盒"
+    }
+}

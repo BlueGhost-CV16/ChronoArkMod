@@ -1,0 +1,17 @@
+{
+    "Daiyousei_Mikuji": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "Daiyousei",
+        "_gdeType_Character": "Character",
+        "_gdeType_SkinName": "String",
+        "SkinName": "幻存神签-大妖精",
+        "SkinDesc": "博丽灵梦在制作御神签时，给大妖精画的全身像。\n比起平日的大妖精，这时候的大妖精看起来要更加活泼，充满活力。",
+        "FaceSprite": "Daiyousei_Mikuji\\Daiyousei_MikujiBattleFace.png",
+        "CampSD": [
+            "Daiyousei\\DaiyouseiCampSD0.png",
+            "Daiyousei\\DaiyouseiCampSD1.png",
+            "Daiyousei\\DaiyouseiCampSD2.png",
+            "Daiyousei\\DaiyouseiCampSD3.png"
+        ]
+    }
+}

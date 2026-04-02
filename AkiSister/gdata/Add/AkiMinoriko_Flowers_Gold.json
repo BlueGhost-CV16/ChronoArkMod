@@ -1,0 +1,12 @@
+{
+    "AkiMinoriko_Flowers_Gold": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Legendary",
+        "image": "Item\\AkiMinoriko_Flowers_image.png",
+        "name": "角罂粟花",
+        "Description": "治疗友军时，向其施加1层<color=#FFA500>[香气]</color>增益。\n对友军进行治疗时，进行一次判定：如果治疗的结果因目标身上的受到治疗量增加/减少发生改变，则额外进行一次治疗。\n此次治疗的治疗量为前述效果的改变量，且不会受到目标身上受到治疗量增加/减少效果的影响。\n\n<color=#00FFFF>所祝福之人具有纯净的特质。\n花语：自然</color>",
+        "NoDrop": true,
+        "Off": true,
+        "Equip_Script": "AkiSister.AkiMinoriko_Flowers_Gold"
+    }
+}

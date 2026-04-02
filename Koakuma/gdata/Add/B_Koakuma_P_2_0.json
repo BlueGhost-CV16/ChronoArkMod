@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_P_2_0": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Koakuma.B_Koakuma_P_2_0",
+        "BuffTag": "null",
+        "Name": "蓝宝石的加护",
+        "Description": "造成的治疗效果增加20%。",
+        "LifeTime": 2,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_Koakuma_P_2_0\\B_Koakuma_P_2_0_Icon.png"
+    }
+}

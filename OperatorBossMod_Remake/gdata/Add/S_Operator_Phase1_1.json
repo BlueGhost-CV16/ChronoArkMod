@@ -1,0 +1,30 @@
+{
+    "S_Operator_Phase1_1": {
+        "Target": "enemy",
+        "Particle": "Assets/Operator_BossMod-ModtheArk/SkillParticle/TimeAttack.prefab",
+        "Effect_Target": "SE_Operator_Phase1_1",
+        "Name": "时空审判",
+        "_gdeSchema": "Skill"
+    },
+    "SE_Operator_Phase1_1": {
+        "DMG_Per": 120,
+        "Buffs": [
+            "B_Operator_P_0_Control"
+        ],
+        "HIT": 100,
+        "BuffPlusTagPer": [
+            120
+        ],
+        "_gdeSchema": "SkillEffect"
+    },
+    "S_Operator_TimeCore_1": {
+        "Target": "enemy",
+        "Particle": "Assets/Operator_BossMod-ModtheArk/SkillParticle/TimeAttack.prefab",
+        "Effect_Target": "SE_Operator_Phase1_1",
+        "Name": "时空审判",
+        "_gdeSchema": "Skill",
+        "SkillExtended": [
+            "OperatorBossMod_Remake.S_Operator_TimeCore_0"
+        ]
+    }
+}

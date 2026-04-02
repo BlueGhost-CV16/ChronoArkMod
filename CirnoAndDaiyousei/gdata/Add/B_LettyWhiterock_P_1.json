@@ -1,0 +1,15 @@
+{
+    "B_LettyWhiterock_P_1": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_LettyWhiterock_P_1",
+        "BuffTag": "null",
+        "Name": "彻骨深寒",
+        "Description": "<color=#EE2C2C>如果所有敌人的[<color=#FFFAFA>寒气</color>]层数总和不小于&a……</color>",
+        "Icon": "B_LettyWhiterock_P_1\\B_LettyWhiterock_P_1_Icon.png",
+        "Cantdisable": true,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

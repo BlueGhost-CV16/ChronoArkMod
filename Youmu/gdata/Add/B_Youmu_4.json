@@ -1,0 +1,12 @@
+{
+    "B_Youmu_4": {
+        "_gdeSchema": "Buff",
+        "ClassName": "",
+        "BuffTag": "null",
+        "Name": "弦月就绪",
+        "Description": "连续释放弦月斩。",
+        "MaxStack": 0,
+        "Hide": true,
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_4_Icon.png"
+    }
+}

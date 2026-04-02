@@ -1,0 +1,18 @@
+{
+    "B_Koakuma_P_4_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_P_4_1",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "磷灰石的怠惰现象",
+        "Description": "无法行动，受到伤害后解除。\n解除时，优先抽取自身的2个技能，附带费用消耗减少1点。\r",
+        "LifeTime": 1,
+        "Debuff": true,
+        "TagPer": 0,
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_2Newicons/Control_2"
+    }
+}

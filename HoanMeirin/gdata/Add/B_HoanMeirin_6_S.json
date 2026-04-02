@@ -1,0 +1,17 @@
+{
+    "B_HoanMeirin_6_S": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_6_S",
+        "BuffTag": "null",
+        "Icon": "B_HoanMeirin_6_S\\B_HoanMeirin_6_S_Icon.png",
+        "Name": "「华想梦葛」",
+        "Description": "如果自身处于<color=#D1EEEE>沉睡</color>状态，每当敌人瞄准友军时，<b>抢先在敌人行动前</b>攻击，对其进行该增益层数次数的&a（40%攻击力）点伤害的反击（附带命中率降低）。\n如果这次攻击瞄准的目标不包括自身，转为进行该增益层数次数的&b（70%攻击力）点伤害的反击。",
+        "LifeTime": 3,
+        "MaxStack": 3,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

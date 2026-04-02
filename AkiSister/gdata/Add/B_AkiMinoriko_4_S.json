@@ -1,0 +1,16 @@
+{
+    "B_AkiMinoriko_4_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_AkiMinoriko_4_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "秋日",
+        "LifeTime": 3,
+        "Description": "",
+        "Icon": "B_AkiMinoriko_4_S\\B_AkiMinoriko_4_S_Icon.png"
+    }
+}

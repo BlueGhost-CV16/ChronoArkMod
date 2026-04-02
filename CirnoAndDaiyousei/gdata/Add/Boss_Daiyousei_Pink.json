@@ -1,0 +1,29 @@
+{
+    "Boss_Daiyousei_Pink": {
+        "_gdeSchema": "Enemy",
+        "hit": 100,
+        "name": "粉大妖精",
+        "Skills": [
+            "S_Daiyousei_Pink_0",
+            "S_Daiyousei_Pink_1"
+        ],
+        "Boss": false,
+        "NotCursed": true,
+        "atk": 13,
+        "maxhp": 45,
+        "spd": 2,
+        "RES_CC": 20,
+        "RES_DEBUFF": 20,
+        "RES_DOT": 20,
+        "def": 8,
+        "reg": 10,
+        "CollactionSprite_Cover": "Boss_Daiyousei_Pink\\Boss_Daiyousei_PinkCollactionSprite_Cover.png",
+        "SubName": "粉大妖精",
+        "CollactionEnemy": 1,
+        "EnemyStory": "偶然路过的无名杂鱼。\n大妖精三人组中的老二，拥有少许操作雾的能力。",
+        "Passives": [
+            "B_Daiyousei_Pink_P"
+        ],
+        "dodge": 12
+    }
+}

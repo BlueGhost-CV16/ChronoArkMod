@@ -1,0 +1,31 @@
+{
+    "S_Koakuma_Boss_5": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": false,
+        "Target": "all_ally",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "魔符「怒风号令」",
+        "Description": "其他的所有友军追加释放1次倒计时为2的「谜之魔法书」，抽取1个技能。",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Boss_5"
+        ],
+        "Image_0": "S_Koakuma_Boss_5\\S_Koakuma_Boss_5_Image_0.png",
+        "Image_1": "S_Koakuma_Boss_5\\S_Koakuma_Boss_5_Image_1.png",
+        "Image_2": "S_Koakuma_Boss_5\\S_Koakuma_Boss_5_Image_2.png"
+    }
+}

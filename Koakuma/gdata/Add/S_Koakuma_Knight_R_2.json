@@ -1,0 +1,37 @@
+{
+    "S_Koakuma_Knight_R_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Target": "self",
+        "Name": "决心",
+        "Description": "获得7点<color=#ED8B9A>魔力</color>。\n刷新所有友军的固定能力。\n<color=#87CEFA>协奏</color>：将该技能的增益给予其他所有友军。\n",
+        "UseAp": 2,
+        "User": "Koakuma_Knight",
+        "Rare": true,
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_R_2"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Knight_Concerto"
+        ],
+        "Effect_Self": "SE_S_S_Koakuma_Knight_R_2",
+        "Image_0": "S_Koakuma_Knight_R_2\\S_Koakuma_Knight_R_2_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_R_2\\S_Koakuma_Knight_R_2_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_R_2\\S_Koakuma_Knight_R_2_Image_2.png"
+    }
+}

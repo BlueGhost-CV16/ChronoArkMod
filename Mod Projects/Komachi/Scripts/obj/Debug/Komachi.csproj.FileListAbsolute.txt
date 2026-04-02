@@ -1,0 +1,19 @@
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\Komachi\Scripts\obj\Debug\Komachi.csproj.AssemblyReference.cache
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\Komachi\Scripts\obj\Debug\Komachi.csproj.CoreCompileInputs.cache
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\Komachi\Scripts\obj\Debug\Komachi202556112422.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\Komachi\Scripts\obj\Debug\Komachi202556112422.pdb
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\bin\Debug\Komachi2025524174139.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\bin\Debug\Komachi2025524174139.pdb
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\bin\Debug\0Harmony.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\bin\Debug\Mono.Cecil.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\bin\Debug\Mono.Cecil.Mdb.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\bin\Debug\Mono.Cecil.Pdb.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\bin\Debug\Mono.Cecil.Rocks.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\bin\Debug\MonoMod.RuntimeDetour.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\bin\Debug\MonoMod.Utils.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\bin\Debug\System.Core.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\obj\Debug\Komachi.csproj.AssemblyReference.cache
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\obj\Debug\Komachi.csproj.CoreCompileInputs.cache
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\obj\Debug\Komachi.csproj.Up2Date
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\obj\Debug\Komachi2025524174139.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Komachi\Scripts\obj\Debug\Komachi2025524174139.pdb

@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_Knight_0_2": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Knight_0_2",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "怜悯",
+        "Description": "",
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7_buff (21)",
+        "LifeTime": 2
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "Equip_Koakuma_SevenMagicBook": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Legendary",
+        "name": "七曜元素之书",
+        "Description": "战斗开始时获得7点<color=#ED8B9A>魔力</color>，每有1个技能进入放逐牌库，获得1点<color=#ED8B9A>魔力</color>。\n回合结束时，<color=#ED8B9A>魔力7</color>：使该装备的属性增加7%。（战斗结束后恢复）",
+        "image": "Item\\Equip_Koakuma_SevenMagicBook_image.png",
+        "Equip_Script": "Koakuma.Equip_Koakuma_SevenMagicBook"
+    }
+}

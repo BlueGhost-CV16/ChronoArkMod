@@ -1,0 +1,46 @@
+{
+    "S_Operator_Lucy_1": {
+        "UseAp": 2,
+        "Target": "Misc",
+        "Particle": "Particle/Buff",
+        "Name": "夺取控制权",
+        "Category": "LucySkill",
+        "Description": "必定成功，使机械中枢进入代码错误状态直到回合结束。\n\n<color=#919191>我来阻止它。</color>",
+        "SkillExtended": [
+            "OperatorBossMod_Remake.S_Operator_Lucy_1"
+        ],
+        "NotCount": true,
+        "Disposable": true,
+        "Image_2": "S_Operator_Lucy_1/S_Operator_Lucy_1_Image_2.png",
+        "Image_1": "S_Operator_Lucy_1/S_Operator_Lucy_1_Image_1.png",
+        "Image_0": "S_Operator_Lucy_1/S_Operator_Lucy_1_Image_0.png",
+        "_gdeSchema": "Skill",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    },
+    "B_Operator_Lucy_1": {
+        "Debuff": true,
+        "Name": "修复中",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_Lucy_1",
+        "Icon": "B_Operator_Lucy_1/B_Operator_Lucy_1_Icon.png",
+        "Description": "无法行动。\n回合结束时解除。",
+        "BuffTag": "CrowdControl",
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

@@ -1,0 +1,23 @@
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\bin\Debug\System.Core.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\bin\Debug\0Harmony.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\bin\Debug\Mono.Cecil.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\bin\Debug\MonoMod.Utils.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\bin\Debug\MonoMod.RuntimeDetour.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\obj\Debug\OperatorBossMod_Remake.csproj.AssemblyReference.cache
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\obj\Debug\OperatorBossMod_Remake.csproj.CoreCompileInputs.cache
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\obj\Debug\Operator.A39C8113.Up2Date
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\bin\Debug\OperatorBossMod_Remake2025211204127.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\bin\Debug\OperatorBossMod_Remake2025211204127.pdb
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\bin\Debug\Mono.Cecil.Mdb.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\bin\Debug\Mono.Cecil.Pdb.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\bin\Debug\Mono.Cecil.Rocks.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\obj\Debug\OperatorBossMod_Remake2025211204127.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\OperatorBossMod_Remake\Scripts\obj\Debug\OperatorBossMod_Remake2025211204127.pdb
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\OperatorBossMod_Remake\Scripts\bin\Debug\OperatorBossMod_Remake2025211204127.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\OperatorBossMod_Remake\Scripts\bin\Debug\OperatorBossMod_Remake2025211204127.pdb
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\OperatorBossMod_Remake\Scripts\bin\Debug\System.Core.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\OperatorBossMod_Remake\Scripts\obj\Debug\OperatorBossMod_Remake.csproj.AssemblyReference.cache
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\OperatorBossMod_Remake\Scripts\obj\Debug\OperatorBossMod_Remake.csproj.CoreCompileInputs.cache
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\OperatorBossMod_Remake\Scripts\obj\Debug\Operator.A39C8113.Up2Date
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\OperatorBossMod_Remake\Scripts\obj\Debug\OperatorBossMod_Remake2025211204127.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\OperatorBossMod_Remake\Scripts\obj\Debug\OperatorBossMod_Remake2025211204127.pdb

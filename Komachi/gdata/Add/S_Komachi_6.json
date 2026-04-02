@@ -1,0 +1,37 @@
+{
+    "S_Komachi_6": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Azar/Azar_S_0",
+        "Target": "enemy",
+        "IgnoreTaunt": true,
+        "Track": false,
+        "Fatal": false,
+        "Name": "离魂之镰",
+        "Description": "进行X次追加攻击，每次造成&b点伤害（攻击力的30%）。\r\n这个技能握在手中时，每次有角色解除减益或受到超过层数上限的减益时，使X的值增加1点。\r\n当前X的值为：&a。\r\n<color=#FF1493>距离1~3</color>：每次追击都会向敌人施加1层减益[流离飞散的魂灵]。",
+        "User": "Komachi",
+        "UseAp": 2,
+        "Effect_Target": "SE_T_S_Komachi_6",
+        "SkillExtended": [
+            "Komachi.S_Komachi_6"
+        ],
+        "NoDrop": false,
+        "Image_0": "S_Komachi_6\\S_Komachi_6_Image_0.png",
+        "Image_1": "S_Komachi_6\\S_Komachi_6_Image_1.png",
+        "Image_2": "S_Komachi_6\\S_Komachi_6_Image_2.png",
+        "NoBasicSkill": false,
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "Basic": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "PlusKeyWords": [
+            "Komachi_Distance"
+        ]
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "S_LettyWhiterock_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Ilya/Ilya_4",
+        "Target": "enemy",
+        "NoDrop": true,
+        "EnemyPreview": true,
+        "Name": "白符「Undulation Ray」",
+        "Description": "如果指向的目标拥有不小于6层的[<color=#FFFAFA>寒气</color>]减益，向所有敌人施加1层[<color=#FFFAFA>寒气</color>]减益。",
+        "Effect_Target": "SE_T_S_LettyWhiterock_3",
+        "Image_0": "S_LettyWhiterock_3\\S_LettyWhiterock_3_Image_0.png",
+        "Image_1": "S_LettyWhiterock_3\\S_LettyWhiterock_3_Image_1.png",
+        "Image_2": "S_LettyWhiterock_3\\S_LettyWhiterock_3_Image_2.png",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_LettyWhiterock_3"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "UnknownTarget": false
+    }
+}

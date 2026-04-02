@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_Boss_9": {
+        "_gdeSchema": "Buff",
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Boss_8",
+        "BuffTag": "null",
+        "Caution": false,
+        "Name": "逼近的威胁",
+        "Description": "准备计算溢出奶量",
+        "Hide": true,
+        "LifeTime": 1,
+        "Icon": "",
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false
+    }
+}

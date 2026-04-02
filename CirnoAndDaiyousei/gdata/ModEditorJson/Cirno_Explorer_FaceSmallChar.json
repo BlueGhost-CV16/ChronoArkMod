@@ -1,0 +1,23 @@
+{
+    "myKey": "Cirno_Explorer",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "Cirno_Explorer\\Cirno_ExplorerFaceSmallChar.png",
+        "offsetMax": {
+            "x": 274.157776,
+            "y": 108.178452
+        },
+        "offsetMin": {
+            "x": -149.197662,
+            "y": -557.900757
+        },
+        "pivot": {
+            "x": 0.347617179,
+            "y": 0.8291972
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

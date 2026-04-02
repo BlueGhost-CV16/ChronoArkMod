@@ -1,0 +1,9 @@
+{
+    "SE_T_S_Youmu_9": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 160,
+        "DMG_Base": 0,
+        "CRI": 0
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "BattleTestPreset2": {
+        "_gdeSchema": "Preset",
+        "PartySkills": [
+            [
+                "S_AkiSizuha_R_1",
+                "S_AkiSizuha_9",
+                "S_AkiSizuha_9",
+                "S_AkiSizuha_9",
+                "S_AkiSizuha_9"
+            ],
+            [
+                "S_AkiMinoriko_1",
+                "S_AkiMinoriko_1",
+                "S_AkiMinoriko_1"
+            ],
+            [
+                
+            ],
+            [
+                "S_Momori_6",
+                "S_Momori_6",
+                "S_Momori_6"
+            ]
+        ],
+        "Party": [
+            "AkiSizuha",
+            "AkiMinoriko",
+            "Ilya",
+            "Momori"
+        ],
+        "PartyBasicSkill": [
+            "S_AkiSizuha_1",
+            "S_AkiMinoriko_1",
+            "S_TW_Blue_5",
+            "S_Momori_6"
+        ],
+        "PartyEquip": [
+            [
+                "RingofFugitive",
+                "AkiSizuha_Flowers"
+            ],
+            [
+                "AkiMinoriko_Flowers"
+            ],
+            [
+                
+            ],
+            [
+                
+            ]
+        ],
+        "AP": 10,
+        "Level": 5,
+        "LucySkill": [
+            "S_LucyD_3",
+            "S_LucyD_3",
+            "S_LucyD_3",
+            "S_LucyD_3",
+            "S_LucyD_3",
+            "S_LucyD_3",
+            "S_LucyD_3"
+        ]
+    }
+}

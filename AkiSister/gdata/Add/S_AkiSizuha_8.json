@@ -1,0 +1,34 @@
+{
+    "S_AkiSizuha_8": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": false,
+        "Target": "ally",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "落叶「红叶神的降临」",
+        "Description": "查看目标所有的尚未学习的专属技能（不包括一次性和放逐技能与落叶「红叶神的降临」），选择其中1个生成。\r\n生成的技能费用消耗降低1点，附带<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>与放逐。\r\n向牌库顶置入1张<color=#D1EEEE>「牧凋人的杏棠花」</color>。",
+        "UseAp": 1,
+        "User": "AkiSizuha",
+        "Image_0": "S_AkiSizuha_8\\S_AkiSizuha_8_Image_0.png",
+        "Image_1": "S_AkiSizuha_8\\S_AkiSizuha_8_Image_1.png",
+        "Image_2": "S_AkiSizuha_8\\S_AkiSizuha_8_Image_2.png",
+        "SkillExtended": [
+            "AkiSister.S_AkiSizuha_8"
+        ],
+        "PlusSkillView": "S_AkiSizuha_P"
+    }
+}

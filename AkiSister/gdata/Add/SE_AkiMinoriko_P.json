@@ -1,0 +1,11 @@
+{
+    "SE_AkiMinoriko_P": {
+        "_gdeSchema": "SkillExtended",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "Name": "<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>",
+        "ClassName": "AkiSister.SE_AkiMinoriko_P",
+        "IsIcon": "SE_AkiMinoriko_P\\SE_AkiMinoriko_P_Icon.png",
+        "Des": "2回合后弃牌。"
+    }
+}

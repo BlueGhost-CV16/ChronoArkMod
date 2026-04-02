@@ -1,0 +1,37 @@
+{
+    "S_AkiMinoriko_9": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "all_ally",
+        "Track": false,
+        "Name": "烧芋「Sweet Potato Room」",
+        "Description": "无法使用。\r\n「番薯共鸣」：可以使用。\r\n恢复所有友军的体力极限。",
+        "UseAp": 2,
+        "User": "AkiMinoriko",
+        "NotCount": true,
+        "NoBasicSkill": true,
+        "PlusKeyWords": [
+            "EX_AkiMinoriko_PotatoesNeed"
+        ],
+        "Effect_Target": "SE_T_S_AkiMinoriko_9",
+        "SkillExtended": [
+            "AkiSister.S_AkiMinoriko_9"
+        ],
+        "Image_0": "S_AkiMinoriko_9\\S_AkiMinoriko_9_Image_0.png",
+        "Image_1": "S_AkiMinoriko_9\\S_AkiMinoriko_9_Image_1.png",
+        "Image_2": "S_AkiMinoriko_9\\S_AkiMinoriko_9_Image_2.png",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": true,
+        "Disposable": true,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "Basic": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

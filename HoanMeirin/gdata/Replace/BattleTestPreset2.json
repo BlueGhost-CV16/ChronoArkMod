@@ -1,0 +1,50 @@
+{
+    "BattleTestPreset2": {
+        "_gdeSchema": "Preset",
+        "PartySkills": [
+            [
+                "S_HoanMeirin_0",
+                "S_HoanMeirin_0",
+                "S_HoanMeirin_8",
+                "S_HoanMeirin_8"
+            ],
+            [
+                "S_Azar_0",
+                "S_HoanMeirin_4"
+            ],
+            [
+                "S_MissChain_7",
+                "S_MissChain_3"
+            ]
+        ],
+        "Party": [
+            "HoanMeirin",
+            "MissChain",
+            "Priest"
+        ],
+        "PartyBasicSkill": [
+            "S_HoanMeirin_5",
+            "S_Azar_5",
+            "S_TW_Blue_5"
+        ],
+        "PartyEquip": [
+            [
+                "HandprintofGrimReaper"
+            ],
+            [
+                "WhitePriestCloth"
+            ],
+            [
+                "Ilya_Sword_0",
+                "Ilya_Sword_1"
+            ]
+        ],
+        "Level": 5,
+        "AP": 10,
+        "LucySkill": [
+            "S_Lucy_0",
+            "S_LucyD_15",
+            "S_HoanMeirin_LucyD"
+        ]
+    }
+}

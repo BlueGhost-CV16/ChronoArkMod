@@ -1,0 +1,18 @@
+{
+    "S_Yuyuko_8_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Charon/ShadowPriest_9_0",
+        "Target": "enemy",
+        "NoDrop": true,
+        "EnemyPreview": false,
+        "Name": "蝶符「凤蝶纹的死枪」",
+        "Effect_Target": "SE_T_S_Yuyuko_8_0",
+        "Image_0": "Assets/Images/Skill/S_Yuyuko_8_0/S_Yuyuko_8_0_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Yuyuko_8_0/S_Yuyuko_8_0_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Yuyuko_8_0/S_Yuyuko_8_0_Image_2.png",
+        "SkillExtended": [
+            "Youmu.S_Yuyuko_8_0"
+        ]
+    }
+}

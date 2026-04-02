@@ -1,0 +1,34 @@
+{
+    "S_Daiyousei_R_Ex": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": true,
+        "Target": "all_ally",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "无名「已然忘却的妖精之乡」",
+        "Description": "",
+        "UseAp": 2,
+        "Effect_Self": "null",
+        "Effect_Target": "SE_T_S_Daiyousei_R_Ex",
+        "Image_0": "S_Daiyousei_R_Ex\\S_Daiyousei_R_Ex_Image_0.png",
+        "Image_1": "S_Daiyousei_R_Ex\\S_Daiyousei_R_Ex_Image_1.png",
+        "Image_2": "S_Daiyousei_R_Ex\\S_Daiyousei_R_Ex_Image_2.png",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Daiyousei_R_Ex"
+        ]
+    }
+}

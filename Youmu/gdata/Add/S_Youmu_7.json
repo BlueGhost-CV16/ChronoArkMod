@@ -1,0 +1,38 @@
+{
+    "S_Youmu_7": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/S2_MainBoss_1_0_right",
+        "Target": "enemy",
+        "NotCount": false,
+        "IgnoreTaunt": true,
+        "Name": "生死流转斩-一式",
+        "Description": "<color=#EfC0CB>符卡升级：3——转生剑「圆心流转斩」</color>\n使用后将一张[生死流转斩-二式]加入手卡，附带放逐，1回合后弃牌。",
+        "UseAp": 1,
+        "Effect_Target": "SE_T_S_Youmu_7",
+        "User": "Youmu",
+        "PlusKeyWords": [
+            "Card"
+        ],
+        "Image_0": "Assets/Images/Skill/S_Youmu_7/S_Youmu_7_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_7/S_Youmu_7_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_7/S_Youmu_7_Image_2.png",
+        "SkillExtended": [
+            "Youmu.S_Youmu_7"
+        ],
+        "PlusSkillView": "S_Youmu_7_0",
+        "Except": false,
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

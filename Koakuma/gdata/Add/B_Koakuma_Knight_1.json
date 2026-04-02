@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_Knight_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Knight_1",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "原初之希望",
+        "Description": "使用固定能力时，解除此增益并恢复1点费用。",
+        "Icon": "B_Koakuma_Knight_1\\B_Koakuma_Knight_1_Icon.png"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "myKey": "Boss_LettyWhiterock",
+    "myField": "BattleObject",
+    "myValues": {
+        "path": "Boss_LettyWhiterock\\Boss_LettyWhiterockMainImage.png",
+        "Animation": "None",
+        "Pivot": {
+            "x": 0.414943039,
+            "y": -0.00411498547
+        },
+        "Head": {
+            "x": 0.4274048,
+            "y": 0.864463
+        },
+        "Center": {
+            "x": 0.4022884,
+            "y": 0.6449255
+        },
+        "UI": {
+            "x": 0.4050529,
+            "y": -0.00981003
+        }
+    },
+    "MyChangeType": "EnemyBattleObject",
+    "myKeys": [
+        
+    ]
+}

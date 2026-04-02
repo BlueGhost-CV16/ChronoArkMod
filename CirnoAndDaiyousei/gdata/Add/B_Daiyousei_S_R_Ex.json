@@ -1,0 +1,15 @@
+{
+    "B_Daiyousei_S_R_Ex": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_S_R_Ex",
+        "BuffTag": "null",
+        "Name": "「已然忘却的妖精之乡」",
+        "Icon": "B_Daiyousei_S_R_Ex\\B_Daiyousei_S_R_Ex_Icon.png",
+        "Description": "可以在[<color=#00BFFF>冻结</color>]状态下行动。\n使用2费及以上的技能时陷入[<color=#00BFFF>冻结</color>]。\n受到伤害时，立即受到&a的&b（15%治疗力）点治疗。\n受到治疗时，随机解除1层弱化减益或痛苦减益<color=#00BFFF></color>。",
+        "Cantdisable": true,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

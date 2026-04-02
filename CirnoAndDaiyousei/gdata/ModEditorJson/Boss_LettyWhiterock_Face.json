@@ -1,0 +1,23 @@
+{
+    "myKey": "Boss_LettyWhiterock",
+    "myField": "Face",
+    "myValues": {
+        "path": "Boss_LettyWhiterock\\Boss_LettyWhiterockFace.png",
+        "offsetMax": {
+            "x": 1379.23523,
+            "y": 308.677155
+        },
+        "offsetMin": {
+            "x": -978.712646,
+            "y": -1808.76038
+        },
+        "pivot": {
+            "x": 0.414207876,
+            "y": 0.8515815
+        }
+    },
+    "MyChangeType": "Face",
+    "myKeys": [
+        
+    ]
+}

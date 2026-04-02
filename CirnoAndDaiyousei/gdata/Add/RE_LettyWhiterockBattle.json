@@ -1,0 +1,26 @@
+{
+    "RE_LettyWhiterockBattle": {
+        "_gdeSchema": "RandomEvent",
+        "Script": "CirnoAndDaiyousei.RE_LettyWhiterockBattle",
+        "RareEvent": true,
+        "SpecialAppearance": true,
+        "ItemSlotView": false,
+        "Name": "凌冬之地",
+        "MainImage": "RE_LettyWhiterockBattle\\RE_LettyWhiterockBattleMainImage.png",
+        "MainImage_2Stage": "RE_LettyWhiterockBattle\\RE_LettyWhiterockBattleMainImage_2Stage.png",
+        "MainImage_3Stage": "RE_LettyWhiterockBattle\\RE_LettyWhiterockBattleMainImage_3Stage.png",
+        "Desc_3Stage": "",
+        "EventDetails": "本就漫天飘雪的白色墓地中，出现了一处风雪异常猛烈的地方。\n如果想要一探究竟，一定要做好十足的准备。\n\n（可与特殊BOSS-“蕾蒂·霍瓦特洛克”战斗\n“蕾蒂·霍瓦特洛克”代替当前区域的BOSS出场。\n若已经和当前区域的BOSS结束战斗，此事件无效。）",
+        "UseButtonTooltip": [
+            "与特殊BOSS“蕾蒂·霍瓦特洛克”战斗。"
+        ],
+        "UseButton": [
+            "一探究竟"
+        ],
+        "OrderStrings": [
+            "我们冒着漫天的风雪艰难前进。模模糊糊地，好像看到了一个身影在前方。",
+            "风雪已然停息。看来，我们终究是错过了什么。"
+        ],
+        "Desc": "可与特殊BOSS-“蕾蒂·霍瓦特洛克”战斗\n“蕾蒂·霍瓦特洛克”代替当前区域的BOSS出场。\n若已经和当前区域的BOSS结束战斗，此事件无效。"
+    }
+}

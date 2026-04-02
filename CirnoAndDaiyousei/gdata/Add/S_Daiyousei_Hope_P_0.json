@@ -1,0 +1,33 @@
+{
+    "S_Daiyousei_Hope_P_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Ilya/Ilya_0",
+        "Target": "enemy",
+        "NotCount": true,
+        "IgnoreTaunt": true,
+        "Name": "希望反击",
+        "UseAp": 0,
+        "Effect_Target": "SE_T_S_Daiyousei_Hope_P_0",
+        "Effect_Self": "null",
+        "Image_0": "S_Daiyousei_Hope_P_0\\S_Daiyousei_Hope_P_0_Image_0.png",
+        "Image_1": "S_Daiyousei_Hope_P_0\\S_Daiyousei_Hope_P_0_Image_1.png",
+        "Image_2": "S_Daiyousei_Hope_P_0\\S_Daiyousei_Hope_P_0_Image_2.png",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Daiyousei_Hope_P_0"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

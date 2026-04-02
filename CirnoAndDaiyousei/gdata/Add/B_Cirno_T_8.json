@@ -1,0 +1,12 @@
+{
+    "B_Cirno_T_8": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_T_8",
+        "BuffTag": "Debuff",
+        "Name": "过冷",
+        "LifeTime": 3,
+        "Debuff": true,
+        "TagPer": 150,
+        "Icon": "B_Cirno_T_8\\B_Cirno_T_8_Icon.png"
+    }
+}

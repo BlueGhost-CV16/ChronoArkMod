@@ -1,0 +1,124 @@
+{
+    "CampDial_AkiMinoriko_Joey": {
+        "CharA": "AkiMinoriko",
+        "CharB": "Joey",
+        "Dialogues": [
+            "[B]嗯~好香的番薯啊。",
+            "[B]用它做药水的话，也会更甜吗？",
+            "[A]你可以试试哦~"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiMinoriko_Miss": {
+        "CharA": "AkiMinoriko",
+        "CharB": "MissChain",
+        "Dialogues": [
+            "[B]好香的番薯！这是你烤的吗？",
+            "[A]呵呵呵，很好吃吧~"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiMinoriko_Azar": {
+        "CharA": "AkiMinoriko",
+        "CharB": "Azar",
+        "Dialogues": [
+            "[B]奇怪，为什么方舟里会有神明出现？"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiMinoriko_Pheonix": {
+        "CharA": "AkiMinoriko",
+        "CharB": "Pheonix",
+        "Dialogues": [
+            "[B]本凤凰饿了！我要吃东西！",
+            "[A]好~新鲜出炉的烤番薯！你要吃吗？",
+            "[B]真香！烤的比露西好多了！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiMinoriko_Priest": {
+        "CharA": "AkiMinoriko",
+        "CharB": "Priest",
+        "Dialogues": [
+            "[B]啊！主果然是存在于这个世上的！",
+            "[B]毕竟我亲眼看到了神明！",
+            "[A]……你觉得自己能接受就好。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiMinoriko_SilverStein": {
+        "CharA": "AkiMinoriko",
+        "CharB": "SilverStein",
+        "Dialogues": [
+            "[B]天天闻着火药味，上次闻到这股香味是什么时候了呢……",
+            "[A]那就好好享受现在的时光吧！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiMinoriko_Narhan": {
+        "CharA": "AkiMinoriko",
+        "CharB": "Control",
+        "Dialogues": [
+            "[B]即使是神明，想的事情和一般人也没什么不同吗。",
+            "[A]嗯？这难道不应该吗？",
+            "[B]你和普通人又有什么不同呢。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiMinoriko_AkiSizuha": {
+        "CharA": "AkiMinoriko",
+        "CharB": "AkiSizuha",
+        "Dialogues": [
+            "[A]姐姐啊，你最近是不是有点太闲了。",
+            "[B]有，有吗？",
+            "[A]不用收集信仰之后你好像闲了非常多啊。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiMinoriko_HakureiReimu": {
+        "CharA": "AkiMinoriko",
+        "CharB": "HakureiReimu",
+        "Dialogues": [
+            "[B]你不会再暴走了吧……",
+            "[A]都是天邪鬼的问题啦，我也已经反省过了。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiMinoriko_Daiyousei": {
+        "CharA": "AkiMinoriko",
+        "CharB": "Daiyousei",
+        "Dialogues": [
+            "[B]秋穰子小姐做的菜都好好吃啊。",
+            "[B]下次教教我做好不好？",
+            "[A]没问题哦~"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiMinoriko_Patchouli": {
+        "CharA": "AkiMinoriko",
+        "CharB": "Patchouli",
+        "Dialogues": [
+            "[B]虽然我天天窝在图书馆里……",
+            "[B]但是这么香的番薯我确实没见过呢。",
+            "[A]那就要多吃一点了呢~"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiMinoriko_RemiliaScarlet": {
+        "CharA": "AkiMinoriko",
+        "CharB": "RemiliaScarlet",
+        "Dialogues": [
+            "[B]点心时间来上一个这么香的番薯也是一件美事呢。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_AkiMinoriko_Mokou": {
+        "CharA": "AkiMinoriko",
+        "CharB": "Mokou",
+        "Dialogues": [
+            "[B]每次我烤番薯，都会把它烤成焦炭……",
+            "[A]是因为你的火力太强啦。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    }
+}

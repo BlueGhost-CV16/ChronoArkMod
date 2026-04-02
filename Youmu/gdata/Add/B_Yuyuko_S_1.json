@@ -1,0 +1,17 @@
+{
+    "B_Yuyuko_S_1": {
+        "_gdeSchema": "Buff",
+        "Cantdisable": false,
+        "ClassName": "Youmu.B_Yuyuko_S_1",
+        "BuffTag": "null",
+        "Description": "每个玩家回合开始时，恢复15%最大体力值并召唤一个幽灵。\n剩余回合：&a",
+        "Icon": "Assets/Images/Buff/Yuyuko/B_Yuyuko_S_1_Icon.png",
+        "LifeTime": 0,
+        "Name": "华灵「Butterfly Delusion」",
+        "Tick": "null",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

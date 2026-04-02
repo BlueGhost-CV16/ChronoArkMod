@@ -1,0 +1,630 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\b_operator_phase1_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\b_operator_phase1_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|e:\\steamlibrary\\steamapps\\common\\chrono ark\\mod\\operatorbossmod_remake\\scripts\\buff\\p_operator_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\p_operator_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\p_operator_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\p_operator_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\skill\\s_operator_lucy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:skill\\s_operator_lucy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\b_operator_phase5half.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\b_operator_phase5half.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\p_operator_pillar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\p_operator_pillar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\enemy\\ai_operator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:enemy\\ai_operator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\p_operator_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\p_operator_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\p_operator_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\p_operator_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\operatorbasebuffphase3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\operatorbasebuffphase3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\operatorbasebuff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\operatorbasebuff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\operatertext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\operatertext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\b_operator_turbulence_4_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\b_operator_turbulence_4_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\b_operator_turbulence_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\b_operator_turbulence_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\b_operator_turbulence_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\b_operator_turbulence_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\b_operator_turbulence_1_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\b_operator_turbulence_1_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\b_operator_timecore_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\b_operator_timecore_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\b_operator_timecore_lucy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\b_operator_timecore_lucy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\b_operator_timecore_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\b_operator_timecore_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\b_operator_timecore_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\b_operator_timecore_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\b_operator_phase3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\b_operator_phase3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\enemy\\operator_timecore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:enemy\\operator_timecore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\p_operator_phase3ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\p_operator_phase3ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\operatorbossmod_remake_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:operatorbossmod_remake_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\operatorbossmod_remake_moddefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:operatorbossmod_remake_moddefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\operatorbossmod_remake_moditemkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:operatorbossmod_remake_moditemkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\b_operator_timecore_lucy_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\b_operator_timecore_lucy_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\skill\\s_operator_lucy_timecore_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:skill\\s_operator_lucy_timecore_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\skill\\s_operator_phase3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:skill\\s_operator_phase3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\skill\\s_operator_lucy_timecore_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:skill\\s_operator_lucy_timecore_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\enemy\\ai_operator_pillar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:enemy\\ai_operator_pillar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\skill\\s_operator_timecore_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:skill\\s_operator_timecore_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\buff\\b_operator_phase3ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:buff\\b_operator_phase3ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\enemy\\ai_operator_phase3ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:enemy\\ai_operator_phase3ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\ex_ability\\ip_dodge_operator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:ex_ability\\ip_dodge_operator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\ex_ability\\custommethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:ex_ability\\custommethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\ex_ability\\ip_turnend_operator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:ex_ability\\ip_turnend_operator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\ex_ability\\ip_playerturn_operator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5512C0-2C41-4907-80C6-4F82C77813C5}|OperatorBossMod_Remake.csproj|solutionrelative:ex_ability\\ip_playerturn_operator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "P_Operator_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\P_Operator_1.cs",
+              "RelativeDocumentMoniker": "Buff\\P_Operator_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\P_Operator_1.cs",
+              "RelativeToolTip": "Buff\\P_Operator_1.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAEoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T09:27:19.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "P_Operator_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\P_Operator_2.cs",
+              "RelativeDocumentMoniker": "Buff\\P_Operator_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\P_Operator_2.cs",
+              "RelativeToolTip": "Buff\\P_Operator_2.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAIwBUAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T10:59:10.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "P_Operator_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\P_Operator_3.cs",
+              "RelativeDocumentMoniker": "Buff\\P_Operator_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\P_Operator_3.cs",
+              "RelativeToolTip": "Buff\\P_Operator_3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T13:49:28.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "P_Operator_Pillar.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\P_Operator_Pillar.cs",
+              "RelativeDocumentMoniker": "Buff\\P_Operator_Pillar.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\P_Operator_Pillar.cs",
+              "RelativeToolTip": "Buff\\P_Operator_Pillar.cs",
+              "ViewState": "AQIAAG8AAAAAAAAAAAAowIIAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T10:36:37.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AI_Operator.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Enemy\\AI_Operator.cs",
+              "RelativeDocumentMoniker": "Enemy\\AI_Operator.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Enemy\\AI_Operator.cs",
+              "RelativeToolTip": "Enemy\\AI_Operator.cs",
+              "ViewState": "AQIAAM4AAAAAAAAAAAAAAJUBAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T03:40:25.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "B_Operator_Phase5Half.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Phase5Half.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Operator_Phase5Half.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Phase5Half.cs",
+              "RelativeToolTip": "Buff\\B_Operator_Phase5Half.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAwwB4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T06:13:16.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "S_Operator_Lucy.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Skill\\S_Operator_Lucy.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Operator_Lucy.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Skill\\S_Operator_Lucy.cs",
+              "RelativeToolTip": "Skill\\S_Operator_Lucy.cs",
+              "ViewState": "AQIAAEYAAAAAAAAAAAAUwEAAAABWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T14:42:27.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "B_Operator_Phase1_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Phase1_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Operator_Phase1_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Phase1_0.cs",
+              "RelativeToolTip": "Buff\\B_Operator_Phase1_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxIAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T05:40:14.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "P_Operator_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\P_Operator_0.cs",
+              "RelativeDocumentMoniker": "Buff\\P_Operator_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\P_Operator_0.cs",
+              "RelativeToolTip": "Buff\\P_Operator_0.cs",
+              "ViewState": "AQIAAAkBAAAAAAAAAAAUwLMAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T06:16:06.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OperatorBaseBuffPhase3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\OperatorBaseBuffPhase3.cs",
+              "RelativeDocumentMoniker": "Buff\\OperatorBaseBuffPhase3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\OperatorBaseBuffPhase3.cs",
+              "RelativeToolTip": "Buff\\OperatorBaseBuffPhase3.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAAwBUAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-08T15:45:01.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OperatorBaseBuff.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\OperatorBaseBuff.cs",
+              "RelativeDocumentMoniker": "Buff\\OperatorBaseBuff.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\OperatorBaseBuff.cs",
+              "RelativeToolTip": "Buff\\OperatorBaseBuff.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAwwC8AAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-08T15:52:15.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OperaterText.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\OperaterText.cs",
+              "RelativeDocumentMoniker": "Buff\\OperaterText.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\OperaterText.cs",
+              "RelativeToolTip": "Buff\\OperaterText.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAAAqwHwAAACCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T05:25:01.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "B_Operator_Turbulence_4_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Turbulence_4_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Operator_Turbulence_4_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Turbulence_4_0.cs",
+              "RelativeToolTip": "Buff\\B_Operator_Turbulence_4_0.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAADwvxIAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T12:42:19.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "B_Operator_Turbulence_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Turbulence_4.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Operator_Turbulence_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Turbulence_4.cs",
+              "RelativeToolTip": "Buff\\B_Operator_Turbulence_4.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvyIAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T08:31:29.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "B_Operator_Turbulence_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Turbulence_3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Operator_Turbulence_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Turbulence_3.cs",
+              "RelativeToolTip": "Buff\\B_Operator_Turbulence_3.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvx0AAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T08:11:08.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "B_Operator_Turbulence_1_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Turbulence_1_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Operator_Turbulence_1_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Turbulence_1_0.cs",
+              "RelativeToolTip": "Buff\\B_Operator_Turbulence_1_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxEAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T10:23:05.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "B_Operator_TimeCore_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_TimeCore_P.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Operator_TimeCore_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_TimeCore_P.cs",
+              "RelativeToolTip": "Buff\\B_Operator_TimeCore_P.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADgAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T02:49:52.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "B_Operator_TimeCore_Lucy.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_TimeCore_Lucy.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Operator_TimeCore_Lucy.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_TimeCore_Lucy.cs",
+              "RelativeToolTip": "Buff\\B_Operator_TimeCore_Lucy.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxcAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T05:35:20.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "B_Operator_TimeCore_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_TimeCore_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Operator_TimeCore_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_TimeCore_1.cs",
+              "RelativeToolTip": "Buff\\B_Operator_TimeCore_1.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAADwvxoAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T06:37:52.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "B_Operator_TimeCore_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_TimeCore_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Operator_TimeCore_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_TimeCore_0.cs",
+              "RelativeToolTip": "Buff\\B_Operator_TimeCore_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T05:32:15.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "B_Operator_Phase3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Phase3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Operator_Phase3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Phase3.cs",
+              "RelativeToolTip": "Buff\\B_Operator_Phase3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADgAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T05:40:27.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Operator_TimeCore.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Enemy\\Operator_TimeCore.cs",
+              "RelativeDocumentMoniker": "Enemy\\Operator_TimeCore.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Enemy\\Operator_TimeCore.cs",
+              "RelativeToolTip": "Enemy\\Operator_TimeCore.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxIAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T02:36:16.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "P_Operator_Phase3Ex.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\P_Operator_Phase3Ex.cs",
+              "RelativeDocumentMoniker": "Buff\\P_Operator_Phase3Ex.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\P_Operator_Phase3Ex.cs",
+              "RelativeToolTip": "Buff\\P_Operator_Phase3Ex.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAAwBwAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T10:54:15.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OperatorBossMod_Remake_Plugin.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\OperatorBossMod_Remake_Plugin.cs",
+              "RelativeDocumentMoniker": "OperatorBossMod_Remake_Plugin.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\OperatorBossMod_Remake_Plugin.cs",
+              "RelativeToolTip": "OperatorBossMod_Remake_Plugin.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAACsAAABhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-10T10:20:23.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OperatorBossMod_Remake_ModItemKeys.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\OperatorBossMod_Remake_ModItemKeys.cs",
+              "RelativeDocumentMoniker": "OperatorBossMod_Remake_ModItemKeys.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\OperatorBossMod_Remake_ModItemKeys.cs",
+              "RelativeToolTip": "OperatorBossMod_Remake_ModItemKeys.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAADwv0EAAABWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T14:42:21.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OperatorBossMod_Remake_ModDefinition.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\OperatorBossMod_Remake_ModDefinition.cs",
+              "RelativeDocumentMoniker": "OperatorBossMod_Remake_ModDefinition.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\OperatorBossMod_Remake_ModDefinition.cs",
+              "RelativeToolTip": "OperatorBossMod_Remake_ModDefinition.cs",
+              "ViewState": "AQIAAD4AAAAAAAAAAAAAAE8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-13T03:55:41.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "S_Operator_Lucy_TimeCore_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Skill\\S_Operator_Lucy_TimeCore_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Operator_Lucy_TimeCore_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Skill\\S_Operator_Lucy_TimeCore_1.cs",
+              "RelativeToolTip": "Skill\\S_Operator_Lucy_TimeCore_1.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAIwEYAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T05:50:10.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "B_Operator_TimeCore_Lucy_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_TimeCore_Lucy_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Operator_TimeCore_Lucy_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_TimeCore_Lucy_1.cs",
+              "RelativeToolTip": "Buff\\B_Operator_TimeCore_Lucy_1.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvx4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T06:01:37.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "S_Operator_Phase3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Skill\\S_Operator_Phase3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Operator_Phase3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Skill\\S_Operator_Phase3.cs",
+              "RelativeToolTip": "Skill\\S_Operator_Phase3.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAAwCUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-08T15:43:24.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "S_Operator_Lucy_TimeCore_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Skill\\S_Operator_Lucy_TimeCore_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Operator_Lucy_TimeCore_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Skill\\S_Operator_Lucy_TimeCore_0.cs",
+              "RelativeToolTip": "Skill\\S_Operator_Lucy_TimeCore_0.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAADwv0UAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T05:06:16.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AI_Operator_Pillar.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Enemy\\AI_Operator_Pillar.cs",
+              "RelativeDocumentMoniker": "Enemy\\AI_Operator_Pillar.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Enemy\\AI_Operator_Pillar.cs",
+              "RelativeToolTip": "Enemy\\AI_Operator_Pillar.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-08T15:37:41.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "S_Operator_TimeCore_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Skill\\S_Operator_TimeCore_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Operator_TimeCore_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Skill\\S_Operator_TimeCore_0.cs",
+              "RelativeToolTip": "Skill\\S_Operator_TimeCore_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxEAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T02:55:19.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "B_Operator_Phase3Ex.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Phase3Ex.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Operator_Phase3Ex.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Buff\\B_Operator_Phase3Ex.cs",
+              "RelativeToolTip": "Buff\\B_Operator_Phase3Ex.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACcAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T06:00:22.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AI_Operator_Phase3Ex.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Enemy\\AI_Operator_Phase3Ex.cs",
+              "RelativeDocumentMoniker": "Enemy\\AI_Operator_Phase3Ex.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\Enemy\\AI_Operator_Phase3Ex.cs",
+              "RelativeToolTip": "Enemy\\AI_Operator_Phase3Ex.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvwoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-08T15:43:13.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IP_Dodge_Operator.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\EX_ability\\IP_Dodge_Operator.cs",
+              "RelativeDocumentMoniker": "EX_ability\\IP_Dodge_Operator.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\EX_ability\\IP_Dodge_Operator.cs",
+              "RelativeToolTip": "EX_ability\\IP_Dodge_Operator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvwgAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T08:28:08.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CustomMethods.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\EX_ability\\CustomMethods.cs",
+              "RelativeDocumentMoniker": "EX_ability\\CustomMethods.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\EX_ability\\CustomMethods.cs",
+              "RelativeToolTip": "EX_ability\\CustomMethods.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T07:34:40.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IP_PlayerTurn_Operator.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\EX_ability\\IP_PlayerTurn_Operator.cs",
+              "RelativeDocumentMoniker": "EX_ability\\IP_PlayerTurn_Operator.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\EX_ability\\IP_PlayerTurn_Operator.cs",
+              "RelativeToolTip": "EX_ability\\IP_PlayerTurn_Operator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvwgAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-10T05:12:55.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IP_TurnEnd_Operator.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\EX_ability\\IP_TurnEnd_Operator.cs",
+              "RelativeDocumentMoniker": "EX_ability\\IP_TurnEnd_Operator.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\OperatorBossMod_Remake\\Scripts\\EX_ability\\IP_TurnEnd_Operator.cs",
+              "RelativeToolTip": "EX_ability\\IP_TurnEnd_Operator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvwoAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T05:20:55.897Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

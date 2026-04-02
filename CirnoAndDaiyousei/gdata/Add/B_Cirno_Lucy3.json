@@ -1,0 +1,16 @@
+{
+    "B_Cirno_Lucy3": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_Lucy3",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_Cirno_Lucy3\\B_Cirno_Lucy3_Icon.png",
+        "Description": "本回合内，每产生一次<color=#00BFFF>冻结</color>，回复1点费用并抽取1个技能。\n剩余次数：&a",
+        "LifeTime": 1,
+        "Name": "冻青蛙！"
+    }
+}

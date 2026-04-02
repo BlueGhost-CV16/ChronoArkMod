@@ -1,0 +1,13 @@
+{
+    "SE_T_S_AkiMinoriko_R_2": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 44,
+        "Buffs": [
+            "B_AkiMinoriko_P_T"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

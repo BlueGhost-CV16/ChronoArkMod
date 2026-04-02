@@ -1,0 +1,41 @@
+{
+    "RE_AkiSister": {
+        "_gdeSchema": "RandomEvent",
+        "RareEvent": true,
+        "SpecialAppearance": false,
+        "ItemSlotView": false,
+        "Name": "金秋之地",
+        "EventDetails": "毒辣的阳光渐渐变得温顺，金色的麦浪在人间之里起伏。\n这是一个收获的季节。\n辛勤的汗水浸透了播下的种子，最终长出了累累硕果。",
+        "UseButtonTooltip": [
+            "“这片金色的麦田，真是漂亮啊。”",
+            "“那个……”",
+            "先离开这里吧。"
+        ],
+        "UseButton": [
+            "驻足观看。",
+            "上去搭话。",
+            "离开。"
+        ],
+        "OrderStrings": [
+            "上去搭话。",
+            "“那个……”",
+            "离开。",
+            "先离开这里吧。",
+            "丰收之神秋穰子在麦地中嬉闹，孩子们与她一同起舞。\n秋静叶在旁边漫步，望着飘落的红叶。\n你弯下腰，随手捡起了一片草药。",
+            "“马上就是收获祭了，这里要布置场地，闲杂人等禁止入内。一边去！”\n一旁的村民把你赶走了。",
+            "你重新回到了这里，刚刚的村民已经离开了，现在你可以去和秋姐妹搭话了。",
+            "“你好啊！我们现在筹备收获祭，但是有些东西好像不太够的样子……你能帮我们拿3个面包和2个草药来吗？我们不会亏待你的！”",
+            "“谢谢你！这朵花就交给你了！请一定要爱护它哦。”",
+            "前去帮忙。",
+            "“有什么我们能帮上忙的吗？”",
+            "这些东西都给你。",
+            "交出3个面包和2个草药。",
+            "四周一片狼藉，看来，在我们不在的时候，这里发生了什么事。"
+        ],
+        "Desc": "选择该事件后，根据不同的选项，当前区域的BOSS可变为“秋姐妹”。\n若已经和当前区域的BOSS结束战斗，此事件无效。",
+        "Script": "AkiSister.RE_AkiSister",
+        "MainImage": "RE_AkiSister\\RE_AkiSisterMainImage.png",
+        "MainImage_2Stage": "RE_AkiSister\\RE_AkiSisterMainImage_2Stage.png",
+        "MainImage_3Stage": "RE_AkiSister\\RE_AkiSisterMainImage_3Stage.png"
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "S_HoanMeirin_9": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Target": "ally",
+        "Name": "华符「幻影阵」",
+        "Description": "常态只会施加[飞花落叶]。\n<color=#EE3B3B>蓄势</color>：额外施加[星影圆舞]并优先抽取目标的一个技能。",
+        "User": "HoanMeirin",
+        "PlusKeyWords": [
+            "Charged"
+        ],
+        "Effect_Target": "SE_T_S_HoanMeirin_9",
+        "Image_0": "S_HoanMeirin_9\\S_HoanMeirin_9_Image_0.png",
+        "Image_1": "S_HoanMeirin_9\\S_HoanMeirin_9_Image_1.png",
+        "Image_2": "S_HoanMeirin_9\\S_HoanMeirin_9_Image_2.png",
+        "NotCount": true,
+        "Rare": false,
+        "Disposable": false,
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_9"
+        ],
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

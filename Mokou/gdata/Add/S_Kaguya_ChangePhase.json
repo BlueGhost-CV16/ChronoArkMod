@@ -1,0 +1,21 @@
+{
+    "S_Kaguya_ChangePhase": {
+        "_gdeSchema": "Skill",
+        "Category": "LucySkill",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "NoDrop": true,
+        "Name": "新难题「竹取物语」",
+        "Description": "立即检查一次当前难题完成情况。\n结算当前难题，并进入下一阶段。",
+        "SkillExtended": [
+            "Mokou.S_Kaguya_ChangePhase"
+        ],
+        "User": "Lucy",
+        "LucyPartyDraw": "",
+        "Rare": true,
+        "NotCount": true,
+        "Image_0": "Assets/Images/Skill/S_Kaguya_ChangePhase/S_Kaguya_ChangePhase_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Kaguya_ChangePhase/S_Kaguya_ChangePhase_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Kaguya_ChangePhase/S_Kaguya_ChangePhase_Image_2.png"
+    }
+}

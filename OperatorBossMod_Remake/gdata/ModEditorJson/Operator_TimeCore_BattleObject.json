@@ -1,0 +1,28 @@
+{
+    "myKey": "Operator_TimeCore",
+    "myField": "BattleObject",
+    "myValues": {
+        "path": "Operator_TimeCore\\Operator_TimeCoreMainImage.png",
+        "Animation": "None",
+        "Pivot": {
+            "x": 0.485316217,
+            "y": 0.03976983
+        },
+        "Head": {
+            "x": 0.482904375,
+            "y": 0.5194074
+        },
+        "Center": {
+            "x": 0.487733155,
+            "y": 0.513424933
+        },
+        "UI": {
+            "x": 0.4926146,
+            "y": 0.0486121774
+        }
+    },
+    "MyChangeType": "EnemyBattleObject",
+    "myKeys": [
+        
+    ]
+}

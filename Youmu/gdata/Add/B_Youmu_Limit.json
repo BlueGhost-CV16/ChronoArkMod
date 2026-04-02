@@ -1,0 +1,19 @@
+{
+    "B_Youmu_Limit": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Youmu.B_Youmu_Limit",
+        "BuffTag": "CrowdControl",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_Limit_Icon.png",
+        "Description": "获得该减益时，如果该角色不是BOSS单位，并且有下一次行动，则取消下一次行动。\n如果该单位是BOSS单位，改为获得持续1回合的冻结。\n回合开始时解除。",
+        "Name": "保护结界",
+        "Debuff": true,
+        "TagPer": 120,
+        "EnemyBuffEffect": "BuffEffect/Enemy/KingBarriar",
+        "LifeTime": 1
+    }
+}

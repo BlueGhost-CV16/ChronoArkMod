@@ -1,0 +1,23 @@
+{
+    "myKey": "Daiyousei_Fumo",
+    "myField": "FaceOriginChar",
+    "myValues": {
+        "path": "Daiyousei_Fumo\\Daiyousei_FumoFaceOriginChar.png",
+        "offsetMax": {
+            "x": 223.522186,
+            "y": 145.256912
+        },
+        "offsetMin": {
+            "x": -175.553558,
+            "y": -363.660156
+        },
+        "pivot": {
+            "x": 0.436392248,
+            "y": 0.704016566
+        }
+    },
+    "MyChangeType": "FaceOriginChar",
+    "myKeys": [
+        
+    ]
+}

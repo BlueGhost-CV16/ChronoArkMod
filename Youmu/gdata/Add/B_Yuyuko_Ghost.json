@@ -1,0 +1,16 @@
+{
+    "B_Yuyuko_Ghost": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Youmu.B_Yuyuko_Ghost",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "幽灵",
+        "Description": "攻击时给予目标一层[死亡的边界]。\n攻击后失去&a（自身34%最大体力值）点体力值。\n被击杀后优先抽取1个击杀者的技能。",
+        "Icon": "Assets/Images/Buff/Yuyuko/B_Yuyuko_Ghost_Icon.png",
+        "Tick": "null"
+    }
+}

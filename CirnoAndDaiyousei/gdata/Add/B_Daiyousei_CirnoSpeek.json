@@ -1,0 +1,15 @@
+{
+    "B_Daiyousei_CirnoSpeek": {
+        "_gdeSchema": "Buff",
+        "Cantdisable": false,
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_CirnoSpeek",
+        "BuffTag": "null",
+        "Hide": true,
+        "Icon": "B_Daiyousei_CirnoSpeek\\B_Daiyousei_CirnoSpeek_Icon.png",
+        "Name": "无名的妖精公主",
+        "Description": "",
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

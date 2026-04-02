@@ -1,0 +1,18 @@
+{
+    "S_HoanMeirin_LucyD_K": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "ally",
+        "NoDrop": true,
+        "Name": "偷懒",
+        "Description": "使指向的目标获得偷懒，并恢复4点法力值。\n\n<color=#919191>啊~好好吃~果然明天也要继续去光顾那家夜雀的店吧~</color>",
+        "User": "",
+        "LucyPartyDraw": "",
+        "Image_0": "S_HoanMeirin_LucyD_K\\S_HoanMeirin_LucyD_K_Image_0.png",
+        "Image_1": "S_HoanMeirin_LucyD_K\\S_HoanMeirin_LucyD_K_Image_1.png",
+        "Image_2": "S_HoanMeirin_LucyD_K\\S_HoanMeirin_LucyD_K_Image_2.png",
+        "PlusSkillView": "S_HoanMeirin_LucyD_H",
+        "Effect_Target": "SE_T_S_HoanMeirin_LucyD_K"
+    }
+}

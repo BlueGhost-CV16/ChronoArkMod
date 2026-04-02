@@ -1,0 +1,37 @@
+{
+    "S_AkiMinoriko_R_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Rare": true,
+        "Target": "Misc",
+        "NotCount": true,
+        "Name": "「金色传说」",
+        "Description": "「番薯共鸣」：为手中的所有技能增加<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>。\r\n减少手牌中所有带有<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>的技能1点费用消耗。",
+        "UseAp": 1,
+        "PlusKeyWords": [
+            "EX_AkiMinoriko_PotatoesNeed"
+        ],
+        "User": "AkiMinoriko",
+        "NoBasicSkill": false,
+        "Image_0": "S_AkiMinoriko_R_3\\S_AkiMinoriko_R_3_Image_0.png",
+        "Image_1": "S_AkiMinoriko_R_3\\S_AkiMinoriko_R_3_Image_1.png",
+        "Image_2": "S_AkiMinoriko_R_3\\S_AkiMinoriko_R_3_Image_2.png",
+        "SkillExtended": [
+            "AkiSister.S_AkiMinoriko_R_3"
+        ],
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Effect_Self": "SE_S_S_AkiMinoriko_R_3"
+    }
+}

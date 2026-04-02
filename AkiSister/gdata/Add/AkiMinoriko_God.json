@@ -1,0 +1,17 @@
+{
+    "AkiMinoriko_God": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "AkiMinoriko",
+        "SkinName": "稔实金风-秋穰子",
+        "SkinDesc": "秋穰子参加收获祭时所穿的衣服，是她作为谷物神时的正装。\n“这次的收获祭圆满结束了，我也很开心呢。”",
+        "FaceSprite": "AkiMinoriko_God\\AkiMinoriko_GodBattleFace.png",
+        "CollectionSprite_Cover": "AkiMinoriko_God\\AkiMinoriko_GodCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "AkiMinoriko_God\\AkiMinoriko_GodCollectionSprite_SkillFace.png",
+        "CampSD": [
+            "AkiMinoriko_God\\AkiMinoriko_GodCampSD0.png",
+            "AkiMinoriko_God\\AkiMinoriko_GodCampSD1.png",
+            "AkiMinoriko_God\\AkiMinoriko_GodCampSD2.png",
+            "AkiMinoriko_God\\AkiMinoriko_GodCampSD3.png"
+        ]
+    }
+}

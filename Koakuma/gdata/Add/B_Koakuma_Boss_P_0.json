@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_Boss_P_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Boss_P_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "翡翠的排挤原理",
+        "Description": "<color=#919191>发着黯淡绿光的翡翠石。\n<i>自泯于悲剧，又怎见得希望。</i></color>",
+        "LifeTime": 3,
+        "Icon": "B_Koakuma_P_0_1\\B_Koakuma_P_0_1_Icon.png"
+    }
+}

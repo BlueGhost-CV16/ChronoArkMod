@@ -1,0 +1,7 @@
+{
+    "EX_AkiMinoriko_PotatoesNeed": {
+        "_gdeSchema": "SkillKeyword",
+        "Name": "「番薯共鸣」",
+        "Desc": "该技能拥有<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>时，触发后缀中的额外效果。"
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "B_Cirno_T_1": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_T_1",
+        "BuffTag": "CrowdControl",
+        "Name": "<color=#00BFFF>冻结</color>",
+        "Icon": "Image/Buff/Skill_Icon_Pack/blue/blue_26",
+        "EnemyBuffEffect": "BuffEffect/Enemy/Frozen",
+        "AllyBuffEffect": "",
+        "UseSkillDebuff": true,
+        "Description": "无法行动。\n当敌方解除<color=#00BFFF>冻结</color>时，只会叠加4层干扰抗性。\n当友方解除<color=#00BFFF>冻结</color>时，不会叠加干扰抗性。",
+        "LifeTime": 1,
+        "MaxStack": 0,
+        "Debuff": true,
+        "TagPer": 120,
+        "IsFieldBuff": false
+    }
+}

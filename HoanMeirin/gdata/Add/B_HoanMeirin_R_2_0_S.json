@@ -1,0 +1,11 @@
+{
+    "B_HoanMeirin_R_2_0_S": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_R_2_0_S",
+        "BuffTag": "null",
+        "Name": "霸体",
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7_buff (12)",
+        "Description": "",
+        "LifeTime": 1
+    }
+}

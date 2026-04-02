@@ -1,0 +1,15 @@
+{
+    "B_AkiSizuha_Boss_P": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "AkiSister.B_AkiSizuha_Boss_P",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "寂寞与终焉的象征",
+        "Description": "每回合开始时，向牌库顶置入1张<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>。\n<Hard>战斗开始时，向牌库顶置入1张<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>。</Hard>\n每回合开始时，为手中最上面的技能添加<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>（2回合后弃牌）。（若目标技能已附带<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>则向下顺延）",
+        "Icon": "B_AkiSizuha_Boss_P\\B_AkiSizuha_Boss_P_Icon.png"
+    }
+}

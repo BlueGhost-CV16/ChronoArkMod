@@ -1,0 +1,35 @@
+{
+    "S_Cirno_5": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/SnowGiant_1",
+        "Target": "enemy",
+        "NotCount": false,
+        "Name": "冷符「瞬间冷冻光线」",
+        "Description": "无视防御。\n使用时如果目标拥有的<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益层数不少于3层，以一半的伤害再次释放1次。",
+        "UseAp": 2,
+        "Effect_Target": "SE_T_S_Cirno_5",
+        "Effect_Self": "SE_S_S_Cirno_5",
+        "User": "Cirno",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Cirno_5"
+        ],
+        "Image_0": "S_Cirno_5\\S_Cirno_5_Image_0.png",
+        "Image_1": "S_Cirno_5\\S_Cirno_5_Image_1.png",
+        "Image_2": "S_Cirno_5\\S_Cirno_5_Image_2.png",
+        "Track": true,
+        "IgnoreTaunt": true,
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

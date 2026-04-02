@@ -1,0 +1,19 @@
+{
+    "S_Koakuma_Knight_P_Music": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "Name": "乐曲技能",
+        "Description": "此类技能擅长治疗和辅助队伍，还会获得额外的<color=#87CEFA>[协奏]</color>增益。",
+        "NotCount": true,
+        "NoDrop": true,
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_Music"
+        ],
+        "PlusSkillView": "S_Koakuma_Knight_P_Music_0",
+        "Image_0": "S_Koakuma_Knight_P_Music\\S_Koakuma_Knight_P_Music_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_Music\\S_Koakuma_Knight_P_Music_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_Music\\S_Koakuma_Knight_P_Music_Image_2.png"
+    }
+}

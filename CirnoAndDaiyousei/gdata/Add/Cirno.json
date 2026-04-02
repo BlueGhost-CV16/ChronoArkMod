@@ -1,0 +1,138 @@
+{
+    "Cirno": {
+        "_gdeSchema": "Character",
+        "Role": "Role_Tank",
+        "PassiveClassName": "CirnoAndDaiyousei.P_Cirno",
+        "name": "琪露诺",
+        "Gender": 1,
+        "SelectInfo": "琪露诺是冰之妖精，脑子有些笨笨的，和其他妖精一样天真，喜欢恶作剧。她从不考虑自己的力量就去恶作剧，因而每次都会吃苦头。对于全部妖精来说，无论吃多少苦头也不会反省一点,下次就继续恶作剧了。\n\n琪露诺拥有着十分强力的控制手段，可以向敌人施加[<color=#00BFFF>冻结</color>]以控制敌人的行动，当然也可以向友军施加[<color=#00BFFF>冻结</color>]以保护友军。因此，琪露诺的操作难度较大，但是通过合理的运用可以发挥出巨大的作用。",
+        "MAXHP": {
+            "x": 23,
+            "y": 45
+        },
+        "ATK": {
+            "x": 13,
+            "y": 23
+        },
+        "CRI": {
+            "x": 0,
+            "y": 10
+        },
+        "DODGE": {
+            "x": 0,
+            "y": 5
+        },
+        "DEF": {
+            "x": 0,
+            "y": 0
+        },
+        "REG": {
+            "x": 9,
+            "y": 15
+        },
+        "HIT": {
+            "x": 99,
+            "y": 117
+        },
+        "HIT_CC": {
+            "x": 9,
+            "y": 49
+        },
+        "RES_DOT": {
+            "x": 9,
+            "y": 49
+        },
+        "RES_DEBUFF": {
+            "x": -9,
+            "y": 31
+        },
+        "RES_CC": {
+            "x": -9,
+            "y": 31
+        },
+        "HIT_DEBUFF": {
+            "x": 9,
+            "y": 49
+        },
+        "HIT_DOT": {
+            "x": -9,
+            "y": 31
+        },
+        "SkinName": "湖上的冰精",
+        "SkinDesc": "琪露诺在幻想乡中平时的样子。\n“今天要去哪里恶作剧呢~”",
+        "PassiveName": "湖上的冰精",
+        "PassiveDes": "敌人出现时，对其施加1层<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益。\n\n自身处于<color=#00BFFF>冻结</color>状态时，更容易受到敌人攻击，并且受击时给予所有敌人1层<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益。",
+        "face": "Cirno\\CirnoBattleFace.png",
+        "PassiveUnlockLV1": false,
+        "PassiveIcon": "Cirno\\CirnoPassiveIcon.png",
+        "StatView_Atk": 1,
+        "StatView_Difficult": 3,
+        "CollectionSprite_Cover": "Cirno\\CirnoCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "Cirno\\CirnoCollectionSprite_SkillFace.png",
+        "StatView_Def": 3,
+        "StatView_Sup": 2,
+        "StatView_CC": 3,
+        "StatView_Debuff": 2,
+        "FirstSkill": "S_Cirno_1",
+        "CampSD": [
+            "Cirno\\CirnoCampSD0.png",
+            "Cirno\\CirnoCampSD1.png",
+            "Cirno\\CirnoCampSD2.png",
+            "Cirno\\CirnoCampSD3.png"
+        ],
+        "CampSelectWord": "因为我是最强的，所以我是绝对不会输给任何人的！",
+        "Text_Battle_AllyND": [
+            "不是吧……！"
+        ],
+        "Text_Battle_Cri": [
+            "呵呵，抓住你了~",
+            "这一击又如何呢！",
+            "吃我这一招吧！"
+        ],
+        "Text_Battle_Healed": [
+            "我可不会认输的哦！",
+            "我要认真起来了！"
+        ],
+        "Text_Battle_Idle": [
+            "要把什么东西冻上好呢~"
+        ],
+        "Text_Battle_ND": [
+            "疼疼疼……",
+            "要融化了……"
+        ],
+        "Text_Battle_Start": [
+            "见识一下幻想乡妖精的力量吧！",
+            "最后会胜出的，是我！"
+        ],
+        "Text_Battle_Kill": [
+            "理所应当~",
+            "轻轻松松~"
+        ],
+        "Text_Field_Idle": [
+            "刨冰，一起吃吗？"
+        ],
+        "Text_PharosLeader": [
+            "我是最强的！",
+            "可不要感冒了哦！",
+            "这就是我的力量！"
+        ],
+        "Text_Field_GetItem": [
+            "我能把这个东西冻上吗~"
+        ],
+        "Text_Field_Potion_P": [
+            "嘿嘿嘿，烤红薯真好吃啊~"
+        ],
+        "Text_Witch": [
+            "你敢把这东西给我我就把你给冻上！",
+            "啊啊啊！看我把你们全部都冻上！"
+        ],
+        "Text_MasterTarget": "哪怕再坚固的冰，也无法抵挡所有攻击吗……",
+        "GoodGift": [
+            "Drink_Milk",
+            "Gift_Cake",
+            "Gift_Camera",
+            "Gift_FishingRod"
+        ],
+        "CanFriendShip": true
+    }
+}

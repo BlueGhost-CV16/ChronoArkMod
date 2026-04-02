@@ -1,0 +1,15 @@
+{
+    "B_Mokou_S_R_EX": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Mokou.B_Mokou_S_R_EX",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "<color=red>「火 似 刃 流」</color>",
+        "Description": "受到的痛苦伤害减半。\n<color=purple><sprite name=\"Mokou_B_Mokou_T_1\">烧伤</color>的攻击力下降效果变为攻击力上升。",
+        "Icon": "Assets/Images/Buff/Mokou/B_Mokou_S_R_EX_Icon.png"
+    }
+}

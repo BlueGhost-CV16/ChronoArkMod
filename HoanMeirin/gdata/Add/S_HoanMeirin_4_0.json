@@ -1,0 +1,16 @@
+{
+    "S_HoanMeirin_4_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Public/hitorange",
+        "Target": "enemy",
+        "Name": "烈虹拳-里拳",
+        "UseAp": 0,
+        "Effect_Target": "SE_T_S_HoanMeirin_4_0",
+        "PlusSkillView": "S_HoanMeirin_Ex_4",
+        "Image_0": "S_HoanMeirin_4_0\\S_HoanMeirin_4_0_Image_0.png",
+        "Image_1": "S_HoanMeirin_4_0\\S_HoanMeirin_4_0_Image_1.png",
+        "Image_2": "S_HoanMeirin_4_0\\S_HoanMeirin_4_0_Image_2.png",
+        "NoDrop": true
+    }
+}

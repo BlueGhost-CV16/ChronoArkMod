@@ -1,0 +1,32 @@
+{
+    "S_Koakuma_Boss_8": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Twins/TW_Red_CutAni_0",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": true,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "魔导「岩融转化魔动炸裂」",
+        "Description": "优先攻击最左侧的目标，这个技能必定命中。\n如果攻击后目标没有陷入濒死，重复向右释放并额外造成50%的伤害，每个敌人最多受到1次攻击；反之，治疗自身造成伤害量的100%。",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Boss_8"
+        ],
+        "Image_0": "S_Koakuma_Boss_8\\S_Koakuma_Boss_8_Image_0.png",
+        "Image_1": "S_Koakuma_Boss_8\\S_Koakuma_Boss_8_Image_1.png",
+        "Image_2": "S_Koakuma_Boss_8\\S_Koakuma_Boss_8_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_Boss_8"
+    }
+}

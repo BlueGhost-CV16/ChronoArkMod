@@ -1,0 +1,17 @@
+{
+    "B_Komachi_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Komachi.B_Komachi_1",
+        "BuffTag": "Debuff",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "缴械",
+        "Icon": "Image/Buff/Skill_Icon_Pack/Iron_5",
+        "Description": "行动后解除。",
+        "Debuff": true,
+        "TagPer": 100
+    }
+}

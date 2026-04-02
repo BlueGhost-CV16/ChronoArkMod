@@ -1,0 +1,29 @@
+{
+    "S_Operator_Phase5Half": {
+        "Target": "all_enemy",
+        "Particle": "Particle/impact",
+        "Effect_Target": "SE_Operator_Phase5Half",
+        "Name": "时空潜行",
+        "_gdeSchema": "Skill"
+    },
+    "SE_Operator_Phase5Half": {
+        "Buffs": [
+            "B_Operator_Phase5Half"
+        ],
+        "BuffPlusTagPer": [
+            999
+        ],
+        "_gdeSchema": "SkillEffect"
+    },
+    "B_Operator_Phase5Half": {
+        "Debuff": true,
+        "Name": "时空潜行",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_Phase5Half",
+        "Icon": "Assets/Operator_BossMod-ModtheArk/B_Operator_P_0_Control.png",
+        "Description": "无法行动。\n使用10次等待机会后解除。还需要使用&a次",
+        "AllyBuffEffect": "BuffEffect/Ally/Effect_TimeFreeze",
+        "Cantdisable": true,
+        "BuffTag": "CrowdControl",
+        "_gdeSchema": "Buff"
+    }
+}

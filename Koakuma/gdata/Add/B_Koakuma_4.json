@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_4": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_4",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "魔力聚焦",
+        "Description": "每当敌人瞄准友军时，如果该友军拥有体力极限，<color=#ED8B9A>魔力2</color>：<b>抢先在敌人行动前进行治疗</b>，恢复被指向的友军&a（60%治疗力）点体力值。",
+        "LifeTime": 2,
+        "Icon": "B_Koakuma_4\\B_Koakuma_4_Icon.png"
+    }
+}

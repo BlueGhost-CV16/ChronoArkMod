@@ -1,0 +1,20 @@
+{
+    "B_AkiSizuha_5_T": {
+        "_gdeSchema": "Buff",
+        "ClassName": "AkiSister.B_AkiSizuha_5_T",
+        "BuffTag": "DOT",
+        "Name": "萧瑟",
+        "Description": "命中率降低的幅度等同于该减益的持续时间。\n每当自身被施加超过层数上限的<color=#42417B>[凋零]</color>时，使该减益的持续时间增加1回合。",
+        "LifeTime": 3,
+        "Tick": "SE_Tick_B_AkiSizuha_5_T",
+        "MaxStack": 0,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_AkiSizuha_5_T\\B_AkiSizuha_5_T_Icon.png",
+        "Debuff": true,
+        "TagPer": 100
+    }
+}

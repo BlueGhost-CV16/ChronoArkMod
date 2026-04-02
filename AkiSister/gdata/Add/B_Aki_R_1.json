@@ -1,0 +1,16 @@
+{
+    "B_Aki_R_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_Aki_R_1",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "眷爱众生之神",
+        "LifeTime": 3,
+        "Description": "若自身同时拥有[秋日]、[秋月]与[眷爱众生之神]，该增益提供的基础属性翻倍，并额外获得[秋日]与[秋月]提供的属性。\r\n回合结束时，若自身同时拥有<color=#FF3030>[秋意]</color>和<color=#FFA500>[香气]</color>，延长该增益的持续时间1回合。",
+        "Icon": "B_Aki_R_1\\B_Aki_R_1_Icon.png"
+    }
+}

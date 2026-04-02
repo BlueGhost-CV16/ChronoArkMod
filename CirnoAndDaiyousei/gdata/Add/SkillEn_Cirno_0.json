@@ -1,0 +1,13 @@
+{
+    "SkillEn_Cirno_0": {
+        "_gdeSchema": "SkillExtended",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "Name": "无视防御，释放时给予所有敌人1层<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益。",
+        "Des": "",
+        "Drop": true,
+        "EnforceString": "2费及以上的攻击技能",
+        "NeedCharacter": "Cirno",
+        "ClassName": "CirnoAndDaiyousei.SkillEn_Cirno_0"
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "P_Operator_0": {
+        "Name": "时间跳跃",
+        "ClassName": "OperatorBossMod_Remake.P_Operator_0",
+        "Icon": "Assets/Operator_BossMod-ModtheArk/P_Operator_0.png",
+        "Description": "每当同一个角色连续从手中打出非0费技能时，获得1层时间停止模块。\n每层时间停止模块将提升中枢10%防御力。达到6层时，对所有角色施加无法抵抗的时间停滞减益并解除时间停止模块。\n每回合开始时，获得1层时间停止模块。",
+        "_gdeType_Tick": "SkillEffect",
+        "EnemyBuffEffect": "Assets/Operator_BossMod-ModtheArk/P_0_Buffeffect/P0Buff.prefab",
+        "_gdeSchema": "Buff",
+        "BuffTag": "null"
+    },
+    "B_Operator_P_0_Boss": {
+        "Name": "时间停止模块",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_P_0_Boss",
+        "MaxStack": 6,
+        "Icon": "Assets/Operator_BossMod-ModtheArk/B_Operator_P_0_Boss.png",
+        "Description": "达到6层时，对所有角色施加无法抵抗的时间停滞减益并解除时间停止模块。",
+        "_gdeSchema": "Buff",
+        "BuffTag": "null",
+        "UseSkillDebuff": false
+    },
+    "B_Operator_P_0_Hint": {
+        "Debuff": true,
+        "Name": "时间跳跃",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_P_0_Hint",
+        "Icon": "B_Operator_P_0_Hint/B_Operator_P_0_Hint_Icon.png",
+        "Description": "打出非0费技能时增加1层时间停止模块。",
+        "UseSkillDebuff": true,
+        "_gdeSchema": "Buff",
+        "BuffTag": "null",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "Caution": false
+    },
+    "B_Operator_P_0_Control": {
+        "Debuff": true,
+        "Name": "时间停滞",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_P_0_Control",
+        "LifeTime": 2,
+        "Icon": "Assets/Operator_BossMod-ModtheArk/B_Operator_P_0_Control.png",
+        "Description": "无法行动。\n使用&a次等待机会后解除。还需要使用&b次",
+        "AllyBuffEffect": "BuffEffect/Ally/Effect_TimeFreeze",
+        "BuffTag": "CrowdControl",
+        "_gdeSchema": "Buff"
+    }
+}

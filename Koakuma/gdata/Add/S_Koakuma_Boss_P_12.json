@@ -1,0 +1,34 @@
+{
+    "S_Koakuma_Boss_P_12": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/ST4/Guard_2_0",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "「璀璨的紫翠玉」",
+        "Description": "将牌库顶的3个技能置入弃牌库。\n其中每有1个目标的技能，再额外将2个技能置入弃牌库。",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Boss_P_12"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Image_0": "S_Koakuma_P_12_1\\S_Koakuma_P_12_1_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png",
+        "Effect_Target": "SE_T_S_Koakuma_Boss_P_12"
+    }
+}

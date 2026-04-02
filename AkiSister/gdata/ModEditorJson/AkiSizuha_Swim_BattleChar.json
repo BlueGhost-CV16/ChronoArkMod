@@ -1,0 +1,23 @@
+{
+    "myKey": "AkiSizuha_Swim",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "AkiSizuha_Swim\\AkiSizuha_SwimBattleChar.png",
+        "offsetMax": {
+            "x": 351.259735,
+            "y": 345.527283
+        },
+        "offsetMin": {
+            "x": -536.8804,
+            "y": -1106.4729
+        },
+        "pivot": {
+            "x": 0.604499638,
+            "y": 0.7620336
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

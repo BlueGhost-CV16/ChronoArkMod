@@ -1,0 +1,91 @@
+{
+    "Koakuma_Knight": {
+        "_gdeSchema": "Character",
+        "Role": "Role_DPS",
+        "PassiveClassName": "Koakuma.P_Koakuma_Knight",
+        "PassiveUnlockLV1": false,
+        "name": "小恶魔剑士",
+        "SelectInfo": "她是小恶魔，她又不是小恶魔……\n她是从另一个时空之中诞生的可能性，她亦是被困于数万次循环之中的一个，“幽灵”。\n迷失于这座庞大的图书馆之中，是被囚禁于此，亦或是囚禁自己于此？\n\n小恶魔剑士是依赖于「亡灵之书」战斗的全能型角色。她可以与队友一起协同发动攻势，并利用「亡灵之书」强化自身亦或是保护队友；亦或是利用队伍的放逐技能，为自己补充魔力，施展强大的剑技。\n\n在队友和「亡灵之书」的帮助下，她可以非常轻易地爆发出大量的伤害。但倘若身边的队友一个个倒下，「亡灵之书」一本本消失，孤身一人的小恶魔剑士，将会格外的脆弱，要注意不要留小恶魔剑士孤身一人哦~",
+        "Gender": 1,
+        "PassiveDes": "其他友军使用固定技能时，获得<color=#87CEFA>[协奏]</color>增益并以倒计时2释放“剑技「迅捷剑技」”。\n战斗开始时，在己方场上召唤1个「亡灵之书」。升到4级后，额外召唤1个「亡灵之书」，并向牌库中置入稀有技能“原初的希望”。\n「亡灵之书」会继承召唤者40%的最大体力值、攻击力与治疗力。每个角色最多召唤等同于自身等级数量的「亡灵之书」。\n每有1个技能进入放逐牌库，获得1点<color=#ED8B9A>魔力</color>。\n\n小恶魔剑士拥有特殊的技能学习机制。\n小恶魔剑士升至2级时，可以从“<color=#FFD700>仿魔</color>”、“<color=#8A2BE2>魔符</color>”、“<color=#800080>魔导</color>、“<color=#90EE90>乐曲</color>”、“<color=#FF4500>剑技</color>””中选择1种获得对应的特殊技能。\n升至4/6级后，从剩下的风格中再选择1种。",
+        "PassiveName": "绯月下的恶魔之剑",
+        "face": "Koakuma_Knight\\Koakuma_KnightBattleFace.png",
+        "PassiveIcon": "Koakuma_Knight\\Koakuma_KnightPassiveIcon.png",
+        "MAXHP": {
+            "x": 24,
+            "y": 42
+        },
+        "ATK": {
+            "x": 13,
+            "y": 24
+        },
+        "CRI": {
+            "x": 0,
+            "y": 10
+        },
+        "REG": {
+            "x": 10,
+            "y": 22
+        },
+        "DODGE": {
+            "x": 6,
+            "y": 16
+        },
+        "DEF": {
+            "x": 0,
+            "y": 0
+        },
+        "HIT": {
+            "x": 100,
+            "y": 120
+        },
+        "HIT_DOT": {
+            "x": 8,
+            "y": 48
+        },
+        "RES_DOT": {
+            "x": 6,
+            "y": 46
+        },
+        "RES_DEBUFF": {
+            "x": 6,
+            "y": 46
+        },
+        "RES_CC": {
+            "x": 6,
+            "y": 46
+        },
+        "HIT_CC": {
+            "x": 0,
+            "y": 40
+        },
+        "HIT_DEBUFF": {
+            "x": 0,
+            "y": 40
+        },
+        "Lock": true,
+        "UnlockString": "<color=#919191><i>请从这座庞大的图书馆之中将她解救出来吧。</i></color>",
+        "CollectionSprite_Cover": "Koakuma_Knight\\Koakuma_KnightCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "Koakuma_Knight\\Koakuma_KnightCollectionSprite_SkillFace.png",
+        "CampSD": [
+            "Koakuma_Knight\\Koakuma_KnightCampSD0.png",
+            "Koakuma_Knight\\Koakuma_KnightCampSD1.png",
+            "Koakuma_Knight\\Koakuma_KnightCampSD2.png",
+            "Koakuma_Knight\\Koakuma_KnightCampSD3.png"
+        ],
+        "GoodGift": [
+            "Drink_Tea",
+            "Gift_Magazine",
+            "Gift_Novel",
+            "Gift_SFNovel",
+            "Gift_DVD"
+        ],
+        "StatView_Atk": 2,
+        "StatView_Def": 1,
+        "StatView_Heal": 0,
+        "StatView_Sup": 2,
+        "StatView_Debuff": 1,
+        "StatView_Difficult": 3,
+        "FirstSkill": "S_Koakuma_Knight_P_Sword_1"
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "myKey": "Koakuma_Librarian",
+    "myField": "FaceOriginChar",
+    "myValues": {
+        "path": "Koakuma_Librarian\\Koakuma_LibrarianFaceOriginChar.png",
+        "offsetMax": {
+            "x": 612.5877,
+            "y": 305.058655
+        },
+        "offsetMin": {
+            "x": -592.4123,
+            "y": -1976.94141
+        },
+        "pivot": {
+            "x": 0.4904666,
+            "y": 0.8639646
+        }
+    },
+    "MyChangeType": "FaceOriginChar",
+    "myKeys": [
+        
+    ]
+}

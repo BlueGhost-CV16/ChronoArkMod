@@ -1,0 +1,10 @@
+{
+    "SE_Koakuma_Knight_1": {
+        "_gdeSchema": "SkillExtended",
+        "Name": "使用后，刷新自己的固定能力并在下次使用前费用消耗降低1点。",
+        "Drop": true,
+        "EnforceString": "",
+        "NeedCharacter": "Koakuma_Knight",
+        "ClassName": "Koakuma.SE_Koakuma_Knight_1"
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "myKey": "Koakuma_GhostBook_Ally",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "Koakuma_GhostBook_Ally\\Koakuma_GhostBook_AllyFaceSmallChar.png",
+        "offsetMax": {
+            "x": 45.76256,
+            "y": 30.0389824
+        },
+        "offsetMin": {
+            "x": -49.826664,
+            "y": -41.21844
+        },
+        "pivot": {
+            "x": 0.5,
+            "y": 0.5
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

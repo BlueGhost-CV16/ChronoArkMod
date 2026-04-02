@@ -1,0 +1,19 @@
+{
+    "S_HoanMeirin_Ex_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Public/hitorange",
+        "Target": "enemy",
+        "Name": "虹符「烈虹真拳」",
+        "Description": "额外造成四次&a（40%攻击力）点伤害。",
+        "UseAp": 2,
+        "Effect_Target": "SE_T_S_HoanMeirin_Ex_4",
+        "Image_0": "S_HoanMeirin_Ex_4\\S_HoanMeirin_Ex_4_Image_0.png",
+        "Image_1": "S_HoanMeirin_Ex_4\\S_HoanMeirin_Ex_4_Image_1.png",
+        "Image_2": "S_HoanMeirin_Ex_4\\S_HoanMeirin_Ex_4_Image_2.png",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_Ex_4"
+        ],
+        "NoDrop": true
+    }
+}

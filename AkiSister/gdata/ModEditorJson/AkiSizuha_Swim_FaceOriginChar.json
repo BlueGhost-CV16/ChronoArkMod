@@ -1,0 +1,23 @@
+{
+    "myKey": "AkiSizuha_Swim",
+    "myField": "FaceOriginChar",
+    "myValues": {
+        "path": "AkiSizuha_Swim\\AkiSizuha_SwimFaceOriginChar.png",
+        "offsetMax": {
+            "x": 338.747955,
+            "y": 235.908524
+        },
+        "offsetMin": {
+            "x": -468.652069,
+            "y": -1084.09155
+        },
+        "pivot": {
+            "x": 0.578712,
+            "y": 0.817210138
+        }
+    },
+    "MyChangeType": "FaceOriginChar",
+    "myKeys": [
+        
+    ]
+}

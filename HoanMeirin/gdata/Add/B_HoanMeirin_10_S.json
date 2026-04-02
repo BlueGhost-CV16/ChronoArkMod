@@ -1,0 +1,16 @@
+{
+    "B_HoanMeirin_10_S": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_10_S",
+        "BuffTag": "null",
+        "Name": "地转",
+        "Icon": "B_HoanMeirin_10_S\\B_HoanMeirin_10_S_Icon.png",
+        "LifeTime": 4,
+        "MaxStack": 5,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

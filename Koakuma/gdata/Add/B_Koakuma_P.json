@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_P": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Koakuma.B_Koakuma_P",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "<color=#ED8B9A>魔力</color>",
+        "Description": "部分技能会消耗<color=#ED8B9A>魔力</color>触发额外效果。\n当前<color=#ED8B9A>魔力</color>：&a。",
+        "Icon": "B_Koakuma_P\\B_Koakuma_P_Icon.png"
+    }
+}

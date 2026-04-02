@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34723.18
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Youmu", "Youmu.csproj", "{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CE6A969E-C963-4D6A-91C6-71C37015BB5F}
+	EndGlobalSection
+EndGlobal

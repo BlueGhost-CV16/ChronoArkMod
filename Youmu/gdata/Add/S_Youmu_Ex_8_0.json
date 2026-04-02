@@ -1,0 +1,38 @@
+{
+    "S_Youmu_Ex_8_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": false,
+        "Target": "Misc",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "狱炎剑「业风闪影阵」",
+        "Description": "<color=#EfC0CB>符卡升级：3——狱神剑「业风神闪斩」</color>\n<color=#4D5AAF>符卡消耗：1</color>\n展示三张妖梦的专属技能，选择一张加入手卡，并使其附带费用消耗-1，放逐，两回合后弃牌。",
+        "UseAp": 1,
+        "PlusKeyWords": [
+            "Card",
+            "SC_Cost",
+            "SC"
+        ],
+        "Image_0": "Assets/Images/Skill/S_Youmu_Ex_8_0/S_Youmu_Ex_8_0_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_Ex_8_0/S_Youmu_Ex_8_0_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_Ex_8_0/S_Youmu_Ex_8_0_Image_2.png",
+        "SkillExtended": [
+            "Youmu.S_Youmu_Ex_8_0"
+        ],
+        "PlusSkillView": "S_Youmu_Ex_8_1"
+    }
+}

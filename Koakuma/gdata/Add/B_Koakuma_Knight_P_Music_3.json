@@ -1,0 +1,18 @@
+{
+    "B_Koakuma_Knight_P_Music_3": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Knight_P_Music_3",
+        "BuffTag": "Debuff",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "交响共振",
+        "Description": "友军身上的该减益会在回合结束时解除。",
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7_buff (4)",
+        "TagPer": 100,
+        "LifeTime": 4,
+        "Debuff": true
+    }
+}

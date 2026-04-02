@@ -1,0 +1,11 @@
+{
+    "Cirno_PopsicleStickSword": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Unique",
+        "name": "中奖剑",
+        "Description": "受到攻击后，获得1层“<color=#1E90FF>勇气</color>”增益。\n在篝火处与<color=#FF24E3>英雄</color>及以上品质的装备合成时升级为<color=#FFB900>琪露诺的圣剑</color>。\n\n<color=#919191>形似冰棒的双手巨剑，带来正义的制裁，想要再来一发吗？</color>",
+        "image": "Item\\Cirno_PopsicleStickSword_image.png",
+        "NoDrop": true,
+        "Equip_Script": "CirnoAndDaiyousei.Cirno_PopsicleStickSword"
+    }
+}

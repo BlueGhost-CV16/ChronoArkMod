@@ -1,0 +1,15 @@
+{
+    "B_Operator_Turbulence_3": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "OperatorBossMod_Remake.B_Operator_Turbulence_3",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "同心合力",
+        "Description": "所有角色、怪物无法闪避。\n点击该增益时，按顺序查看牌库中剩余的所有技能。",
+        "Icon": "B_Operator_Turbulence_3/B_Operator_Turbulence_3_Icon.png"
+    }
+}

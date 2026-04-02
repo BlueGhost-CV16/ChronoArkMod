@@ -1,0 +1,17 @@
+{
+    "AkiSizuha_Swim": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "AkiSizuha",
+        "SkinName": "秋日晚霞-秋静叶",
+        "SkinDesc": "在日常闲暇里，哪怕是神明也会适当地放松。虽然幻想乡里并没有大海，不过这并不影响秋静叶换上她喜欢的泳装。",
+        "FaceSprite": "AkiSizuha_Swim\\AkiSizuha_SwimBattleFace.png",
+        "CollectionSprite_Cover": "AkiSizuha_Swim\\AkiSizuha_SwimCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "AkiSizuha_Swim\\AkiSizuha_SwimCollectionSprite_SkillFace.png",
+        "CampSD": [
+            "AkiSizuha_Swim\\AkiSizuha_SwimCampSD0.png",
+            "AkiSizuha_Swim\\AkiSizuha_SwimCampSD1.png",
+            "AkiSizuha_Swim\\AkiSizuha_SwimCampSD2.png",
+            "AkiSizuha_Swim\\AkiSizuha_SwimCampSD3.png"
+        ]
+    }
+}

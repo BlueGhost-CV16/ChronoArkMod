@@ -1,0 +1,15 @@
+{
+    "B_LettyWhiterock_R_S_0": {
+        "_gdeSchema": "Buff",
+        "Cantdisable": true,
+        "ClassName": "CirnoAndDaiyousei.B_LettyWhiterock_R_S_0",
+        "BuffTag": "null",
+        "Description": "该角色施加的[<color=#FFFAFA>寒气</color>]的持续时间变为无限。",
+        "Name": "<color=#E0FFFF>永冬之境</color>",
+        "Icon": "B_LettyWhiterock_R_S_0\\B_LettyWhiterock_R_S_0_Icon.png",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

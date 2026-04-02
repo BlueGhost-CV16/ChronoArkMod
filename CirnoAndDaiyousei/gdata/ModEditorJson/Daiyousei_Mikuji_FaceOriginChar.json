@@ -1,0 +1,23 @@
+{
+    "myKey": "Daiyousei_Mikuji",
+    "myField": "FaceOriginChar",
+    "myValues": {
+        "path": "Daiyousei_Mikuji\\Daiyousei_MikujiFaceOriginChar.png",
+        "offsetMax": {
+            "x": 432.833069,
+            "y": 307.70636
+        },
+        "offsetMin": {
+            "x": -498.548828,
+            "y": -1182.50476
+        },
+        "pivot": {
+            "x": 0.5337755,
+            "y": 0.789908648
+        }
+    },
+    "MyChangeType": "FaceOriginChar",
+    "myKeys": [
+        
+    ]
+}

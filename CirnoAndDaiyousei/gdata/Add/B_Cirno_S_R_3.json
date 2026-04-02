@@ -1,0 +1,15 @@
+{
+    "B_Cirno_S_R_3": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_S_R_3",
+        "BuffTag": "null",
+        "Name": "「Frost King」",
+        "Description": "本场战斗中，自己可以在<color=#00BFFF>冻结</color>的状态下行动。\n攻击敌人时，给予1层<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益。\n自身施加<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益后，如果目标的<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益层数不少于3层，额外施加1层洞察。",
+        "Icon": "B_Cirno_S_R_3\\B_Cirno_S_R_3_Icon.png",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "S_Koakuma_Boss_10": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Twins/TW_RR",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": true,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "魔导「魔界辐射波动机构」",
+        "Description": "优先指向最右侧的目标。\n这个技能会直接造成生命值变化，但不会使目标的体力值降低至1以下，溢出的伤害会向左依次分配给其他调查员。\n若使所有调查员体力降低至1，剩余的伤害将会治疗自身，并使所有调查员分摊剩余的痛苦伤害。",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Boss_10"
+        ],
+        "Image_0": "S_Koakuma_Boss_10\\S_Koakuma_Boss_10_Image_0.png",
+        "Image_1": "S_Koakuma_Boss_10\\S_Koakuma_Boss_10_Image_1.png",
+        "Image_2": "S_Koakuma_Boss_10\\S_Koakuma_Boss_10_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_Boss_10"
+    }
+}

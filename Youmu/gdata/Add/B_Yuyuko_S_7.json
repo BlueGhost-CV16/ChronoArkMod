@@ -1,0 +1,15 @@
+{
+    "B_Yuyuko_S_7": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Yuyuko_S_7",
+        "BuffTag": "null",
+        "Name": "生者必灭之理 -魔境-",
+        "Icon": "Assets/Images/Buff/Yuyuko/B_Yuyuko_S_7_Icon.png",
+        "Description": "每个玩家回合开始时，召唤一个幽灵并对除自己以外的不处于濒死状态的所有目标造成相当于各个目标最大生命值10%的痛苦伤害（最低3点）。\n剩余回合：&a",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

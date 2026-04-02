@@ -1,0 +1,40 @@
+{
+    "S_AkiSizuha_5": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Public/hitorange",
+        "Target": "enemy",
+        "NotCount": false,
+        "Name": "秋符「Fall in Blast」",
+        "Description": "如果目标已经拥有了[萧瑟]，不再施加[萧瑟]。\n命中后，手牌中每有一个技能拥有<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>，向目标施加1层<color=#42417B>[凋零]</color>。",
+        "User": "AkiSizuha",
+        "Track": true,
+        "UseAp": 2,
+        "Image_0": "S_AkiSizuha_5\\S_AkiSizuha_5_Image_0.png",
+        "Image_1": "S_AkiSizuha_5\\S_AkiSizuha_5_Image_1.png",
+        "Image_2": "S_AkiSizuha_5\\S_AkiSizuha_5_Image_2.png",
+        "SKillExtendedItem": [
+            "SE_AkiSizuha_P"
+        ],
+        "Effect_Target": "SE_T_S_AkiSizuha_5",
+        "PlusKeyWords": [
+            "EX_AkiSizuha_Leaves"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "AkiSister.S_AkiSizuha_5"
+        ]
+    }
+}

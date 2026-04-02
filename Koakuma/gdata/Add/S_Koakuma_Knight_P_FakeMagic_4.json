@@ -1,0 +1,40 @@
+{
+    "S_Koakuma_Knight_P_FakeMagic_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/IronHeart/IronHeart_new_2",
+        "Target": "enemy",
+        "Name": "仿魔「完美的火神之光」",
+        "Description": "释放时，选择并放逐牌库、手牌、弃牌库中的各1个技能。\n那之后，从放逐牌库中选择3个技能，打乱顺序后依次放回牌库、手牌、弃牌库中。（无法选择之前选择的3个技能）\n<color=#87CEFA>协奏</color>：无视防御，必定暴击，必定命中。",
+        "UseAp": 3,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": true,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_FakeMagic_4"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Knight_Concerto"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_FakeMagic"
+        ],
+        "Image_0": "S_Koakuma_Knight_P_FakeMagic_4\\S_Koakuma_Knight_P_FakeMagic_4_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_FakeMagic_4\\S_Koakuma_Knight_P_FakeMagic_4_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_FakeMagic_4\\S_Koakuma_Knight_P_FakeMagic_4_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_FakeMagic_4"
+    }
+}

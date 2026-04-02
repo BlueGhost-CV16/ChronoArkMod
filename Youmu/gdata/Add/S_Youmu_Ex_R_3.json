@@ -1,0 +1,37 @@
+{
+    "S_Youmu_Ex_R_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Rare": true,
+        "Target": "enemy",
+        "NotCount": true,
+        "IgnoreTaunt": true,
+        "NoBasicSkill": true,
+        "Track": true,
+        "Fatal": true,
+        "Name": "人鬼「未来永劫斩」",
+        "Description": "<color=#4D5AAF>符卡消耗：5</color>\n无视防御。\n先造成一次&a（60%攻击力）点伤害，再造成16次&b（29%攻击力）点伤害，最后造成一次&c（500%攻击力）点伤害。\n释放结束后，如果目标仍有行动，才会对目标施加保护结界干扰减益。",
+        "Except": false,
+        "NoDrop": true,
+        "Image_0": "Assets/Images/Skill/S_Youmu_Ex_R_3/S_Youmu_Ex_R_3_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_Ex_R_3/S_Youmu_Ex_R_3_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_Ex_R_3/S_Youmu_Ex_R_3_Image_2.png",
+        "Effect_Target": "SE_T_S_Youmu_Ex_R_3",
+        "UseAp": 3,
+        "SkillExtended": [
+            "Youmu.S_Youmu_Ex_R_3"
+        ],
+        "Particle": "Particle/impact",
+        "PlusKeyWords": [
+            "SC_Cost",
+            "SC"
+        ],
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Basic": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

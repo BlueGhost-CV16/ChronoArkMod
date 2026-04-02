@@ -1,0 +1,14 @@
+{
+    "S_Komachi_4_Ex": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "IgnoreTaunt": false,
+        "Name": "地狱「无间之狭间」",
+        "Image_0": "S_Komachi_4_Ex\\S_Komachi_4_Ex_Image_0.png",
+        "Image_1": "S_Komachi_4_Ex\\S_Komachi_4_Ex_Image_1.png",
+        "Image_2": "S_Komachi_4_Ex\\S_Komachi_4_Ex_Image_2.png",
+        "NoDrop": true
+    }
+}

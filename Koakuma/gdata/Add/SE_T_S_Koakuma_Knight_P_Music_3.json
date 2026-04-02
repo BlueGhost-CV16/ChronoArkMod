@@ -1,0 +1,17 @@
+{
+    "SE_T_S_Koakuma_Knight_P_Music_3": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "Buffs": [
+            "B_Koakuma_Knight_P_Music_3"
+        ],
+        "DMG_Per": 0,
+        "DMG_Base": 0,
+        "HEAL_MaxHpPer": 0,
+        "HEAL_Per": 77,
+        "HEAL_Base": 7,
+        "CRI": 0,
+        "ForceHeal": false,
+        "ChainHeal": false
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "S_Komachi_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/LastBoss/LBoss_Blast",
+        "Target": "enemy",
+        "NotCount": false,
+        "NoBasicSkill": false,
+        "Name": "斩断留念之镰",
+        "UseAp": 3,
+        "Effect_Target": "SE_T_S_Komachi_3",
+        "IgnoreTaunt": true,
+        "Track": true,
+        "Fatal": true,
+        "Description": "指向没有行动倒计时的敌人时，自身最大的<color=#FF1493>距离</color>每有1点，额外造成攻击力20%的伤害。\r\n<color=#FF1493>距离8~10</color>：当此技能的暴击率超过100%时，技能伤害按照超出的暴击率百分比增加。",
+        "User": "Komachi",
+        "Effect_Self": "SE_S_S_Komachi_3",
+        "SkillExtended": [
+            "Komachi.S_Komachi_3"
+        ],
+        "Image_0": "S_Komachi_3\\S_Komachi_3_Image_0.png",
+        "Image_1": "S_Komachi_3\\S_Komachi_3_Image_1.png",
+        "Image_2": "S_Komachi_3\\S_Komachi_3_Image_2.png",
+        "PlusKeyWords": [
+            "Komachi_Distance"
+        ]
+    }
+}

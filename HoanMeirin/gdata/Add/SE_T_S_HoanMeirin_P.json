@@ -1,0 +1,8 @@
+{
+    "SE_T_S_HoanMeirin_P": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 25,
+        "DMG_Base": 0
+    }
+}

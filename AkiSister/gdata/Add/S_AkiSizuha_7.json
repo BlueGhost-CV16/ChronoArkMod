@@ -1,0 +1,38 @@
+{
+    "S_AkiSizuha_7": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": false,
+        "Target": "all_ally",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": true,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "叶符「金秋之地」",
+        "Description": "使用时，向其他所有友军施加仅持续2回合的[秋月]。\n「红叶共鸣」：向其他友军施加的[秋月]变为3回合，并使自身获得1次完美闪避。",
+        "User": "AkiSizuha",
+        "UseAp": 1,
+        "Effect_Target": "SE_T_S_AkiSizuha_7",
+        "Image_0": "S_AkiSizuha_7\\S_AkiSizuha_7_Image_0.png",
+        "Image_1": "S_AkiSizuha_7\\S_AkiSizuha_7_Image_1.png",
+        "Image_2": "S_AkiSizuha_7\\S_AkiSizuha_7_Image_2.png",
+        "PlusKeyWords": [
+            "EX_AkiSizuha_LeavesNeed"
+        ],
+        "SkillExtended": [
+            "AkiSister.S_AkiSizuha_7"
+        ],
+        "Effect_Self": "SE_S_S_AkiSizuha_7"
+    }
+}

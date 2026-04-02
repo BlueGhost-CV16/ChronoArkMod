@@ -1,0 +1,18 @@
+{
+    "B_Koakuma_Knight_P_FakeMagic_1_2": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Knight_P_FakeMagic_1_2",
+        "BuffTag": "Debuff",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "龙脊回声",
+        "Debuff": true,
+        "TagPer": 135,
+        "LifeTime": 5,
+        "Description": "防御力和命中率降低&a的魔力的1.5倍。",
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7_buff (13)"
+    }
+}

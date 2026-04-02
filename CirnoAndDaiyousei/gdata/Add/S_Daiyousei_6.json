@@ -1,0 +1,33 @@
+{
+    "S_Daiyousei_6": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Target": "Misc",
+        "Name": "无名「无名妖精的赠礼」",
+        "Description": "仅当所有友军都拥有“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”时可以使用。\n展示弃牌堆中的所有技能（不包括稀有技能），可以从中选择1个技能，将其置于牌库底。\n优先抽取选择的技能的主人的1个技能（未选择则不抽取）。",
+        "NotCount": true,
+        "User": "Daiyousei",
+        "Image_0": "S_Daiyousei_6\\S_Daiyousei_6_Image_0.png",
+        "Image_1": "S_Daiyousei_6\\S_Daiyousei_6_Image_1.png",
+        "Image_2": "S_Daiyousei_6\\S_Daiyousei_6_Image_2.png",
+        "NoBasicSkill": true,
+        "Particle": "Particle/Buff",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Daiyousei_6"
+        ],
+        "UseAp": 1,
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

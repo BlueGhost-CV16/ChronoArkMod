@@ -1,0 +1,18 @@
+{
+    "S_Cirno_Explorer_R_3_EX": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Rare": true,
+        "Target": "Misc",
+        "NotCount": false,
+        "Disposable": false,
+        "Name": "世纪的大发现",
+        "Description": "解除「不懈探索」，将一张探符「壮绝旅途」加入手牌。查看各个调查员的稀有技能，并从中各选择1张加入手牌，使其费用变为0。",
+        "Image_0": "S_Cirno_Explorer_R_3_EX\\S_Cirno_Explorer_R_3_EX_Image_0.png",
+        "Image_1": "S_Cirno_Explorer_R_3_EX\\S_Cirno_Explorer_R_3_EX_Image_1.png",
+        "Image_2": "S_Cirno_Explorer_R_3_EX\\S_Cirno_Explorer_R_3_EX_Image_2.png",
+        "NoDrop": true,
+        "PlusSkillView": "S_Cirno_Explorer_R_3_0"
+    }
+}

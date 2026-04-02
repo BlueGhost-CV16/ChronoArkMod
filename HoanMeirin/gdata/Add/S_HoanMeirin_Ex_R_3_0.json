@@ -1,0 +1,37 @@
+{
+    "S_HoanMeirin_Ex_R_3_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Public/hitorange",
+        "Rare": true,
+        "Target": "enemy",
+        "IgnoreTaunt": true,
+        "Fatal": true,
+        "UseAp": 2,
+        "Description": "命中时以造成的伤害值追加一次攻击。\n<color=#EE3B3B>蓄势</color>：升级为炽击「大鹏坠击拳」。",
+        "NotCount": false,
+        "NoDrop": true,
+        "PlusKeyWords": [
+            "Charged"
+        ],
+        "Effect_Target": "SE_T_S_HoanMeirin_Ex_R_3_0",
+        "PlusSkillView": "S_HoanMeirin_Ex_R_3_1",
+        "Name": "击符「大鹏拳」",
+        "Image_0": "S_HoanMeirin_Ex_R_3_0\\S_HoanMeirin_Ex_R_3_0_Image_0.png",
+        "Image_1": "S_HoanMeirin_Ex_R_3_0\\S_HoanMeirin_Ex_R_3_0_Image_1.png",
+        "Image_2": "S_HoanMeirin_Ex_R_3_0\\S_HoanMeirin_Ex_R_3_0_Image_2.png",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_Ex_R_3_0"
+        ],
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "B_Daiyousei_EX": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_EX",
+        "BuffTag": "null",
+        "Name": "接口启动隐藏buff",
+        "Icon": "B_Daiyousei_EX\\B_Daiyousei_EX_Icon.png",
+        "Hide": true,
+        "Cantdisable": false
+    }
+}

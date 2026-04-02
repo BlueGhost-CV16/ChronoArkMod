@@ -1,0 +1,15 @@
+{
+    "B_Cirno_Explorer_R_3_0": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_Explorer_R_3_0",
+        "BuffTag": "null",
+        "Icon": "B_Cirno_Explorer_R_3_0\\B_Cirno_Explorer_R_3_0_Icon.png",
+        "Name": "「壮绝旅途」",
+        "Description": "每次换牌前，先进行一次<color=#6A5ACD>探底</color>。\n每次<color=#6A5ACD>探底</color>时，如果选择了牌，令该牌费用变为0。",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

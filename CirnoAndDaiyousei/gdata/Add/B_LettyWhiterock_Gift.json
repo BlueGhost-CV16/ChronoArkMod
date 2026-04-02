@@ -1,0 +1,12 @@
+{
+    "B_LettyWhiterock_Gift": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_LettyWhiterock_Gift",
+        "BuffTag": "null",
+        "Hide": true,
+        "Cantdisable": true,
+        "Icon": "B_LettyWhiterock_Gift\\B_LettyWhiterock_Gift_Icon.png",
+        "Name": "蕾蒂遗物buff",
+        "Description": ""
+    }
+}

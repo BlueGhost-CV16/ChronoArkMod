@@ -1,0 +1,17 @@
+{
+    "B_Daiyousei_Pink_T_0": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_T_1",
+        "BuffTag": "Debuff",
+        "LifeTime": 2,
+        "Debuff": true,
+        "TagPer": 100,
+        "Name": "浓雾笼罩",
+        "Icon": "B_Daiyousei_Pink_T_0\\B_Daiyousei_Pink_T_0_Icon.png",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

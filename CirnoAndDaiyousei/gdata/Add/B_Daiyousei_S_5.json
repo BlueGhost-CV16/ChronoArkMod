@@ -1,0 +1,17 @@
+{
+    "B_Daiyousei_S_5": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_S_5",
+        "BuffTag": "null",
+        "Name": "硕果累累",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_Daiyousei_S_5\\B_Daiyousei_S_5_Icon.png",
+        "Description": "回合开始时，如果该角色拥有的“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”的增益层数不为3，消耗该增益的层数，获得等量层数的“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”直至3层。",
+        "MaxStack": 5,
+        "LifeTime": 3
+    }
+}

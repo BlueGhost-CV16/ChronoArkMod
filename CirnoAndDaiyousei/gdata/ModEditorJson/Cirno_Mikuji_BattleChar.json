@@ -1,0 +1,23 @@
+{
+    "myKey": "Cirno_Mikuji",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Cirno_Mikuji\\Cirno_MikujiBattleChar.png",
+        "offsetMax": {
+            "x": 470.5276,
+            "y": 289.447052
+        },
+        "offsetMin": {
+            "x": -553.992554,
+            "y": -1247.333
+        },
+        "pivot": {
+            "x": 0.5407337,
+            "y": 0.811653554
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

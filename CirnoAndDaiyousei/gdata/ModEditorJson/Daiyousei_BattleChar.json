@@ -1,0 +1,23 @@
+{
+    "myKey": "Daiyousei",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Daiyousei\\DaiyouseiBattleChar.png",
+        "pivot": {
+            "x": 0.555901,
+            "y": 0.674317539
+        },
+        "offsetMin": {
+            "x": -550.342,
+            "y": -890.0991
+        },
+        "offsetMax": {
+            "x": 439.65802,
+            "y": 429.900848
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "S_AkiMinoriko_Lucy1": {
+        "_gdeSchema": "Skill",
+        "Category": "LucySkill",
+        "Particle": "Particle/impact",
+        "Rare": false,
+        "Target": "Misc",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "「五谷丰穰波」",
+        "Description": "抽取2个技能，并为其添加<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>。\r\n如果抽取的技能已经拥有了<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>，将其丢弃并再次抽取技能（最多重复2次）。",
+        "User": "LucyDraw",
+        "LucyPartyDraw": "AkiMinoriko",
+        "Image_0": "S_AkiMinoriko_Lucy1\\S_AkiMinoriko_Lucy1_Image_0.png",
+        "Image_1": "S_AkiMinoriko_Lucy1\\S_AkiMinoriko_Lucy1_Image_1.png",
+        "Image_2": "S_AkiMinoriko_Lucy1\\S_AkiMinoriko_Lucy1_Image_2.png",
+        "SkillExtended": [
+            "AkiSister.S_AkiMinoriko_Lucy1"
+        ]
+    }
+}

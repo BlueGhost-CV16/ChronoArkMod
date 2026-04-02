@@ -1,0 +1,34 @@
+{
+    "S_Daiyousei_Lucy2": {
+        "_gdeSchema": "Skill",
+        "Category": "LucySkill",
+        "Particle": "Particle/flare_lv1",
+        "Target": "Misc",
+        "NotCount": false,
+        "Name": "自然「大酱的精心照料」",
+        "Description": "抽取2个技能。\n如果大妖精存活，则由大妖精给予全体友军1层“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”。",
+        "User": "LucyDraw",
+        "LucyPartyDraw": "Daiyousei",
+        "Effect_Target": "null",
+        "Image_0": "S_Daiyousei_Lucy2\\S_Daiyousei_Lucy2_Image_0.png",
+        "Image_1": "S_Daiyousei_Lucy2\\S_Daiyousei_Lucy2_Image_1.png",
+        "Image_2": "S_Daiyousei_Lucy2\\S_Daiyousei_Lucy2_Image_2.png",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Daiyousei_Lucy2"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

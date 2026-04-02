@@ -1,0 +1,16 @@
+{
+    "B_Daiyousei_S_8": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_S_8",
+        "BuffTag": "null",
+        "Icon": "Image/Buff/Skill_Icon_Pack/blue/blue_20",
+        "LifeTime": 3,
+        "Description": "自身受到的伤害减少30%并由&a承受该部分伤害。\n自身受到治疗时，&a同时受到相当于一半的治疗量的治疗。\n自身被施加“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”时，同时向&a施加。",
+        "Name": "「湖中少女的守护者」",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

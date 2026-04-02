@@ -1,0 +1,23 @@
+{
+    "myKey": "Boss_AkiMinoriko",
+    "myField": "Face",
+    "myValues": {
+        "path": "Boss_AkiMinoriko\\Boss_AkiMinorikoFace.png",
+        "pivot": {
+            "x": 0.52098006,
+            "y": 0.8331348
+        },
+        "offsetMin": {
+            "x": -478.6038,
+            "y": -1124.573
+        },
+        "offsetMax": {
+            "x": 436.156281,
+            "y": 218.526947
+        }
+    },
+    "MyChangeType": "Face",
+    "myKeys": [
+        
+    ]
+}

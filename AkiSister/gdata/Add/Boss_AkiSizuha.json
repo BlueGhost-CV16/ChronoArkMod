@@ -1,0 +1,38 @@
+{
+    "Boss_AkiSizuha": {
+        "_gdeSchema": "Enemy",
+        "hit": 103,
+        "name": "秋静叶",
+        "Boss": true,
+        "NotCursed": true,
+        "CollactionSprite_Cover": "Boss_AkiSizuha\\Boss_AkiSizuhaCollactionSprite_Cover.png",
+        "CollactionEnemy": 2,
+        "SubName": "寂寞与终焉的象征",
+        "Skills": [
+            "S_AkiSizuha_Boss_1",
+            "S_AkiSizuha_Boss_2",
+            "S_AkiSizuha_Boss_3",
+            "S_AkiSizuha_Boss_4",
+            "S_AkiSizuha_Boss_5",
+            "S_AkiSizuha_Boss_6"
+        ],
+        "Passives": [
+            "B_AkiSizuha_Boss_P",
+            "B_AkiSizuha_Boss_Speak"
+        ],
+        "atk": 16,
+        "maxhp": 203,
+        "spd": 3,
+        "RES_CC": 15,
+        "dodge": 17,
+        "def": -5,
+        "RES_DEBUFF": 10,
+        "RES_DOT": 15,
+        "cri": 2,
+        "reg": 10,
+        "PlusActCount": [
+            1
+        ],
+        "AI": "AkiSister.Boss_AkiSizuha"
+    }
+}

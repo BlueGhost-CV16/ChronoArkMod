@@ -1,0 +1,18 @@
+{
+    "B_Youmu_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "",
+        "BuffTag": "Debuff",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "凭依之缚",
+        "Description": "成为半灵优先攻击的目标。",
+        "Debuff": true,
+        "TagPer": 100,
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_1_Icon.png",
+        "LifeTime": 5
+    }
+}

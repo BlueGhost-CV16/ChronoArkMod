@@ -1,0 +1,40 @@
+{
+    "BattleTestPreset2": {
+        "_gdeSchema": "Preset",
+        "Party": [
+            "Komachi",
+            "MissChain",
+            "Hein"
+        ],
+        "PartyBasicSkill": [
+            "S_Komachi_8",
+            "S_MissChain_7",
+            "S_TW_Blue_5"
+        ],
+        "PartySkills": [
+            [
+                "S_Komachi_2",
+                "S_Komachi_2",
+                "S_Komachi_8",
+                "S_Komachi_8",
+                "S_Komachi_2",
+                "S_Komachi_2",
+                "S_Prime_1",
+                "S_Prime_1"
+            ],
+            [
+                "S_MissChain_8",
+                "S_MissChain_8",
+                "S_MissChain_8",
+                "S_MissChain_8"
+            ],
+            [
+                "S_MissChain_7",
+                "S_MissChain_3"
+            ]
+        ],
+        "Passive": [
+            "Equip_Komachi_Whisky"
+        ]
+    }
+}

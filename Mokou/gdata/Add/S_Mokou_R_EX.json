@@ -1,0 +1,30 @@
+{
+    "S_Mokou_R_EX": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": true,
+        "Target": "self",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "<color=red>「火 似 刃 流」</color>",
+        "UseAp": 1,
+        "Effect_Self": "SE_S_S_Mokou_R_EX",
+        "Image_0": "Assets/Images/Skill/S_Mokou_R_EX/S_Mokou_R_EX_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Mokou_R_EX/S_Mokou_R_EX_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Mokou_R_EX/S_Mokou_R_EX_Image_2.png",
+        "Description": "<color=#919191>哪怕是现在，我也仍然记得一千三百年前的那个黑暗的夜晚。即使是这个被罪恶的意识所折磨的永恒现实，我也仍会继续活下去。</color>"
+    }
+}

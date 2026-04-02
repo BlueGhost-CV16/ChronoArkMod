@@ -1,0 +1,16 @@
+{
+    "B_AkiMinoriko_P_0_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_AkiMinoriko_P_0_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "下次抽取技能时，优先从牌库底抽取并解除1层该增益。",
+        "Name": "甜香如故",
+        "Icon": "B_AkiMinoriko_P_0_S\\B_AkiMinoriko_P_0_S_Icon.png",
+        "MaxStack": 10
+    }
+}

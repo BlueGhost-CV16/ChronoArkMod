@@ -1,0 +1,17 @@
+{
+    "B_Koakuma_GhostBook": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_GhostBook",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "下一个使用的技能伤害量、恢复量增加30%。",
+        "Icon": "B_Koakuma_GhostBook\\B_Koakuma_GhostBook_Icon.png",
+        "MaxStack": 1,
+        "LifeTime": 0,
+        "Name": "亡灵之书"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_R_P_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Koakuma.B_Koakuma_R_P_1",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "司书契约",
+        "Description": "如果在<color=#46E178>阅读</color>中，抽取了自身的技能，获得1点<color=#ED8B9A>魔力</color>。\n如果在<color=#46E178>阅读</color>中，选择将自身的技能置入牌库底，获得1次等待次数。",
+        "Icon": "B_Koakuma_R_P_1\\B_Koakuma_R_P_1_Icon.png"
+    }
+}

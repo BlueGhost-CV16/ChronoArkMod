@@ -1,0 +1,30 @@
+{
+    "S_Youmu_Ex_R_2_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Lucy/LucyC_1_0",
+        "Rare": true,
+        "Target": "enemy",
+        "NoDrop": true,
+        "IgnoreTaunt": true,
+        "NoBasicSkill": true,
+        "Track": true,
+        "Fatal": true,
+        "Name": "空观剑「六根清净斩」-一式",
+        "Description": "",
+        "UseAp": 0,
+        "NotCount": true,
+        "Image_0": "Assets/Images/Skill/S_Youmu_Ex_R_2_0/S_Youmu_Ex_R_2_0_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_Ex_R_2_0/S_Youmu_Ex_R_2_0_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_Ex_R_2_0/S_Youmu_Ex_R_2_0_Image_2.png",
+        "Effect_Target": "SE_T_S_Youmu_Ex_R_2_0",
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "Basic": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

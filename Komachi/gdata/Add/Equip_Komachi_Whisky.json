@@ -1,0 +1,10 @@
+{
+    "Equip_Komachi_Whisky": {
+        "_gdeSchema": "Item_Passive",
+        "name": "小町特调威士忌-「教父」",
+        "ClassName": "Komachi.Equip_Komachi_Whisky",
+        "Description": "所有目标每次解除减益或受到超过层数上限的减益时：\n如果是友军，受到相当于施加者30%攻击力的治疗；\n如果是敌人，受到相当于施加者30%攻击力的痛苦伤害。\n\n<color=#919191>“浓烈的北方威士忌和杏仁利口酒混合，非常古典的调酒。口感也相当硬汉，普通的妖怪应付不来。”</color>",
+        "passive_script": "Komachi.Equip_Komachi_Whisky",
+        "image": "Item\\Equip_Komachi_Whisky_image.png"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "S_AkiMinoriko_Boss_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "ally",
+        "NotCount": false,
+        "Name": "秋符「秋水的离声」",
+        "Description": "重复释放手牌中<color=#D1EEEE>「悲秋·收实者的梨樱草」</color>的数量的次数。",
+        "UseAp": 0,
+        "User": "",
+        "Effect_Target": "SE_T_S_AkiMinoriko_Boss_3",
+        "SKillExtendedItem": [
+            
+        ],
+        "SkillExtended": [
+            "AkiSister.S_AkiMinoriko_Boss_3"
+        ],
+        "Image_0": "S_AkiMinoriko_3\\S_AkiMinoriko_3_Image_0.png",
+        "Image_1": "S_AkiMinoriko_3\\S_AkiMinoriko_3_Image_1.png",
+        "Image_2": "S_AkiMinoriko_3\\S_AkiMinoriko_3_Image_2.png",
+        "PlusKeyWords": [
+            
+        ],
+        "Basic": false,
+        "EnemyPreview": true
+    }
+}

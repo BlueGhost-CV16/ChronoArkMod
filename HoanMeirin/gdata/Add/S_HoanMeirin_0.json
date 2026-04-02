@@ -1,0 +1,37 @@
+{
+    "S_HoanMeirin_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Target": "ally",
+        "NoDrop": false,
+        "Name": "虎劲",
+        "Description": "<color=#EE3B3B>蓄势</color>：优先抽取一个目标的技能，并额外给予1层[虎劲]与[闪避率增加]。",
+        "UseAp": 1,
+        "NotCount": true,
+        "Image_0": "S_HoanMeirin_0\\S_HoanMeirin_0_Image_0.png",
+        "Image_1": "S_HoanMeirin_0\\S_HoanMeirin_0_Image_1.png",
+        "Image_2": "S_HoanMeirin_0\\S_HoanMeirin_0_Image_2.png",
+        "Effect_Target": "SE_T_S_HoanMeirin_0",
+        "User": "HoanMeirin",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_0"
+        ],
+        "PlusKeyWords": [
+            "Charged"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

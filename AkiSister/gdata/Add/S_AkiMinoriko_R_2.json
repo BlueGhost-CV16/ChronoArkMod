@@ -1,0 +1,23 @@
+{
+    "S_AkiMinoriko_R_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Joey/Joey_6",
+        "Rare": true,
+        "Target": "all_enemy",
+        "NotCount": true,
+        "Name": "枯萎「谷物神的允诺」",
+        "Description": "如果自身拥有[谷物神的允诺]，额外施加1层<color=#42417B>[枯萎]</color>。",
+        "Image_0": "S_AkiMinoriko_R_2\\S_AkiMinoriko_R_2_Image_0.png",
+        "Image_1": "S_AkiMinoriko_R_2\\S_AkiMinoriko_R_2_Image_1.png",
+        "Image_2": "S_AkiMinoriko_R_2\\S_AkiMinoriko_R_2_Image_2.png",
+        "User": "AkiMinoriko",
+        "IgnoreTaunt": false,
+        "UseAp": 1,
+        "Effect_Target": "SE_T_S_AkiMinoriko_R_2",
+        "SkillExtended": [
+            "AkiSister.S_AkiMinoriko_R_2"
+        ],
+        "Effect_Self": "SE_S_S_AkiMinoriko_R_2"
+    }
+}

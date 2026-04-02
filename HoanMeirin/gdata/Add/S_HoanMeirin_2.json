@@ -1,0 +1,37 @@
+{
+    "S_HoanMeirin_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/Attack",
+        "Target": "enemy",
+        "Name": "红寸劲",
+        "Description": "如果暴击，根据造成的伤害的一半进行1次追加攻击。\n<color=#EE3B3B>蓄势</color>：获得致命，无视嘲讽与基础暴击率+10%。",
+        "UseAp": 2,
+        "User": "HoanMeirin",
+        "Effect_Target": "SE_T_S_HoanMeirin_2",
+        "Image_0": "S_HoanMeirin_2\\S_HoanMeirin_2_Image_0.png",
+        "Image_1": "S_HoanMeirin_2\\S_HoanMeirin_2_Image_1.png",
+        "Image_2": "S_HoanMeirin_2\\S_HoanMeirin_2_Image_2.png",
+        "NotCount": false,
+        "NODOD": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "Fatal": false,
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_2"
+        ],
+        "NoBasicSkill": false,
+        "Rare": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "Basic": false,
+        "Track": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "PlusKeyWords": [
+            "Charged"
+        ]
+    }
+}

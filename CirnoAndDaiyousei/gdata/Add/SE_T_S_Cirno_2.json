@@ -1,0 +1,13 @@
+{
+    "SE_T_S_Cirno_2": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 0,
+        "Buffs": [
+            "B_Cirno_T_1"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

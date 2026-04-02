@@ -1,0 +1,16 @@
+{
+    "B_AkiMinoriko_5_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_AkiMinoriko_5_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "秋色",
+        "Description": "自身使用带有X回合后弃牌的技能时，&c受到&a的&b（&d治疗力）点治疗。",
+        "LifeTime": 3,
+        "Icon": "B_AkiMinoriko_5_S\\B_AkiMinoriko_5_S_Icon.png"
+    }
+}

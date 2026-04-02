@@ -1,0 +1,23 @@
+{
+    "myKey": "Komachi_Onozuka",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Komachi_Onozuka\\Komachi_OnozukaBattleChar.png",
+        "offsetMax": {
+            "x": 831.636047,
+            "y": 411.1776
+        },
+        "offsetMin": {
+            "x": -928.489441,
+            "y": -1295.67285
+        },
+        "pivot": {
+            "x": 0.5275132,
+            "y": 0.75910157
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

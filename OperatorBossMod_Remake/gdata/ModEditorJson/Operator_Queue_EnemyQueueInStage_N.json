@@ -1,0 +1,11 @@
+{
+    "myKey": null,
+    "myField": "FieldEnemy",
+    "myValues": {
+        "Queue_Key": "Operator_Queue"
+    },
+    "MyChangeType": "EnemyQueueInStage",
+    "myKeys": [
+        
+    ]
+}

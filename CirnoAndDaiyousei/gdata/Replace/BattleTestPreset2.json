@@ -1,0 +1,63 @@
+{
+    "BattleTestPreset2": {
+        "_gdeSchema": "Preset",
+        "PartySkills": [
+            [
+                "S_Daiyousei_7",
+                "S_Daiyousei_7",
+                "S_Daiyousei_R_Ex"
+            ],
+            [
+                "S_Cirno_R_2",
+                "S_Cirno_R_2"
+            ],
+            [
+                "S_SilverStein_3",
+                "S_SilverStein_3",
+                "S_SilverStein_3"
+            ],
+            [
+                "S_Leryn_2",
+                "S_Leryn_2",
+                "S_Leryn_2",
+                "S_Leryn_2"
+            ]
+        ],
+        "Party": [
+            "Daiyousei",
+            "Cirno",
+            "SilverStein",
+            "Leryn"
+        ],
+        "PartyEquip": [
+            [
+                
+            ],
+            [
+                
+            ],
+            [
+                "Ilya_Sword_0",
+                "Ilya_Sword_1"
+            ],
+            [
+                
+            ]
+        ],
+        "PartyBasicSkill": [
+            "S_Daiyousei_2",
+            "S_Cirno_0",
+            "S_SilverStein_1",
+            "S_Leryn_2"
+        ],
+        "LucySkill": [
+            "S_Lucy_0",
+            "S_Cirno_Lucy3",
+            "S_Daiyousei_Lucy1"
+        ],
+        "Passive": [
+            "Daiyousei_Hope_Doll",
+            "LettyGift"
+        ]
+    }
+}

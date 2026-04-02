@@ -1,0 +1,22 @@
+{
+    "SE_T_S_Cirno_0": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 110,
+        "Buffs": [
+            "B_Cirno_0",
+            "B_Taunt"
+        ],
+        "BuffPlusTagPer": [
+            0,
+            20
+        ],
+        "DMG_Per": 49,
+        "DMG_Base": 0,
+        "HEAL_MaxHpPer": 0,
+        "HEAL_Per": 0,
+        "HEAL_Base": 0,
+        "CRI": 0,
+        "ForceHeal": false,
+        "ChainHeal": false
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "myKey": "Koakuma_Knight",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Koakuma_Knight\\Koakuma_KnightBattleChar.png",
+        "offsetMax": {
+            "x": 558.597351,
+            "y": 263.9612
+        },
+        "offsetMin": {
+            "x": -588.4733,
+            "y": -1265.46643
+        },
+        "pivot": {
+            "x": 0.5130227,
+            "y": 0.8274118
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

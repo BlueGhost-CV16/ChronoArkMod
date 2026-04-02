@@ -1,0 +1,17 @@
+{
+    "B_Youmu_P": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Youmu.B_Youmu_P",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "符卡",
+        "Description": "符卡层数：&a\n符卡能量：&b\n部分卡牌可以消耗符卡层数进行强化。",
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_P_Icon.png",
+        "AllyBuffEffect": "Assets/Images/Buff_UI/Animation/SC.prefab",
+        "MaxStack": 1
+    }
+}

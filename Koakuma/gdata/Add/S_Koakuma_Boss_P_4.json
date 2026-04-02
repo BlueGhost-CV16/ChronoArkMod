@@ -1,0 +1,35 @@
+{
+    "S_Koakuma_Boss_P_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Public/Public_0",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "「磷灰石的怠惰现象」",
+        "Description": "优先丢弃目标的1个技能（视为通过交换丢弃）。\n如果手中不存在可以丢弃的技能，额外获得2层“磷灰石的怠惰现象”。\n\n<color=#919191>不是魔法之书，而是普通的日记本。\n\nXXX遗留的书，只不过是日记本。\n\n那是带来契机的书，指导众人到达怀念昔日。</color>",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Boss_P_4"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Image_0": "S_Koakuma_P_4_1\\S_Koakuma_P_4_1_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png",
+        "Effect_Target": "SE_T_S_Koakuma_Boss_P_4",
+        "Effect_Self": "SE_S_S_Koakuma_Boss_P_4"
+    }
+}

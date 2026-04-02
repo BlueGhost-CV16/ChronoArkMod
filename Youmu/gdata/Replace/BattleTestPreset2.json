@@ -1,0 +1,65 @@
+{
+    "BattleTestPreset2": {
+        "_gdeSchema": "Preset",
+        "Party": [
+            "Youmu",
+            "Queen",
+            "Lian",
+            "Momori"
+        ],
+        "PartyBasicSkill": [
+            "S_Youmu_0",
+            "S_Queen_3",
+            "S_Lian_3",
+            "S_Momori_6"
+        ],
+        "PartySkills": [
+            [
+                "S_Youmu_5",
+                "S_Youmu_7",
+                "S_Youmu_5",
+                "S_Youmu_7",
+                "S_Youmu_7",
+                "S_Youmu_2",
+                "S_Youmu_2",
+                "S_Youmu_R_2"
+            ],
+            [
+                "S_Queen_3"
+            ],
+            [
+                "S_Lian_3",
+                "S_Lian_3",
+                "S_Lian_3",
+                "S_Lian_3"
+            ],
+            [
+                "S_Momori_4",
+                "S_Momori_4"
+            ]
+        ],
+        "PartyEquip": [
+            [
+                
+            ],
+            [
+                "Guitar"
+            ],
+            [
+                
+            ],
+            [
+                
+            ]
+        ],
+        "LucySkill": [
+            "S_Youmu_LucyD_1",
+            "S_Momori_Draw",
+            "S_Momori_Draw"
+        ],
+        "AP": 10,
+        "Passive": [
+            "MoneyBag_CasinoDLC"
+        ]
+    }
+}

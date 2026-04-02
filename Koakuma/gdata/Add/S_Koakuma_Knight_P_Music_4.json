@@ -1,0 +1,38 @@
+{
+    "S_Koakuma_Knight_P_Music_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "ally",
+        "Name": "间奏「伏瓦鲁魔法图书馆」",
+        "Description": "这个技能会额外指向所有「亡灵之书」。",
+        "UseAp": 1,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_Music_4"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_Music"
+        ],
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_Music_4",
+        "Effect_Self": "SE_S_S_Koakuma_Knight_P_Music_4",
+        "Image_0": "S_Koakuma_Knight_P_Music_4\\S_Koakuma_Knight_P_Music_4_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_Music_4\\S_Koakuma_Knight_P_Music_4_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_Music_4\\S_Koakuma_Knight_P_Music_4_Image_2.png"
+    }
+}

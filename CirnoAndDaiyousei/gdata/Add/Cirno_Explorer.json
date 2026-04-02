@@ -1,0 +1,19 @@
+{
+    "Cirno_Explorer": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "Cirno",
+        "_gdeType_Character": "Character",
+        "_gdeType_SkinName": "String",
+        "SkinName": "冰上的探险家",
+        "SkinDesc": "在某条时间线中琪露诺成长以后的模样。只要世界上还要未知的谜题，她的探索就永远不会止步。\n“探险家琪露诺。很想与你切磋一下呢！”",
+        "FaceSprite": "Cirno_Explorer\\Cirno_ExplorerBattleFace.png",
+        "CollectionSprite_Cover": "Cirno_Explorer\\Cirno_ExplorerCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "Cirno_Explorer\\Cirno_ExplorerCollectionSprite_SkillFace.png",
+        "CampSD": [
+            "Cirno_Explorer\\Cirno_ExplorerCampSD0.png",
+            "Cirno_Explorer\\Cirno_ExplorerCampSD1.png",
+            "Cirno_Explorer\\Cirno_ExplorerCampSD2.png",
+            "Cirno_Explorer\\Cirno_ExplorerCampSD3.png"
+        ]
+    }
+}

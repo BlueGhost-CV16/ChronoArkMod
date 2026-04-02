@@ -1,0 +1,18 @@
+{
+    "B_Koakuma_P_3_1_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_P_3_1_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "幽灵虚弱",
+        "Description": "对&a以外的目标造成的伤害与治疗效果减半。\n受到来自&a的&b次治疗后，解除该减益，并将自身学习的所有技能洗入抽牌库。",
+        "LifeTime": 0,
+        "Debuff": true,
+        "TagPer": 0,
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7icon/1_7 (75)"
+    }
+}

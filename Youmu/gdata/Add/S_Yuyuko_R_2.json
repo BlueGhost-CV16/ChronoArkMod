@@ -1,0 +1,20 @@
+{
+    "S_Yuyuko_R_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/ProgramMaster/Master_0",
+        "Target": "all_enemy",
+        "NoDrop": true,
+        "EnemyPreview": true,
+        "Name": "「反魂蝶 -五分咲-」",
+        "Description": "对命中的目标造成&a（75%攻击力）点可以暴击的痛苦伤害。",
+        "Effect_Target": "SE_T_S_Yuyuko_R_2",
+        "Image_0": "Assets/Images/Skill/S_Yuyuko_R_2/S_Yuyuko_R_2_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Yuyuko_R_2/S_Yuyuko_R_2_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Yuyuko_R_2/S_Yuyuko_R_2_Image_2.png",
+        "SkillExtended": [
+            "Youmu.S_Yuyuko_R_2"
+        ],
+        "Rare": true
+    }
+}

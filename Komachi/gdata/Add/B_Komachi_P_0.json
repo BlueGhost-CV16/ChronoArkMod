@@ -1,0 +1,12 @@
+{
+    "B_Komachi_P_0": {
+        "_gdeSchema": "Buff",
+        "Cantdisable": false,
+        "ClassName": "Komachi.B_Komachi_P_0",
+        "BuffTag": "null",
+        "Name": "被命中",
+        "Description": "",
+        "Icon": "B_Komachi_P_0\\B_Komachi_P_0_Icon.png",
+        "Hide": true
+    }
+}

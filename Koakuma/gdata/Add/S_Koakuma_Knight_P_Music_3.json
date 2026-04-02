@@ -1,0 +1,35 @@
+{
+    "S_Koakuma_Knight_P_Music_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Joey/Joey_4",
+        "Target": "all",
+        "Name": "交响「山魔王的宫殿」",
+        "Description": "",
+        "UseAp": 2,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_Music"
+        ],
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_Music_3",
+        "Effect_Self": "SE_S_S_Koakuma_Knight_P_Music_3",
+        "Image_0": "S_Koakuma_Knight_P_Music_3\\S_Koakuma_Knight_P_Music_3_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_Music_3\\S_Koakuma_Knight_P_Music_3_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_Music_3\\S_Koakuma_Knight_P_Music_3_Image_2.png"
+    }
+}

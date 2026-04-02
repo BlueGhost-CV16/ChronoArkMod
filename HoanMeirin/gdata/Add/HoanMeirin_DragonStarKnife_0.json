@@ -1,0 +1,12 @@
+{
+    "HoanMeirin_DragonStarKnife_0": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Legendary",
+        "name": "真品-<color=#FFD700>龙星</color>匕首",
+        "image": "Item\\HoanMeirin_DragonStarKnife_0_image.png",
+        "Description": "成功闪避后以60%攻击力反击攻击者并给予敌人命中率降低10%（<sprite=0>150%）的[散星]减益，持续4回合，最多叠加3层。\n\n<color=#919191>-镶嵌着金色五角星的匕首，散发出神秘的色泽，拥有一击必杀的力量。</color>",
+        "NoDrop": true,
+        "Off": false,
+        "Equip_Script": "HoanMeirin.HoanMeirin_DragonStarKnife_0"
+    }
+}

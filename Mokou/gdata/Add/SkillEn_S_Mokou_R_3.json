@@ -1,0 +1,9 @@
+{
+    "SkillEn_S_Mokou_R_3": {
+        "_gdeSchema": "SkillExtended",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "Name": "",
+        "ClassName": "Mokou.SkillEn_S_Mokou_R_3"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_Boss_P": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Koakuma.B_Koakuma_Boss_P",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "每抽取8个技能，追加释放1次倒计时为1的「谜之魔法书」行动。\n自身每有1次行动，受到的伤害降低15%。\n<Hard>血量降至49%后，立刻触发1次“另一个世界的魔盒”的重新抽取。\n随后在2个倒计时内，自身受到的所有伤害变为0，并恢复相当于伤害量的生命值。\n最多可以触发（存活的亡灵之书的数量+1）的次数，当前已触发&a次。</Hard>",
+        "Name": "迅捷剑技",
+        "Icon": "B_Koakuma_Boss_P\\B_Koakuma_Boss_P_Icon.png"
+    }
+}

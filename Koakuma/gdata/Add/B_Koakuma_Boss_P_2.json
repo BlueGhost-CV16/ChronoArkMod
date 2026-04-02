@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_Boss_P_2": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Boss_P_2",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "蓝宝石的存在证明",
+        "Description": "造成的治疗效果增加20%。\n\n<color=#919191>发着微弱蓝光的蓝宝石。\n<i>即使被所有人所忽视，蓝宝石依旧散发着自己的光芒。</i></color>",
+        "LifeTime": 4,
+        "Icon": "B_Koakuma_P_2_1\\B_Koakuma_P_2_1_Icon.png"
+    }
+}

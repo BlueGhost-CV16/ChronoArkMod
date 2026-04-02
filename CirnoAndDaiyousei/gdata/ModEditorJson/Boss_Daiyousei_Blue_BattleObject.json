@@ -1,0 +1,28 @@
+{
+    "myKey": "Boss_Daiyousei_Blue",
+    "myField": "BattleObject",
+    "myValues": {
+        "path": "Boss_Daiyousei_Blue\\Boss_Daiyousei_BlueMainImage.png",
+        "Animation": "None",
+        "Pivot": {
+            "x": 0.48472926,
+            "y": 0.0149650276
+        },
+        "Head": {
+            "x": 0.5214481,
+            "y": 0.86762
+        },
+        "Center": {
+            "x": 0.518303037,
+            "y": 0.597610235
+        },
+        "UI": {
+            "x": 0.4968495,
+            "y": -0.00500702858
+        }
+    },
+    "MyChangeType": "EnemyBattleObject",
+    "myKeys": [
+        
+    ]
+}

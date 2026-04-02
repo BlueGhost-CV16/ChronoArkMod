@@ -1,0 +1,12 @@
+{
+    "SkillEn_Daiyousei_2": {
+        "_gdeSchema": "SkillExtended",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "Name": "随机展示弃牌堆中2X个技能（不包括稀有技能），可以从中选择X个技能，将其置于牌库底（X为消耗的费用）。",
+        "Drop": true,
+        "EnforceString": "1费及以上的技能",
+        "NeedCharacter": "Daiyousei",
+        "ClassName": "CirnoAndDaiyousei.SkillEn_Daiyousei_2"
+    }
+}

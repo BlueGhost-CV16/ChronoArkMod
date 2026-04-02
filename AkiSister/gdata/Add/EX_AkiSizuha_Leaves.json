@@ -1,0 +1,7 @@
+{
+    "EX_AkiSizuha_Leaves": {
+        "_gdeSchema": "SkillKeyword",
+        "Name": "固有-<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>",
+        "Desc": "该技能始终带有<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>。"
+    }
+}

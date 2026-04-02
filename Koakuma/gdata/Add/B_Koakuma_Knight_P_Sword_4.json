@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_Knight_P_Sword_4": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Knight_P_Sword_4",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "魔元充盈",
+        "Description": "自身释放<color=#FF4500>剑技技能</color>时，消耗1层该增益并使其造成的伤害提升77%并获得2点<color=#ED8B9A>魔力</color>。",
+        "Icon": "Image/Buff/Skill_Icon_Pack/blue/blue_10",
+        "MaxStack": 3
+    }
+}

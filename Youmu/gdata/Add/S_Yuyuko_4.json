@@ -1,0 +1,32 @@
+{
+    "S_Yuyuko_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "all_ally",
+        "NoDrop": true,
+        "EnemyPreview": true,
+        "Name": "再迷「幻想乡的黄泉归」",
+        "Description": "在场上召唤一个幽灵。\nLunatic难度：额外召唤一个幽灵。",
+        "Effect_Target": "SE_T_S_Yuyuko_4",
+        "SkillExtended": [
+            "Youmu.S_Yuyuko_4"
+        ],
+        "Image_0": "Assets/Images/Skill/S_Yuyuko_4/S_Yuyuko_4_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Yuyuko_4/S_Yuyuko_4_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Yuyuko_4/S_Yuyuko_4_Image_2.png",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "UnknownTarget": false
+    }
+}

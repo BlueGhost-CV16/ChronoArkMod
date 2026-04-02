@@ -1,0 +1,13 @@
+{
+    "SE_T_S_Koakuma_Knight_P_MagicDevice_2": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 80,
+        "Buffs": [
+            "B_Koakuma_Boss_4"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

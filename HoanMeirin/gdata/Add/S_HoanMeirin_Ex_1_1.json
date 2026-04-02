@@ -1,0 +1,23 @@
+{
+    "S_HoanMeirin_Ex_1_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Lian/Lian_7",
+        "Target": "all_enemy",
+        "Description": "如果只有一个目标，必定暴击。\r\n如果暴击，重复释放两次。",
+        "Name": "极彩「彩光乱舞」",
+        "Effect_Target": "SE_T_S_HoanMeirin_Ex_1_1",
+        "Image_0": "S_HoanMeirin_Ex_1_1\\S_HoanMeirin_Ex_1_1_Image_0.png",
+        "Image_1": "S_HoanMeirin_Ex_1_1\\S_HoanMeirin_Ex_1_1_Image_1.png",
+        "Image_2": "S_HoanMeirin_Ex_1_1\\S_HoanMeirin_Ex_1_1_Image_2.png",
+        "UseAp": 1,
+        "PlusKeyWords": [
+            
+        ],
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_Ex_1_1"
+        ],
+        "NoDrop": true,
+        "NotCount": false
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "S_HoanMeirin_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Lian/Lian_7",
+        "Target": "all_enemy",
+        "NoDrop": false,
+        "Name": "彩雨",
+        "Description": "如果只有一个目标，必定暴击。\r\n<color=#EE3B3B>蓄势</color>：将该技能变为未<color=#EE3B3B>蓄势</color>状态，并升级为彩符「彩光风铃」。",
+        "Effect_Target": "SE_T_S_HoanMeirin_1",
+        "User": "HoanMeirin",
+        "UseAp": 1,
+        "Image_0": "S_HoanMeirin_1\\S_HoanMeirin_1_Image_0.png",
+        "Image_1": "S_HoanMeirin_1\\S_HoanMeirin_1_Image_1.png",
+        "Image_2": "S_HoanMeirin_1\\S_HoanMeirin_1_Image_2.png",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_1"
+        ],
+        "NotCount": false,
+        "PlusKeyWords": [
+            "Charged"
+        ],
+        "PlusSkillView": "S_HoanMeirin_Ex_1_0",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

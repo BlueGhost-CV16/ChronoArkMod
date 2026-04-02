@@ -1,0 +1,37 @@
+{
+    "S_AkiSizuha_R_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": true,
+        "Target": "Misc",
+        "NotCount": true,
+        "Name": "「金色传说」",
+        "Description": "「红叶共鸣」：为手中的所有技能增加<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>。\n减少手牌中所有带有<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>的技能1点费用消耗。",
+        "UseAp": 1,
+        "User": "AkiSizuha",
+        "PlusKeyWords": [
+            "EX_AkiSizuha_LeavesNeed"
+        ],
+        "Effect_Self": "SE_S_S_AkiSizuha_R_3",
+        "Image_0": "S_AkiSizuha_R_3\\S_AkiSizuha_R_3_Image_0.png",
+        "Image_1": "S_AkiSizuha_R_3\\S_AkiSizuha_R_3_Image_1.png",
+        "Image_2": "S_AkiSizuha_R_3\\S_AkiSizuha_R_3_Image_2.png",
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "AkiSister.S_AkiSizuha_R_3"
+        ]
+    }
+}

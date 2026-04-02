@@ -1,0 +1,23 @@
+{
+    "myKey": "Komachi",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Komachi\\KomachiBattleChar.png",
+        "offsetMax": {
+            "x": 593.4154,
+            "y": 404.6084
+        },
+        "offsetMin": {
+            "x": -459.8929,
+            "y": -950.1289
+        },
+        "pivot": {
+            "x": 0.436617553,
+            "y": 0.7013381
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

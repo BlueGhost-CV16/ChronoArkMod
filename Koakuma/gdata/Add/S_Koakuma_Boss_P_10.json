@@ -1,0 +1,31 @@
+{
+    "S_Koakuma_Boss_P_10": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flashy-hit-1",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "「■■■的因■■■」",
+        "Description": "<color=#919191>这本书已经残破不堪了……",
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Image_0": "S_Koakuma_P_10_1\\S_Koakuma_P_10_1_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png",
+        "Effect_Target": "SE_T_S_Koakuma_Boss_P_10"
+    }
+}

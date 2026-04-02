@@ -1,0 +1,29 @@
+{
+    "S_AkiSizuha_R_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Shield",
+        "Target": "all_ally",
+        "NotCount": true,
+        "Name": "秋符「悲寂秋月与少女之情」",
+        "Description": "如果自身拥有[秋意渐浓]，额外施加1层<color=#FF3030>[秋意]</color>。",
+        "UseAp": 2,
+        "User": "AkiSizuha",
+        "Rare": true,
+        "PlusKeyWords": [
+            "EX_AkiSizuha_Leaves"
+        ],
+        "SKillExtendedItem": [
+            "SE_AkiSizuha_P"
+        ],
+        "Effect_Target": "SE_T_S_AkiSizuha_R_1",
+        "Image_0": "S_AkiSizuha_R_1\\S_AkiSizuha_R_1_Image_0.png",
+        "Image_1": "S_AkiSizuha_R_1\\S_AkiSizuha_R_1_Image_1.png",
+        "Image_2": "S_AkiSizuha_R_1\\S_AkiSizuha_R_1_Image_2.png",
+        "SkillExtended": [
+            "AkiSister.S_AkiSizuha_R_1"
+        ],
+        "Basic": false,
+        "Effect_Self": "SE_S_S_AkiSizuha_R_1"
+    }
+}

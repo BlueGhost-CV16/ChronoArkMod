@@ -1,0 +1,13 @@
+{
+    "SE_T_S_Youmu_R_3": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 120,
+        "Buffs": [
+            "B_Youmu_Limit"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

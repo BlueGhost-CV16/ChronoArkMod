@@ -1,0 +1,27 @@
+Key,Type,Desc,Korean,English,Japanese,Chinese,Chinese-TW [zh-tw]
+BattleDia/HoanMeirin_normal,Text,,!!!,!!!,!!!,！！！,！！！
+BattleDia/HoanMeirin_sleep,Text,,ZZZ...,ZZZ...,ZZZ...,ZZZ……,ZZZ……
+BattleDia/SakuyaDia,Text,,...,...,...,……,……
+BattleDia/SunkedSkillDes,Text,,회수 : 덱 맨 밑으로 배치 할 스킬을 선택하세요.,,回収:デッキの一番下に置くスキルを選択する,回收：请选择置于牌库底的技能。,
+Character/HoanMeirin_Text_Battle_AllyND_0,Text,,무슨!,No way!?,そんな！ ,怎么会！,
+Character/HoanMeirin_Text_Battle_AllyND_1,Text,,이대로는 안되겠어……,This isn't looking good...,このままじゃ駄目ね......。,这样下去是不行的……,
+Character/HoanMeirin_Text_Battle_Cri_0,Text,,거기까지다!,Stop right there!,そこまでよ！,到此为止！,
+Character/HoanMeirin_Text_Battle_Cri_1,Text,,이걸로 끝이야!,This is the end!,これで終わりよ！,这样就结束了！,
+Character/HoanMeirin_Text_Battle_Cri_2,Text,,이건 어때?,How about this!,この一撃はどう？,这一击怎么样呢？,
+Character/HoanMeirin_Text_Battle_Healed_0,Text,,반격 개시!,It's time to strike back!,反撃開始！,反击开始！,
+Character/HoanMeirin_Text_Battle_Idle_0,Text,,흐아암~~~졸려……,Haa~~~ I'm sleepy...,はぁ〜〜〜眠い…。 ,哈~~~好困……,
+Character/HoanMeirin_Text_Battle_Kill_0,Text,,어? 벌써 끝이야?,Huh? Is it over already?,え？ もう終わりか？,欸？已经结束了吗~,
+Character/HoanMeirin_Text_Battle_Kill_1,Text,,"뭐, 이 정도지","Well, that's just how it is.",まあ、こんなものね。,嘛~也就这种程度吗~,
+Character/HoanMeirin_Text_Battle_ND_0,Text,,아팟……배수의 진!,Ouch... I'll fight to the end!,痛い......背水の陣だ！,好疼……背水阵！,
+Character/HoanMeirin_Text_Battle_ND_1,Text,,아직아직 끝이 아니라고!,It's not over yet!,まだまだ終わりじゃない！,远远还没结束！,
+Character/HoanMeirin_Text_Battle_Start_0,Text,,요괴던 인간이던 어떤 상대라도 막아주겠어!,"Youkai, Fairy, or whatever, I'll put a stop to anything that comes my way!",妖怪だろうと妖精だろうと、どんな相手が来ても止めて見せるわ！,不管是妖怪还是妖精，无论是谁我都会阻止的！,
+Character/HoanMeirin_Text_Battle_Start_1,Text,,나한테 맡겨~,Leave this to me.,私に任せなさい。,交给我吧~,
+Character/HoanMeirin_Text_Battle_Start_2,Text,,"자, 간다!",Here we go!,さあ、行くわよ！ ,那么——要上了！,
+Character/HoanMeirin_Text_Field_GetItem_0,Text,,준비가 중요하다고~,It's important to make preparations.,準備は大切ね。 ,准备是很重要的呢~,
+Character/HoanMeirin_Text_Field_Idle_0,Text,,환상향의 새벽은 무척이나 아름다워~,Gensokyo's sunrise is beautiful.,幻想郷の夜明けは美しい。,幻想乡的黎明，真美丽啊~,
+Character/HoanMeirin_Text_Field_Idle_1,Text,,환상향은 정말 좋은 곳이야~,"Gensokyo's a great place, isn't it?",幻想郷はいいところでしょう。,幻想乡真是一个好地方啊~,
+Character/HoanMeirin_Text_Field_Idle_2,Text,,우웅……따뜻한 날만 되면 졸립네……,Mmm~ Warm days make me sleepy...,いやー暖かい日は眠くなるなあ…。 ,呀……天气暖和的时候就开始困了……,
+Character/HoanMeirin_Text_Field_Potion_P_0,Text,,으응~그리운 맛이야,Mm. What a nostalgic taste.,うーん、懐かしい味です。,嗯~令人怀念的味道。,
+Character/HoanMeirin_Text_PharosLeader_0,Text,,그런 거였어……당신들은 바깥 세계에서 보낸 요괴들이야!,I get it... You're youkai sent from the outside world aren't you!,知っています......あなたたちは、外の世界から送り込まれた妖怪だと。,我知道了……你们都是太岁星君派来的妖怪走狗吧！,
+Character/HoanMeirin_Text_PharosLeader_1,Text,,어라! 여기는 어디지! 분명 요괴랑 싸우고 있었는데!,Huh?! Where am I? Wasn't I fighting a youkai?,あれ！ここはどこ！私は妖怪と戦っていたはず？ ,哇！这里是哪里！我不是在和太岁星君大战吗！,
+Character/HoanMeirin_Text_PharosLeader_2,Text,,"내가 이겼다, 요괴야! 내가 환상향을 지켰다!",I did it! I've protected Gensokyo!,勝ったのは私です！ これで幻想郷を守れた！,是我赢了，太岁星君！这样就能守护好幻想乡了！,

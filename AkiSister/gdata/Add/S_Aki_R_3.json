@@ -1,0 +1,34 @@
+{
+    "S_Aki_R_3": {
+        "_gdeSchema": "Skill",
+        "Category": "LucySkill",
+        "Particle": "Particle/Buff",
+        "Rare": true,
+        "Target": "all_ally",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "金秋「秋神姐妹的共舞」",
+        "UseAp": 1,
+        "Description": "放逐牌库、手牌、弃牌库中所有带有放逐的技能。随后，依据放逐的技能的数量：\r\n1.抽取X个技能（不会超过手牌上限）。\r\n2.恢复X点法力值（不会超过法力值上限）。\r\n3.生成X*4点的防护墙。\r\n4.超额治疗所有友军X点生命值。\r\n（X为放逐的技能的数量）\n<color=#919191>同时学习秋静叶的「金色传说」与秋穰子的「金色传说」后，在战斗开始时置入牌库底。</color>",
+        "Image_0": "S_Aki_R_3\\S_Aki_R_3_Image_0.png",
+        "Image_1": "S_Aki_R_3\\S_Aki_R_3_Image_1.png",
+        "Image_2": "S_Aki_R_3\\S_Aki_R_3_Image_2.png",
+        "User": "Lucy",
+        "LucyPartyDraw": "",
+        "SkillExtended": [
+            "AkiSister.S_Aki_R_3"
+        ]
+    }
+}

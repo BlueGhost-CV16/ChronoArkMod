@@ -1,0 +1,15 @@
+{
+    "B_Daiyousei_Hope_Tem": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_Hope_Tem",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "希望之心",
+        "Icon": "B_Daiyousei_Hope_Tem\\B_Daiyousei_Hope_Tem_Icon.png",
+        "Description": "暂时获得特殊稀有技能无名「已然忘却的妖精之乡」。"
+    }
+}

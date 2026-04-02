@@ -1,0 +1,75 @@
+Key,Type,Desc,Korean,English,Japanese,Chinese,Chinese-TW [zh-tw]
+BattleDia/DaiyouseiHouse/Cirno/End1,Text,,,Great Fairy! Let's go home together!,大妖精！一緒に帰ろう！,大妖精！我们一起回去吧！,大妖精！我們一起回去吧！
+BattleDia/DaiyouseiHouse/Cirno/End2,Text,,,Got it! Cirno-chan!,好き！チルノちゃん！,好！琪露诺酱！,好！琪露諾醬！
+BattleDia/DaiyouseiHouse/Cirno/Start1,Text,,,Great Fairy! I came to save you!,大妖精！助けに来たよ！,大妖精！我来救你啦！,大妖精！我來救你啦！
+BattleDia/DaiyouseiHouse/Cirno/Start2,Text,,,Ah! Cirno-chan...,ああ！チルノちゃん…,啊！琪露诺酱……,啊！琪露諾醬……
+BattleDia/DaiyouseiHouse/Cirno/Start3,Text,,,What are you doing! I won't allow you to lay a hand on our Fairy Princess!,何をしている！私たち妖精の王女に手を出すことは許さない！,你想做什么！不允许对我们的妖精公主动手！,你想做什麼！不允许對我們的妖精公主動手！
+BattleDia/DaiyouseiHouse/Cirno/Start4,Text,,,"If you insist on going forward, you'll have to step over our corpses first!",どうしても先に進みたいなら、まず我々の死体を踏み越えてみなさい！,如果你执意要前进，就先跨过我们的尸体吧！,如果你執意要前進，就先跨過我們的屍體吧！
+BattleDia/DaiyouseiHouse/Cirno/Start5,Text,,,"Wa-wa-wa, stop fighting!",わーわーわー、喧嘩しないで！,哇哇哇，不要吵架啊！,哇哇哇，不要吵架啊！
+BattleDia/DaiyouseiHouse/Daiyousei/Start1,Text,,,Huh... Should I not be standing here...,あれ…ここに立っているだけでいいって…,啊……我是不是不应该站在这里……,啊……我是不是不應該站在這裡……
+BattleDia/DaiyouseiHouse/Daiyousei/Start2,Text,,,"What! Great Fairy, you betrayed us!",どうして！大妖精、あなたは私たちを裏切った！,什么！大妖精，你背叛了我们！,什麼！大妖精，你背叛了我們！
+BattleDia/DaiyouseiHouse/Daiyousei/Start3,Text,,,Feel the wrath of the fairies!,妖精たちの怒りを受けてみろ。,感受一下妖精的怒火吧！,感受一下妖精的怒火吧！
+BattleDia/DaiyouseiHouse/Daiyousei/Start4,Text,,,"Wah-wah-wah, I'm sorry!",あわわわわ、ごめんなさい！,哇哇哇，对不起！,哇哇哇，對不起！
+BattleDia/DaiyouseiHouse/Normal/Start1,Text,,,Intruder! This is the territory of us fairies!,侵入者め！ここは私たち妖精の領域だ。,来者何人！这里可是我们妖精们的地盘。,來者何人！這裡可是我們妖精們的地盤。
+BattleDia/DaiyouseiHouse/Normal/Start2,Text,,,We can't let the intruder get away easily!,侵入者を簡単に逃がすわけにはいかない！,可不能轻易地放过入侵者呢！,可不能輕易地放過入侵者呢！
+BattleDia/DaiyouseiHouse/Normal/Start3,Text,,,"we, we shouldn't be doing this...",わたしたち、このままじゃダメだよ…,我，我们这样不好吧……,我、我們這樣不好吧……
+BattleDia/DaiyouseiHouse/Normal/Start4,Text,,,How did a fairy house get in the Land of Distortion?,歪みの地に妖精はどうやって来たんだ?,扭曲之地哪来的妖精小屋？,扭曲之地哪來的妖精小屋？
+BattleDia/DaiyouseiHouse/Normal/Start5,Text,,,We're just passing through......,ただ通りたいだけだ......,我们单纯只是路过而已……,我們單純只是路過而已……
+BattleDia/DaiyouseiHouse/Normal/Start6,Text,,,"No use talking, protect the Princess!",話しても無駄だ、王女を守れ！,多说无益，保护公主！,多說無益，保護公主！
+BattleDia/DaiyouseiHouse/Normal/Start7,Text,,,"Fairies, unite!",妖精たちよ、団結せよ！,妖精们啊，联合起来！,妖精們啊，聯合起來！
+BattleDia/DredgeDes,Text,,보물찾기 : 덱의 맨 위에 놓을 스킬을 선택하세요.,海底探査:デッキの一番上に置くスキルを選択する,海底探査:デッキの一番上に置くスキルを選択する,探底：请选择置于牌库顶的技能。,探底：可以將 1 個技能置於牌庫頂。
+BattleDia/LettyWhiterock/Normal/Change1,Text,,,"The blizzard howls, winter stagnates forever. This is——",風雪が唸り、冬が永遠に停滞する。 これは——,风雪呼啸，冬天永滞。这就是——,風雪呼嘯，冬天永滯。這就是——
+BattleDia/LettyWhiterock/Normal/Change2,Text,,,The Eternal Winter Incident!,永遠の冬の異変！,永 冬 异 变！,永 冬 異 變！
+BattleDia/LettyWhiterock/Normal/Start1,Text,,,Are you the ones trying to ruin this heavy snow!,あなた達はこの大雪を台無しにしたいの？,想要破坏这场大雪的就是你们吗！,想要破壞這場大雪的就是你們嗎！
+BattleDia/LettyWhiterock/Special/Start1,Text,,,M-Master? Why are you in a place like this...,し、師匠？なんでこんなところに…,师，师傅？你为什么会在这种地方……,師、師傅？你為什麼會在這種地方……
+BattleDia/LettyWhiterock/Special/Start2,Text,,,Huh? Since when did Cirno-chan become Letty's disciple?,ねえ？チルノちゃんはいつからレティお姉ちゃんの弟子になったの？,欸？琪露诺酱什么时候拜蕾蒂小姐为师了？,欸？琪露諾醬什麼時候拜蕾蒂小姐為師了？
+BattleDia/LettyWhiterock/Special/Start3,Text,,,"This never-ending snow, this silver-veiled garden... it's so hard to leave.......",この永遠に続く雪、この銀幕の園を離れるのは、とても辛いわ……。,这场永不停歇的雪，这片银装素裹的公园，真是不舍啊……,這場永不停歇的雪，這片銀裝素裹的公園，真是不捨啊……
+BattleDia/LettyWhiterock/Special/Start4,Text,,,It's a pity there's not much time left.,時間があまり残っていないのが残念ね。,可惜已经没多少时间了呢。,可惜已經沒多少時間了呢。
+BattleDia/LettyWhiterock/Special/Start5,Text,,,M-Master?,し、師匠？,师，师傅？,師、師傅？
+BattleDia/LettyWhiterock/Special/Start6,Text,,,"Sorry, this is the last lesson I can teach you.",ごめんなさい、これがあなたに教えられる最後のレッスンよ。,抱歉，这是我能教你们的最后一课。,抱歉，這是我能教你們的最後一課。
+BattleDia/LettyWhiterock/Special/Start7,Text,,,Try to stop me with all your might!,全力で私を止めてみなさい！,拼劲全力，来试着阻止我吧！,拼盡全力，來試著阻止我吧！
+BattleDia/SunkedSkillDes,Text,,회수 : 덱 맨 밑으로 배치 할 스킬을 선택하세요.,回収:デッキの一番下に置くス킬を選択する,回収:デッキの一番下に置くスキルを選択する,回收：请选择置于牌库底的技能。,回收：請選擇置於牌库底的技能。
+Character/Cirno_Explorer_PassiveDes,Text,,"턴 시작 시, 카드를 뽑기전<color=#6A5ACD>보물찾기</color>를 시전합니다. <color=#6A5ACD>지하 탐험</color>을 시전 할 때 마다""<color=#1E90FF>용기</color>”버프를 1중첩 자신에게 부여합니다.","At the start of the turn, before drawing cards, perform <color=#6A5ACD>Dredge</color> once. 
+Each time <color=#6A5ACD>Dredge</color> is performed, grant yourself 1 stack of ""<color=#1E90FF>Courage</color>"".",毎ターン、スキルを引く前に<color=#6A5ACD>海底探査</color>を1度発動する。<color=#6A5ACD>海底探査</color>を発動するたび、自身に<color=#1E90FF>勇気</color>を1ストック与える。,每回合抽牌前，进行一次<color=#6A5ACD>探底</color>。每次<color=#6A5ACD>探底</color>时，给予自身1层“<color=#1E90FF>勇气</color>”增益。,"每回合抽牌前，<color=#6A5ACD>探底</color> 1 次。
+每次<color=#6A5ACD>探底</color>時，獲得 1 層“<color=#1E90FF>勇气</color>”增益。"
+Character/Cirno_Explorer_PassiveName,Text,,응집된 용기의 힘,The Power of Converging Courage,集結する勇気,凝聚的勇气之力,凝聚的勇氣之力
+Character/Cirno_Explorer_SkinChange1,Text,,패시브 '호수 위의 빙정' 이 '응집된 용기의 힘'으로 변경됩니다.,Passive 'Ice Fairy of the Lake' is replaced by 'The Power of Converging Courage'.,パッシブ能力の「湖上の氷精」が「集結する勇気」に置き換えられる。,替换被动“湖上的冰精”为“凝聚的勇气之力”。,替換被動「湖上的冰精」為「凝聚的勇氣之力」。
+Character/Cirno_Explorer_SkinChange2,Text,,"희귀스킬 ""빙왕「프로스트 킹(Frost King)」""이 ""「끝없는 탐험」""으로 변경됩니다.","Rare Skill """"Ice King """"Frost King"""""""" is replaced by """"""""Perpetual Exploration"""""""".""",レアスキル「氷王-フロストキング」が「探符-らすとりさーち」に置き換えられる。,替换稀有技能“冰王「Frost King」”为“探符「不懈探索」”。,替換稀有技能「冰王「Frost King」」為「探符「不懈探索」」。
+Character/Cirno_Explorer_SkinChange3,Text,,"일반스킬 ""요부「요정의  장난!」""이 ""탐부「탐측분석」""으로 변경됩니다.","Normal Skill """"Youma Sign """"Fairy's Prank!"""""""" is replaced by """"""""Probe Sign """"Probing Analysis"""""""".""",専用スキル「氷符-アイシクルフォール」が「探符-だうじんぐとあならいず」に置き換えられる。,替换普通技能“妖符「妖精的恶作剧！」”为“探符「探测分析」”。,替換普通技能「妖符「妖精的惡作劇！」」為「探符「探测分析」」。
+Character/Cirno_Text_Battle_AllyND_0,Text,,으응..아냐…！,Ugh.. No…!,うそー......！,不是吧……！,不是吧……！
+Character/Cirno_Text_Battle_Cri_0,Text,,"하하, 잡았다~","Haha, gotcha~",ふふーん、使っちゃうよ！,呵呵，抓住你了~,呵呵，抓住你了～
+Character/Cirno_Text_Battle_Cri_1,Text,,그럼 이건 어때！,Then how about this!,この一撃ならどうだ！,这一击又如何呢！,這一擊又如何呢！
+Character/Cirno_Text_Battle_Cri_2,Text,,"얼리지도 못하는 주제에
+잘난 척하지 말라고!",Don't act all high and mighty when you can't even freeze me!,これでも食らえ！,吃我这一招吧！,吃我這一招吧！
+Character/Cirno_Text_Battle_Healed_0,Text,,나는 지지않아！최강인걸！,I won't lose! I'm the strongest!,あたいは負けないぞ！,我可不会认输的哦！,我可不會認輸的哦！
+Character/Cirno_Text_Battle_Healed_1,Text,,나 지금 진지해！,I'm serious now!,本気で行くよ！,我要认真起来了！,我要認真起來了！
+Character/Cirno_Text_Battle_Idle_0,Text,,무엇을 얼려볼까나~,What should I freeze~,何を凍らせればいいの。,要把什么东西冻上好呢~,要把什麼東西凍上好呢～
+Character/Cirno_Text_Battle_Kill_0,Text,,당연한거야~,Only natural~,当然の結果！,理所应当~,理所應當～
+Character/Cirno_Text_Battle_Kill_1,Text,,"약하네~
+준비운동의 준비도 안 돼!",Too weak~ Not even a warm-up!,楽勝楽勝。,轻轻松松~,輕輕鬆鬆～
+Character/Cirno_Text_Battle_ND_0,Text,,"아파..,",Ouch..,いててててて......。,疼疼疼……,疼疼疼……
+Character/Cirno_Text_Battle_ND_1,Text,,녹아버릴 것 같아...,I think I'm melting...,溶けちゃいそう......。,要融化了……,要融化了……
+Character/Cirno_Text_Battle_Start_0,Text,,환상향 요정의 힘 맛보라구！,Taste the power of a Gensokyo fairy!,幻想郷の妖精の力、見せてやるんだから！,见识一下幻想乡妖精的力量吧！,見識一下幻想鄉妖精的力量吧！
+Character/Cirno_Text_Battle_Start_1,Text,,이기는건 나야！,I'm the one who'll win!,最後に勝つのはあたい！,最后会胜出的，是我！,最後會勝出的，是我！
+Character/Cirno_Text_Field_GetItem_0,Text,,"이거, 얼려버려도 될까나~",I wonder if I can freeze this~,これ凍らせてもいい？,我能把这个东西冻上吗~,我能把這個東西凍住嗎～
+Character/Cirno_Text_Field_Idle_0,Text,,"빙수, 같이 먹을래？","Shaved ice, want to eat together?",かき氷、一緒に食べる？,刨冰，一起吃吗？,刨冰，一起吃嗎？
+Character/Cirno_Text_Field_Potion_P_0,Text,,"헤헤, 군고구마 맛있어~","Hehe, roasted sweet potatoes are delicious~",えへへ、焼き芋っておいしいよねー。,嘿嘿嘿，烤红薯真好吃啊~,嘿嘿嘿，烤红薯真好吃啊～
+Character/Cirno_Text_PharosLeader_0,Text,,"이 몸, 최강！",I'm the strongest!,あたい最強！,我是最强的！,我是最強的！
+Character/Cirno_Text_PharosLeader_1,Text,,감기 걸리지 마！,Don't catch a cold!,風邪なんてひくなよ！,可不要感冒了哦！,可不要感冒了哦！
+Character/Cirno_Text_PharosLeader_2,Text,,나는 최강이네 !,This is my power!,これがあたいの力！,这就是我的力量！,這就是我的力量！
+Character/Daiyousei_Hope_PassiveDes,Text,,"적이 아군을 대상으로 삼을 때마다 해당 아군에게 “<color=#00FF7F>다이쨩의지원</color>”이 있으면 1중첩을 소모하고 <b>적이 행동을 취하기 전에 공격</b>하여 (39% + 자신의""<color=#00FA9A>희망</color>"" 중첩 * 공격력 10%)의 피해량으로 반격하고, 자신에게 ""<color=#00FA9A>희망</color>"" 을 1중첩 부여합니다.","Whenever an enemy targets an ally, if that ally has ""<color=#00FF7F>Daiyousei's Support</color>"", consume 1 stack and <b>attack before the enemy acts</b>, countering for (39% + 10% of ATK per stack of self's ""<color=#00FA9A>Hope</color>"") damage, and grant self 1 stack of ""<color=#00FA9A>Hope</color>"".",敵が味方を対象とするたび、その味方が<color=#00FF7F>大妖精の加護</color>を持つ場合、1ストック消費してそれに<b>先制</b>して（39%+自身が持つ<color=#00FA9A>希望</color>のストック数*攻撃力の10%）のダメージで反撃を行い、自身に<color=#00FA9A>希望</color>を1ストック与える。,每当敌人瞄准友军时，如果其有“<color=#00FF7F>大酱的照料</color>”，消耗1层并<b>抢先在敌人行动前</b>攻击，对其进行（39%+自身“<color=#00FA9A>希望</color>”层数*10%攻击力）点伤害的反击，并给予自己1层“<color=#00FA9A>希望</color>”增益。,每當敵人瞄準友軍時，若該友軍有“<color=#00FF7F>大醬的照料</color>”，則減少 1 層，並使大妖精<b>搶先在敵人行動前</b>反擊：，造成（攻擊力的（39%+10%*自身“<color=#00FA9A>希望</color>”層數））點傷害，並獲得 1 層“<color=#00FA9A>希望</color>”增益。
+Character/Daiyousei_Hope_PassiveName,Text,,퍼져나가는 희망의 힘,The Power of Overflowing Hope,溢れ出る希望,爆发的希望之力,爆發的希望之力
+Character/Daiyousei_Hope_SkinChange1,Text,,패시브 '자연의요정'이 '퍼져나가는 희망의 힘'으로 변경됩니다.,Passive 'Nature Fairy' is replaced by 'The Power of Overflowing Hope'.,パッシブ能力の「自然の妖精」が「溢れ出る希望」に置き換えられる。,替换被动“自然的妖精”为“爆发的希望之力”。,替換被動「自然的妖精」為「爆發的希望之力」。
+Character/Daiyousei_Hope_SkinChange2,Text,,"희귀스킬 ""무명「무명의요정공주」""가 ""희망황「희망향」""으로 변경됩니다.","Rare Skill ""Nameless 「Nameless Fairy Princess」"" is replaced by ""Hope Emperor 「Hope Land」"".",専用スキル「無名-名も無き妖精の王女」が「希望皇-希望郷」に置き換えられる。,替换稀有技能“无名「无名的妖精公主」”为“希望皇「希望乡」。,替換稀有技能「無名「無名的妖精公主」」為「希望皇「希望鄉」」。
+Character/Daiyousei_Hope_SkinChange3,Text,,"일반스킬 ""치유「온화한 요정의 마음」""이 ""희망「불타는 희망의 힘」""으로 변경됩니다.","Normal Skill ""Healing 「Gentle Fairy's Heart」"" is replaced by ""Hope 「Burning Power of Hope」"".",専用スキル「治癒-優しき妖精の心」が「希望-燃える希望の力」に置き換えられる。,替换普通技能“治愈「温婉的妖精之心」”为“希望「灼热的希望之力」”。,替換普通技能「治癒「溫婉的妖精之心」」為「希望「灼熱的希望之力」」。
+Character/Daiyousei_Text_Battle_Cri_0,Text,,이건 어떠신가요！,How about this!,これはどうですか！,这样如何！,這樣如何！
+Character/Daiyousei_Text_Battle_Idle_0,Text,,음.. 적이 있는거 같아요！,Hm.. I think there are still enemies!,えーと、まだまだいるみたいですね！,嗯……好像还有敌人啊！,嗯……好像還有敵人啊！
+Character/Daiyousei_Text_Battle_Kill_0,Text,,도망가지 못하게 할게요！,I won't let you escape!,逃がしませんよ！,不会让你逃走的哦！,不會讓你逃走的哦！
+Character/Daiyousei_Text_Battle_ND_0,Text,,여러분，죄송합니다....조금만..쉴..게요。,"Everyone, I'm sorry...... Let me rest for a bit...",みんな、ごめんなさい…一回休みです。,大家，对不起......让我先休息一会。,大家，對不起......讓我先休息一會。
+Character/Daiyousei_Text_Battle_Start_0,Text,,우와앗，길을 막으면 안되요!!  비켜주세요！,"Whoa, don't block the way!! Please move aside!",わー、邪魔しないで。どいてください！,哇哇，别挡路~。快让开！,哇哇，别擋路～快讓開！
+Character/Daiyousei_Text_Field_GetItem_0,Text,,이것이 바로 자연의 은혜라는걸까요？,Is this what they call nature's bounty?,これは自然の恵みでしょうか？,这就是所谓的自然的恩惠吗？,這就是所謂的自然的恩惠嗎？
+Character/Daiyousei_Text_Field_Idle_0,Text,,이렇게 여유로운 시간을 보낼 수 있다니.. 행복한 하루네요。,Spending time leisurely like this is quite enjoyable.,こうしてのんびり過ごす楽しいですよ。,像这样悠闲度日也是挺愉快的。,像這樣悠閒度日也是挺愉快的。
+Character/Daiyousei_Text_Field_Potion_P_0,Text,,후우......뭔가 달콤한게 먹고 싶네요~,Phew...... I want to eat something sweet~,ふぅ、何か甘いものが食べたいなあ。,呼......好想吃什么甜的东西啊~,呼......好想吃什麼甜的東西啊～
+Character/Daiyousei_Text_PharosLeader_0,Text,,뭔가 힘이 솟는 것 같아요！,I feel power welling up!,なんだか力が湧いてくる！,总感觉有力量涌出来了！,總感覺有力量湧出來了！
+Character/Daiyousei_Text_PharosLeader_1,Text,,흑..흐윽，제가 부족해서.. 여러분의 짐이 되어버렸어요......죄송해요..죄송해요..,"Sniff.. Sob, because I'm lacking.. I've become a burden to everyone...... I'm sorry.. I'm sorry..",足を引っ張ってしまったでしょうか......。ごめんなさい。,呜呜，我是不是拖后腿了......对不起。,嗚嗚……我是不是拖後腿了？對不起……
+Character/Skin_Unlock,Text,,,Use Cirno and Daiyousei to meet the special victory condition in the battle against Letty White Rock.,チルノと大妖精を使用して、レティ・ホワイトロック戦で特殊勝利条件を満たす。,使用琪露诺与大妖精，和蕾蒂战斗中达成特殊条件后解锁。,使用琪露諾與大妖精，在與蕾蒂的戰鬥中達成特殊條件以解鎖。

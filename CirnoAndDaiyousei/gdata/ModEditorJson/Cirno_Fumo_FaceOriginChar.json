@@ -1,0 +1,23 @@
+{
+    "myKey": "Cirno_Fumo",
+    "myField": "FaceOriginChar",
+    "myValues": {
+        "path": "Cirno_Fumo\\Cirno_FumoFaceOriginChar.png",
+        "offsetMax": {
+            "x": 195.425964,
+            "y": 169.6425
+        },
+        "offsetMin": {
+            "x": -193.972717,
+            "y": -293.009338
+        },
+        "pivot": {
+            "x": 0.494538724,
+            "y": 0.621709943
+        }
+    },
+    "MyChangeType": "FaceOriginChar",
+    "myKeys": [
+        
+    ]
+}

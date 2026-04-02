@@ -1,0 +1,41 @@
+{
+    "S_Koakuma_Lucy_1": {
+        "_gdeSchema": "Skill",
+        "Category": "LucySkill",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "Name": "「小恶魔」",
+        "Description": "抽取2个技能。\r\n如果小恶魔存活，进行1次<color=#7A7AFF>魔法书收集</color>，随后进行1次<color=#46E178>阅读</color>。\r\n\r\n<color=#1E8C62>解读</color>：使用时，额外抽取1个技能。\r\n\r\n<i><color=#919191>我的名字？呵呵，我的名字就是小恶魔呀~</color></i>",
+        "PlusKeyWords": [
+            "Koakuma_MagicBook_Collect",
+            "Koakuma_Read",
+            "Koakuma_Readed"
+        ],
+        "User": "LucyDraw",
+        "LucyPartyDraw": "Koakuma",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Lucy_1"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Image_0": "S_Koakuma_Lucy_1\\S_Koakuma_Lucy_1_Image_0.png",
+        "Image_1": "S_Koakuma_Lucy_1\\S_Koakuma_Lucy_1_Image_1.png",
+        "Image_2": "S_Koakuma_Lucy_1\\S_Koakuma_Lucy_1_Image_2.png"
+    }
+}

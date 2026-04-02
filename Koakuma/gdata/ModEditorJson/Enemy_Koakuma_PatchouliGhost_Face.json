@@ -1,0 +1,23 @@
+{
+    "myKey": "Enemy_Koakuma_PatchouliGhost",
+    "myField": "Face",
+    "myValues": {
+        "path": "Enemy_Koakuma_PatchouliGhost\\Enemy_Koakuma_PatchouliGhostFace.png",
+        "offsetMax": {
+            "x": 807.5027,
+            "y": 329.771851
+        },
+        "offsetMin": {
+            "x": -1010.65076,
+            "y": -1728.07361
+        },
+        "pivot": {
+            "x": 0.554748952,
+            "y": 0.8370327
+        }
+    },
+    "MyChangeType": "Face",
+    "myKeys": [
+        
+    ]
+}

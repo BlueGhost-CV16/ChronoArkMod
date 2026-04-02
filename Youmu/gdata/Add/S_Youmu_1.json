@@ -1,0 +1,36 @@
+{
+    "S_Youmu_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Charon/ShadowPriest_7",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": true,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": true,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "凭依之缚",
+        "Description": "命中时，选择一个效果触发：\n-对目标施加持续4回合的嘲讽。\n-使自己在本回合内无视嘲讽。\n",
+        "UseAp": 1,
+        "User": "Youmu",
+        "Effect_Target": "SE_T_S_Youmu_1",
+        "Image_0": "Assets/Images/Skill/S_Youmu_1/S_Youmu_1_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_1/S_Youmu_1_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_1/S_Youmu_1_Image_2.png",
+        "Effect_Self": "SE_S_S_Youmu_1",
+        "PlusSkillView": "S_Youmu_1_0",
+        "SkillExtended": [
+            "Youmu.S_Youmu_1"
+        ]
+    }
+}

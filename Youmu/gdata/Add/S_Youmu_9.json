@@ -1,0 +1,41 @@
+{
+    "S_Youmu_9": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Ilya/Ilya_4",
+        "Target": "enemy",
+        "NotCount": true,
+        "Name": "断想剑「草木成佛斩」",
+        "Description": "<color=#EfC0CB>符卡升级：3——断灵剑「成佛得脱斩」</color>\n每消耗1层符卡层数，手中的这张牌费用-1。\n此技能如果没暴击时，将造成痛苦伤害。相反，将无视敌人的防御力并造成20%额外伤害。",
+        "UseAp": 4,
+        "Effect_Target": "SE_T_S_Youmu_9",
+        "IgnoreTaunt": true,
+        "PlusKeyWords": [
+            "Card"
+        ],
+        "User": "Youmu",
+        "SkillExtended": [
+            "Youmu.S_Youmu_9"
+        ],
+        "Track": true,
+        "Image_0": "Assets/Images/Skill/S_Youmu_9/S_Youmu_9_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_9/S_Youmu_9_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_9/S_Youmu_9_Image_2.png",
+        "PlusSkillView": "S_Youmu_Ex_9",
+        "NoDrop": false,
+        "Fatal": true,
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SKillExtendedItem": [
+            "SE_Youmu_9"
+        ]
+    }
+}

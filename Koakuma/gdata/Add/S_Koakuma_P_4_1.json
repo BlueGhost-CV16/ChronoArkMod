@@ -1,0 +1,34 @@
+{
+    "S_Koakuma_P_4_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": false,
+        "Target": "ally",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "「磷灰石的怠惰现象」",
+        "Description": "<color=#919191>不是魔法之书，而是普通的日记本。\n\nXXX遗留的书，只不过是日记本。\n\n那是带来契机的书，指导众人到达怀念昔日。</color>",
+        "SkillExtended": [
+            "Koakuma.Skill_Extended_SelectBook"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Effect_Target": "SE_T_S_Koakuma_P_4_1",
+        "Image_0": "S_Koakuma_P_4_1\\S_Koakuma_P_4_1_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png"
+    }
+}

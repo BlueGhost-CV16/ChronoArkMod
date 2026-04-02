@@ -1,0 +1,14 @@
+{
+    "B_Youmu_Hakurouken_T": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Youmu_Hakurouken_T",
+        "BuffTag": "null",
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_Hakurouken_T_Icon.png",
+        "Name": "白楼剑",
+        "Description": "",
+        "Hide": true,
+        "Debuff": true,
+        "TagPer": 0,
+        "MaxStack": 8
+    }
+}

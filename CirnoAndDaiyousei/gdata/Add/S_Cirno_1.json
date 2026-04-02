@@ -1,0 +1,32 @@
+{
+    "S_Cirno_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/SnowGiant_1",
+        "Target": "all_enemy",
+        "NotCount": true,
+        "Name": "冰符「Icicle Fall」",
+        "Description": "",
+        "UseAp": 1,
+        "Effect_Target": "SE_T_S_Cirno_1",
+        "Effect_Self": "SE_S_S_Cirno_1",
+        "Image_0": "S_Cirno_1\\S_Cirno_1_Image_0.png",
+        "Image_1": "S_Cirno_1\\S_Cirno_1_Image_1.png",
+        "Image_2": "S_Cirno_1\\S_Cirno_1_Image_2.png",
+        "User": "Cirno",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

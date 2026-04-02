@@ -1,0 +1,10 @@
+{
+    "B_Daiyousei_Blue_P": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_Blue_P",
+        "BuffTag": "null",
+        "Name": "无名的妖精骑士",
+        "Description": "受到攻击后，给予攻击者1层<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益。",
+        "Icon": "B_Daiyousei_Blue_P\\B_Daiyousei_Blue_P_Icon.png"
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "S_Koakuma_7": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/Boss/BombClown_1",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": true,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "魔法「杰克爆弹」",
+        "Description": "倒计时期间，每使用一个费用消耗为0的技能，<color=#ED8B9A>魔力1</color>：立即向随机敌人释放该技能的复制。",
+        "User": "Koakuma",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_7"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Magic"
+        ],
+        "Effect_Target": "SE_T_S_Koakuma_7",
+        "UseAp": 1,
+        "Counting": 3,
+        "Image_0": "S_Koakuma_7\\S_Koakuma_7_Image_0.png",
+        "Image_1": "S_Koakuma_7\\S_Koakuma_7_Image_1.png",
+        "Image_2": "S_Koakuma_7\\S_Koakuma_7_Image_2.png"
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "Koakuma_Maid": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "Koakuma",
+        "SkinName": "红魔馆的女仆-小恶魔",
+        "SkinDesc": "虽然小恶魔并不需要打理红魔馆，但是作为其中的一名员工，穿着女仆装也是很合理的吧。\n“帕秋莉大人！早上了哦，该起床了哦~”",
+        "FaceSprite": "Koakuma_Maid\\Koakuma_MaidBattleFace.png",
+        "CampSD": [
+            "Koakuma_Maid\\Koakuma_MaidCampSD0.png",
+            "Koakuma_Maid\\Koakuma_MaidCampSD1.png",
+            "Koakuma_Maid\\Koakuma_MaidCampSD2.png",
+            "Koakuma_Maid\\Koakuma_MaidCampSD3.png"
+        ],
+        "VFXChangeSkill": [
+            "S_Koakuma_5_Maid"
+        ]
+    }
+}

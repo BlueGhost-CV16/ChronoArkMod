@@ -1,0 +1,16 @@
+{
+    "B_AkiMinoriko_6_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_AkiMinoriko_6_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "丰收象征",
+        "LifeTime": 2,
+        "Icon": "B_AkiMinoriko_6_S\\B_AkiMinoriko_6_S_Icon.png",
+        "Description": ""
+    }
+}

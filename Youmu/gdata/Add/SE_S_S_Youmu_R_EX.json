@@ -1,0 +1,11 @@
+{
+    "SE_S_S_Youmu_R_EX": {
+        "_gdeSchema": "SkillEffect",
+        "Buffs": [
+            "B_Youmu_R_EX"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

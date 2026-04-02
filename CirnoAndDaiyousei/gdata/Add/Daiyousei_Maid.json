@@ -1,0 +1,20 @@
+{
+    "Daiyousei_Maid": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "Daiyousei",
+        "_gdeType_Character": "Character",
+        "_gdeType_SkinName": "String",
+        "SkinName": "妖精女仆-大妖精",
+        "SkinDesc": "在咲夜的热情邀请下，大妖精于红魔馆暂时担任妖精女仆时所穿的女仆装。虽然只是一段短暂的时光，但大妖精的认真负责让咲夜和蕾米莉亚都赞不绝口。",
+        "FaceSprite": "Daiyousei_Maid\\Daiyousei_MaidBattleFace.png",
+        "CollectionSprite_Cover": "Daiyousei_Maid\\Daiyousei_MaidCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "Daiyousei_Maid\\Daiyousei_MaidCollectionSprite_SkillFace.png",
+        "CampSD": [
+            "Daiyousei\\DaiyouseiCampSD0.png",
+            "Daiyousei\\DaiyouseiCampSD1.png",
+            "Daiyousei\\DaiyouseiCampSD2.png",
+            "Daiyousei\\DaiyouseiCampSD3.png"
+        ],
+        "UnlockString": "???"
+    }
+}

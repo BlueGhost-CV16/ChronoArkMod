@@ -1,0 +1,14 @@
+{
+    "SkillEn_Youmu_0": {
+        "_gdeSchema": "SkillExtended",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "Name": "<color=#4D5AAF>符卡消耗：1</color>——恢复1点费用，往手中加入1张柄击，附带放逐。",
+        "Des": "",
+        "Drop": true,
+        "EnforceString": "<sprite name=비용1><sprite name=이상>",
+        "NeedCharacter": "Youmu",
+        "Particle": "",
+        "ClassName": "Youmu.SkillEn_Youmu_0"
+    }
+}

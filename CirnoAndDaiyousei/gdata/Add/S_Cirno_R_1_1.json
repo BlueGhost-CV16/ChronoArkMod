@@ -1,0 +1,15 @@
+{
+    "S_Cirno_R_1_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/ST4/Guard_2_0",
+        "Target": "enemy",
+        "IgnoreTaunt": true,
+        "Name": "冰冻反击",
+        "Track": true,
+        "Effect_Target": "SE_T_S_Cirno_R_1_1",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Cirno_R_1_1"
+        ]
+    }
+}

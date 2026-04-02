@@ -1,0 +1,16 @@
+{
+    "B_Youmu_Ex_LucyD_1": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Youmu_Ex_LucyD_1",
+        "BuffTag": "null",
+        "Name": "恶魂",
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_Ex_LucyD_1_Icon.png",
+        "Description": "本回合内，每次发动“拔刀术”时，获得一次交换机会。",
+        "LifeTime": 1,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

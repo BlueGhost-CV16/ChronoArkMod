@@ -1,0 +1,37 @@
+{
+    "S_Cirno_8": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Ilya/Ilya_6",
+        "Target": "all_enemy",
+        "Name": "冻符「Minus K」",
+        "Description": "<color=#6A5ACD>探底</color>1次。\n如果指向的目标已经处于<color=#00BFFF>冻结</color>，解除<color=#00BFFF>冻结</color>并施加“过冷”。",
+        "UseAp": 1,
+        "Effect_Target": "SE_T_S_Cirno_8",
+        "NoBasicSkill": false,
+        "Image_0": "S_Cirno_8\\S_Cirno_8_Image_0.png",
+        "Image_1": "S_Cirno_8\\S_Cirno_8_Image_1.png",
+        "Image_2": "S_Cirno_8\\S_Cirno_8_Image_2.png",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Cirno_8"
+        ],
+        "User": "Cirno",
+        "NotCount": false,
+        "IgnoreTaunt": false,
+        "Track": false,
+        "PlusKeyWords": [
+            "Dredge"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "Except": false,
+        "Basic": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

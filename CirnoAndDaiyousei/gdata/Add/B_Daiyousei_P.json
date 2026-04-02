@@ -1,0 +1,15 @@
+{
+    "B_Daiyousei_P": {
+        "_gdeSchema": "Buff",
+        "Hide": true,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_P",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "大酱的援护",
+        "Icon": "B_Daiyousei_P\\B_Daiyousei_P_Icon.png",
+        "Description": ""
+    }
+}

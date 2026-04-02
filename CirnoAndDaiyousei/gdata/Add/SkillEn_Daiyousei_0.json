@@ -1,0 +1,13 @@
+{
+    "SkillEn_Daiyousei_0": {
+        "_gdeSchema": "SkillExtended",
+        "Name": "当任意友军拥有“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”增益时，恢复1点法力值。释放时对全体非濒死目标造成1点痛苦伤害，之后由大妖精对所有友军进行1次10%治疗力的治疗。",
+        "Des": "",
+        "Drop": true,
+        "EnforceString": "1费及以上的技能",
+        "NeedCharacter": "Daiyousei",
+        "ClassName": "CirnoAndDaiyousei.SkillEn_Daiyousei_0",
+        "AlwaysParticle": false,
+        "IsOnesInit": false
+    }
+}

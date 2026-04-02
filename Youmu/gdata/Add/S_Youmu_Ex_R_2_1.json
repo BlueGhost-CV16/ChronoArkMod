@@ -1,0 +1,21 @@
+{
+    "S_Youmu_Ex_R_2_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Priest/Priest_new_1",
+        "Target": "enemy",
+        "NotCount": true,
+        "NoDrop": true,
+        "IgnoreTaunt": true,
+        "NoBasicSkill": true,
+        "Track": true,
+        "Fatal": true,
+        "Name": "空观剑「六根清净斩」-终式",
+        "Description": "",
+        "Effect_Target": "SE_T_S_Youmu_Ex_R_2_1",
+        "Image_0": "Assets/Images/Skill/S_Youmu_Ex_R_2_1/S_Youmu_Ex_R_2_1_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_Ex_R_2_1/S_Youmu_Ex_R_2_1_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_Ex_R_2_1/S_Youmu_Ex_R_2_1_Image_2.png",
+        "Rare": true
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "myKey": "Enemy_Koakuma_GhostBook",
+    "myField": "Face",
+    "myValues": {
+        "path": "Enemy_Koakuma_GhostBook\\Enemy_Koakuma_GhostBookFace.png",
+        "pivot": {
+            "x": 0.5,
+            "y": 0.5
+        },
+        "offsetMin": {
+            "x": -114.729263,
+            "y": -89.60038
+        },
+        "offsetMax": {
+            "x": 110.665161,
+            "y": 78.42092
+        }
+    },
+    "MyChangeType": "Face",
+    "myKeys": [
+        
+    ]
+}

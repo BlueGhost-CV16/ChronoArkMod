@@ -1,0 +1,16 @@
+{
+    "B_Daiyousei_Hope_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_Hope_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "<color=#00FA9A>希望</color>",
+        "MaxStack": 5,
+        "LifeTime": 2,
+        "Icon": "B_Daiyousei_Hope_0\\B_Daiyousei_Hope_0_Icon.png"
+    }
+}

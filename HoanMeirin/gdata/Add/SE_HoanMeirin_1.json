@@ -1,0 +1,12 @@
+{
+    "SE_HoanMeirin_1": {
+        "_gdeSchema": "SkillExtended",
+        "Name": "<color=#EE3B3B>蓄势</color>：恢复1点法力值，并优先抽取自身的一个技能。",
+        "Drop": true,
+        "EnforceString": "<sprite name=\"비용1\"><sprite name=\"이상\">",
+        "NeedCharacter": "HoanMeirin",
+        "ClassName": "HoanMeirin.SE_HoanMeirin_1",
+        "AlwaysParticle": false,
+        "IsOnesInit": false
+    }
+}

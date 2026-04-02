@@ -1,0 +1,15 @@
+{
+    "B_Cirno_S_R_2": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_S_R_2",
+        "BuffTag": "null",
+        "Name": "「Perfect Freeze」",
+        "Description": "自身施加的<color=#00BFFF>冻结</color>效果强化为完美防御。\n自身处于<color=#00BFFF>冻结</color>时，更容易受到敌人攻击。\n受到攻击时，如果自身处于<color=#00BFFF>冻结</color>，反击攻击者&a（50%攻击力）点伤害并施加1层<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益。",
+        "Icon": "B_Cirno_S_R_2\\B_Cirno_S_R_2_Icon.png",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

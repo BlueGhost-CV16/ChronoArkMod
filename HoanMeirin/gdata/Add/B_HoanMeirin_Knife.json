@@ -1,0 +1,19 @@
+{
+    "B_HoanMeirin_Knife": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "HoanMeirin.B_HoanMeirin_Knife",
+        "BuffTag": "Debuff",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "散星",
+        "Debuff": true,
+        "TagPer": 150,
+        "LifeTime": 4,
+        "MaxStack": 3,
+        "Description": "叠加到满层时对自身施加[散气]减益。",
+        "Icon": "Image/Buff/Skill_Icon_Pack/Debuff"
+    }
+}

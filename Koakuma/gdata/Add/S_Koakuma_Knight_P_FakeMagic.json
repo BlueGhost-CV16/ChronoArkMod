@@ -1,0 +1,19 @@
+{
+    "S_Koakuma_Knight_P_FakeMagic": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "Name": "仿魔技能",
+        "Description": "此类技能擅长实现各种奇思妙想的效果，还会消耗<color=#87CEFA>[协奏]</color>增益进一步强化技能。",
+        "NotCount": true,
+        "NoDrop": true,
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_FakeMagic"
+        ],
+        "PlusSkillView": "S_Koakuma_Knight_P_FakeMagic_0",
+        "Image_0": "S_Koakuma_Knight_P_FakeMagic\\S_Koakuma_Knight_P_FakeMagic_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_FakeMagic\\S_Koakuma_Knight_P_FakeMagic_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_FakeMagic\\S_Koakuma_Knight_P_FakeMagic_Image_2.png"
+    }
+}

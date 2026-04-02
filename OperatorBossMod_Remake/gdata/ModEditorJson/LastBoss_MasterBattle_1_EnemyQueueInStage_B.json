@@ -1,0 +1,11 @@
+{
+    "myKey": null,
+    "myField": "Bosses",
+    "myValues": {
+        "Queue_Key": "LastBoss_MasterBattle_1"
+    },
+    "MyChangeType": "EnemyQueueInStage",
+    "myKeys": [
+        
+    ]
+}

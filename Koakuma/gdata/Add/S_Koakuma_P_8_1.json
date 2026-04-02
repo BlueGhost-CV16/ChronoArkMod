@@ -1,0 +1,33 @@
+{
+    "S_Koakuma_P_8_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": false,
+        "Target": "ally",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "「白珍珠的泡沫爱慕」",
+        "Description": "向放逐牌库中生成目标的随机专属技能直到满足4个。\n从放逐牌库中，随机展示指向友军的4个技能（不包括「白珍珠之书」），选择其中2个拿回手中。",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_P_8_1"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Image_0": "S_Koakuma_P_8_1\\S_Koakuma_P_8_1_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png"
+    }
+}

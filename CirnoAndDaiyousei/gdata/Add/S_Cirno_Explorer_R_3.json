@@ -1,0 +1,27 @@
+{
+    "S_Cirno_Explorer_R_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": true,
+        "Target": "self",
+        "NotCount": true,
+        "Disposable": true,
+        "NoDrop": true,
+        "NoBasicSkill": false,
+        "Name": "探符「不懈探索」",
+        "Description": "战斗开始时，放在牌库最上方。",
+        "UseAp": 2,
+        "Image_0": "S_Cirno_Explorer_R_3\\S_Cirno_Explorer_R_3_Image_0.png",
+        "Image_1": "S_Cirno_Explorer_R_3\\S_Cirno_Explorer_R_3_Image_1.png",
+        "Image_2": "S_Cirno_Explorer_R_3\\S_Cirno_Explorer_R_3_Image_2.png",
+        "Effect_Self": "SE_S_S_Cirno_Explorer_R_3",
+        "PlusSkillView": "S_Cirno_Explorer_R_3_EX",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Cirno_Explorer_R_3"
+        ],
+        "PlusKeyWords": [
+            "Dredge"
+        ]
+    }
+}

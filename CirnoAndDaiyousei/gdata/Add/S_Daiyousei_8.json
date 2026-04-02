@@ -1,0 +1,31 @@
+{
+    "S_Daiyousei_8": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Target": "otherally",
+        "NoBasicSkill": false,
+        "Name": "湖符「湖中少女的守护者」",
+        "Description": "",
+        "User": "Daiyousei",
+        "Image_0": "S_Daiyousei_8\\S_Daiyousei_8_Image_0.png",
+        "Image_1": "S_Daiyousei_8\\S_Daiyousei_8_Image_1.png",
+        "Image_2": "S_Daiyousei_8\\S_Daiyousei_8_Image_2.png",
+        "Effect_Target": "SE_T_S_Daiyousei_8",
+        "UseAp": 1,
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

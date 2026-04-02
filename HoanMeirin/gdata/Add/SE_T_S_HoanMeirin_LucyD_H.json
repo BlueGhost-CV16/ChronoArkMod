@@ -1,0 +1,12 @@
+{
+    "SE_T_S_HoanMeirin_LucyD_H": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "Buffs": [
+            "B_HoanMeirin_P"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

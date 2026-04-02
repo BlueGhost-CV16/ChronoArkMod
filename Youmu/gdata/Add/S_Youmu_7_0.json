@@ -1,0 +1,28 @@
+{
+    "S_Youmu_7_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/S2_MainBoss_1_0_right",
+        "Target": "enemy",
+        "NotCount": true,
+        "IgnoreTaunt": true,
+        "Name": "生死流转斩-二式",
+        "Description": "使用后将一张[生死流转斩-终式]加入手牌，附带放逐，1回合后弃牌。",
+        "UseAp": 1,
+        "User": "",
+        "Effect_Target": "SE_T_S_Youmu_7_0",
+        "Image_0": "Assets/Images/Skill/S_Youmu_7_0/S_Youmu_7_0_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_7_0/S_Youmu_7_0_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_7_0/S_Youmu_7_0_Image_2.png",
+        "Except": true,
+        "AutoDelete": 1,
+        "SkillExtended": [
+            "Youmu.S_Youmu_7_0"
+        ],
+        "PlusSkillView": "S_Youmu_7_1",
+        "Basic": false,
+        "Track": false,
+        "NoDrop": true,
+        "NoBasicSkill": false
+    }
+}

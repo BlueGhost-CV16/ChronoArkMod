@@ -1,0 +1,17 @@
+{
+    "B_AkiMinoriko_P_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_AkiMinoriko_P_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "香气",
+        "Description": "受到治疗时，如果自身不存在体力极限，减少1层。\r\n每当<color=#FFA500>[香气]</color>的叠加层数减少1层或被施加超过上限的<color=#FFA500>[香气]</color>时，向随机敌人施加1层<color=#42417B>[枯萎]</color>（优先选择<color=#42417B>[枯萎]</color>层数未满的敌人）。",
+        "MaxStack": 6,
+        "LifeTime": 3,
+        "Icon": "B_AkiMinoriko_P_S\\B_AkiMinoriko_P_S_Icon.png"
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "S_HoanMeirin_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Target": "skill",
+        "Name": "螺光步",
+        "UseAp": 0,
+        "Image_0": "S_HoanMeirin_3\\S_HoanMeirin_3_Image_0.png",
+        "Image_1": "S_HoanMeirin_3\\S_HoanMeirin_3_Image_1.png",
+        "Image_2": "S_HoanMeirin_3\\S_HoanMeirin_3_Image_2.png",
+        "Effect_Self": "SE_S_S_HoanMeirin_3",
+        "Effect_Target": "null",
+        "NotCount": true,
+        "IgnoreTaunt": false,
+        "User": "HoanMeirin",
+        "Description": "该技能可在无法行动下使用。\n无法指向露西技能。\n如果手中没有自己的技能，抽取一个自己的技能（牌库没有则不抽取）。\n使指向的技能费用消耗降低1点，可以在无法行动状态下使用。如果指向的技能可以触发<color=#EE3B3B>蓄势</color>，触发指向技能的<color=#EE3B3B>蓄势</color>。",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_3"
+        ],
+        "PlusKeyWords": [
+            "Charged"
+        ],
+        "NoDrop": false,
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Particle": "Particle/impact"
+    }
+}

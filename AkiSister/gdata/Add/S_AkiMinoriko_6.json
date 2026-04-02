@@ -1,0 +1,35 @@
+{
+    "S_AkiMinoriko_6": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Rare": false,
+        "Target": "skill",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": true,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "实符「Warm Color Harvest」",
+        "Description": "向手中置入1张<color=#D1EEEE>「收实者的梨樱草」</color>。\r\n若指向的技能未拥有<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>，向其添加<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>并额外获得1层<color=#FFA500>[香气]</color>。\n若指向的技能已经拥有了<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>，将其弃置并额外向手中置入1张<color=#D1EEEE>「收实者的梨樱草」</color>。",
+        "User": "AkiMinoriko",
+        "Effect_Target": "null",
+        "Image_0": "S_AkiMinoriko_6\\S_AkiMinoriko_6_Image_0.png",
+        "Image_1": "S_AkiMinoriko_6\\S_AkiMinoriko_6_Image_1.png",
+        "Image_2": "S_AkiMinoriko_6\\S_AkiMinoriko_6_Image_2.png",
+        "SkillExtended": [
+            "AkiSister.S_AkiMinoriko_6"
+        ],
+        "Effect_Self": "SE_S_S_AkiMinoriko_6",
+        "PlusSkillView": "S_AkiMinoriko_P"
+    }
+}

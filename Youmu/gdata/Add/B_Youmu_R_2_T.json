@@ -1,0 +1,16 @@
+{
+    "B_Youmu_R_2_T": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Youmu_R_2_T",
+        "BuffTag": "null",
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_R_2_T_Icon.png",
+        "Name": "格挡架势",
+        "Hide": false,
+        "Debuff": true,
+        "TagPer": 0,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "B_Komachi_P_T_3": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Komachi.B_Komachi_P_T_3",
+        "BuffTag": "Debuff",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "寂寞之人的紧缚灵",
+        "Description": "（基于攻击力的100%）\n受击后解除。\n解除时，在手中生成1张灵符「寂寞之人的紧缚灵」。",
+        "Debuff": true,
+        "TagPer": 100,
+        "Icon": "B_Komachi_P_T_3\\B_Komachi_P_T_3_Icon.png"
+    }
+}

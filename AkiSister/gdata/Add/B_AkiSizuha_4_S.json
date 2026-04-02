@@ -1,0 +1,15 @@
+{
+    "B_AkiSizuha_4_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_AkiSizuha_4_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "秋月",
+        "LifeTime": 3,
+        "Icon": "B_AkiSizuha_4_S\\B_AkiSizuha_4_S_Icon.png"
+    }
+}

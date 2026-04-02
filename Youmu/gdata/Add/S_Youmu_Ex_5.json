@@ -1,0 +1,41 @@
+{
+    "S_Youmu_Ex_5": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Lian/Lian_new_1",
+        "Target": "enemy",
+        "NotCount": true,
+        "Except": false,
+        "Name": "断迷剑「迷津慈航斩」",
+        "Description": "<color=#4D5AAF>符卡消耗：&b\n</color>这个技能的费用下降&b，下降的数值为妖梦当前拥有的符卡层数。\n对除目标以外的敌人造成三分之一的伤害（&a）。",
+        "UseAp": 4,
+        "User": "",
+        "IgnoreTaunt": false,
+        "Image_0": "Assets/Images/Skill/S_Youmu_Ex_5/S_Youmu_Ex_5_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_Ex_5/S_Youmu_Ex_5_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_Ex_5/S_Youmu_Ex_5_Image_2.png",
+        "Effect_Target": "SE_T_S_Youmu_Ex_5",
+        "SkillExtended": [
+            "Youmu.S_Youmu_Ex_5"
+        ],
+        "NoDrop": true,
+        "PlusKeyWords": [
+            "SC_Cost",
+            "SC"
+        ],
+        "Track": true,
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SKillExtendedItem": [
+            "SE_Youmu_5"
+        ]
+    }
+}

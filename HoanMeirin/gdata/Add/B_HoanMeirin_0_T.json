@@ -1,0 +1,17 @@
+{
+    "B_HoanMeirin_0_T": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "HoanMeirin.B_HoanMeirin_0_T",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "闪避率增加！",
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7_buff (23)",
+        "MaxStack": 4,
+        "LifeTime": 2,
+        "Description": ""
+    }
+}

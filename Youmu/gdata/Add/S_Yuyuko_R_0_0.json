@@ -1,0 +1,15 @@
+{
+    "S_Yuyuko_R_0_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/ProgramMaster/Master_0",
+        "Target": "enemy",
+        "NoDrop": true,
+        "EnemyPreview": false,
+        "Name": "「反魂蝶 -一分咲-」",
+        "Effect_Target": "SE_T_S_Yuyuko_R_0_0",
+        "Image_0": "Assets/Images/Skill/S_Yuyuko_R_0_0/S_Yuyuko_R_0_0_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Yuyuko_R_0_0/S_Yuyuko_R_0_0_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Yuyuko_R_0_0/S_Yuyuko_R_0_0_Image_2.png"
+    }
+}

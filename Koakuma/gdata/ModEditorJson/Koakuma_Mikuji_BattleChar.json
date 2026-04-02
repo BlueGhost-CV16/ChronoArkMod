@@ -1,0 +1,23 @@
+{
+    "myKey": "Koakuma_Mikuji",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Koakuma_Mikuji\\Koakuma_MikujiBattleChar.png",
+        "offsetMax": {
+            "x": 759.2376,
+            "y": 377.681061
+        },
+        "offsetMin": {
+            "x": -465.762451,
+            "y": -1222.319
+        },
+        "pivot": {
+            "x": 0.380214244,
+            "y": 0.763949335
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

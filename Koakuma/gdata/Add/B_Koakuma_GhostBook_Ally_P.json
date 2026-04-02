@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_GhostBook_Ally_P": {
+        "_gdeSchema": "Buff",
+        "Hide": true,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Koakuma.B_Koakuma_GhostBook_Ally_P",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "",
+        "Icon": "B_Koakuma_GhostBook_P\\B_Koakuma_GhostBook_P_Icon.png",
+        "Name": "亡灵之书"
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "EX_AkiMinoriko_Potatoes": {
+        "_gdeSchema": "SkillKeyword",
+        "Name": "固有-<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>",
+        "Desc": "该技能始终带有<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>。"
+    }
+}

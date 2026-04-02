@@ -1,0 +1,37 @@
+{
+    "S_Youmu_Ex_R_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Target": "self",
+        "NotCount": true,
+        "Name": "魂魄「幽明求闻持聪明之法」",
+        "Description": "<color=#4D5AAF>符卡消耗：5</color>\n\n<color=#919191>此世与彼世被幽明结界分割开来。到了彼世很多未解决的杀人事件都有了答案。就算不被任何人知道，罪孽仍旧存在。</color>",
+        "UseAp": 0,
+        "Rare": true,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "Effect_Self": "SE_S_S_Youmu_Ex_R_1",
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Image_0": "Assets/Images/Skill/S_Youmu_Ex_R_1/S_Youmu_Ex_R_1_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_Ex_R_1/S_Youmu_Ex_R_1_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_Ex_R_1/S_Youmu_Ex_R_1_Image_2.png",
+        "SkillExtended": [
+            "Youmu.S_Youmu_Ex_R_1"
+        ],
+        "Particle": "Particle/Buff",
+        "PlusKeyWords": [
+            "SC_Cost"
+        ],
+        "Effect_Target": "SE_T_S_Youmu_Ex_R_1"
+    }
+}

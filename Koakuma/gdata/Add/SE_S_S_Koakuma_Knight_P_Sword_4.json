@@ -1,0 +1,13 @@
+{
+    "SE_S_S_Koakuma_Knight_P_Sword_4": {
+        "_gdeSchema": "SkillEffect",
+        "Buffs": [
+            "B_Koakuma_Knight_P_Sword_4",
+            "B_Koakuma_Knight_P_Sword_4",
+            "B_Koakuma_Knight_P_Sword_4"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

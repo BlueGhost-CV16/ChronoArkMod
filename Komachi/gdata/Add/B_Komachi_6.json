@@ -1,0 +1,19 @@
+{
+    "B_Komachi_6": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Komachi.B_Komachi_6",
+        "BuffTag": "Debuff",
+        "Name": "流离飞散的魂灵",
+        "LifeTime": 1,
+        "Debuff": true,
+        "TagPer": 100,
+        "Description": "受击后，治疗攻击者&a点体力值（30%攻击力）并解除1层。\n解除时，每层受到&a点痛苦伤害（30%攻击力）。",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_Komachi_6\\B_Komachi_6_Icon.png",
+        "MaxStack": 3
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "SkillEn_AkiMinoriko_2": {
+        "_gdeSchema": "SkillExtended",
+        "Name": "费用消耗降低1点，使用后向牌库底置入1张<color=#D1EEEE>「收实者的梨樱草」</color>。",
+        "Drop": true,
+        "EnforceString": "2费及以上的技能",
+        "NeedCharacter": "AkiMinoriko",
+        "ClassName": "AkiSister.SkillEn_AkiMinoriko_2"
+    }
+}

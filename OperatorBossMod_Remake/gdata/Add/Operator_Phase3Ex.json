@@ -1,0 +1,71 @@
+{
+    "Operator_Phase3Ex_Inside": {
+        "maxhp": 60,
+        "atk": 8,
+        "def": 15,
+        "cri": 0,
+        "dodge": 0,
+        "hit": 100,
+        "name": "机械生命体-惩罚系统",
+        "Skills": [
+            "S_Operator_Phase3Ex_Inside"
+        ],
+        "BattleObject": "Assets/Operator_BossMod-ModtheArk/Inside/Inside.prefab",
+        "AI": "OperatorBossMod_Remake.AI_Operator_Phase3Ex",
+        "Passives": [
+            "P_Operator_Phase3Ex",
+            "B_Operator_Phase3Ex_Inside"
+        ],
+        "spd": 1,
+        "RES_CC": 10,
+        "RES_DEBUFF": 10,
+        "RES_DOT": 10,
+        "_gdeSchema": "Enemy"
+    },
+    "Operator_Phase3Ex_Outside": {
+        "maxhp": 60,
+        "atk": 8,
+        "def": 0,
+        "cri": 0,
+        "dodge": 15,
+        "hit": 100,
+        "name": "机械生命体-狩猎系统",
+        "Skills": [
+            "S_Operator_Phase3Ex_Outside"
+        ],
+        "BattleObject": "Assets/Operator_BossMod-ModtheArk/OutSide/OutSide.prefab",
+        "_gdeType_AI": "String",
+        "AI": "OperatorBossMod_Remake.AI_Operator_Phase3Ex",
+        "Passives": [
+            "B_Operator_Phase3Ex_Outside"
+        ],
+        "spd": 1,
+        "RES_CC": 10,
+        "RES_DEBUFF": 10,
+        "RES_DOT": 10,
+        "_gdeSchema": "Enemy"
+    },
+    "P_Operator_Phase3Ex": {
+        "Name": "封闭空间",
+        "ClassName": "OperatorBossMod_Remake.P_Operator_Phase3Ex",
+        "Icon": "Assets/Operator_BossMod-ModtheArk/B_Operator_Phase3.png",
+        "Description": "受到来自封闭空间外的角色的物理伤害时，使其减少至0。\n自身离场时，解除封闭空间状态。\n封闭空间内的角色无法战斗时自毁。",
+        "_gdeSchema": "Buff",
+        "BuffTag": "null"
+    },
+    "B_Operator_Phase3Ex_Inside": {
+        "Name": "机械生命体",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_Phase3Ex_Inside",
+        "Icon": "Assets/Operator_BossMod-ModtheArk/P_Operator_Pillar.png",
+        "Description": "回合结束时增加20%攻击力，并吸取封闭空间内角色5点生命值",
+        "_gdeSchema": "Buff",
+        "BuffTag": "null"
+    },
+    "B_Operator_Phase3Ex_Outside": {
+        "Name": "机械生命体",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_Phase3Ex_Outside",
+        "Icon": "Assets/Operator_BossMod-ModtheArk/P_Operator_Pillar.png",
+        "Description": "回合结束时增加20%攻击力，并吸取每个封闭空间外的角色5点生命值",
+        "_gdeSchema": "Buff"
+    }
+}

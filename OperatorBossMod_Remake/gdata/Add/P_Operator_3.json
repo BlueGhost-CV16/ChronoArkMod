@@ -1,0 +1,10 @@
+{
+    "P_Operator_3": {
+        "Name": "时间模块",
+        "ClassName": "OperatorBossMod_Remake.P_Operator_3",
+        "Icon": "P_Operator_3/P_Operator_3_Icon.png",
+        "Description": "每回合开始，操纵者对一个未拥有时间停止状态的角色释放时间停止。",
+        "_gdeSchema": "Buff",
+        "BuffTag": "null"
+    }
+}

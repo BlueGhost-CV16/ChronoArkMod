@@ -1,0 +1,16 @@
+{
+    "B_Yuyuko_S_2": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Yuyuko_S_2",
+        "BuffTag": "null",
+        "LifeTime": 0,
+        "Icon": "Assets/Images/Buff/Yuyuko/B_Yuyuko_S_2_Icon.png",
+        "Name": "蝴蝶梦之舞",
+        "Description": "当樱符「Sense of Cherry Blossom」结算完成后，解除该增益。",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "BattleTestPreset2": {
+        "_gdeSchema": "Preset",
+        "PartySkills": [
+            [
+                "S_Azar_1",
+                "S_Azar_3",
+                "S_Azar_9"
+            ],
+            [
+                "S_Azar_0"
+            ],
+            [
+                "S_MissChain_7",
+                "S_MissChain_3"
+            ]
+        ],
+        "LucySkill": [
+            "S_Lucy_0",
+            "S_LucyCasinoDLC_V2_0_Plus",
+            "S_Operator_Lucy_0"
+        ]
+    }
+}

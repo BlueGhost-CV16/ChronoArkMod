@@ -1,0 +1,23 @@
+{
+    "myKey": "Komachi",
+    "myField": "FaceOriginChar",
+    "myValues": {
+        "path": "Komachi\\KomachiFaceOriginChar.png",
+        "offsetMax": {
+            "x": 596.9828,
+            "y": 329.604675
+        },
+        "offsetMin": {
+            "x": -456.325562,
+            "y": -1025.13269
+        },
+        "pivot": {
+            "x": 0.4319016,
+            "y": 0.752735257
+        }
+    },
+    "MyChangeType": "FaceOriginChar",
+    "myKeys": [
+        
+    ]
+}

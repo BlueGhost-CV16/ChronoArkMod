@@ -1,0 +1,39 @@
+{
+    "Enemy_SaigyouAyakashi": {
+        "_gdeSchema": "Enemy",
+        "hit": 100,
+        "name": "西行妖",
+        "Boss": true,
+        "NotCursed": true,
+        "maxhp": 200,
+        "RES_CC": 18,
+        "RES_DEBUFF": 18,
+        "RES_DOT": 18,
+        "def": 5,
+        "dodge": -10,
+        "PlusActCount": [
+            2
+        ],
+        "spd": 2,
+        "cri": 0,
+        "atk": 12,
+        "reg": 15,
+        "BattleObject": "Assets/Images/Enemy_SaigyouAyakashi/TreeBattleObject.prefab",
+        "CollactionSprite_Cover": "Assets/Images/Enemy_SaigyouAyakashi/Enemy_SaigyouAyakashiCollactionSprite_Cover.png",
+        "Face": "Assets/Images/Enemy_SaigyouAyakashi/Enemy_SaigyouAyakashiFace.prefab",
+        "CollactionEnemy": 5,
+        "SubName": "西行妖",
+        "EnemyStory": "很久以前，幻想乡有一位歌圣。歌圣热爱自然，据说直至死都在旅行。当悟到自己的死期时，依自己的愿望在最为美丽的樱花树下进入了永眠。\r\n\r\n自那以来，那棵樱花树开得愈来愈灿烂，令很多人入迷，结果很多人都在那里进入了永眠。拥有这种死亡魅力的樱花，不知何时便拥有了妖力。\n\n<color=#919191>但是，为什么这棵樱花树会出现在红色荒野呢？</color>",
+        "Passives": [
+            "B_Yuyuko_S_R"
+        ],
+        "Skills": [
+            "S_Yuyuko_R_0",
+            "S_Yuyuko_R_1",
+            "S_Yuyuko_R_2",
+            "S_Yuyuko_R_3",
+            "S_Yuyuko_R_4"
+        ],
+        "AI": "Youmu.Enemy_SaigyouAyakashi"
+    }
+}

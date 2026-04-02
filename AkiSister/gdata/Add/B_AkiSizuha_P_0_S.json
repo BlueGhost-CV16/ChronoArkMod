@@ -1,0 +1,16 @@
+{
+    "B_AkiSizuha_P_0_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_AkiSizuha_P_0_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "零落成泥",
+        "Icon": "B_AkiSizuha_P_0_S\\B_AkiSizuha_P_0_S_Icon.png",
+        "Description": "回合结束时，根据该增益的层数，将弃牌库底相应数量的技能洗入牌库底，随后解除该增益。",
+        "MaxStack": 10
+    }
+}

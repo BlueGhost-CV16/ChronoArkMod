@@ -1,0 +1,39 @@
+{
+    "S_Koakuma_4_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Rare": false,
+        "Target": "all_ally",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "魔符「月下的舞踏」",
+        "Description": "如果指向的其它友军拥有体力极限，同样给予[绯红的月夜]增益。\r\n\r\n<color=#1E8C62>解读</color>：<color=#ED8B9A>魔力1</color>：再次<color=#46E178>阅读</color>一次。",
+        "UseAp": 2,
+        "Effect_Target": "SE_T_S_Koakuma_4_0",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_4_0"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Readed",
+            "Koakuma_Magic",
+            "Koakuma_Read"
+        ],
+        "Effect_Self": "SE_S_S_Koakuma_4_0",
+        "Image_0": "S_Koakuma_4_0\\S_Koakuma_4_0_Image_0.png",
+        "Image_1": "S_Koakuma_4_0\\S_Koakuma_4_0_Image_1.png",
+        "Image_2": "S_Koakuma_4_0\\S_Koakuma_4_0_Image_2.png"
+    }
+}

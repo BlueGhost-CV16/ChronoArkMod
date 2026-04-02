@@ -1,0 +1,19 @@
+{
+    "S_LettyWhiterock_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "self",
+        "NoDrop": true,
+        "Name": "怪符「Table Turning」",
+        "Description": "该技能的治疗量增加X*5%。\nX为所有敌人拥有的[<color=#FFFAFA>寒气</color>]减益层数。",
+        "Effect_Target": "SE_T_S_LettyWhiterock_4",
+        "Image_0": "S_LettyWhiterock_4\\S_LettyWhiterock_4_Image_0.png",
+        "Image_1": "S_LettyWhiterock_4\\S_LettyWhiterock_4_Image_1.png",
+        "Image_2": "S_LettyWhiterock_4\\S_LettyWhiterock_4_Image_2.png",
+        "EnemyPreview": true,
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_LettyWhiterock_4"
+        ]
+    }
+}

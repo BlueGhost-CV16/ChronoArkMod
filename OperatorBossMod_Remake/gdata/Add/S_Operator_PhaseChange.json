@@ -1,0 +1,20 @@
+{
+    "S_Operator_PhaseChange": {
+        "Target": "all_enemy",
+        "Particle": "Assets/Operator_BossMod-ModtheArk/SkillParticle/TimeAttack.prefab",
+        "Effect_Target": "SE_Operator_PhaseChange",
+        "Name": "时空震动",
+        "_gdeSchema": "Skill"
+    },
+    "SE_Operator_PhaseChange": {
+        "DMG_Per": 50,
+        "Buffs": [
+            "B_Operator_P_0_Control"
+        ],
+        "HIT": 100,
+        "BuffPlusTagPer": [
+            60
+        ],
+        "_gdeSchema": "SkillEffect"
+    }
+}

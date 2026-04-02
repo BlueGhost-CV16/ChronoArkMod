@@ -1,0 +1,23 @@
+{
+    "myKey": "Koakuma_Library",
+    "myField": "FaceOriginChar",
+    "myValues": {
+        "path": "Koakuma_Library\\Koakuma_LibraryFaceOriginChar.png",
+        "offsetMax": {
+            "x": 1275.73,
+            "y": 536.0619
+        },
+        "offsetMin": {
+            "x": -867.8589,
+            "y": -1607.5271
+        },
+        "pivot": {
+            "x": 0.404209435,
+            "y": 0.747416139
+        }
+    },
+    "MyChangeType": "FaceOriginChar",
+    "myKeys": [
+        
+    ]
+}

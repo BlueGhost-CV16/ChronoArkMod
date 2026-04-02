@@ -1,0 +1,9 @@
+{
+    "Daiyousei_Hope_Doll": {
+        "_gdeSchema": "Item_Passive",
+        "name": "充满希望的人偶",
+        "Description": "所有友军受到的大于0的治疗量增加1点。",
+        "image": "Item\\Daiyousei_Hope_Doll_image.png",
+        "passive_script": "CirnoAndDaiyousei.Daiyousei_Hope_Doll"
+    }
+}

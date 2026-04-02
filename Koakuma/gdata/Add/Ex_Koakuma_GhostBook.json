@@ -1,0 +1,12 @@
+{
+    "Ex_Koakuma_GhostBook": {
+        "_gdeSchema": "SkillExtended",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "IsIcon": "Ex_Koakuma_GhostBook\\Ex_Koakuma_GhostBook_Icon.png",
+        "Name": "亡灵之书",
+        "Des": "下一个使用的技能伤害量、恢复量增加30%。",
+        "Particle": "",
+        "ClassName": "Koakuma.Ex_Koakuma_GhostBook"
+    }
+}

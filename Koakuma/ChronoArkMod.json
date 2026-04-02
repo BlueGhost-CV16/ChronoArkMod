@@ -1,0 +1,37 @@
+{
+    "id": "Koakuma",
+    "Uploader": "BlueGhost",
+    "Visibility": "Public",
+    "Title": "【CN/JP/EN】小恶魔 ~ 东方红魔乡",
+    "DefaultAssetBundlePath": "koakumaunityassetbundle",
+    "Author": "BlueGhost",
+    "Version": "3.0.6",
+    "Description": "小恶魔，来自系列作品《东方project》。小恶魔是力量较弱的恶魔，任性且喜欢恶作剧。被帕秋莉召唤出来并成为她的使魔，担任红魔馆里大图书馆的管理员。",
+    "Cover": "KoakumaCover.png",
+    "TagList": [
+        "Characters",
+        "Enemy"
+    ],
+    "Dependencies": [
+        "BasicMethods"
+    ],
+    "ChangeNote": "3.0.6\n修复了小恶魔剑士的专属武器反击不会消耗魔力的bug。\n调整了小恶魔剑士BOSS站里「黑珍珠的求爱信号」的判定，现在会忽略倒计时过于长的技能了。",
+    "OnlyUploadFiles": true,
+    "WorkShopId": "3445736848",
+    "ModSettingEntries": [
+        {
+            "SettingType": "ToggleSetting",
+            "SettingKey": "Koakuma_Music",
+            "DisplayName": "切换小恶魔战的BGM",
+            "Description": "开启后，非特殊情况小恶魔战的BGM都会是 月夜に舞う恋の花 。",
+            "InitValue": false
+        },
+        {
+            "SettingType": "InputFieldSetting",
+            "SettingKey": "Koakuma_Knight_Unlock",
+            "DisplayName": "特殊解锁",
+            "Description": "作者的名字是：",
+            "InitValue": ""
+        }
+    ]
+}

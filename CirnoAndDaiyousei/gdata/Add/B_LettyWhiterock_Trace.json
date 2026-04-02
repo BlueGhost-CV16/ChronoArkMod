@@ -1,0 +1,12 @@
+{
+    "B_LettyWhiterock_Trace": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_LettyWhiterock_Trace",
+        "BuffTag": "null",
+        "Hide": true,
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_82/1",
+        "Name": "自机狙目标",
+        "Debuff": false,
+        "TagPer": 0
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "B_Youmu_SC": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Youmu_SC",
+        "BuffTag": "null",
+        "Name": "你使用了符卡！",
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_SC_Icon.png",
+        "Description": "造成的伤害将不会计入符卡获得。",
+        "LifeTime": 1,
+        "Hide": true,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

@@ -1,0 +1,1515 @@
+Key,Type,Desc,Korean,English,Japanese,Chinese,Chinese-TW [zh-tw]
+Buff/B_Koakuma_4_0_Description,Text,,,"When applying a debuff, there is an additional &a% (twice &user's healing power) chance to apply 1 extra stack.",デバフを与えるとき、&a%(&userの治癒力の2倍)の確率でさらに1ストック追加で与える。,施加减益时，有&a%（&user治疗力的2倍）的概率额外施加1层。,施加減益時，有&a%（&user治療力的2倍）的概率額外施加1層。
+Buff/B_Koakuma_4_0_Name,Text,,,Crimson Moonlit Night,緋色の月夜,绯红的月夜,緋紅的月夜
+Buff/B_Koakuma_4_Description,Text,,,"Whenever an enemy targets an ally, if that ally has healing gauge, <color=#ED8B9A>Magic 2</color>: <b>Heals before the enemy acts</b>, restoring &a (60% healing power) HP to the targeted ally.",敵が味方を対象にしたとき、その味方が回復ゲージを持つ場合<color=#ED8B9A>魔力2</color>：<b>敵が行動する前に回復し</b>、体力を&a(治癒力の60%)回復する。,每当敌人瞄准友军时，如果该友军拥有体力极限，<color=#ED8B9A>魔力2</color>：<b>抢先在敌人行动前进行治疗</b>，恢复被指向的友军&a（60%治疗力）点体力值。,每當敵人瞄準友軍時，如果該友軍擁有體力極限，<color=#ED8B9A>魔力2</color>：<b>搶先在敵人行動前進行治療</b>，恢復被指向的友軍&a（60%治療力）點體力值。
+Buff/B_Koakuma_4_Name,Text,,,Magic Focus,魔力集中,魔力聚焦,魔力聚焦
+Buff/B_Koakuma_5_Description,Text,,,"When this character's skill is added to the hand, remove 1 stack of this buff and grant that skill a random enhancement.",自身のスキルが手札に追加されたとき、そのスキルにランダムなバフを与える。効果発動後、ストックが1減少する。,生成该角色的技能到手牌中时，解除1层该增益并给予那个技能随机强化。,生成該角色的技能到手牌中時，解除1層該增益並給予那個技能隨機強化。
+Buff/B_Koakuma_5_Name,Text,,,Little Devil's Support,小悪魔のサポート,小恶魔的支援,小惡魔的支援
+Buff/B_Koakuma_7_Description,Text,,,,,,
+Buff/B_Koakuma_7_Name,Text,,,Dizziness and Pain,眩暈と疼痛,眩目疼痛,眩目疼痛
+Buff/B_Koakuma_Barrier_Description,Text,,,,,,
+Buff/B_Koakuma_Barrier_Name,Text,,,,,<color=#ED8B9A>魔力</color>保护罩,
+Buff/B_Koakuma_Boss_0_Description,Text,,,"Randomly activate &a effects from the following at the start of each turn:&b
+For every 25% HP lost, activate 1 additional random effect.",,"从以下效果中随机生效&a个效果，每回合开始时重新随机：&b
+自身每损失25%的生命值，额外生效1个随机效果。","從以下效果中隨機生效&a個效果，每回合開始時重新隨機：&b
+自身每損失25%的生命值，額外生效1個隨機效果。"
+Buff/B_Koakuma_Boss_0_Heal_Description,Text,,,"For &a countdowns, all damage taken becomes 0 and restores equivalent HP.",,在&a个倒计时内，自身受到的所有伤害变为0并恢复相当于伤害量的生命值。,在&a個倒計時內，自身受到的所有傷害變為0並恢復相當於傷害量的生命值。
+Buff/B_Koakuma_Boss_0_Heal_Name,Text,,,Book Protection,,以书护体,以書護體
+Buff/B_Koakuma_Boss_0_Lucy_Description,Text,,,,,,
+Buff/B_Koakuma_Boss_0_Lucy_Name,Text,,,Magic Box from Another World,,另一个世界的魔盒,另一個世界的魔盒
+Buff/B_Koakuma_Boss_0_Name,Text,,,Magic Box from Another World,,另一个世界的魔盒,另一個世界的魔盒
+Buff/B_Koakuma_Boss_4_Description,Text,,,Reduce 1 stack when healed.,,受到治疗后减少1层。,受到治療後減少1層。
+Buff/B_Koakuma_Boss_4_Name,Text,,,Serious Injury,,重伤,重傷
+Buff/B_Koakuma_Boss_7_Description,Text,,,"After dealing damage, heal &a for 15% of damage dealt.
+Removed at turn end.",,"造成伤害后，对&a以伤害量的15%进行治疗。
+回合结束时解除。","造成傷害後，對&a以傷害量的15%進行治療。
+回合結束時解除。"
+Buff/B_Koakuma_Boss_7_Name,Text,,,Devil's Compensation,,恶魔的代偿,惡魔的代償
+Buff/B_Koakuma_Boss_8_Description,Text,,,Indicates the buff holder has been hit by magic [Rock-Fusion Magma Explosion].,,代表着buff拥有者已经被魔导「岩融转化魔动炸裂」击中过了,代表著buff擁有者已經被魔導「岩融轉化魔動炸裂」擊中過了
+Buff/B_Koakuma_Boss_8_Name,Text,,,Mark,,标记,標記
+Buff/B_Koakuma_Boss_9_Description,Text,,,Overflow Healing Calculation Prep,,准备计算溢出奶量,準備計算溢出奶量
+Buff/B_Koakuma_Boss_9_Name,Text,,,Approaching Threat,,逼近的威胁,逼近的威脅
+Buff/B_Koakuma_Boss_Library_Description,Text,,,,,,
+Buff/B_Koakuma_Boss_Library_Name,Text,,,Fantasy Library,,幻想图书馆,幻想圖書館
+Buff/B_Koakuma_Boss_P_0_Description,Text,,,"<color=#919191>Emerald emitting dim green light.
+<i>How can one see hope when lost in tragedy?</i></color>",,"<color=#919191>发着黯淡绿光的翡翠石。
+<i>自泯于悲剧，又怎见得希望。</i></color>","<color=#919191>發著黯淡綠光的翡翠石。
+<i>自泯於悲劇，又怎見得希望。</i></color>"
+Buff/B_Koakuma_Boss_P_0_Name,Text,,,Emerald's Exclusion Principle,,翡翠的排挤原理,翡翠的排擠原理
+Buff/B_Koakuma_Boss_P_1_Description,Text,,,"After taking next damage, restore HP equal to 200% of damage taken, then remove this buff.
+
+<color=#919191>Ruby emitting false red light.
+<i>Even false gems can bring unique value to people.</i></color>",,"受到下一次伤害后，恢复相当于伤害量2倍的生命值，然后解除该增益。
+
+<color=#919191>发着虚假红光的红宝石。
+<i>即使是虚假的宝石，也能给人们带来属于自己的价值。</i></color>","受到下一次傷害後，恢復相當於傷害量2倍的生命值，然後解除該增益。
+
+<color=#919191>發著虛假紅光的紅寶石。
+<i>即使是虛假的寶石，也能給人們帶來屬於自己的價值。</i></color>"
+Buff/B_Koakuma_Boss_P_1_Name,Text,,,Ruby's Heavenly Match,,红宝石的天作之合,紅寶石的天作之合
+Buff/B_Koakuma_Boss_P_2_Description,Text,,,"Healing effect dealt increased by 20%.
+
+<color=#919191>Sapphire emitting faint blue light.
+<i>Ignored by all, the sapphire still shines with its own light.</i></color>",,"造成的治疗效果增加20%。
+
+<color=#919191>发着微弱蓝光的蓝宝石。
+<i>即使被所有人所忽视，蓝宝石依旧散发着自己的光芒。</i></color>","造成的治療效果增加20%。
+
+<color=#919191>發著微弱藍光的藍寶石。
+<i>即使被所有人所忽視，藍寶石依舊散發著自己的光芒。</i></color>"
+Buff/B_Koakuma_Boss_P_2_Name,Text,,,Sapphire's Proof of Existence,,蓝宝石的存在证明,藍寶石的存在證明
+Buff/B_Koakuma_Boss_P_3_Description,Text,,,"Dodge next attack.
+Removed after trigger.
+
+<color=#919191>Amethyst emitting dim purple light.
+<i>I could have endured darkness had I never seen light.</i></color>",,"闪避下1次攻击。
+触发后解除。
+
+<color=#919191>发着幽幽紫光的紫水晶。
+<i>我本可以忍受黑暗，如果我不曾见过光明。</i></color>","閃避下1次攻擊。
+觸發後解除。
+
+<color=#919191>發著幽幽紫光的紫水晶。
+<i>我本可以忍受黑暗，如果我不曾見過光明。</i></color>"
+Buff/B_Koakuma_Boss_P_3_Name,Text,,,Amethyst's Eerie Legend,,紫水晶的怪异传说,紫水晶的怪異傳說
+Buff/B_Koakuma_Boss_P_4_Description,Text,,,"When drawing skills, if this buff has 3 stacks, discard drawn skill and remove this buff (counts as exchange discard).
+
+<color=#919191>Apatite emitting indolent green light.
+<i>Your ordinary days may be someone's dream every day.</i></color>",,"抽取技能时，如果该增益的层数等于3层，则丢弃抽取的技能并解除此增益（视为通过交换丢弃）。
+
+<color=#919191>发着怠惰绿光的磷灰石。
+<i>你所经历的平平无奇的日常，可能是别人梦寐以求的每一天。</i></color>","抽取技能時，如果該增益的層數等於3層，則丟棄抽取的技能並解除此增益（視為通過交換丟棄）。
+
+<color=#919191>發著怠惰綠光的磷灰石。
+<i>你所經歷的平平無奇的日常，可能是別人夢寐以求的每一天。</i></color>"
+Buff/B_Koakuma_Boss_P_4_Name,Text,,,Apatite's Sloth Phenomenon,,磷灰石的怠惰现象,磷灰石的怠惰現象
+Buff/B_Koakuma_Boss_P_5_Description,Text,,,"After being attacked, heal self &a (&b% ATK).
+When attack hits target, apply this buff to target.
+On investigators, provides 1/3 attributes/healing with additional &c (50% of holder's ATK) damage per turn.
+
+<color=#919191>Rose quartz emitting scarlet glow.
+<i>Your blood smells so sweet...</i></color>",,"受到攻击后，治疗自身&a（&b%攻击力）点生命值。
+攻击命中目标时，向目标施加该增益。
+调查员身上的该增益只提供三分之一的属性与治疗，同时额外拥有&c点（该增益持有者的50%攻击力）每回合伤害。
+
+<color=#919191>发着猩红光芒的芙蓉石。
+<i>你的血……好香啊……</i></color>","受到攻擊後，治療自身&a（&b%攻擊力）點生命值。
+攻擊命中目標時，向目標施加該增益。
+調查員身上的該增益只提供三分之一的屬性與治療，同時額外擁有&c點（該增益持有者的50%攻擊力）每回合傷害。
+
+<color=#919191>發著猩紅光芒的芙蓉石。
+<i>你的血……好香啊……</i></color>"
+Buff/B_Koakuma_Boss_P_5_Name,Text,,,Rose Quartz's Perpetual Seclusion,,芙蓉石的长年隔绝,芙蓉石的長年隔絕
+Buff/B_Koakuma_Boss_P_Description,Text,,,"For every 8 skills drawn, add 1 Countdown 1 [Mysterious Magic Book] action.
+15% damage reduction per self action.
+<Hard>At ≤49% HP, immediately trigger [Magic Box from Another World] redraw.
+Then for 2 countdowns, all damage taken becomes 0 and restores equivalent HP.
+Max triggers: (surviving Ghost Books +1), currently triggered &a times.</Hard>",,"每抽取8个技能，追加释放1次倒计时为1的「谜之魔法书」行动。
+自身每有1次行动，受到的伤害降低15%。
+<Hard>血量降至49%后，立刻触发1次“另一个世界的魔盒”的重新抽取。
+随后在2个倒计时内，自身受到的所有伤害变为0，并恢复相当于伤害量的生命值。
+最多可以触发（存活的亡灵之书的数量+1）的次数，当前已触发&a次。</Hard>","每抽取8個技能，追加釋放1次倒計時為1的「謎之魔法書」行動。
+自身每有1次行動，受到的傷害降低15%。
+<Hard>血量降至49%後，立刻觸發1次“另一個世界的魔盒”的重新抽取。
+隨後在2個倒計時內，自身受到的所有傷害變為0，並恢復相當於傷害量的生命值。
+最多可以觸發（存活的亡靈之書的數量+1）的次數，當前已觸發&a次。</Hard>"
+Buff/B_Koakuma_Boss_P_Name,Text,,,Swift Sword Technique,,迅捷剑技,迅捷劍技
+Buff/B_Koakuma_Boss_Speak_Description,Text,,,,,,
+Buff/B_Koakuma_Boss_Speak_Name,Text,,,,,,
+Buff/B_Koakuma_GhostBook_Ally_P_Description,Text,,,,,,
+Buff/B_Koakuma_GhostBook_Ally_P_Name,Text,,,,,亡灵之书,
+Buff/B_Koakuma_GhostBook_Description,Text,,,The damage and healing amount of the next skill used increases by 30%.,次に使用するスキルのダメージと回復量が30%増加する。,下一个使用的技能伤害量、恢复量增加30%。,下一個使用的技能傷害量、恢復量增加30%。
+Buff/B_Koakuma_GhostBook_Name,Text,,,Book of the Dead,死者の書,亡灵之书,亡靈之書
+Buff/B_Koakuma_GhostBook_P_Description,Text,,,"At the beginning of each round, randomly select one of the following effects to take effect:&a
+After each action, increase the random attribute of the Little Devil Swordswoman by 6%. ",,"每回合开始时，从以下效果中随机抽取1个生效：&a
+每次行动后，使小恶魔剑士的随机1种属性增加6%。","每回合開始時，從以下效果中隨機抽取1個生效：&a
+每次行動後，使小惡魔劍士的隨機1種屬性增加6%。"
+Buff/B_Koakuma_GhostBook_P_Name,Text,,,Book of the Dead,死者の書,亡灵之书,亡靈之書
+Buff/B_Koakuma_Knight_0_0_Description,Text,,,,,,
+Buff/B_Koakuma_Knight_0_0_Name,Text,,,,,谦卑,
+Buff/B_Koakuma_Knight_0_1_Description,Text,,,,,,
+Buff/B_Koakuma_Knight_0_1_Name,Text,,,,,诚实,
+Buff/B_Koakuma_Knight_0_2_Description,Text,,,,,,
+Buff/B_Koakuma_Knight_0_2_Name,Text,,,,,怜悯,
+Buff/B_Koakuma_Knight_0_3_Description,Text,,,,,,
+Buff/B_Koakuma_Knight_0_3_Name,Text,,,,,英勇,
+Buff/B_Koakuma_Knight_0_4_Description,Text,,,,,,
+Buff/B_Koakuma_Knight_0_4_Name,Text,,,,,公正,
+Buff/B_Koakuma_Knight_0_5_Description,Text,,,,,,
+Buff/B_Koakuma_Knight_0_5_Name,Text,,,,,牺牲,
+Buff/B_Koakuma_Knight_0_6_Description,Text,,,,,自身获得的减益效果的持续时间减少1回合。,
+Buff/B_Koakuma_Knight_0_6_Name,Text,,,,,灵魂,
+Buff/B_Koakuma_Knight_0_7_Description,Text,,,,,自身获得的增益效果的持续时间延长1回合。,
+Buff/B_Koakuma_Knight_0_7_Name,Text,,,,,荣誉,
+Buff/B_Koakuma_Knight_1_Description,Text,,,,,使用固定能力时，解除此增益并恢复1点费用。,
+Buff/B_Koakuma_Knight_1_Name,Text,,,,,原初之希望,
+Buff/B_Koakuma_Knight_P_Description,Text,,,,,部分技能会消耗<color=#87CEFA>[协奏]</color>增益触发额外效果。,
+Buff/B_Koakuma_Knight_P_FakeMagic_1_0_Description,Text,,,,,"行动时有&a%概率指向自己（&b的魔力点数x10%）。
+成功触发该效果后，解除时获得6层干扰抗性提升。",
+Buff/B_Koakuma_Knight_P_FakeMagic_1_0_Name,Text,,,,,真迹龙鳞,
+Buff/B_Koakuma_Knight_P_FakeMagic_1_1_Description,Text,,,,,每回合伤害量提升&a的魔力的2倍。,
+Buff/B_Koakuma_Knight_P_FakeMagic_1_1_Name,Text,,,,,天龙啜泪,
+Buff/B_Koakuma_Knight_P_FakeMagic_1_2_Description,Text,,,,,防御力和命中率降低&a的魔力的1.5倍。,
+Buff/B_Koakuma_Knight_P_FakeMagic_1_2_Name,Text,,,,,龙脊回声,
+Buff/B_Koakuma_Knight_P_FakeMagic_2_Description,Text,,,,,解除时，可以从放逐牌库中选择1个自己的技能加入弃牌库中。,
+Buff/B_Koakuma_Knight_P_FakeMagic_2_Name,Text,,,,,笛声悠悠,
+Buff/B_Koakuma_Knight_P_FakeMagic_5_0_Name,Text,,,,,此身为盾,
+Buff/B_Koakuma_Knight_P_FakeMagic_5_1_Description,Text,,,,,受到攻击时，由&a对目标释放1次剑技「迅捷剑技」<color=#FF7A33>（攻击力的77%）</color>。,
+Buff/B_Koakuma_Knight_P_FakeMagic_5_1_Name,Text,,,,,此身为剑,
+Buff/B_Koakuma_Knight_P_MagicCard_1_Description,Text,,,,,解除时，使&a获得1点<color=#ED8B9A>魔力</color>。,
+Buff/B_Koakuma_Knight_P_MagicCard_1_Name,Text,,,,,魔力烧灼,
+Buff/B_Koakuma_Knight_P_MagicCard_4_Name,Text,,,,,恶魔的低语,
+Buff/B_Koakuma_Knight_P_MagicDevice_5_Description,Text,,,,,,
+Buff/B_Koakuma_Knight_P_MagicDevice_5_Name,Text,,,,,辐射波动,
+Buff/B_Koakuma_Knight_P_Music_3_Description,Text,,,,,友军身上的该减益会在回合结束时解除。,
+Buff/B_Koakuma_Knight_P_Music_3_Name,Text,,,,,交响共振,
+Buff/B_Koakuma_Knight_P_Name,Text,,,,,<color=#87CEFA>协奏</color>,
+Buff/B_Koakuma_Knight_P_Sword_4_0_Description,Text,,,,,,
+Buff/B_Koakuma_Knight_P_Sword_4_0_Name,Text,,,,,移转,
+Buff/B_Koakuma_Knight_P_Sword_4_Description,Text,,,,,自身释放<color=#FF4500>剑技技能</color>时，消耗1层该增益并使其造成的伤害提升77%并获得2点<color=#ED8B9A>魔力</color>。,
+Buff/B_Koakuma_Knight_P_Sword_4_Name,Text,,,,,魔元充盈,
+Buff/B_Koakuma_Knight_P_Sword_5_Description,Text,,,,,,
+Buff/B_Koakuma_Knight_P_Sword_5_Name,Text,,,,,短兵相接,
+Buff/B_Koakuma_Knight_R_1_Description,Text,,,,,"本场战斗中召唤的所有「亡灵之书」变更为“继承召唤者77%最大体力值、攻击力、治疗力”。
+揭露所有进入手中的拥有者是「亡灵之书」的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>的真名。",
+Buff/B_Koakuma_Knight_R_1_Name,Text,,,,,永世的摇篮,
+Buff/B_Koakuma_P_0_0_Description,Text,,,,,,
+Buff/B_Koakuma_P_0_0_Name,Text,,,Jade's Blessing,ヒスイの祝福,翡翠的加护,翡翠的加護
+Buff/B_Koakuma_P_0_1_Description,Text,,,"Whenever using your own skill from hand, suffer &a points (4% of max HP) of agony damage.",手札から自身のスキルを使用するたび、&a(最大体力の4%)の苦痛ダメージを受ける。,每当使用手中自己的技能时受到&a点（4%最大体力值）痛苦伤害。,每當使用手中自己的技能時受到&a點（4%最大體力值）痛苦傷害。
+Buff/B_Koakuma_P_0_1_Name,Text,,,Jade's Principle of Rejection,ヒスイの排撃原理,翡翠的排挤原理,翡翠的排擠原理
+Buff/B_Koakuma_P_11_0_Description,Text,,,,,,
+Buff/B_Koakuma_P_11_0_Name,Text,,,Onyx's Blessing,オニキスの祝福,缟玛瑙的加护,縞瑪瑙的加護
+Buff/B_Koakuma_P_11_1_Description,Text,,,"Each time this debuff is removed, it is reapplied to self, and all values of this debuff increase by 3%.",このデバフは除去されるたびに再度与えられ、与えられるたびにデバフ量が3%増加する。,每次该减益被解除时，对自身再次施加该减益，并使该减益的所有数值增大3%。,每次該減益被解除時，對自身再次施加該減益，並使該減益的所有數值增大3%。
+Buff/B_Koakuma_P_11_1_Name,Text,,,Onyx's Alibi,オニキスの不在証明,缟玛瑙的不在证明,縞瑪瑙的不在證明
+Buff/B_Koakuma_P_1_1_Description,Text,,,All attributes become the highest corresponding attribute value among allies with this buff.,すべてのステータスがこのバフを持つ味方の中で最も高い値になるよう調節するバフが与えられる。,所有属性均变为拥有该增益的友军的对应属性最高值。,所有屬性均變為擁有該增益的友軍的對應屬性最高值。
+Buff/B_Koakuma_P_1_1_Name,Text,,,Ruby's Serendipity,ルビーの合縁奇縁,红宝石的天作之合,紅寶石的天作之合
+Buff/B_Koakuma_P_2_0_Description,Text,,,Healing effect dealt increases by 20%.,回復量が20%増加する。,造成的治疗效果增加20%。,造成的治療效果增加20%。
+Buff/B_Koakuma_P_2_0_Name,Text,,,Sapphire's Blessing,サファイアの祝福,蓝宝石的加护,藍寶石的加護
+Buff/B_Koakuma_P_2_1_Description,Text,,,"Healing effect dealt increases by &a%.After healing an ally, this buff is enhanced.
+&b
+<color=#919191>Sapphire emits &c light.</color>","回復量が&a%増加する。
+味方を回復したとき、このバフは強化される。
+&b
+<color=#919191>サファイアが&c光を発する。</color>","造成的治疗效果增加&a%。
+对友军进行治疗后，强化该增益。
+&b
+<color=#919191>蓝宝石散发着&c光芒。</color>","造成的治療效果增加&a%。
+對友軍進行治療後，強化該增益。
+&b
+<color=#919191>藍寶石散發著&c光芒。</color>"
+Buff/B_Koakuma_P_2_1_Name,Text,,,Sapphire's Proof of Existence,サファイアの存在証明,蓝宝石的存在证明,藍寶石的存在證明
+Buff/B_Koakuma_P_3_0_Description,Text,,,"Dodge the next attack.
+Removed after triggering.","次に攻撃を受けたとき、回避する。
+効果発動後、除去される。","闪避下一次攻击。
+触发后解除。","閃避下一次攻擊。
+觸發後解除。"
+Buff/B_Koakuma_P_3_0_Name,Text,,,Amethyst's Blessing,アメシストの祝福,紫水晶的加护,紫水晶的加護
+Buff/B_Koakuma_P_3_1_0_Description,Text,,,"Damage and healing dealt to targets other than &a are halved.
+After receiving &b heals from &a, remove this debuff and shuffle all skills learned by self into the draw deck.","&a以外を対象とするダメージと回復量が半分に減少する。
+&a以外から&b回、回復を受けたとき、これを除去して自身が習得しているスキルをすべてデッキに加えてシャッフルする。","对&a以外的目标造成的伤害与治疗效果减半。
+受到来自&a的&b次治疗后，解除该减益，并将自身学习的所有技能洗入抽牌库。","對&a以外的目標造成的傷害與治療效果減半。
+受到來自&a的&b次治療後，解除該減益，並將自身學習的所有技能洗入抽牌庫。"
+Buff/B_Koakuma_P_3_1_0_Name,Text,,,Ghost Frailty,幽霊脆弱,幽灵虚弱,幽靈虛弱
+Buff/B_Koakuma_P_3_1_Description,Text,,,"Dodge all attacks.
+Damage and healing received from sources other than &a are halved.","攻撃をすべて回避する。
+&a以外から受けるダメージと回復量が半分に減少する。","闪避所有攻击。
+受到来自&a以外的伤害与治疗效果减半。","閃避所有攻擊。
+受到來自&a以外的傷害與治療效果減半。"
+Buff/B_Koakuma_P_3_1_Name,Text,,,Amethyst's Eerie Legend,アメシストの怪奇伝承,紫水晶的怪异传说,紫水晶的怪異傳說
+Buff/B_Koakuma_P_4_1_Description,Text,,,"Unable to act. Removed after taking damage.
+When removed, prioritize drawing 2 of your skills and reduce their cost by 1.","行動不能。ダメージを受けたとき、除去する。
+除去されたとき、自身のスキルを優先して2枚引いて、そのコストを1減少させる。","无法行动，受到伤害后解除。
+解除时，优先抽取自身的2个技能，附带费用消耗减少1点。","無法行動，受到傷害後解除。
+解除時，優先抽取自身的2個技能，附帶費用消耗減少1點。
+"
+Buff/B_Koakuma_P_4_1_Name,Text,,,Apatite's Sloth Phenomenon,アパタイトの怠惰現象,磷灰石的怠惰现象,磷灰石的怠惰現象
+Buff/B_Koakuma_P_5_0_Description,Text,,,"When attacking, 15% of damage dealt is converted to HP.",攻撃時、与えたダメージの15%を体力に変換する。,攻击时造成伤害的15%转化为体力值。,攻擊時造成傷害的15%轉化為體力值。
+Buff/B_Koakuma_P_5_0_Name,Text,,,Rose Quartz's Blessing,ローズクォーツの祝福,芙蓉石的加护,芙蓉石的加護
+Buff/B_Koakuma_P_5_1_Description,Text,,,"When attacking, &a% of damage dealt is converted to HP.
+All your skills can be used even when unable to act.
+When hitting a target, apply this buff if the target doesn't have it.
+On enemies, this buff provides half the stat increase and lifesteal, and deals &b (100% of this buff's owner's ATK) damage per turn.","攻撃時、与えたダメージの&a%を体力に変換する。
+行動不能状態でも自身のスキルをすべて使用できる。
+対象に命中したとき、その対象がこれを持たない場合これを与える。
+このバフが敵に与えられた場合、ステータス増加量と体力変換量は半分になり、毎ターン&b(このバフの所有者の攻撃力の100%)のダメージを受ける。","攻击时造成伤害的&a%转化为体力值。
+自身的所有技能可以在无法行动状态下使用。
+攻击命中目标时，向目标施加该增益。
+敌人身上的该增益只提供一半的属性与吸血，同时额外拥有&b点（该增益持有者的100%攻击力）每回合伤害。","攻擊時造成傷害的&a%轉化為體力值。
+自身的所有技能可以在無法行動狀態下使用。
+攻擊命中目標時，向目標施加該增益。
+敵人身上的該增益只提供一半的屬性與吸血，同時額外擁有&b點（該增益持有者的100%攻擊力）每回合傷害。"
+Buff/B_Koakuma_P_5_1_Name,Text,,,Rose Quartz's Perpetual Seclusion,ローズクォーツの永年隔絶,芙蓉石的长年隔绝,芙蓉石的長年隔絕
+Buff/B_Koakuma_P_5_2_Description,Text,,,"When attacking, 30% of damage dealt is converted to HP.
+All your skills can be used even when unable to act.
+At the start of each turn, if your HP is above 0, reduce it to 0.","攻撃時、与えたダメージの30%を体力に変換する。
+行動不能状態でも自身のスキルをすべて使用できる。
+毎ターン開始時に体力が0以上の場合、体力を0まで減少させる。","攻击时造成伤害的30%转化为体力值。
+自身的所有技能可以在无法行动状态下使用。
+每回合开始时，如果自身血量大于0，将自身的血量降低为0。","攻擊時造成傷害的30%轉化為體力值。
+自身的所有技能可以在無法行動狀態下使用。
+每回合開始時，如果自身血量大於0，將自身的血量降低為0。
+"
+Buff/B_Koakuma_P_5_2_Name,Text,,,Rose Quartz's Final Samsara,ローズクォーツの終末輪廻,芙蓉石的终焉轮回,芙蓉石的終焉輪回
+Buff/B_Koakuma_P_6_0_Description,Text,,,"Repeat casting your next skill once.
+Removed after triggering.","次に使用するスキルは1回繰り返し発動する。
+効果発動後、除去される。","重复释放自身下1个出手的技能。
+触发后解除。","重複釋放自身下1個出手的技能。
+觸發後解除。"
+Buff/B_Koakuma_P_6_0_Name,Text,,,Black Pearl's Blessing,ブラックパールの祝福,黑珍珠的加护,黑珍珠的加護
+Buff/B_Koakuma_P_6_1_Description,Text,,,"Repeat casting your skill each time it's used from hand.
+Each repetition has a chance to fail and remove this buff.
+Initial chance is 0%, increases by 14% per repetition.
+Current chance: &a%.","手札から自身のスキルを使用するたび、1回繰り返し発動する。
+スキルを繰り返し発動させるたび、スキルの発動に失敗しバフが解除される可能性がある。
+初期は0%で繰り返し発動させるたび、14%ずつ増加する。
+現在の確率：&a%","重复释放自身出手的技能。
+每次重复释放时，有概率释放失败并解除该增益。
+初始概率为0%，每次重复释放都会使这个概率增加14%。
+当前概率：&a%。","重複釋放自身出手的技能。
+每次重複釋放時，有概率釋放失敗並解除該增益。
+初始概率為0%，每次重複釋放都會使這個概率增加14%。
+當前概率：&a%。"
+Buff/B_Koakuma_P_6_1_Name,Text,,,Black Pearl's Courtship Signal,ブラックパールの求愛信号,黑珍珠的求爱信号,黑珍珠的求愛信號
+Buff/B_Koakuma_P_7_1_Description,Text,,,"After the turn ends, gain 1 extra turn.",ターン終了時、追加のターンを開始する。,回合结束后，获得1个额外回合。,回合結束後，獲得1個額外回合。
+Buff/B_Koakuma_P_7_1_Name,Text,,,Fluorite's Spacetime Afterimage,フローライトの時空落下,萤石的时空残影,螢石的時空殘影
+Buff/B_Koakuma_P_Description,Text,,,"Some skills consume <color=#ED8B9A>Magic</color> to trigger additional effects.
+Current <color=#ED8B9A>Magic</color>: &a.","一部のスキルは<color=#ED8B9A>魔力</color>を消費して、追加効果が発動する。
+現在の<color=#ED8B9A>魔力</color>：&a","部分技能会消耗<color=#ED8B9A>魔力</color>触发额外效果。
+当前<color=#ED8B9A>魔力</color>：&a。","部分技能會消耗<color=#ED8B9A>魔力</color>觸發額外效果。
+當前<color=#ED8B9A>魔力</color>：&a。"
+Buff/B_Koakuma_P_Name,Text,,,<color=#ED8B9A>Magic</color>,<color=#ED8B9A>魔力</color>,<color=#ED8B9A>魔力</color>,<color=#ED8B9A>魔力</color>
+Buff/B_Koakuma_P_R_0_Description,Text,,,"Reveals the true name of all <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Books</color> that enter your hand.","手札に加わった<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>を持つスキルの真の名前を明らかにする。","揭露所有进入手中的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>的真名。","揭露所有進入手中的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>的真名。"
+Buff/B_Koakuma_P_R_0_Name,Text,,,Lapis Lazuli's Fantasy Library,ラピスラズリの幻想図書館,青金石的幻想图书馆,青金石的幻想圖書館
+Buff/B_Koakuma_R_0_Description,Text,,,"After each <color=#46E178>Read</color>, if the skill chosen to be placed back into the deck has Exile, cast it instead.",<color=#46E178>閲覧</color>を発動後、デッキに戻すスキルが除外を持つ場合、代わりに発動する。,每次<color=#46E178>阅读</color>后，如果选择放回牌库的技能附带放逐，改为将其释放。,每次<color=#46E178>閱讀</color>後，如果選擇放回牌庫的技能附帶放逐，改為將其釋放。
+Buff/B_Koakuma_R_0_Name,Text,,,Nameless Demon,名もなき悪魔,无名的恶魔,無名的惡魔
+Buff/B_Koakuma_R_2_Description,Text,,,"When an ally uses a fixed ability, <color=#ED8B9A>Magic 2</color>: Cast 「Magic-Jack Bomb」 once targeting all enemies with no countdown.",味方が固定能力を使用したとき、<color=#ED8B9A>魔力2</color>：すべての敵を対象とするカウントダウンを持たない「魔法-ジャックボム」を1回発動する。,友军使用固定能力时，<color=#ED8B9A>魔力2</color>：释放1次指向所有敌人，没有倒计时的魔法「杰克爆弹」。,友軍使用固定能力時，<color=#ED8B9A>魔力2</color>：釋放1次指向所有敵人，沒有倒計時的魔法「傑克爆彈」。
+Buff/B_Koakuma_R_2_Name,Text,,,Magic Carnival!,マジックカーニバル！,魔法狂欢！,魔法狂歡！
+Buff/B_Koakuma_R_P_0_0_Description,Text,,,"When you or a Witch takes damage, gain 1 <color=#ED8B9A>Magic</color>.",自身または[魔女]を持つ者がダメージを受けたとき、<color=#ED8B9A>魔力</color>を1得る。,自身或魔女受到伤害时，获得1点<color=#ED8B9A>魔力</color>。,自身或魔女受到傷害時，獲得1點<color=#ED8B9A>魔力</color>。
+Buff/B_Koakuma_R_P_0_0_Name,Text,,,Familiar Contract,使い魔契約,使魔契约,使魔契約
+Buff/B_Koakuma_R_P_0_1_Description,Text,,,"When gaining a removable interference debuff, if the Familiar is not unable to act, remove your interference debuff and apply it to the Familiar.
+After using a skill with cost 0, attempt to consume 2 <color=#ED8B9A>Magic</color> from the Familiar to restore 1 Magic Point.","除去できる妨害デバフを受けたとき、[使い魔]を持つ者が行動不能状態でない場合、自身が持つ妨害デバフを除去して[使い魔]を持つ者に与える。
+自身のコストが0のスキルを使用したとき、[使い魔]が持つ<color=#ED8B9A>魔力</color>を2消費し、マナを1回復する。","获得可以解除的干扰减益时，如果使魔不处于无法行动状态，解除自身的干扰减益，并将其施加给使魔。
+自身使用费用消耗为0的技能后，尝试消耗使魔2点<color=#ED8B9A>魔力</color>，恢复1点法力值。","獲得可以解除的干擾減益時，如果使魔不處於無法行動狀態，解除自身的干擾減益，並將其施加給使魔。
+自身使用費用消耗為0的技能後，嘗試消耗使魔2點<color=#ED8B9A>魔力</color>，恢復1點法力值。"
+Buff/B_Koakuma_R_P_0_1_Name,Text,,,Witch's Contract,魔女の契約,魔女契约,魔女契約
+Buff/B_Koakuma_R_P_1_Description,Text,,,"If during <color=#46E178>Read</color> you draw your own skill, gain 1 <color=#ED8B9A>Magic</color>.
+If during <color=#46E178>Read</color> you choose to place your own skill at the bottom of the deck, gain 1 wait count.","<color=#46E178>閲覧</color>の効果で自身のスキルを引いたとき、<color=#ED8B9A>魔力</color>を1得る。
+<color=#46E178>閲覧</color>の効果で自身のスキルをデッキの一番下に置く場合、待機回数が1増加する。","如果在<color=#46E178>阅读</color>中，抽取了自身的技能，获得1点<color=#ED8B9A>魔力</color>。
+如果在<color=#46E178>阅读</color>中，选择将自身的技能置入牌库底，获得1次等待次数。","如果在<color=#46E178>閱讀</color>中，抽取了自身的技能，獲得1點<color=#ED8B9A>魔力</color>。
+如果在<color=#46E178>閱讀</color>中，選擇將自身的技能置入牌庫底，獲得1次等待次數。"
+Buff/B_Koakuma_R_P_1_Name,Text,,,Librarian's Contract,司書の契約,司书契约,司書契約
+Character/Koakuma_GhostBook_Ally_PassiveDes,Text,,,,,,
+Character/Koakuma_GhostBook_Ally_PassiveName,Text,,,,,,
+Character/Koakuma_GhostBook_Ally_SelectInfo,Text,,,,,,
+Character/Koakuma_GhostBook_Ally_name,Text,,,,,亡灵之书,
+Character/Koakuma_Knight_PassiveDes,Text,,,,,"其他友军使用固定技能时，获得<color=#87CEFA>[协奏]</color>增益并以倒计时2释放“剑技「迅捷剑技」”。
+战斗开始时，在己方场上召唤1个「亡灵之书」。升到4级后，额外召唤1个「亡灵之书」，并向牌库中置入稀有技能“原初的希望”。
+「亡灵之书」会继承召唤者40%的最大体力值、攻击力与治疗力。每个角色最多召唤等同于自身等级数量的「亡灵之书」。
+每有1个技能进入放逐牌库，获得1点<color=#ED8B9A>魔力</color>。
+
+小恶魔剑士拥有特殊的技能学习机制。
+小恶魔剑士升至2级时，可以从“<color=#FFD700>仿魔</color>”、“<color=#8A2BE2>魔符</color>”、“<color=#800080>魔导</color>、“<color=#90EE90>乐曲</color>”、“<color=#FF4500>剑技</color>””中选择1种获得对应的特殊技能。
+升至4/6级后，从剩下的风格中再选择1种。",
+Character/Koakuma_Knight_PassiveName,Text,,,,,绯月下的恶魔之剑,
+Character/Koakuma_Knight_SelectInfo,Text,,,,,"她是小恶魔，她又不是小恶魔……
+她是从另一个时空之中诞生的可能性，她亦是被困于数万次循环之中的一个，“幽灵”。
+迷失于这座庞大的图书馆之中，是被囚禁于此，亦或是囚禁自己于此？
+
+小恶魔剑士是依赖于「亡灵之书」战斗的全能型角色。她可以与队友一起协同发动攻势，并利用「亡灵之书」强化自身亦或是保护队友；亦或是利用队伍的放逐技能，为自己补充魔力，施展强大的剑技。
+
+在队友和「亡灵之书」的帮助下，她可以非常轻易地爆发出大量的伤害。但倘若身边的队友一个个倒下，「亡灵之书」一本本消失，孤身一人的小恶魔剑士，将会格外的脆弱，要注意不要留小恶魔剑士孤身一人哦~",
+Character/Koakuma_Knight_UnlockString,Text,,,,,<color=#919191><i>请从这座庞大的图书馆之中将她解救出来吧。</i></color>,
+Character/Koakuma_Knight_name,Text,,,,,小恶魔剑士,
+Character/Koakuma_PassiveDes,Text,,,"At the start of each turn before drawing skills, perform 1 <color=#7A7AFF>Magic Book Collection</color>; after drawing skills each turn, perform 1 <color=#46E178>Read</color>.
+For each skill removed from the Exile deck, gain 1 <color=#ED8B9A>Magic</color>.
+
+Upon reaching level 4, choose and learn one contract between Little Devil Contract and Librarian Contract.
+
+<b><sprite name=""Koakuma_MagicBook""><color=#7A7AFF>Magic Book Collection</color></b> - Randomly show 7 skills from the Exile deck, remove up to 3 of them. Show a number of <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Books</color> equal to the number removed, choose 1 <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Book</color> and shuffle it into the draw pile.
+If there are no skills to remove or none are chosen, shuffle in 1 「Mysterious Magic Book」 instead.
+
+<b><color=#46E178>Read</color></b> - Show the top 3 skills of the deck in order, you may choose 1 skill to add to hand.
+If a skill is chosen, then place 1 skill from hand to the bottom of the deck.","毎ターン開始時にスキルを引く前、<color=#7A7AFF>魔法書収集</color>を1回発動する。
+毎ターン開始時にスキルを引いた後、<color=#46E178>閲覧</color>を1回発動する。
+除外デッキから削除されたスキル1枚ごとに、<color=#ED8B9A>魔力</color>を1得る。
+
+レベルが4に達したとき「小悪魔契約」か「司書契約」のどちらか1つを選んで習得する。
+
+<b><sprite name=""Koakuma_MagicBook""><color=#7A7AFF>魔法書収集</color></b>-除外デッキにあるランダムなスキルを7枚提示し、最大3枚まで選んで削除する。削除した枚数<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>を持つスキルを提示し、1枚選んでデッキに加えてシャッフルする。
+削除するスキルがないか削除しない場合、「謎の魔法書」を1枚加えてシャッフルする。
+
+<b><color=#46E178>閲覧</color></b>-デッキの上から3枚のスキルを提示し、その中から1つ選んで手札に加えるかを選ぶ。
+その後、手札に加える場合は手札のスキルを1枚選んでデッキの一番下に戻す。","每回合抽牌前，进行1次<color=#7A7AFF>魔法书收集</color>；每回合抽牌后，进行1次<color=#46E178>阅读</color>。
+放逐牌库中的技能每被移除1张，获得1点<color=#ED8B9A>魔力</color>。
+
+升到4级时，从小恶魔契约和司书契约中，选择并学习1条契约。
+
+<b><sprite name=""Koakuma_MagicBook""><color=#7A7AFF>魔法书收集</color></b> - 从放逐牌库中随机展示7个技能，从中移除最多3个技能。展示移除数量的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>，从中选择1本<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>并将其洗入抽牌堆中。
+如果没有技能可以移除或者没有选择移除技能，改为洗入1本「谜之魔法书」。
+
+<b><color=#46E178>阅读</color></b> - 按顺序展示抽牌堆顶的3个技能，可以选择其中1个技能，将其抽取到手中。
+随后，如果选择了技能抽取，则将手中的1个技能置入抽牌堆底。","每回合抽牌前，進行1次<color=#7A7AFF>魔法書收集</color>；每回合抽牌後，進行1次<color=#46E178>閱讀</color>。
+放逐牌庫中的技能每被移除1張，獲得1點<color=#ED8B9A>魔力</color>。
+
+升到4級時，從小惡魔契約和司書契約中，選擇並學習1條契約。
+
+<b><sprite name=""Koakuma_MagicBook""><color=#7A7AFF>魔法書收集</color></b> - 從放逐牌庫中隨機展示7個技能，從中移除最多3個技能。展示移除數量的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>，從中選擇1本<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>並將其洗入抽牌堆中。
+如果沒有技能可以移除或者沒有選擇移除技能，改為洗入1本「謎之魔法書」。
+
+<b><color=#46E178>閱讀</color></b> - 按順序展示抽牌堆頂的3個技能，可以選擇其中1個技能，將其抽取到手中。
+隨後，如果選擇了技能抽取，則將手中的1個技能置入抽牌堆底。"
+Character/Koakuma_PassiveName,Text,,,Librarian of the Great Library,大図書館の司書,大图书馆的司书,大圖書館的司書
+Character/Koakuma_SelectInfo,Text,,,"Koakuma is a demon with weak power, summoned by Patchouli to become her familiar. Calm and responsible for managing Patchouli's daily routine. However, she also has a willful personality, likes pranks, and sometimes acts without thinking. Currently serves as the manager of the Great Library in the Scarlet Devil Mansion.
+
+Koakuma is a flexible and versatile support character. She collects different <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Books</color> during battle, and <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Books</color> with their true names unlocked possess extremely powerful strength; she can also <color=#46E178>Read</color> to adjust hand and <color=#1E8C62>Decipher</color> needed skills to face complex and ever-changing battles.
+Carefully select different <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Books</color>, flexibly adjust skills in hand, and toy with enemies!
+
+As the price for flexible and powerful support abilities, if <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Books</color> are used improperly, it can greatly drag down the deck. Beware of Koakuma's pranks~","小悪魔はパチュリーに召喚され、使い魔となった悪魔である。冷静沈着で、パチュリーの日常を管理する責任感を持っている。しかし、わがままでいたずら好きであり軽率な行動をすることもある。現在は紅魔館にある大図書館の管理人を務めている。
+
+小悪魔は柔軟で万能なサポーターである。戦闘中に様々な<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>を集め、真名を解放した<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>は非常に強力な力を持つ。また<color=#46E178>閲覧</color>や<color=#1E8C62>解読</color>によって手札を調整し、複雑で刻々と変化する戦闘に必要なスキルを習得する。 ","小恶魔是力量较弱的恶魔，被帕秋莉召唤出来并成为了她的使魔。性格沉稳，负责安排帕秋莉日常作息。但是，她也有性格任性，喜欢恶作剧，不经过深思熟虑就展开行动的一面。目前担任红魔馆里大图书馆的管理员。
+
+小恶魔是灵活且全能的支援型角色。她会在战斗中收集不同的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>，而解放了真名的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>具有极其强大的力量；还可以通过<color=#46E178>阅读</color>调整手牌并<color=#1E8C62>解读</color>需要的技能以面对复杂多变的战斗。
+仔细挑选不同的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>，灵活调整手中的技能，玩弄敌人吧！
+
+作为灵活且强大的支援能力的代价，如果使用不当<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>，会极大幅度的拖垮牌库，小心小恶魔的恶作剧哦~","小惡魔是力量較弱的惡魔，被帕秋莉召喚出來並成為了她的使魔。性格沉穩，負責安排帕秋莉日常作息。但是，她也有性格任性，喜歡惡作劇，不經過深思熟慮就展開行動的一面。目前擔任紅魔館裡大圖書館的管理員。
+
+小惡魔是靈活且全能的支援型角色。她會在戰鬥中收集不同的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>，而解放了真名的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>具有極其強大的力量；還可以通過<color=#46E178>閱讀</color>調整手牌並<color=#1E8C62>解讀</color>需要的技能以面對複雜多變的戰鬥。
+仔細挑選不同的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>，靈活調整手中的技能，玩弄敵人吧！
+
+作為靈活且強大的支援能力的代價，如果使用不當<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>，會極大幅度的拖垮牌庫，小心小惡魔的惡作劇哦~"
+Character/Koakuma_SkinDesc,Text,,,"Koakuma's everyday attire. White shirt with black vest, simple clothing for more convenient daily work.
+In the basement of the Scarlet Devil Mansion, Koakuma is working hard again today.","小悪魔の普段着。白いシャツに黒いベスト。シンプルな装いで毎日の仕事が捗る。
+紅魔館の地下室では、小悪魔が今日も頑張っている。","小恶魔的日常穿着。白色衬衫搭配黑色马甲，简洁的服装能更方便地日常工作。
+在红色宅邸的地下，今天小恶魔也在辛勤工作。","小惡魔的日常穿著。白色襯衫搭配黑色馬甲，簡潔的服裝能更方便地日常工作。
+在紅色宅邸的地下，今天小惡魔也在辛勤工作。"
+Character/Koakuma_Text_Battle_AllyND_0,Text,,,Don't be afraid! I'll help you right away!,怖がらないでください！すぐに助けに行きます！,别怕！我马上就来帮你！,別怕！我馬上就來幫你！
+Character/Koakuma_Text_Battle_Cri_0,Text,,,Magic Maximum Drive!,マジックマキシマムドライブ！,Magic Maximum drive!,Magic Maximum drive!
+Character/Koakuma_Text_Battle_Healed_0,Text,,,Phew... that was really scary just now.,ふぅ…今のは本当に怖かった。,呼……刚刚真可怕啊。,呼……剛剛真可怕啊。
+Character/Koakuma_Text_Battle_Idle_0,Text,,,If you don't know what to do... why don't we read a book first!,何をしたらいいか分からないなら…まずは本を読んでみませんか！,不知道做什么的话……不如我们先看看书吧！,不知道做什麼的話……不如我們先看看書吧！
+Character/Koakuma_Text_Battle_Idle_1,Text,,,After I finish reading this book... Eh! We're still in battle?!,この本を読み終えたら......まだ戦闘中でした！,等我看完这本书……欸！我们原来还在战斗中吗！,等我看完這本書……欸！我們原來還在戰鬥中嗎！
+Character/Koakuma_Text_Battle_Kill_0,Text,,,Isn't it romantic to die under these gorgeous fireworks?,この綺麗な花火の下で死ぬなんてロマンチックじゃないですか？,在这绚烂的烟花下死去，不觉得是很浪漫的事吗？,在這絢爛的煙花下死去，不覺得是很浪漫的事嗎？
+Character/Koakuma_Text_Battle_ND_0,Text,,,Magic shortage! Need urgent Magic replenishment!,魔力が足りません！至急魔力を補充してください！,魔力不足！需要紧急补充魔力！,魔力不足！需要緊急補充魔力！
+Character/Koakuma_Text_Battle_Start_0,Text,,,Let me show you... the power of magic books!,魔法の本の力をお見せしましょう！,就让你们见识一下……魔法书的力量吧！,就讓你們見識一下……魔法書的力量吧！
+Character/Koakuma_Text_Field_GetItem_0,Text,,,"Oh, got something? Is it a new book?!",あら、何を持ってきたのです？新しい本ですか？,哦，得到了什么东西？是新的书吗！,哦，得到了什麼東西？是新的書嗎！
+Character/Koakuma_Text_Field_GetItem_1,Text,,,"What's this? Not a book after all. Then Lucy, you can take it.",これは？本ではないですね。じゃあ、ルシー持って行っていいですよ。,什么嘛，原来不是书啊。那露西你就拿去吧。,什麼嘛，原來不是書啊。那露西你就拿去吧。
+Character/Koakuma_Text_Field_Idle_0,Text,,,I wonder if there are books I haven't seen yet in the Land of Distortion~,歪みの地にはまだ見ていない本があるのかな？,不知道扭曲之地里，有没有我还没见过的书呢~,不知道扭曲之地裡，有沒有我還沒見過的書呢~
+Character/Koakuma_Text_Field_Idle_1,Text,,,"If you're tired, rest for a while. I'll read a book.",疲れたら、休んでください。私は本を読みます。,要是累了的话，就休息一会儿吧，我正好看看书。,要是累了的話，就休息一會兒吧，我正好看看書。
+Character/Koakuma_Text_Field_Potion_P_0,Text,,,No taste much... I miss the tea brewed by Miss Sakuya.,あまり味がしない…咲夜さんが淹れてくれた紅茶が懐かしいです。,没什么味道呢……想念咲夜小姐泡的红茶了。,沒什麼味道呢……想念咲夜小姐泡的紅茶了。
+Character/Koakuma_Text_MasterTarget,Text,,,"The contract ends here... Do what you must, Lucy!",契約はここで終了です...やるべきことをやりなさい、ルシー！,契约到这就算结束了……去做你该做的事吧，露西！,契約到這就算結束了……去做你該做的事吧，露西！
+Character/Koakuma_Text_PharosLeader_0,Text,,,"""Black Pearl's Courtship Signal"" is open...",「ブラックパールの求愛信号」が公開中です…,《黑珍珠的求爱信号》打开了呢……,《黑珍珠的求愛信號》打開了呢……
+Character/Koakuma_Text_PharosLeader_1,Text,,,"Hahaha! What you don't want to do, let me do it!",あなたがやりたくないことを何でも私にやらせてください！,哈哈哈！你不愿意做的事，就让我来做吧！,哈哈哈！你不願意做的事，就讓我來做吧！
+Character/Koakuma_Text_PharosLeader_2,Text,,,...This is what it feels like to become the protagonist of a magic book.,……これが魔法の本の主人公になった気分でしょうか？,……这就是成为魔法书主角的感受吗。,……這就是成為魔法書主角的感受嗎。
+Character/Koakuma_Text_Witch_0,Text,,,"If you plan to curse me, of course you're mentally prepared~",私を呪うつもりなら、覚悟して下さい。,你要诅咒我的话，当然做好了心理准备吧~,你要詛咒我的話，當然做好了心理準備吧~
+Character/Koakuma_Text_Witch_1,Text,,,"Even as a demon, curses can't be ignored...",悪魔といえども呪いを無視することはできません…,即使是恶魔，也不是能无视诅咒啊……,即使是惡魔，也不是能無視詛咒啊……
+Character/Koakuma_name,Text,,,Koakuma,小悪魔,小恶魔,小惡魔
+Character_Skin/Koakuma_Librarian_SkinDesc,Text,,,"The formal attire worn by the Koakuma when he goes out symbolizes his position as the scribe.
+If you can't find any books, why not seek help from her?
+“Oh? What does this guest want from me“",,"小恶魔外出时穿的正装，象征着小恶魔的司书身份。
+如果你有什么书找不到了，不妨去向她求助？
+“哦？这位客人找我有什么事情呢~”","小惡魔外出時穿的正裝，象徵著小惡魔的司書身份。
+如果你有什麼書找不到了，不妨去向她求助？
+“哦？這位客人找我有什麼事情呢~”"
+Character_Skin/Koakuma_Librarian_SkinName,Text,,,The Bookkeeper of the Great Library - Koakuma,,大图书馆的司书-小恶魔,大圖書館的司書-小惡魔
+Character_Skin/Koakuma_Library_SkinDesc,Text,,,"Koakuma's work uniform when working in the library.
+Strong desire for knowledge and enthusiastic about learning. Although a bit clumsy and prone to failure, her quick change in attitude makes it hard to dislike her.
+""Today the library is still very busy. But rest assured, leave the organization of magic books to me!""","図書館で働く小悪魔の作業着。
+知識欲が旺盛で、学ぶことにも熱心。少し不器用で失敗も多いけれど、すぐに態度が変わるところが憎めないところ。
+「今日も図書館は大混雑だよ。でも大丈夫、魔法書の整理は任せて！」","小恶魔在图书馆工作时的工作服。
+对知识的探索心很强，也热衷于学习。虽然有点笨手笨脚，失败也很多，但态度转换很快，让人无从憎恨。
+“今日图书馆依然很忙碌。但是请放心，魔法书的整理就交给我吧！”","小惡魔在圖書館工作時的工作服。
+對知識的探索心很強，也熱衷於學習。雖然有點笨手笨腳，失敗也很多，但態度轉換很快，讓人無從憎恨。
+“今日圖書館依然很忙碌。但是請放心，魔法書的整理就交給我吧！”"
+Character_Skin/Koakuma_Library_SkinName,Text,,,Scarlet Library's Demon - Koakuma,紅色図書館の悪魔-小悪魔,红色图书馆的恶魔-小恶魔,紅色圖書館的惡魔-小惡魔
+Character_Skin/Koakuma_Maid_SkinDesc,Text,,,"Although Koakuma doesn't need to take care of the Scarlet Devil Mansion, it's quite reasonable for her to wear a maid uniform as one of its staff.
+""Lady Patchouli! Morning, time to wake up~""","小悪魔は紅魔館の世話をする必要はないけれど、一員としてメイド服を着るのは当然である。
+「パチュリー様！おはようございます。起きる時間ですよ～」","虽然小恶魔并不需要打理红魔馆，但是作为其中的一名员工，穿着女仆装也是很合理的吧。
+“帕秋莉大人！早上了哦，该起床了哦~”","雖然小惡魔並不需要打理紅魔館，但是作為其中的一名員工，穿著女僕裝也是很合理的吧。
+“帕秋莉大人！早上了哦，該起床了哦~”"
+Character_Skin/Koakuma_Maid_SkinName,Text,,,Scarlet Devil Mansion's Maid - Koakuma,紅魔館のメイド-小悪魔,红魔馆的女仆-小恶魔,紅魔館的女僕-小惡魔
+Character_Skin/Koakuma_Mikuji_SkinDesc,Text,,,"Reimu Hakurei drew a full-body portrait of Koakuma when creating sacred lots.
+""Ah~ No work in the library today, relax and enjoy!""","博麗霊夢がおみくじを作るときに小悪魔の絵を描いた。
+「あ～今日は図書館で勉強しなくていいから、ゆっくりしてね！」","博丽灵梦在制作御神签时，给小恶魔画的全身像。
+“啊~今天不用在图书馆干活，好好放松放松吧！”","博麗靈夢在製作禦神簽時，給小惡魔畫的全身像。
+“啊~今天不用在圖書館幹活，好好放鬆放鬆吧！”"
+Character_Skin/Koakuma_Mikuji_SkinName,Text,,,Phantom Sacred Lot - Koakuma,幻のおみくじ-小悪魔,幻存神签-小恶魔,幻存神簽-小惡魔
+Character_Skin/Koakuma_Swim_SkinDesc,Text,,,"It's summertime, and everyone at the Scarlet Devil Mansion is enjoying the holiday in swimwear. No sea in Gensokyo? That doesn't matter!
+""Lady Patchouli! Come play in the water and exercise with us!""","夏休みということで、紅魔館の皆は水着で楽しんでいた。幻想郷に海なんてないのに？大丈夫！
+「パチュリー様！一緒に水遊びして運動しましょう！」","正值夏日，红魔馆众人都穿上了泳装享受假日。幻想乡里没有大海？这并不重要！
+“帕秋莉大人！来一起玩玩水，运动运动吧！”","正值夏日，紅魔館眾人都穿上了泳裝享受假日。幻想鄉里沒有大海？這並不重要！
+“帕秋莉大人！來一起玩玩水，運動運動吧！”"
+Character_Skin/Koakuma_Swim_SkinName,Text,,,Midsummer Festival - Koakuma,真夏の祭典-小悪魔,夏日庆典-小恶魔,夏日慶典-小惡魔
+Enemy/Enemy_Koakuma_GhostBook_name,Text,,,The Book of Resentment,,怨灵之书,怨靈之書
+Enemy/Enemy_Koakuma_PatchouliGhost_name,Text,,,Paqiuli Magical Girl,,帕秋莉魔法少女,帕秋莉魔法少女
+Enemy/Koakuma_Boss_name,Text,,,Little Devil Swordswoman,,小恶魔剑士,小惡魔劍士
+Item_Consume/Item_Koakuma_Book_Description,Text,,,"After use, obtain the relic 'apatite'.
+The next battle will encounter an extremely difficult battle with<size=30><b><color=red></size></b></color>. ",,"使用后，获得遗物“磷灰石”。
+下次战斗将会遭遇一场<size=30><b><color=red>极其艰难</size></b></color>的战斗。","使用後，獲得遺物“磷灰石”。
+下次戰鬥將會遭遇一場<size=30><b><color=red>極其艱難</size></b></color>的戰鬥。"
+Item_Consume/Item_Koakuma_Book_name,Text,,,An ordinary magic book,,普普通通的魔法书,普普通通的魔法書
+Item_Consume/Item_Koakuma_SevenMagicStone_Description,Text,,,"When using, you can choose one of the following props to obtain:
+·The Book of Seven Obsidian Elements
+·Apatite
+·Virtual data
+·Golden Skill Book
+·Unlimited Skill Book * 3
+
+<color=# 919191>- A glowing stone picked up casually in the library, holding it in your hand can feel the flow of magic.
+-When not in use, it can be saved for the next survey. </color>""",,"使用时可在下列道具中选择一项获得：
+·七曜元素之书
+·绯月之下的恶魔之剑
+·磷灰石
+·虚拟数据
+·黄金技能书
+·无限技能书*3
+
+<color=#919191>-在图书馆中随手拣的发光石头，拿在手上能感觉到魔力的流动。
+-未使用时可以保存至下一次调查。</color>","使用時可在下列道具中選擇一項獲得：
+·七曜元素之書
+·磷灰石
+·虛擬數據
+·黃金技能書
+·無限技能書*3
+
+<color=#919191>-在圖書館中隨手揀的發光石頭，拿在手上能感覺到魔力的流動。
+-未使用時可以保存至下一次調查。</color>"
+Item_Consume/Item_Koakuma_SevenMagicStone_name,Text,,,Qiyao Essence,,七曜精粹,七曜精粹
+Item_Equip/Equip_Koakuma_GhostBook_Description,Text,,,"At the start of each turn, <color=#ED8B9A>Magic 1</color>: Increases damage and healing of your next used skill by 30%.
+Gain 3 <color=#ED8B9A>Magic</color> at battle start, gain 1 <color=#ED8B9A>Magic</color> when an enemy dies.","毎ターン開始時、<color=#ED8B9A>魔力1</color>：次に使用する自身のスキルのダメージと回復量が30%増加する。
+戦闘開始時、<color=#ED8B9A>魔力</color>を3得る。敵が死亡したとき、<color=#ED8B9A>魔力</color>を1得る。","每回合开始时，<color=#ED8B9A>魔力1</color>：自身下一个使用的技能伤害量、恢复量增加30%。
+战斗开始时获得3点<color=#ED8B9A>魔力</color>，敌人死亡时获得1点<color=#ED8B9A>魔力</color>。","每回合開始時，<color=#ED8B9A>魔力1</color>：自身下一個使用的技能傷害量、恢復量增加30%。
+戰鬥開始時獲得3點<color=#ED8B9A>魔力</color>，敵人死亡時獲得1點<color=#ED8B9A>魔力</color>。"
+Item_Equip/Equip_Koakuma_GhostBook_name,Text,,,Book of the Dead,死者の書,亡灵之书,亡靈之書
+Item_Equip/Equip_Koakuma_MagicBook_Description,Text,,,"At the end of each turn, <color=#ED8B9A>Magic 1</color>: Chain heals self for &a (75% healing power) HP. Gain 2 <color=#ED8B9A>Magic</color> at battle start.",毎ターン終了時、<color=#ED8B9A>魔力1</color>：自身を&a(治癒力の75%)で連鎖治癒する。戦闘開始時、<color=#ED8B9A>魔力</color>を2得る。,每回合结束时，<color=#ED8B9A>魔力1</color>：连锁治疗自身&a（75%治疗力）点体力值。战斗开始时获得2点<color=#ED8B9A>魔力</color>。,每回合結束時，<color=#ED8B9A>魔力1</color>：連鎖治療自身&a（75%治療力）點體力值。戰鬥開始時獲得2點<color=#ED8B9A>魔力</color>。
+Item_Equip/Equip_Koakuma_MagicBook_name,Text,,,Ordinary Magic Book,普通の魔法書,普通的魔法书,普通的魔法書
+Item_Equip/Equip_Koakuma_SevenMagicBook_Description,Text,,,"Gain 7 <color=#ED8B9A>Magic</color> at battle start, gain 1 <color=#ED8B9A>Magic</color> after using your single-use or exile skill.
+At turn end, <color=#ED8B9A>Magic 7</color>: Increase this equipment's attributes by 7%. (Reverted after battle)","戦闘開始時、<color=#ED8B9A>魔力</color>を7得る。自身の単発または除外を持つスキルを使用したとき、<color=#ED8B9A>魔力</color>を1得る。
+ターン終了時、<color=#ED8B9A>魔力7</color>：この装備のステータスを7%増加する。(戦闘終了時元に戻る)","战斗开始时获得7点<color=#ED8B9A>魔力</color>，每有1个技能进入放逐牌库，获得1点<color=#ED8B9A>魔力</color>。
+回合结束时，<color=#ED8B9A>魔力7</color>：使该装备的属性增加7%。（战斗结束后恢复）","戰鬥開始時獲得7點<color=#ED8B9A>魔力</color>，使用自身的一次性技能或放逐技能後獲得1點<color=#ED8B9A>魔力</color>。
+回合結束時，<color=#ED8B9A>魔力7</color>：使該裝備的屬性增加7%。（戰鬥結束後恢復）"
+Item_Equip/Equip_Koakuma_SevenMagicBook_name,Text,,,Seven Luminaries Element Book,七曜元素の書,七曜元素之书,七曜元素之書
+Item_Equip/Equip_Koakuma_Sword_Description,Text,,,,,"其他友军使用固定技能时，自身获得1点<color=#ED8B9A>魔力</color>。
+每当敌人瞄准其他友军时，<color=#ED8B9A>魔力2</color>：<b>抢先在敌人行动前</b>，对其释放“剑技「迅捷剑技」”<color=#FF7A33>（攻击力的77%）</color>。
+该装备的属性会增加相当于装备者<color=#ED8B9A>魔力</color>的数值。","進行等待或使用自身的攻擊技能後獲得1點<color=#ED8B9A>魔力</color>。
+抽取技能後，<color=#ED8B9A>魔力1</color>：向隨機敵人釋放倒計時為1的“迅捷劍技”（26%攻擊力）。"
+Item_Equip/Equip_Koakuma_Sword_name,Text,,,,,绯月之下的恶魔之剑,小惡魔之劍
+Item_Passive/Item_Koakuma_Apatite_Description,Text,,,"At the beginning of each round, receive 1 wait and exchange count.
+
+<color=# 919191>I don't know why, but you have a familiar gem on your body...</color>“",,"每回合开始时，获得1次等待次数和交换次数。
+
+<color=#919191>不知道为什么，你的身上有一颗似曾相识的宝石……</color>","每回合開始時，獲得1次等待次數和交換次數。
+
+<color=#919191>不知道為什麼，你的身上有一顆似曾相識的寶石……</color>"
+Item_Passive/Item_Koakuma_Apatite_name,Text,,,Apatite,,磷灰石,磷灰石
+Skill/S_Koakuma_0_Description,Text,,,"If <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Books</color> exist in the deck, place 1 on top of the deck.
+Perform 1 <color=#46E178>Read</color>.
+
+<color=#1E8C62>Decipher</color>: When used, randomly remove 2 debuffs from target.","デッキに<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>を持つスキルがある場合、1枚選んでデッキの一番上に置く。
+<color=#46E178>閲覧</color>を1回発動する。
+
+<color=#1E8C62>解読</color>：使用時、対象が持つランダムなデバフを2つ除去する。","如果抽牌堆中存在<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>，将其中的1本置于牌库顶。
+进行1次<color=#46E178>阅读</color>。
+
+<color=#1E8C62>解读</color>：使用后，随机解除目标的2个减益。","如果抽牌堆中存在<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>，將其中的1本置於牌庫頂。
+進行1次<color=#46E178>閱讀</color>。
+
+<color=#1E8C62>解讀</color>：使用後，隨機解除目標的2個減益。"
+Skill/S_Koakuma_0_Name,Text,,,"Book Sign ""Magic Book Organization""",書符「魔法書整理」,书符「魔法书整理」,書符「魔法書整理」
+Skill/S_Koakuma_1_Description,Text,,,"Perform 1 <color=#7A7AFF>Magic Book Collection</color>.
+<color=#ED8B9A>Magic 2</color>: Draw 1 skill.
+
+<color=#1E8C62>Decipher</color>: When used, randomly generate 1 of Koakuma's book sign skills, with discard after 2 turns and exile.","<color=#7A7AFF>魔法書収集</color>を1回発動する。
+<color=#ED8B9A>魔力2</color>：スキルを1枚引く。
+
+<color=#1E8C62>解読</color>：使用時、小悪魔が所有者のランダムな「書符」を持つスキルに除外と2ターン後に捨てるを与えて1枚生成する。","进行1次<color=#7A7AFF>魔法书收集</color>。
+<color=#ED8B9A>魔力2</color>：抽取1个技能。
+
+<color=#1E8C62>解读</color>：使用时，随机生成1个小恶魔的书符技能，附带2回合后弃牌与放逐。","進行1次<color=#7A7AFF>魔法書收集</color>。
+<color=#ED8B9A>魔力2</color>：抽取1個技能。
+
+<color=#1E8C62>解讀</color>：使用時，隨機生成1個小惡魔的書符技能，附帶2回合後棄牌與放逐。"
+Skill/S_Koakuma_1_Name,Text,,,"Book Sign ""Magic Book Collection""",書符「魔法書収集」,书符「魔法书收集」,書符「魔法書收集」
+Skill/S_Koakuma_2_Description,Text,,,"Perform 1 <color=#7A7AFF>Magic Book Collection</color>.
+
+<color=#1E8C62>Decipher</color>: After use, from the Exile deck, randomly show 3 non-rare skills owned by yourself (show fewer if insufficient, no effect if none), choose 1 to take back to hand.","<color=#7A7AFF>魔法書収集</color>を1回発動する。
+
+<color=#1E8C62>解読</color>：使用後、除外デッキから自身のレアスキル以外のスキルをランダムに3枚提示し(3枚以下の場合はすべて提示し、0枚の場合は無効)、その中から1枚選んで手札に加える。","进行1次<color=#7A7AFF>魔法书收集</color>。
+
+<color=#1E8C62>解读</color>：使用后，从放逐牌库中，随机展示3个拥有者为自己的非稀有技能（不足则少展示，没有则不生效），选择其中1个拿回手中。","進行1次<color=#7A7AFF>魔法書收集</color>。
+
+<color=#1E8C62>解讀</color>：使用後，從放逐牌庫中，隨機展示3個擁有者為自己的非稀有技能（不足則少展示，沒有則不生效），選擇其中1個拿回手中。"
+Skill/S_Koakuma_2_Name,Text,,,"Book Sign ""Magic Book Transport""",書符「魔法書運搬」,书符「魔法书搬运」,書符「魔法書搬運」
+Skill/S_Koakuma_3_Description,Text,,,"If <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Books</color> exist in the deck, randomly add 1 to hand and activate its <color=#1E8C62>Decipher</color>.
+
+<color=#1E8C62>Decipher</color>: Before use, if <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Books</color> exist in the deck, randomly copy 1, add to hand and activate its <color=#1E8C62>Decipher</color>.","デッキに<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>を持つスキルがある場合、ランダムに1枚を手札に加えてそのスキルの<color=#1E8C62>解読</color>を発動する。
+
+<color=#1E8C62>解読</color>：使用前、デッキに<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>を持つスキルがある場合、ランダムに1枚をコピーし手札に加えてその<color=#1E8C62>解読</color>を発動する。","如果牌库中存在<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>，随机将其中1本置入手中，并激活其的<color=#1E8C62>解读</color>。
+
+<color=#1E8C62>解读</color>：使用前，如果牌库中存在<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>，随机复制其中1本，置入手中并激活其的<color=#1E8C62>解读</color>。","如果牌庫中存在<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>，隨機將其中1本置入手中，並啟動其的<color=#1E8C62>解讀</color>。
+
+<color=#1E8C62>解讀</color>：使用前，如果牌庫中存在<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>，隨機複製其中1本，置入手中並啟動其的<color=#1E8C62>解讀</color>。"
+Skill/S_Koakuma_3_Name,Text,,,"Book Sign ""Magic Book Rampage""",書符「魔法書暴走」,书符「魔法书暴走」,書符「魔法書暴走」
+Skill/S_Koakuma_4_0_Description,Text,,,"If the targeted ally has healing gauge, also grant [Crimson Moonlit Night] buff.
+
+<color=#1E8C62>Decipher</color>: <color=#ED8B9A>Magic 1</color>: <color=#46E178>Read</color> once more.","対象が回復ゲージを持つ場合、[緋色の月夜]を与える。
+
+<color=#1E8C62>解読</color>：<color=#ED8B9A>魔力1</color>：<color=#46E178>閲覧</color>をもう1回繰り返し発動する。","如果指向的其它友军拥有体力极限，同样给予[绯红的月夜]增益。
+
+<color=#1E8C62>解读</color>：<color=#ED8B9A>魔力1</color>：再次<color=#46E178>阅读</color>一次。","如果指向的其它友軍擁有體力極限，同樣給予[緋紅的月夜]增益。
+
+<color=#1E8C62>解讀</color>：<color=#ED8B9A>魔力1</color>：再次<color=#46E178>閱讀</color>一次。"
+Skill/S_Koakuma_4_0_Name,Text,,,"Magic Sign ""Dance Under the Moon""",魔符「月下の舞踏」,魔符「月下的舞踏」,魔符「月下的舞踏」
+Skill/S_Koakuma_4_Description,Text,,,"When this skill is drawn, <color=#ED8B9A>Magic 8</color>: Exile this skill, add 1 Magic Sign ""Dance Under the Moon"" to hand.
+
+<color=#1E8C62>Decipher</color>: Gain 4 <color=#ED8B9A>Magic</color>.","このスキルを引いたとき、<color=#ED8B9A>魔力8</color>：このスキルを除外して「魔符-月下の舞踏」を手札に1枚加える。
+
+<color=#1E8C62>解読</color>：<color=#ED8B9A>魔力</color>を4得る。","该技能被抽取时，<color=#ED8B9A>魔力8</color>：放逐该技能，将一张“魔符「月下的舞踏」”加入手中。
+
+<color=#1E8C62>解读</color>：获得4点<color=#ED8B9A>魔力</color>。","該技能被抽取時，<color=#ED8B9A>魔力8</color>：放逐該技能，將一張魔符「月下的舞踏」加入手中。
+
+<color=#1E8C62>解讀</color>：獲得4點<color=#ED8B9A>魔力</color>。"
+Skill/S_Koakuma_4_Name,Text,,,"Magic Sign ""Samsara of the Moonlit Night""",魔符「月夜の輪廻」,魔符「月夜的轮回」,魔符「月夜的輪回」
+Skill/S_Koakuma_5_Description,Text,,,<color=#ED8B9A>Magic 1</color>: Additionally grant target 2 stacks of Little Devil's Support.,<color=#ED8B9A>魔力1</color>：対象にさらに[小悪魔のサポート]を2ストック与える。,<color=#ED8B9A>魔力1</color>：额外给予目标2层小恶魔的支援。,<color=#ED8B9A>魔力1</color>：額外給予目標2層小惡魔的支援。
+Skill/S_Koakuma_5_Name,Text,,,"Familiar ""Little Devil Support""",使魔「小悪魔サポート」,使魔「小恶魔支援」,使魔「小惡魔支援」
+Skill/S_Koakuma_6_Description,Text,,,"Perform a special <color=#46E178>Read</color>:
+- If the chosen skill's owner isn't you, perform an additional <color=#46E178>Read</color> and deal &a (30% healing power) agony damage to self.
+- If the chosen skill's owner is you, gain 1 <color=#ED8B9A>Magic</color> and perform 1 <color=#7A7AFF>Magic Book Collection</color>.","特殊な<color=#46E178>閲覧</color>を発動する。
+選んだスキルの所有者が自身ではない場合、さらに<color=#46E178>閲覧</color>を1回発動し、自身に&a(治癒力の30%)の苦痛ダメージを与える。
+選んだスキルの所有者が自身の場合、<color=#ED8B9A>魔力</color>を1得て、<color=#7A7AFF>魔法書収集</color>を1回発動する。","进行1次特殊的<color=#46E178>阅读</color>，在这次阅读中：
+如果选择的技能的拥有者不是自己，额外进行1次<color=#46E178>阅读</color>并对自己造成&a（30%治疗力）点痛苦伤害；
+如果选择的技能的拥有者是自己，获得1点<color=#ED8B9A>魔力</color>并进行1次<color=#7A7AFF>魔法书收集</color>。","進行1次特殊的<color=#46E178>閱讀</color>，在這次閱讀中：
+如果選擇的技能的擁有者不是自己，額外進行1次<color=#46E178>閱讀</color>並對自己造成&a（30%治療力）點痛苦傷害；
+如果選擇的技能的擁有者是自己，獲得1點<color=#ED8B9A>魔力</color>並進行1次<color=#7A7AFF>魔法書收集</color>。"
+Skill/S_Koakuma_6_Name,Text,,,"Malice ""Trick or Treat""",悪意「TrickorTreat」,恶意「Trick or Treat」,惡意「Trick or Treat」
+Skill/S_Koakuma_7_0_Description,Text,,,,,,
+Skill/S_Koakuma_7_0_Name,Text,,,"Magic ""Jack Bomb""",魔法「ジャックボム」,魔法「杰克爆弹」,魔法「傑克爆彈」
+Skill/S_Koakuma_7_Description,Text,,,"During countdown, each time a skill with cost 0 is used, <color=#ED8B9A>Magic 1</color>: Immediately cast a copy of this skill at a random enemy.",このスキルがカウントダウン欄にある間にコストが0のスキルを使用するたび、<color=#ED8B9A>魔力1</color>：このスキルのコピーをランダムな敵1体に発動する。,倒计时期间，每使用一个费用消耗为0的技能，<color=#ED8B9A>魔力1</color>：立即向随机敌人释放该技能的复制。,倒計時期間，每使用一個費用消耗為0的技能，<color=#ED8B9A>魔力1</color>：立即向隨機敵人釋放該技能的複製。
+Skill/S_Koakuma_7_Name,Text,,,"Magic ""Jack Bomb""",魔法「ジャックボム」,魔法「杰克爆弹」,魔法「傑克爆彈」
+Skill/S_Koakuma_8_Description,Text,,,"<color=#ED8B9A>Magic 3</color>: Repeat casting once at half damage multiplier.
+If <color=#ED8B9A>Magic</color> is less than 3, exile this skill.","<color=#ED8B9A>魔力3</color>：半分のダメージで1回繰り返し発動する。
+<color=#ED8B9A>魔力</color>が3未満の場合、このスキルを除外する。","<color=#ED8B9A>魔力3</color>：以一半的倍率重复释放1次。
+如果<color=#ED8B9A>魔力</color>不足3点，放逐这个技能。","<color=#ED8B9A>魔力3</color>：以一半的倍率重複釋放1次。
+如果<color=#ED8B9A>魔力</color>不足3點，放逐這個技能。"
+Skill/S_Koakuma_8_Name,Text,,,"""Halloween's Prank Fireworks""",「万聖節の悪戯花火」,「万圣节的烟火恶戏」,「萬聖節的煙火惡戲」
+Skill/S_Koakuma_Boss_0_Description,Text,,,,,,
+Skill/S_Koakuma_Boss_0_Name,Text,,,,,封里「另一个世界的魔盒」,封裡「另一個世界的魔盒」
+Skill/S_Koakuma_Boss_10_Description,Text,,,"Prioritizes the rightmost target.
+This skill directly alters HP but will not reduce the target's health below 1. Excess damage is distributed sequentially to other investigators to the left.
+If all investigators' health is reduced to 1, the remaining damage heals self and causes all investigators to share the residual agony damage.",,"优先指向最右侧的目标。
+这个技能会直接造成生命值变化，但不会使目标的体力值降低至1以下，溢出的伤害会向左依次分配给其他调查员。
+若使所有调查员体力降低至1，剩余的伤害将会治疗自身，并使所有调查员分摊剩余的痛苦伤害。","優先指向最右側的目標。
+這個技能會直接造成生命值變化，但不會使目標的體力值降低至1以下，溢出的傷害會向左依次分配給其他調查員。
+若使所有調查員體力降低至1，剩餘的傷害將會治療自身，並使所有調查員分攤剩餘的痛苦傷害。"
+Skill/S_Koakuma_Boss_10_Name,Text,,,"Arcanum ""Infernal Radiation Wave Mechanism""",,魔导「魔界辐射波动机构」,魔導「魔界輻射波動機構」
+Skill/S_Koakuma_Boss_11_Description,Text,,,This skill heals allies and inflicts 50% agony damage to enemies.,,该技能将对对友军造成治疗，而对敌人造成50%的痛苦伤害。,該技能將對對友軍造成治療，而敵人造成50%的痛苦傷害。
+Skill/S_Koakuma_Boss_11_Name,Text,,,Unending Finale,,「不止的尾声」,「不止的尾聲」
+Skill/S_Koakuma_Boss_12_Description,Text,,,Reduces all allies' HP to half.,,使用后将我方全体的血量变为一半。,使用後將我方全體的血量變為一半。
+Skill/S_Koakuma_Boss_12_Name,Text,,,Appendix Page That Strikes the Heavens,,「击落苍天的附页」,「擊落蒼天的附頁」
+Skill/S_Koakuma_Boss_13_Description,Text,,,"Usable only when all investigators are in near-death state.
+Victory (?) is achieved, but no special rewards are obtained.",,"仅当所有调查员处于濒死状态时可以使用。
+获得战斗的胜利（？），不会获得特殊奖励。","僅當所有調查員處於瀕死狀態時可以使用。
+獲得戰鬥的勝利（？），不會獲得特殊獎勵。"
+Skill/S_Koakuma_Boss_13_Name,Text,,,Emergency Evacuation,,「紧急撤离」,「緊急撤離」
+Skill/S_Koakuma_Boss_1_Description,Text,,,,,,
+Skill/S_Koakuma_Boss_1_Name,Text,,,"Demon Sigil ""Inferno Source Witch""",,魔符「焰源地狱魔女」,魔符「焰源地獄魔女」
+Skill/S_Koakuma_Boss_2_Description,Text,,,"Prioritizes attacking defensive-position characters. If none exist ignores DEF, guarantees hit and critical hit.",,优先攻击防御位角色，如果队伍中不存在防御位角色则无视防御，必定命中，必定暴击。,優先攻擊防禦位角色，如果隊伍中不存在防禦位角色則無視防禦，必定命中，必定暴擊。
+Skill/S_Koakuma_Boss_2_Name,Text,,,"Arcanum ""Million-Output War Sword""",,魔导「百万出力战争之剑」,魔導「百萬出力戰爭之劍」
+Skill/S_Koakuma_Boss_3_Description,Text,,,,,,
+Skill/S_Koakuma_Boss_3_Name,Text,,,"Demon Sigil ""Frostbite Crushing Ephemera""",,魔符「傲寒摧蜉蝣」,魔符「傲寒摧蜉蝣」
+Skill/S_Koakuma_Boss_4_Description,Text,,,"Prioritizes attacking healer-position characters. If none exist inflicts 2 stacks of ""Grievous Wounds"" to all enemies.",,优先攻击治疗位角色，如果队伍中不存在治疗位角色则对所有敌人施加2层“重伤”。,優先攻擊治療位角色，如果隊伍中不存在治療位角色則對所有敵人施加2層“重傷”。
+Skill/S_Koakuma_Boss_4_Name,Text,,,"Arcanum ""Fatal Subterranean Fissure Strike""",,魔导「足下致猝裂隙打击」,魔導「足下致猝裂隙打擊」
+Skill/S_Koakuma_Boss_5_Description,Text,,,"All other allies additionally trigger ""Mysterious Magic Book"" once (Countdown: 2) and draw 1 skill.",,其他的所有友军追加释放1次倒计时为2的「谜之魔法书」，抽取1个技能。,其他的所有友軍追加釋放1次倒計時為2的「謎之魔法書」，抽取1個技能。
+Skill/S_Koakuma_Boss_5_Name,Text,,,"Demon Sigil ""Gale Command""",,魔符「怒风号令」,魔符「怒風號令」
+Skill/S_Koakuma_Boss_6_0_Description,Text,,,"Prioritizes attacking DPS-position characters. If none exist targets all enemies.
+After attacking if the target is not near-death attacks again with agony damage.",,"优先攻击输出位角色，如果队伍中不存在输出位角色则对所有敌人释放。
+攻击后，若目标不是濒死状态，则再次攻击目标，这次额外的攻击将造成痛苦伤害。","優先攻擊輸出位角色，如果隊伍中不存在輸出位角色則對所有敵人釋放。
+攻擊後，若目標不是瀕死狀態，則再次攻擊目標，這次額外的攻擊將造成痛苦傷害。"
+Skill/S_Koakuma_Boss_6_0_Name,Text,,,"Arcanum ""Extreme Anti-Air Repulsion Framework""",,魔导「极阻对空制退构筑」,魔導「極阻對空制退構築」
+Skill/S_Koakuma_Boss_6_Description,Text,,,"Prioritizes attacking DPS-position characters. If none exist targets all enemies.
+After attacking if the target is not near-death attacks again with agony damage.",,"优先攻击输出位角色，如果队伍中不存在输出位角色则对所有敌人释放。
+攻击后，若目标不是濒死状态，则再次攻击目标，这次额外的攻击将造成痛苦伤害。","優先攻擊輸出位角色，如果隊伍中不存在輸出位角色則對所有敵人釋放。
+攻擊後，若目標不是瀕死狀態，則再次攻擊目標，這次額外的攻擊將造成痛苦傷害。"
+Skill/S_Koakuma_Boss_6_Name,Text,,,"Arcanum ""Extreme Anti-Air Repulsion Framework""",,魔导「极阻对空制退构筑」,魔導「極阻對空制退構築」
+Skill/S_Koakuma_Boss_7_Description,Text,,,,,,
+Skill/S_Koakuma_Boss_7_Name,Text,,,"Demon Sigil ""Smiling Devil""",,魔符「笑面的魔鬼」,魔符「笑面的魔鬼」
+Skill/S_Koakuma_Boss_8_Description,Text,,,"Prioritizes the leftmost target. This skill always hits.
+If the target isn't near-death after attack repeats to the right with +50% damage (max 1 hit per enemy). Otherwise heals self for 100% of damage dealt.",,"优先攻击最左侧的目标，这个技能必定命中。
+如果攻击后目标没有陷入濒死，重复向右释放并额外造成50%的伤害，每个敌人最多受到1次攻击；反之，治疗自身造成伤害量的100%。","優先攻擊最左側的目標，這個技能必定命中。
+如果攻擊後目標沒有陷入瀕死，重複向右釋放並額外造成50%的傷害，每個敵人最多受到1次攻擊；反之，治療自身造成傷害量的100%。"
+Skill/S_Koakuma_Boss_8_Name,Text,,,"Arcanum ""Rockmelt Conversion Arcane Detonation""",,魔导「岩融转化魔动炸裂」,魔導「岩融轉化魔動炸裂」
+Skill/S_Koakuma_Boss_9_Description,Text,,,When healing investigators excess beyond healing gauge equally heals self.,,对调查员进行治疗时，超过体力极限的部分将会以等额的数值治疗自身。,對調查員進行治療時，超過體力極限的部分將會以等額的數值治療自身。
+Skill/S_Koakuma_Boss_9_Name,Text,,,"Demon Sigil ""Smiling Devil""",,魔符「逼近的一线」,魔符「笑面的魔鬼」
+Skill/S_Koakuma_Boss_P_0_Description,Text,,,"Simultaneously triggers against Imp Swordsman.
+
+<color=#919191>To protect the girl ostracized and hated by all the protagonist rose up. 
+He reached out to the girl weeping alone.
+ Now resist with passion.</color>",,"同时对小恶魔剑士释放。
+
+<color=#919191>为守护众人厌恶排挤的少女，主人公奋起了。
+他向一人孤独流泪的少女伸出了手，
+好啦，怀着激情反抗吧。</color>","同時對小惡魔劍士釋放。
+
+<color=#919191>為守護眾人厭惡排擠的少女，主人公奮起了。
+他向一人孤獨流淚的少女伸出了手，
+好啦，懷著激情反抗吧。</color>"
+Skill/S_Koakuma_Boss_P_0_Name,Text,,,Emerald's Principle of Exclusion,,「翡翠的排挤原理」,「翡翠的排擠原理」
+Skill/S_Koakuma_Boss_P_10_Description,Text,,,<color=#919191>This book is tattered... .</color>,,<color=#919191>这本书已经残破不堪了……,<color=#919191>這本書已經殘破不堪了……
+Skill/S_Koakuma_Boss_P_10_Name,Text,,,The ■■■ of ■■■,,「■■■的因■■■」,「■■■的因■■■」
+Skill/S_Koakuma_Boss_P_11_Description,Text,,,,,,
+Skill/S_Koakuma_Boss_P_11_Name,Text,,,Onyx's Alibi,,「缟玛瑙的不在证明」,「縞瑪瑙的不在證明」
+Skill/S_Koakuma_Boss_P_12_Description,Text,,,"Put the top 3 skills of the deck into the discard pile.
+For each targeted skill put 2 additional skills into the discard pile.",,"将牌库顶的3个技能置入弃牌库。
+其中每有1个目标的技能，再额外将2个技能置入弃牌库。","將牌庫頂的3個技能置入棄牌庫。
+其中每有1個目標的技能，再額外將2個技能置入棄牌庫。"
+Skill/S_Koakuma_Boss_P_12_Name,Text,,,Brilliant Alexandrite,,「璀璨的紫翠玉」,「璀璨的紫翠玉」
+Skill/S_Koakuma_Boss_P_1_Description,Text,,,"Simultaneously triggers against Imp Swordsman.
+
+<color=#919191>Unnoticed feelings
+ and important things avoided like unseen.
+ Ruby's light may connect such things.</color>",,"同时对小恶魔剑士释放。
+
+<color=#919191>没有察觉的感情，
+和避免看到般移开目光的重要之物。
+红宝石的光芒，
+或许会把那样的什么连在一起。</color>","同時對小惡魔劍士釋放。
+
+<color=#919191>沒有察覺的感情，
+和避免看到般移開目光的重要之物。
+紅寶石的光芒，
+或許會把那樣的什麼連在一起。</color>"
+Skill/S_Koakuma_Boss_P_1_Name,Text,,,Ruby's Heavenly Match,,「红宝石的天作之合」,「紅寶石的天作之合」
+Skill/S_Koakuma_Boss_P_2_Description,Text,,,"<color=#919191>Even if birth parents forget her
+friends forget her 
+or someone forgets something about her
+
+—the girl indeed had a love she wished to fulfill.</color>",,"<color=#919191>哪怕亲生父母忘记了自己，哪怕好友忘记了自己，
+哪怕有人忘记了自己的什么——
+
+——少女也确实有过想贯彻的恋慕。</color>","<color=#919191>哪怕親生父母忘記了自己，哪怕好友忘記了自己，
+哪怕有人忘記了自己的什麼——
+
+——少女也確實有過想貫徹的戀慕。</color>"
+Skill/S_Koakuma_Boss_P_2_Name,Text,,,Sapphire's Proof of Existence,,「蓝宝石的存在证明」,「藍寶石的存在證明」
+Skill/S_Koakuma_Boss_P_3_Description,Text,,,"Simultaneously triggers against Imp Swordsman.
+
+<color=#919191>Wanted to fill what was lacking but filled nothing. 
+Yet time passed slowly daily life continued. 
+
+In a gray story calling herself Beyond Color the Fantasy Library gradually added new hues.</color>",,"同时对小恶魔剑士释放。
+
+<color=#919191>想要填补欠缺的东西，却什么都没有填补。
+然而时间慢慢逝去，日常在继续。
+
+在灰色的故事中自称彼方色，
+然后幻想图书馆慢慢添加新的色彩。</color>","同時對小惡魔劍士釋放。
+
+<color=#919191>想要填補欠缺的東西，卻什麼都沒有填補。
+然而時間慢慢逝去，日常在繼續。
+
+在灰色的故事中自稱彼方色，
+然後幻想圖書館慢慢添加新的色彩。</color>"
+Skill/S_Koakuma_Boss_P_3_Name,Text,,,Amethyst's Bizarre Legend,,「紫水晶的怪异传说」,「紫水晶的怪異傳說」
+Skill/S_Koakuma_Boss_P_4_Description,Text,,,"Prioritizes discarding 1 of the target's skills (counted as discard via exchange). 
+If no discardable skills in hand gain 2 stacks of ""Apatite's Sloth"". 
+
+<color=#919191>Not a grimoire but an ordinary diary.
+
+ The book left by XXX is merely a diary.
+
+ It was the book that brought the catalyst guiding all to reach nostalgic past.</color>",,"优先丢弃目标的1个技能（视为通过交换丢弃）。
+如果手中不存在可以丢弃的技能，额外获得2层“磷灰石的怠惰现象”。
+
+<color=#919191>不是魔法之书，而是普通的日记本。
+
+XXX遗留的书，只不过是日记本。
+
+那是带来契机的书，指导众人到达怀念昔日。</color>","優先丟棄目標的1個技能（視為通過交換丟棄）。
+如果手中不存在可以丟棄的技能，額外獲得2層“磷灰石的怠惰現象”。
+
+<color=#919191>不是魔法之書，而是普通的日記本。
+
+XXX遺留的書，只不過是日記本。
+
+那是帶來契機的書，指導眾人到達懷念昔日。</color>"
+Skill/S_Koakuma_Boss_P_4_Name,Text,,,Apatite's Sloth,,「磷灰石的怠惰现象」,「磷灰石的怠惰現象」
+Skill/S_Koakuma_Boss_P_5_0_Description,Text,,,<color=#919191>This is the tragic love story of a lonely vampire who sought but could not obtain.</color>,,<color=#919191>这是，孤独的吸血鬼，求而不得的悲恋故事。</color>,<color=#919191>這是，孤獨的吸血鬼，求而不得的悲戀故事。</color>
+Skill/S_Koakuma_Boss_P_5_0_Name,Text,,,Rose Quartz's Terminal Samsara,,「芙蓉石的终焉轮回」,「芙蓉石的終焉輪回」
+Skill/S_Koakuma_Boss_P_5_Description,Text,,,"If the hit target has the ""Rose Quartz's Perpetual Seclusion"" buff additionally triggers ""Rose Quartz's Terminal Samsara"" (Countdown: 1).
+
+<color=#919191>A vampire isolated for years in loneliness—
+
+gem's light illuminates her isolated love. 
+
+Yet that too is a vampire's tragic tale.</color>",,"如果命中的目标拥有“芙蓉石的长年隔绝”增益，以倒计时1的形式追加释放「芙蓉石的终焉轮回」。
+
+<color=#919191>长年隔绝于孤独的吸血鬼——
+
+宝石的光芒，
+照出她隔绝的恋慕。
+
+可那也是吸血鬼的悲恋故事。</color>","如果命中的目標擁有“芙蓉石的長年隔絕”增益，以倒計時1的形式追加釋放「芙蓉石的終焉輪回」。
+
+<color=#919191>長年隔絕于孤獨的吸血鬼——
+
+寶石的光芒，
+照出她隔絕的戀慕。
+
+可那也是吸血鬼的悲戀故事。</color>"
+Skill/S_Koakuma_Boss_P_5_Name,Text,,,Rose Quartz's Perpetual Seclusion,,「芙蓉石的长年隔绝」,「芙蓉石的長年隔絕」
+Skill/S_Koakuma_Boss_P_6_Description,Text,,,"If the target acted this turn copies one action and triggers it after Countdown 2 from the last action. Otherwise	 triggers ""Mysterious Magic Book"" after Countdown 2.
+
+<color=#919191>A doppelganger born from compliant wishes—
+
+does it bring hope?
+ Or despair?</color>",,"若指向的目标本回合有行动，复制其中1个行动并于最后1次行动的2个倒计时之后追加释放，否则于2个倒计时之后释放「谜之魔法书」。
+
+<color=#919191>顺从心愿而生的二重身——
+
+所带来的是希望？
+亦或是绝望？</color>","若指向的目標本回合有行動，複製其中1個行動並於最後1次行動的2個倒計時之後追加釋放，否則於2個倒計時之後釋放「謎之魔法書」。
+
+<color=#919191>順從心願而生的二重身——
+
+所帶來的是希望？
+亦或是絕望？</color>"
+Skill/S_Koakuma_Boss_P_6_Name,Text,,,Black Pearl's Courtship Signal,,「黑珍珠的求爱信号」,「黑珍珠的求愛信號」
+Skill/S_Koakuma_Boss_P_7_0_Description,Text,,,"Does not target investigators without healing gauge. 
+Immediately ends current turn.
+
+<color=#919191>Chasing illusions 
+what is finally gained is also illusion.</color>",,"不会以不拥有体力极限的调查员为对象。
+立刻结束当前回合。
+
+<color=#919191>追寻虚幻之物，
+最终获得的，也只是虚幻。</color>","不會以不擁有體力極限的調查員為對象。
+立刻結束當前回合。
+
+<color=#919191>追尋虛幻之物，
+最終獲得的，也只是虛幻。</color>"
+Skill/S_Koakuma_Boss_P_7_0_Name,Text,,,Fluorite's Sloth,,「萤石的怠惰现象」,「螢石的怠惰現象」
+Skill/S_Koakuma_Boss_P_7_Description,Text,,,"Consumes 1 MP. If party's MP is below 2 additionally triggers ""Fluorite's Sloth"" (Countdown: 2).
+
+<color=#919191>This is the intermission of the story—
+
+no need for anxiety	 
+just feel this moment's tranquility.</color>",,"消耗1点法力值，如果队伍的法力值不足2点，以倒计时2的形式追加释放「萤石的怠惰现象」。
+
+<color=#919191>这里是故事的间章——
+
+因此无需焦虑，
+只要感受这片刻的宁静就好。</color>","消耗1點法力值，如果隊伍的法力值不足2點，以倒計時2的形式追加釋放「螢石的怠惰現象」。
+
+<color=#919191>這裡是故事的間章——
+
+因此無需焦慮，
+只要感受這片刻的寧靜就好。</color>"
+Skill/S_Koakuma_Boss_P_7_Name,Text,,,Fluorite's Spacetime Afterimage,,「萤石的时空残影」,「螢石的時空殘影」
+Skill/S_Koakuma_Boss_P_8_Description,Text,,,"Reveal all skills in hand choose one to banish.
+
+<color=#919191>Here is a dreamlike world like a bubble—but thus easily popped.</color>",,"展示手中的所有技能，选择其中1个放逐。
+
+<color=#919191>这里是，如泡沫一般的梦幻世界
+但因此也一戳就破。</color>","展示手中的所有技能，選擇其中1個放逐。
+
+<color=#919191>這裡是，如泡沫一般的夢幻世界
+但因此也一戳就破。</color>"
+Skill/S_Koakuma_Boss_P_8_Name,Text,,,White Pearl's Foamy Adoration,,「白珍珠的泡沫爱慕」,「白珍珠的泡沫愛慕」
+Skill/S_Koakuma_Boss_P_9_Description,Text,,,Randomly banish 1 non-Lucy skill from hand then reveal 3 random generic skills of the same type. Choose 1 to add to hand.,,随机放逐手中的1个非露西技能，随后展示随机3个同类型的通用技能，从中选择1个置入手中。,隨機放逐手中的1個非露西技能，隨後展示隨機3個同類型的通用技能，從中選擇1個置入手中。
+Skill/S_Koakuma_Boss_P_9_Name,Text,,,Green Phantom Quartz's Fate Chain,,「绿幽灵水晶的命运连锁」,「綠幽靈水晶的命運連鎖」
+Skill/S_Koakuma_Boss_P_Description,Text,,,Recover 1 MP (cannot exceed max MP). After your last action additionally triggers random Spellbook action (Countdown: 2).,,恢复1点法力值（不会超过最大法力值上限），在自身最后1个行动后，追加释放倒计时2的随机魔法书行动。,恢復1點法力值（不會超過最大法力值上限），在自身最後1個行動後，追加釋放倒計時2的隨機魔法書行動。
+Skill/S_Koakuma_Boss_P_Name,Text,,,Mysterious Magic Book,,「谜之魔法书」,「謎之魔法書」
+Skill/S_Koakuma_Boss_P_R_0_Description,Text,,,"Now let us begin the journey anew——
+
+<color=#919191>Because of me you've been imprisoned too long... 
+Now find your own direction embark on your own path...</color>",,"现在，让我们重新开始踏上旅途吧——
+
+<color=#919191>因为我，你已经被囚禁了太久太久……
+现在，去找到属于你自己的方向，踏上属于你自己的道路吧……</color>","現在，讓我們重新開始踏上旅途吧——
+
+<color=#919191>因為我，你已經被囚禁了太久太久……
+現在，去找到屬於你自己的方向，踏上屬於你自己的道路吧……</color>"
+Skill/S_Koakuma_Boss_P_R_0_Name,Text,,,Prologue: Seventh Person's Beginning,,扉页「第七人的开始」,扉頁「第七人的開始」
+Skill/S_Koakuma_Boss_P_R_Description,Text,,,,,,
+Skill/S_Koakuma_Boss_P_R_Name,Text,,,Philosopher's Stone Fantasy Library,,「贤者之石的幻想图书馆」,「賢者之石的幻想圖書館」
+Skill/S_Koakuma_Equip_Name,Text,,,Swift Sword Technique,,迅捷剑技,迅捷劍技
+Skill/S_Koakuma_GhostBook_Ally_P_Description,Text,,,,,"向牌库中置入1本随机的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>。
+向放逐牌库中加入1个“「谜之魔法书」”。",
+Skill/S_Koakuma_GhostBook_Ally_P_Name,Text,,,,,「谜之魔法书」·改,
+Skill/S_Koakuma_Knight_0_Description,Text,,,,,"获得7点<color=#ED8B9A>魔力</color>。
+<color=#87CEFA>协奏</color>：使所有效果的持续时间延长至7回合。
+",
+Skill/S_Koakuma_Knight_0_Name,Text,,,,,决心,
+Skill/S_Koakuma_Knight_1_Description,Text,,,,,"刷新所有友军的固定能力。
+<color=#ED8B9A>魔力4</color>：额外使所有友军的固定能力在下次使用前费用消耗降低1点。",
+Skill/S_Koakuma_Knight_1_Name,Text,,,,,原初之希望,
+Skill/S_Koakuma_Knight_Lucy_0_Description,Text,,,,,"抽取2个技能。&a
+<color=#919191><i>这个技能会根据小恶魔剑士拥有的特殊技能而获得额外的效果。</i></color>",
+Skill/S_Koakuma_Knight_Lucy_0_Name,Text,,,,,「绯月之下的恶魔之剑」,
+Skill/S_Koakuma_Knight_P_FakeMagic_0_Description,Text,,,,,"随机将1张仿魔技能加入手中，附带虚无和2回合后弃牌。
+<color=#87CEFA>协奏</color>：改为随机展示3张仿魔技能，从中选择1个加入手中，附带虚无和2回合后弃牌。",
+Skill/S_Koakuma_Knight_P_FakeMagic_0_Name,Text,,,,,仿魔「元素祈唤」,
+Skill/S_Koakuma_Knight_P_FakeMagic_1_Description,Text,,,,,<color=#87CEFA>协奏</color>：召唤1个「亡灵之书」。,
+Skill/S_Koakuma_Knight_P_FakeMagic_1_Name,Text,,,,,仿魔「完美的银龙」,
+Skill/S_Koakuma_Knight_P_FakeMagic_2_Description,Text,,,,,"随机放逐目标牌库、弃牌库、手牌中的1个技能（优先级：牌库>弃牌库>手牌）。
+如果放逐的技能数量不少于4个，召唤1个「亡灵之书」。
+若目标是「亡灵之书」，则使目标持有的所有增益扩散至其他非「亡灵之书」友军。
+<color=#87CEFA>协奏</color>：恢复1点法力值",
+Skill/S_Koakuma_Knight_P_FakeMagic_2_Name,Text,,,,,仿魔「完美的风灵的角笛」,
+Skill/S_Koakuma_Knight_P_FakeMagic_3_Description,Text,,,,,"手中拥有此技能以外的技能时才能使用。
+使用时展示手中此技能以外的所有技能，选择并放逐其中的1个技能。
+解除目标的随机2个减益。
+每解除1个减益，额外使目标获得&a保护罩<color=#ABD553>（治疗力的20%）</color>。
+<color=#87CEFA>协奏</color>：改为解除目标的所有减益。",
+Skill/S_Koakuma_Knight_P_FakeMagic_3_Name,Text,,,,,仿魔「完美的诺亚的大洪水」,
+Skill/S_Koakuma_Knight_P_FakeMagic_4_Description,Text,,,,,"释放时，选择并放逐牌库、手牌、弃牌库中的各1个技能。
+那之后，从放逐牌库中选择3个技能，打乱顺序后依次放回牌库、手牌、弃牌库中。（无法选择之前选择的3个技能）
+<color=#87CEFA>协奏</color>：无视防御，必定暴击，必定命中。",
+Skill/S_Koakuma_Knight_P_FakeMagic_4_Name,Text,,,,,仿魔「完美的火神之光」,
+Skill/S_Koakuma_Knight_P_FakeMagic_5_Description,Text,,,,,"手中拥有此技能以外的技能时才能使用。
+使用时展示手中此技能以外的所有技能，选择并放逐其中的1个技能。
+<color=#87CEFA>协奏</color>：向所有队友施加[此身为剑]。",
+Skill/S_Koakuma_Knight_P_FakeMagic_5_Name,Text,,,,,仿魔「完美的活体护甲」,
+Skill/S_Koakuma_Knight_P_FakeMagic_Description,Text,,,,,此类技能擅长实现各种奇思妙想的效果，还会消耗<color=#87CEFA>[协奏]</color>增益进一步强化技能。,
+Skill/S_Koakuma_Knight_P_FakeMagic_Name,Text,,,,,仿魔技能,
+Skill/S_Koakuma_Knight_P_MagicCard_0_Description,Text,,,,,"随机将1张魔符技能加入手中，附带虚无和2回合后弃牌。
+<color=#87CEFA>协奏</color>：改为随机展示3张魔符技能，从中选择1个加入手中，附带虚无和2回合后弃牌。",
+Skill/S_Koakuma_Knight_P_MagicCard_0_Name,Text,,,,,魔符「快速咏唱」,
+Skill/S_Koakuma_Knight_P_MagicCard_1_Description,Text,,,,,"每有1个「亡灵之书」队友，额外施加1层[魔力烧灼]。
+这个技能进入放逐牌库后，对所有敌人施加2层[魔力烧灼]。",
+Skill/S_Koakuma_Knight_P_MagicCard_1_Name,Text,,,,,魔符「焰源地狱魔女」,
+Skill/S_Koakuma_Knight_P_MagicCard_2_Description,Text,,,,,"使用后，队伍中每有1个「亡灵之书」，恢复1点费用。
+这个技能进入放逐牌库后，根据「亡灵之书」队友的数量，恢复相应数量的费用。",
+Skill/S_Koakuma_Knight_P_MagicCard_2_Name,Text,,,,,魔符「傲寒摧蜉蝣」,
+Skill/S_Koakuma_Knight_P_MagicCard_3_Description,Text,,,,,"令所有友军追加释放1次倒计时为2的「谜之魔法书·改」，抽取1个技能。
+这个技能进入放逐牌库后，抽取1个技能。",
+Skill/S_Koakuma_Knight_P_MagicCard_3_Name,Text,,,,,魔符「怒风号令」,
+Skill/S_Koakuma_Knight_P_MagicCard_4_Description,Text,,,,,"改变目标的嘲讽状态。
+召唤1个「亡灵之书」。
+这个技能进入放逐牌库后，召唤1个「亡灵之书」。",
+Skill/S_Koakuma_Knight_P_MagicCard_4_Name,Text,,,,,魔符「笑面的魔鬼」,
+Skill/S_Koakuma_Knight_P_MagicCard_5_Description,Text,,,,,"每有1个「亡灵之书」队友，额外造成&a点<color=#FF7A33>（攻击力的30%）</color>伤害。
+这个技能进入放逐牌库后，向随机目标释放，随后移除自身并重新置入弃牌库中。",
+Skill/S_Koakuma_Knight_P_MagicCard_5_Name,Text,,,,,魔符「逼近的一线」,
+Skill/S_Koakuma_Knight_P_MagicCard_Description,Text,,,,,此类技能擅长与「亡灵之书」协同作战，被放逐时还会产生额外的效果。,
+Skill/S_Koakuma_Knight_P_MagicCard_Name,Text,,,,,魔符技能,
+Skill/S_Koakuma_Knight_P_MagicDevice_0_Description,Text,,,,,"随机将1张魔导技能加入手中，附带虚无和2回合后弃牌。
+<color=#87CEFA>协奏</color>：改为随机展示3张魔导技能，从中选择1个加入手中，附带虚无和2回合后弃牌。",
+Skill/S_Koakuma_Knight_P_MagicDevice_0_Name,Text,,,,,魔导「制式魔力回路重整」,
+Skill/S_Koakuma_Knight_P_MagicDevice_1_Description,Text,,,,,"如果指向的敌人没有处于嘲讽状态，则该技能无视防御、必定命中、必定暴击。
+<color=#87CEFA>协奏</color>：额外造成&a点<color=#FF7A33>（攻击力的100%）</color>伤害。
+<color=#ED8B9A>魔力4</color>：额外造成&a点<color=#FF7A33>（攻击力的100%）</color>伤害。",
+Skill/S_Koakuma_Knight_P_MagicDevice_1_Name,Text,,,,,魔导「百万出力战争之剑」,
+Skill/S_Koakuma_Knight_P_MagicDevice_2_Description,Text,,,,,"<color=#87CEFA>协奏</color>：额外对所有敌人施加2层重伤。
+<color=#ED8B9A>魔力4</color>：额外对所有敌人施加2层重伤。",
+Skill/S_Koakuma_Knight_P_MagicDevice_2_Name,Text,,,,,魔导「足下致猝裂隙打击」,
+Skill/S_Koakuma_Knight_P_MagicDevice_3_Description,Text,,,,,"同时攻击处于相同嘲讽状态的敌人，但是对主目标以外的敌人只造成一半伤害。
+<color=#87CEFA>协奏</color>：重复释放1次。
+<color=#ED8B9A>魔力4</color>：重复释放1次。",
+Skill/S_Koakuma_Knight_P_MagicDevice_3_Name,Text,,,,,魔导「极阻对空制退构筑」,
+Skill/S_Koakuma_Knight_P_MagicDevice_4_Description,Text,,,,,"队伍中每有一个「亡灵之书」，会额外指向一个敌人。
+<color=#87CEFA>协奏</color>：每次命中后，重复释放1次。
+<color=#ED8B9A>魔力4</color>：每次命中后，重复释放1次。",
+Skill/S_Koakuma_Knight_P_MagicDevice_4_Name,Text,,,,,魔导「岩融转化魔动炸裂」,
+Skill/S_Koakuma_Knight_P_MagicDevice_5_Description,Text,,,,,"将指向目标的体力极限恢复至最大体力值，调整其的生命值直至1点。
+如果使不少于4个目标的生命值降低，召唤1个「亡灵之书」。
+<color=#87CEFA>协奏</color>：解除目标身上所有痛苦减益。
+<color=#ED8B9A>魔力4</color>：恢复目标&a点<color=#ABD553>（治疗力的77%）</color>生命值。",
+Skill/S_Koakuma_Knight_P_MagicDevice_5_Name,Text,,,,,魔导「魔界辐射波动机构」,
+Skill/S_Koakuma_Knight_P_MagicDevice_Description,Text,,,,,此类技能擅长强力地输出与削弱敌人，还会消耗<color=#ED8B9A>魔力</color>与<color=#87CEFA>[协奏]</color>增益造成更高的伤害。,
+Skill/S_Koakuma_Knight_P_MagicDevice_Name,Text,,,,,魔导技能,
+Skill/S_Koakuma_Knight_P_Music_0_Description,Text,,,,,"随机将1张乐曲技能加入手中，附带虚无和2回合后弃牌。
+<color=#87CEFA>协奏</color>：改为随机展示3张乐曲技能，从中选择1个加入手中，附带虚无和2回合后弃牌。",
+Skill/S_Koakuma_Knight_P_Music_0_Name,Text,,,,,开幕曲「小提琴独奏」,
+Skill/S_Koakuma_Knight_P_Music_1_Description,Text,,,,,放逐目标技能，召唤1个「亡灵之书」，并使其以倒计时2释放同名技能。,
+Skill/S_Koakuma_Knight_P_Music_1_Name,Text,,,,,碑鸣「天琴座镇魂曲」,
+Skill/S_Koakuma_Knight_P_Music_2_Description,Text,,,,,每指向1个「亡灵之书」，恢复1点法力值。,
+Skill/S_Koakuma_Knight_P_Music_2_Name,Text,,,,,红魔「悲怆第∅乐章」,
+Skill/S_Koakuma_Knight_P_Music_3_Description,Text,,,,,,
+Skill/S_Koakuma_Knight_P_Music_3_Name,Text,,,,,交响「山魔王的宫殿」,
+Skill/S_Koakuma_Knight_P_Music_4_Description,Text,,,,,这个技能会额外指向所有「亡灵之书」。,
+Skill/S_Koakuma_Knight_P_Music_4_Name,Text,,,,,间奏「伏瓦鲁魔法图书馆」,
+Skill/S_Koakuma_Knight_P_Music_5_Description,Text,,,,,该技能将对对友军造成<color=#ABD553>治疗</color>，而对敌人造成66%的<color=purple>痛苦伤害</color>。,
+Skill/S_Koakuma_Knight_P_Music_5_Name,Text,,,,,谢幕曲「不止的尾声」,
+Skill/S_Koakuma_Knight_P_Music_Description,Text,,,,,此类技能擅长治疗和辅助队伍，还会获得额外的<color=#87CEFA>[协奏]</color>增益。,
+Skill/S_Koakuma_Knight_P_Music_Name,Text,,,,,乐曲技能,
+Skill/S_Koakuma_Knight_P_Sword_0_Description,Text,,,,,"随机将1张剑技技能加入手中，附带虚无和2回合后弃牌。
+<color=#87CEFA>协奏</color>：改为随机展示3张剑技技能，从中选择1个加入手中，附带虚无和2回合后弃牌。",
+Skill/S_Koakuma_Knight_P_Sword_0_Name,Text,,,,,剑技「起势动作」,
+Skill/S_Koakuma_Knight_P_Sword_1_Description,Text,,,,,非「亡灵之书」使用的该技能命中时，<color=#ED8B9A>魔力2</color>：使所有的「亡灵之书」也对目标释放1次剑技「迅捷剑技」。,
+Skill/S_Koakuma_Knight_P_Sword_1_Name,Text,,,,,剑技「迅捷剑技」,
+Skill/S_Koakuma_Knight_P_Sword_2_Description,Text,,,,,"这个技能会以目标右边的敌人为对象再次释放，重复3次。若再次释放的目标等于当前的目标，只会造成77%的伤害。
+<color=#ED8B9A>魔力5</color>：每次再次释放后，使该技能的伤害增加37%。",
+Skill/S_Koakuma_Knight_P_Sword_2_Name,Text,,,,,剑技「绞剑迅击」,
+Skill/S_Koakuma_Knight_P_Sword_3_Description,Text,,,,,"可以从放逐牌库中选择1个非稀有技能，将其放回弃牌库。
+<color=#ED8B9A>魔力3</color>：生成1个“剑技「曾被称为■■■的剑舞」”，附带放逐、费用消耗降低2点。",
+Skill/S_Koakuma_Knight_P_Sword_3_Name,Text,,,,,剑技「曾被称为■■■的剑舞」,
+Skill/S_Koakuma_Knight_P_Sword_4_Description,Text,,,,,"使用时，如果<color=#ED8B9A>魔力</color>不足4点，放逐这个技能。
+这个技能进入放逐牌库时，移除自身并向弃牌库中置入“剑技「魔剑·短兵相接」”。
+<color=#ED8B9A>魔力4</color>：可以从放逐牌库中选择1个非稀有技能拿回手中。",
+Skill/S_Koakuma_Knight_P_Sword_4_Name,Text,,,,,剑技「魔剑·交剑」,
+Skill/S_Koakuma_Knight_P_Sword_5_Description,Text,,,,,"使用时，如果<color=#ED8B9A>魔力</color>不足6点，放逐这个技能。
+这个技能进入放逐牌库时，移除自身并向弃牌库中置入“剑技「魔剑·交剑」”。
+<color=#ED8B9A>魔力6</color>：追加释放1次“剑技「魔剑·交剑」”。",
+Skill/S_Koakuma_Knight_P_Sword_5_Name,Text,,,,,剑技「魔剑·短兵相接」,
+Skill/S_Koakuma_Knight_P_Sword_Description,Text,,,,,此类技能擅长调度放逐牌库中的技能并连段输出，还会消耗<color=#ED8B9A>魔力</color>获得额外的效果。,
+Skill/S_Koakuma_Knight_P_Sword_Name,Text,,,,,剑技技能,
+Skill/S_Koakuma_Knight_R_0_Description,Text,,,,,"抽取该技能时，刷新全队的固定能力。
+<color=#ED8B9A>魔力1</color>：以倒计时1的形式追加释放“剑技「迅捷剑技」”，重复X次，每次重复使倒计时增加1点。
+这个技能握在手中时，友军每使用过1次固定能力，令X的值增加1点（X初始为1）。
+当前的X值为：&a",
+Skill/S_Koakuma_Knight_R_0_Name,Text,,,,,剑技「失乐园」,
+Skill/S_Koakuma_Knight_R_1_Description,Text,,,,,将场上所有「亡灵之书」的体力值恢复至最大体力值，召唤「亡灵之书」直到上限。,
+Skill/S_Koakuma_Knight_R_1_Name,Text,,,,,昶梦「永世的摇篮」,
+Skill/S_Koakuma_Knight_R_2_Description,Text,,,,,"获得7点<color=#ED8B9A>魔力</color>。
+刷新所有友军的固定能力。
+<color=#87CEFA>协奏</color>：将该技能的增益给予其他所有友军。
+",
+Skill/S_Koakuma_Knight_R_2_Name,Text,,,,,决心,
+Skill/S_Koakuma_Lucy_0_Description,Text,,,"Exile the targeted skill, draw 2 skills, grant Koakuma 2 <color=#ED8B9A>Magic</color>.
+If the exiled skill wasn't in the deck at battle start, additionally restore 2 Magic Points and grant Koakuma 2 <color=#ED8B9A>Magic</color>.","対象のスキルを除外し、スキルを2枚引き「小悪魔」に<color=#ED8B9A>魔力</color>を2与える。
+戦闘開始時にデッキに存在しなかったスキルを除外した場合、マナを2回復し「小悪魔」にさらに<color=#ED8B9A>魔力</color>を2与える。","放逐指向的技能，抽取2个技能，使小恶魔获得2点<color=#ED8B9A>魔力</color>。
+如果放逐了战斗开始时不在牌库中的技能，额外恢复2点法力值并使小恶魔获得2点<color=#ED8B9A>魔力</color>。","放逐指向的技能，抽取2個技能，使小惡魔獲得2點<color=#ED8B9A>魔力</color>。
+如果放逐了戰鬥開始時不在牌庫中的技能，額外恢復2點法力值並使小惡魔獲得2點<color=#ED8B9A>魔力</color>。"
+Skill/S_Koakuma_Lucy_0_Name,Text,,,"Scarlet Devil ""Koakuma's Respite""",紅魔「小悪魔の休憩」,红魔「小恶魔的休憩」,紅魔「小惡魔的休憩」
+Skill/S_Koakuma_Lucy_1_Description,Text,,,"Draw 2 skills.
+If Koakuma is alive, perform 1 <color=#7A7AFF>Magic Book Collection</color>, then perform 1 <color=#46E178>Read</color>.
+
+<color=#1E8C62>Decipher</color>: When used, draw 1 additional skill.
+
+<i><color=#919191>My name? Hehe, my name is Koakuma~</color></i>","スキルを2枚引く。
+小悪魔が生存している場合、<color=#7A7AFF>魔法書収集</color>を1回発動し、続いて<color=#46E178>閲覧</color>を1回発動する。
+
+<color=#1E8C62>解読</color>：使用時、さらにスキルを1枚引く。
+
+<i><color=#919191>私の名前？私の名前は小悪魔です。</color></i>","抽取2个技能。
+如果小恶魔存活，进行1次<color=#7A7AFF>魔法书收集</color>，随后进行1次<color=#46E178>阅读</color>。
+
+<color=#1E8C62>解读</color>：使用时，额外抽取1个技能。
+
+<i><color=#919191>我的名字？呵呵，我的名字就是小恶魔呀~</color></i>","抽取2個技能。
+如果小惡魔存活，進行1次<color=#7A7AFF>魔法書收集</color>，隨後進行1次<color=#46E178>閱讀</color>。
+
+<color=#1E8C62>解讀</color>：使用時，額外抽取1個技能。
+
+<i><color=#919191>我的名字？呵呵，我的名字就是小惡魔呀~</color></i>"
+Skill/S_Koakuma_Lucy_1_Name,Text,,,"""Koakuma""",「小悪魔」,「小恶魔」,「小惡魔」
+Skill/S_Koakuma_P_0_0_Description,Text,,,"When cast, also cast on the target's right character.",発動時、対象の右側にも同時に発動する。,释放时，同时对目标右边的角色释放。,釋放時，同時對目標右邊的角色釋放。
+Skill/S_Koakuma_P_0_0_Name,Text,,,"""Jade Book""",「翡翠の書」,「翡翠之书」,「翡翠之書」
+Skill/S_Koakuma_P_0_1_Description,Text,,,"When cast, also cast on the target's right character.
+
+<color=#919191>The protagonist rises to protect the girl who is disliked and ostracized.
+Reaching out a hand to the girl crying alone in solitude,
+Come on, resist with passion in your heart.</color>","発動時、対象の右側にも同時に発動する。
+
+<color=#919191>嫌われ、排撃される少女を守るため、立ち上がる主人公。
+一人孤独に涙する少女に手を差し伸べ、
+さあ、熱い思いを胸に抗おう。</color>","释放时，同时对目标右边的角色释放。
+
+<color=#919191>为守护众人厌恶排挤的少女，主人公奋起了。
+他向一人孤独流泪的少女伸出了手，
+好啦，怀着激情反抗吧。</color>","釋放時，同時對目標右邊的角色釋放。
+
+<color=#919191>為守護眾人厭惡排擠的少女，主人公奮起了。
+他向一人孤獨流淚的少女伸出了手，
+好啦，懷著激情反抗吧。</color>"
+Skill/S_Koakuma_P_0_1_Name,Text,,,"""Jade's Principle of Rejection""",「ヒスイの排撃原理」,「翡翠的排挤原理」,「翡翠的排擠原理」
+Skill/S_Koakuma_P_0_Description,Text,,,"Choose one effect to activate:
+&List
+<color=#1E8C62>Decipher</color>: When used, draw 1 skill.","以下の効果から1つ選んで発動する。
+&List
+<color=#1E8C62>解読</color>：使用時、スキルを1枚引く。","选择
+&List
+<color=#1E8C62>解读</color>：使用时，抽取1个技能。","選擇
+&List
+<color=#1E8C62>解讀</color>：使用時，抽取1個技能。"
+Skill/S_Koakuma_P_0_Name,Text,,,"""Jade"" -- Healing""",「翡翠」——治療,「翡翠」——治疗,「翡翠」——治療
+Skill/S_Koakuma_P_10_0_Description,Text,,,"Can only target <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Books</color>, unlock the true name of the targeted <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Book</color>.","<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>を持つスキルを対象にし、その<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>の真の名前を明らかにする。","只能指向<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>，解放指向<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>的真名。","只能指向<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>，解放指向<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>的真名。"
+Skill/S_Koakuma_P_10_0_Name,Text,,,"""Obsidian Book""",「黒曜石の書」,「黑曜石之书」,「黑曜石之書」
+Skill/S_Koakuma_P_10_1_Description,Text,,,"Unlock the true name of all <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Books</color> in hand.","手札にあるすべての<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>を持つスキルの真の名前を明らかにする。","解放手中所有<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>的真名。","解放手中所有<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>的真名。"
+Skill/S_Koakuma_P_10_1_Name,Text,,,"""Obsidian's Causality Catalog""",「オブシディアンの因果目録」,「黑曜石的因果目录」,「黑曜石的因果目錄」
+Skill/S_Koakuma_P_10_Description,Text,,,"Choose one effect to activate:
+&List
+<color=#1E8C62>Decipher</color>: When used, draw 1 skill.","以下の効果から1つ選んで発動する。
+&List
+<color=#1E8C62>解読</color>：使用時、スキルを1枚引く。","选择
+&List
+<color=#1E8C62>解读</color>：使用时，抽取1个技能。","選擇
+&List
+<color=#1E8C62>解讀</color>：使用時，抽取1個技能。"
+Skill/S_Koakuma_P_10_Name,Text,,,"""Obsidian""",「黒曜石」,「黑曜石」,「黑曜石」
+Skill/S_Koakuma_P_11_0_Name,Text,,,"""Onyx Book""",「縞瑪瑙の書」,「缟玛瑙之书」,「縞瑪瑙之書」
+Skill/S_Koakuma_P_11_1_Name,Text,,,"""Onyx's Alibi""",「オニキスの不在証明」,「缟玛瑙的不在证明」,「縞瑪瑙的不在證明」
+Skill/S_Koakuma_P_11_Description,Text,,,"Choose one effect to activate:
+&List
+<color=#1E8C62>Decipher</color>: When used, draw 1 skill.","以下の効果から1つ選んで発動する。
+&List
+<color=#1E8C62>解読</color>：使用時、スキルを1枚引く。","选择
+&List
+<color=#1E8C62>解读</color>：使用时，抽取1个技能。","選擇
+&List
+<color=#1E8C62>解讀</color>：使用時，抽取1個技能。"
+Skill/S_Koakuma_P_11_Name,Text,,,"""Onyx"" -- Debuff""",「縞瑪瑙」——デバフ,「缟玛瑙」——减益,「縞瑪瑙」——減益
+Skill/S_Koakuma_P_12_0_Description,Text,,,"Randomly show 3 skills from discard pile, choose 1 to add to hand, shuffle remaining skills into draw deck.",捨て札にあるスキルをランダムに3枚提示し、その中から1枚選んで手札に加え、残りのスキルをデッキに加えてシャッフルする。,随机展示弃牌库3个技能，选择其中1个抽入手牌，并将剩余的技能洗入抽牌库。,隨機展示棄牌庫3個技能，選擇其中1個抽入手牌，並將剩餘的技能洗入抽牌庫。
+Skill/S_Koakuma_P_12_0_Name,Text,,,"""Alexandrite Book""",「金緑石の書」,「紫翠玉之书」,「紫翠玉之書」
+Skill/S_Koakuma_P_12_1_Description,Text,,,"Randomly shuffle 5 skills from discard pile into draw deck (prioritize targeted ally's skills), prioritize drawing 2 skills of targeted ally.",捨て札にあるスキルをランダムに5枚デッキに加えシャッフルし(対象の味方のスキルを優先)、対象の味方のスキルを優先して2枚引く。,随机将弃牌库中的5个技能洗入抽牌库（优先选择指向友军的技能），优先抽取指向友军的2个技能。,隨機將棄牌庫中的5個技能洗入抽牌庫（優先選擇指向友軍的技能），優先抽取指向友軍的2個技能。
+Skill/S_Koakuma_P_12_1_Name,Text,,,"""Brilliant Alexandrite""",「煌めきのアレキサンドライト」,「璀璨的紫翠玉」,「璀璨的紫翠玉」
+Skill/S_Koakuma_P_12_Description,Text,,,"Choose one effect to activate:
+&List
+<color=#1E8C62>Decipher</color>: When used, draw 1 skill.","以下の効果から1つ選んで発動する。
+&List
+<color=#1E8C62>解読</color>：使用時、スキルを1枚引く。","选择
+&List
+<color=#1E8C62>解读</color>：使用时，抽取1个技能。","選擇
+&List
+<color=#1E8C62>解讀</color>：使用時，抽取1個技能。"
+Skill/S_Koakuma_P_12_Name,Text,,,"""Alexandrite"" -- Recovery""",「金緑石」——回収,「紫翠玉」——回收,「紫翠玉」——回收
+Skill/S_Koakuma_P_1_0_Description,Text,,,Restore healing gauge for self and targeted ally.,自身と対象の味方の回復ゲージを回復する。,恢复自身与指向友军的体力极限。,恢復自身與指向友軍的體力極限。
+Skill/S_Koakuma_P_1_0_Name,Text,,,"""Ruby Book""",「紅玉の書」,「红宝石之书」,「紅寶石之書」
+Skill/S_Koakuma_P_1_1_Description,Text,,,"Restore healing gauge for self and targeted ally.
+
+<color=#919191>Unnoticed feelings,
+And precious things avoided like turning eyes away.
+The glow of ruby,
+Might connect something like that.</color>","自身と対象の味方の回復ゲージを回復する。
+
+<color=#919191>気付かなかった感情や、
+見ないように目をそらしていた大切な物。
+ルビ一の輝きは、
+そうした何かを緊ぎ合わせてくれるのかもしれない。</color>","恢复自身与指向友军的体力极限。
+
+<color=#919191>没有察觉的感情，
+和避免看到般移开目光的重要之物。
+红宝石的光芒，
+或许会把那样的什么连在一起。</color>","恢復自身與指向友軍的體力極限。
+
+<color=#919191>沒有察覺的感情，
+和避免看到般移開目光的重要之物。
+紅寶石的光芒，
+或許會把那樣的什麼連在一起。</color>"
+Skill/S_Koakuma_P_1_1_Name,Text,,,"""Ruby's Serendipity""",「ルビーの合縁奇縁」,「红宝石的天作之合」,「紅寶石的天作之合」
+Skill/S_Koakuma_P_1_Description,Text,,,"Choose one effect to activate:
+&List
+<color=#1E8C62>Decipher</color>: When used, draw 1 skill.","以下の効果から1つ選んで発動する。
+&List
+<color=#1E8C62>解読</color>：使用時、スキルを1枚引く。","选择
+&List
+<color=#1E8C62>解读</color>：使用时，抽取1个技能。","選擇
+&List
+<color=#1E8C62>解讀</color>：使用時，抽取1個技能。"
+Skill/S_Koakuma_P_1_Name,Text,,,"""Ruby"" -- Healing""",「紅玉」——治療,「红宝石」——治疗,「紅寶石」——治療
+Skill/S_Koakuma_P_2_0_Description,Text,,,When used randomly remove a debuff from target.,,使用后，随机解除目标的1个减益。,使用後，隨機解除目標的1個減益。
+Skill/S_Koakuma_P_2_0_Name,Text,,,"""Sapphire Book""",「蒼玉の書」,「蓝宝石之书」,「藍寶石之書」
+Skill/S_Koakuma_P_2_1_Description,Text,,,"When used, randomly remove 2 debuffs from target.
+
+<color=#919191>Even if forgotten by biological parents, forgotten by close friends,
+Even if someone forgot something about her——
+
+——The girl certainly had a love she wanted to carry through.</color>","<color=#919191>実の親に忘れられても、親友に忘れられても、
+誰に何を忘れられたとしても。
+
+——貫きたい恋心が、少女には確かにあった。</color>","使用后，随机解除目标的2个减益。
+
+<color=#919191>哪怕亲生父母忘记了自己，哪怕好友忘记了自己，
+哪怕有人忘记了自己的什么——
+
+——少女也确实有过想贯彻的恋慕。</color>","使用後，隨機解除目標的2個減益。
+
+<color=#919191>哪怕親生父母忘記了自己，哪怕好友忘記了自己，
+哪怕有人忘記了自己的什麼——
+
+——少女也確實有過想貫徹的戀慕。</color>"
+Skill/S_Koakuma_P_2_1_Name,Text,,,"""Sapphire's Proof of Existence""",「サファイアの存在証明」,「蓝宝石的存在证明」,「藍寶石的存在證明」
+Skill/S_Koakuma_P_2_Description,Text,,,"Choose one effect to activate:
+&List
+<color=#1E8C62>Decipher</color>: When used, draw 1 skill.","以下の効果から1つ選んで発動する。
+&List
+<color=#1E8C62>解読</color>：使用時、スキルを1枚引く。","选择
+&List
+<color=#1E8C62>解读</color>：使用时，抽取1个技能。","選擇
+&List
+<color=#1E8C62>解讀</color>：使用時，抽取1個技能。"
+Skill/S_Koakuma_P_2_Name,Text,,,"""Sapphire"" -- Healing""",「蒼玉」——治療,「蓝宝石」——解除减益,「藍寶石」——解除減益
+Skill/S_Koakuma_P_3_0_Description,Text,,,,,,
+Skill/S_Koakuma_P_3_0_Name,Text,,,"""Amethyst Book""",「紫水晶の書」,「紫水晶之书」,「紫水晶之書」
+Skill/S_Koakuma_P_3_1_Description,Text,,,"Can target incapacitated allies.
+- When targeting a surviving ally: show all their exclusive skills, choose 1 to add to hand with exile.
+- When targeting an incapacitated ally: remove incapacitation and fully restore HP, grant Ghost Frailty debuff.
+
+<color=#919191>Trying to fill what's lacking, but nothing fills.
+Yet time passes, daily life continues.
+
+In a gray story, calling oneself beyond color,
+Then gradually new colors are added to the Fantasy Library.</color>","戦闘不能状態の味方を対象にできる。
+生存している味方を対象にした場合、その味方の専用スキルをすべて提示し、1枚選んで除外を与えて手札に加える。
+戦闘不能状態の味方を対象にした場合、その戦闘不能状態を除去して体力をすべて回復し、[幽霊脆弱]を与える。
+
+<color=#919191>欠けたものを埋めようとして、何も埋まらず。
+されど時間は過ぎて、日常は続けられていく。
+
+灰色の物語に、彼方色が名乗りを上げて。
+そうして幻想図書館に、新たな色が加えられていく。</color>","可以选择无法战斗的友军。
+选择存活的友军时，展示其的所有专属技能，选择其中1个加入手中，附带放逐。
+选择无法战斗的友军时，解除其的无法战斗状态并恢复所有生命值，给予其幽灵虚弱减益。
+
+<color=#919191>想要填补欠缺的东西，却什么都没有填补。
+然而时间慢慢逝去，日常在继续。
+
+在灰色的故事中自称彼方色，
+然后幻想图书馆慢慢添加新的色彩。</color>","可以選擇無法戰鬥的友軍。
+選擇存活的友軍時，展示其的所有專屬技能，選擇其中1個加入手中，附帶放逐。
+選擇無法戰鬥的友軍時，解除其的無法戰鬥狀態並恢復所有生命值，給予其幽靈虛弱減益。
+
+<color=#919191>想要填補欠缺的東西，卻什麼都沒有填補。
+然而時間慢慢逝去，日常在繼續。
+
+在灰色的故事中自稱彼方色，
+然後幻想圖書館慢慢添加新的色彩。</color>"
+Skill/S_Koakuma_P_3_1_Name,Text,,,"""Amethyst's Eerie Legend""",「アメシストの怪奇伝承」,「紫水晶的怪异传说」,「紫水晶的怪異傳說」
+Skill/S_Koakuma_P_3_Description,Text,,,"Choose one effect to activate:
+&List
+<color=#1E8C62>Decipher</color>: When used, draw 1 skill.","以下の効果から1つ選んで発動する。
+&List
+<color=#1E8C62>解読</color>：使用時、スキルを1枚引く。","选择
+&List
+<color=#1E8C62>解读</color>：使用时，抽取1个技能。","選擇
+&List
+<color=#1E8C62>解讀</color>：使用時，抽取1個技能。"
+Skill/S_Koakuma_P_3_Name,Text,,,"""Amethyst"" -- Evasion""",「紫水晶」—回避,「紫水晶」——闪避,「紫水晶」——閃避
+Skill/S_Koakuma_P_4_0_Description,Text,,,Prioritize drawing 1 skill of targeted ally.,対象の味方のスキルを優先して1枚引く。,优先抽取指向友军的1个技能。,優先抽取指向友軍的1個技能。
+Skill/S_Koakuma_P_4_0_Name,Text,,,"""Apatite Book""",「燐灰石の書」,「磷灰石之书」,「磷灰石之書」
+Skill/S_Koakuma_P_4_1_Description,Text,,,"<color=#919191>Not a magic book, but an ordinary diary.
+
+The book left by XXX was nothing but a diary.
+
+That was the book of opportunity, guiding everyone to the nostalgic past.</color>","<color=#919191>魔法の本ではなく、ただの日記帳。
+
+月社妃が残したそれは、単なる日記帳だった。
+
+それは、懐かしきあの日へ至る、きっかけの本だ。</color>","<color=#919191>不是魔法之书，而是普通的日记本。
+
+XXX遗留的书，只不过是日记本。
+
+那是带来契机的书，指导众人到达怀念昔日。</color>","<color=#919191>不是魔法之書，而是普通的日記本。
+
+XXX遺留的書，只不過是日記本。
+
+那是帶來契機的書，指導眾人到達懷念昔日。</color>"
+Skill/S_Koakuma_P_4_1_Name,Text,,,"""Apatite's Sloth Phenomenon""",「アパタイトの怠惰現象」,「磷灰石的怠惰现象」,「磷灰石的怠惰現象」
+Skill/S_Koakuma_P_4_Description,Text,,,"Choose one effect to activate:
+&List
+<color=#1E8C62>Decipher</color>: When used, draw 1 skill.","以下の効果から1つ選んで発動する。
+&List
+<color=#1E8C62>解読</color>：使用時、スキルを1枚引く。","选择
+&List
+<color=#1E8C62>解读</color>：使用时，抽取1个技能。","選擇
+&List
+<color=#1E8C62>解讀</color>：使用時，抽取1個技能。"
+Skill/S_Koakuma_P_4_Name,Text,,,"""Apatite"" -- Draw""",「磷灰石」——ドロー,「磷灰石」——过牌,「磷灰石」——過牌
+Skill/S_Koakuma_P_5_0_Description,Text,,,,,,
+Skill/S_Koakuma_P_5_0_Name,Text,,,"""Rose Quartz Book""",「紅石英の書」,「芙蓉石之书」,「芙蓉石之書」
+Skill/S_Koakuma_P_5_1_Description,Text,,,"<color=#919191>A vampire isolated in loneliness for years——
+
+The glow of jewels,
+Illuminates her isolated love.
+
+But that was also a tragic love story of a vampire.</color>","<color=#919191>永年の時、孤独に隔絶される吸血鬼
+
+彼女の隔絶された恋心は、
+宝石の煌めきに晒される。
+
+しかしそれは、悲恋の吸血鬼の物語でもあった。</color>","<color=#919191>长年隔绝于孤独的吸血鬼——
+
+宝石的光芒，
+照出她隔绝的恋慕。
+
+可那也是吸血鬼的悲恋故事。</color>","<color=#919191>長年隔絕于孤獨的吸血鬼——
+
+寶石的光芒，
+照出她隔絕的戀慕。
+
+可那也是吸血鬼的悲戀故事。</color>"
+Skill/S_Koakuma_P_5_1_Name,Text,,,"""Rose Quartz's Perpetual Seclusion""",「ローズクォーツの永年隔絶」,「芙蓉石的长年隔绝」,「芙蓉石的長年隔絕」
+Skill/S_Koakuma_P_5_2_Description,Text,,,<color=#919191>Only appears when an ally has died on the field.</color>,<color=#919191>味方が死亡した場合にのみ出現する。</color>,<color=#919191>仅当场上有友军死亡时才会出现。</color>,<color=#919191>僅當場上有友軍死亡時才會出現。</color>
+Skill/S_Koakuma_P_5_2_Name,Text,,,"""Rose Quartz's Final Samsara""",「ローズクォーツの終末輪廻」,「芙蓉石的终焉轮回」,「芙蓉石的終焉輪回」
+Skill/S_Koakuma_P_5_Description,Text,,,"Choose one effect to activate:
+&List
+<color=#1E8C62>Decipher</color>: When used, draw 1 skill.","以下の効果から1つ選んで発動する。
+&List
+<color=#1E8C62>解読</color>：使用時、スキルを1枚引く。","选择
+&List
+<color=#1E8C62>解读</color>：使用时，抽取1个技能。","選擇
+&List
+<color=#1E8C62>解讀</color>：使用時，抽取1個技能。"
+Skill/S_Koakuma_P_5_Name,Text,,,"""Rose Quartz"" -- Buff""",「紅石英」——バフ,「芙蓉石」——增益,「芙蓉石」——增益
+Skill/S_Koakuma_P_6_0_Description,Text,,,,,,
+Skill/S_Koakuma_P_6_0_Name,Text,,,"""Black Pearl Book""",「黒真珠の書」,「黑珍珠之书」,「黑珍珠之書」
+Skill/S_Koakuma_P_6_1_Description,Text,,,,,,
+Skill/S_Koakuma_P_6_1_Name,Text,,,"""Black Pearl's Courtship Signal""",「ブラックパールの求愛信号」,「黑珍珠的求爱信号」,「黑珍珠的求愛信號」
+Skill/S_Koakuma_P_6_Description,Text,,,"Choose one effect to activate:
+&List
+<color=#1E8C62>Decipher</color>: When used, draw 1 skill.","以下の効果から1つ選んで発動する。
+&List
+<color=#1E8C62>解読</color>：使用時、スキルを1枚引く。","选择
+&List
+<color=#1E8C62>解读</color>：使用时，抽取1个技能。","選擇
+&List
+<color=#1E8C62>解讀</color>：使用時，抽取1個技能。"
+Skill/S_Koakuma_P_6_Name,Text,,,"""Black Pearl"" -- Twincast""",「黒真珠」——双翼,「黑珍珠」——双发,「黑珍珠」——雙發
+Skill/S_Koakuma_P_7_0_Description,Text,,,Restore 2 Mana Points.,マナを2回復する。,恢复2点费用。,恢復2點費用。
+Skill/S_Koakuma_P_7_0_Name,Text,,,"""Fluorite Book""",「蛍石の書」,「萤石之书」,「螢石之書」
+Skill/S_Koakuma_P_7_1_Description,Text,,,Immediately end current turn.,現在のターンを直ちに終了する。,立刻结束当前回合。,立刻結束當前回合。
+Skill/S_Koakuma_P_7_1_Name,Text,,,"""Fluorite's Spacetime Afterimage""",「フローライトの時空落下」,「萤石的时空残影」,「螢石的時空殘影」
+Skill/S_Koakuma_P_7_2_Description,Text,,,,,,
+Skill/S_Koakuma_P_7_2_Name,Text,,,"""Fluorite's Sloth Phenomenon""",「フローライトの怠惰現象」,「萤石的怠惰现象」,「螢石的怠惰現象」
+Skill/S_Koakuma_P_7_Description,Text,,,"Choose one effect to activate:
+&List
+<color=#1E8C62>Decipher</color>: When used, draw 1 skill.","以下の効果から1つ選んで発動する。
+&List
+<color=#1E8C62>解読</color>：使用時、スキルを1枚引く。","选择
+&List
+<color=#1E8C62>解读</color>：使用时，抽取1个技能。","選擇
+&List
+<color=#1E8C62>解讀</color>：使用時，抽取1個技能。"
+Skill/S_Koakuma_P_7_Name,Text,,,"""Fluorite"" -- Mana Refund""",「蛍石」——返還,「萤石」——回费,「螢石」——回費
+Skill/S_Koakuma_P_8_0_Description,Text,,,"From the Exile deck, randomly show 3 skills of targeted ally (show fewer if insufficient, no effect if none, excluding ""White Pearl Book""), choose 1 to take back to hand.",除外デッキにある対象の味方のスキルをランダムに3枚提示し(3枚以下の場合はすべて提示し、0枚の場合は無効。「白真珠の書」を除く)、その中から1枚選んで手札に加える。,从放逐牌库中，随机展示指向友军的三个技能（不足则少展示，没有则不生效，不包括「白珍珠之书」），选择其中1个拿回手中。,從放逐牌庫中，隨機展示指向友軍的三個技能（不足則少展示，沒有則不生效，不包括「白珍珠之書」），選擇其中1個拿回手中。
+Skill/S_Koakuma_P_8_0_Name,Text,,,"""White Pearl Book""",「白真珠の書」,「白珍珠之书」,「白珍珠之書」
+Skill/S_Koakuma_P_8_1_Description,Text,,,"Generate random exclusive skills of target into Exile deck until there are 4.
+From the Exile deck, randomly show 4 skills of targeted ally (excluding ""White Pearl Book""), choose 2 to take back to hand, then exile the targeted skill.","除外デッキに対象のランダムな専用スキルを4枚になるまで生成する。
+除外デッキにある対象の味方のスキルをランダムに4枚提示し(「白真珠の書」を除く)、そのうち2枚を選んで手札に加え、対象のスキルを除外する。","向放逐牌库中生成目标的随机专属技能直到满足4个。
+从放逐牌库中，随机展示指向友军的4个技能（不包括「白珍珠之书」），选择其中2个拿回手中。","向放逐牌庫中生成目標的隨機專屬技能直到滿足4個。
+從放逐牌庫中，隨機展示指向友軍的4個技能（不包括「白珍珠之書」），選擇其中2個拿回手中，然後放逐指向的技能。"
+Skill/S_Koakuma_P_8_1_Name,Text,,,"""White Pearl's Foamy Adoration""",「ホワイトパールの泡沫恋慕」,「白珍珠的泡沫爱慕」,「白珍珠的泡沫愛慕」
+Skill/S_Koakuma_P_8_Description,Text,,,"Choose one effect to activate:
+&List
+<color=#1E8C62>Decipher</color>: When used, draw 1 skill.","以下の効果から1つ選んで発動する。
+&List
+<color=#1E8C62>解読</color>：使用時、スキルを1枚引く。","选择
+&List
+<color=#1E8C62>解读</color>：使用时，抽取1个技能。","選擇
+&List
+<color=#1E8C62>解讀</color>：使用時，抽取1個技能。"
+Skill/S_Koakuma_P_8_Name,Text,,,"""White Pearl"" -- Recovery""",「白真珠」——回収,「白珍珠」——回收,「白珍珠」——回收
+Skill/S_Koakuma_P_9_0_Description,Text,,,"Cannot target Lucy's skills.
+Exile the targeted skill, retrieve all skills of same type (attack, heal, other) from all party members (excluding targeted skill's owner).
+Randomly show 4 of them (if less than 4, include generic skills), choose 2 to generate (owner becomes the exiled skill's owner).","ルシースキルは対象にできない。
+対象のスキルを除外し、すべての味方(対象としたスキルの所有者は除く)のスキルから同じ種類(攻撃、回復、その他)のスキルをランダムに4枚提示し(4枚に満たない場合は一般スキルを含める)、その中から2枚選んで手札に加える。(この所有者は除外したスキルの所有者になる)","不能指向露西的技能。
+放逐指向的技能，从所有队伍成员（不包括指向技能的拥有者）的技能中，检索所有同类型的技能（攻击技能，治疗技能，其他）。
+随机展示其中的4个（不足4个则同时从通用技能中检索），从中选择2个生成（持有者为放逐技能的持有者）。","不能指向露西的技能。
+放逐指向的技能，從所有隊伍成員（不包括指向技能的擁有者）的技能中，檢索所有同類型的技能（攻擊技能，治療技能，其他）。
+隨機展示其中的4個（不足4個則同時從通用技能中檢索），從中選擇2個生成（持有者為放逐技能的持有者）。"
+Skill/S_Koakuma_P_9_0_Name,Text,,,"""Phantom Crystal Book""",「幻影水晶の書」,「绿幽灵水晶之书」,「綠幽靈水晶之書」
+Skill/S_Koakuma_P_9_1_Description,Text,,,"Cannot target Lucy's skills.
+Exile the targeted skill, retrieve all skills of same type (attack, heal, other) from all party members (excluding targeted skill's owner).
+Randomly show 5 of them (if less than 5, include generic skills), choose 3 to generate (owner becomes the exiled skill's owner), with random enhancement.","ルシースキルは対象にできない。
+対象のスキルを除外し、すべての味方(対象としたスキルの所有者は除く)のスキルから同じ種類(攻撃、回復、その他)のスキルをランダムに5枚提示し(5枚に満たない場合は一般スキルを含める)、その中から3枚選んでランダムな強化を与えて手札に加える。(この所有者は除外したスキルの所有者になる)","不能指向露西的技能。
+放逐指向的技能，从所有队伍成员（不包括指向技能的拥有者）的技能中，检索所有同类型的技能（攻击技能，治疗技能，其他）。
+随机展示其中的5个（不足5个则同时从通用技能中检索），从中选择3个生成（持有者为放逐技能的持有者），附带随机强化。","不能指向露西的技能。
+放逐指向的技能，從所有隊伍成員（不包括指向技能的擁有者）的技能中，檢索所有同類型的技能（攻擊技能，治療技能，其他）。
+隨機展示其中的5個（不足5個則同時從通用技能中檢索），從中選擇3個生成（持有者為放逐技能的持有者），附帶隨機強化。"
+Skill/S_Koakuma_P_9_1_Name,Text,,,"""Phantom Crystal's Fate Chain""",「ファントムクリスタルの運命連鎖」,「绿幽灵水晶的命运连锁」,「綠幽靈水晶的命運連鎖」
+Skill/S_Koakuma_P_9_Description,Text,,,"Choose one effect to activate:
+&List
+<color=#1E8C62>Decipher</color>: When used, draw 1 skill.","以下の効果から1つ選んで発動する。
+&List
+<color=#1E8C62>解読</color>：使用時、スキルを1枚引く。","选择
+&List
+<color=#1E8C62>解读</color>：使用时，抽取1个技能。","選擇
+&List
+<color=#1E8C62>解讀</color>：使用時，抽取1個技能。"
+Skill/S_Koakuma_P_9_Name,Text,,,"""Phantom Crystal"" -- Generation""",「幻影水晶」——生成,「绿幽灵水晶」——生成,「綠幽靈水晶」——生成
+Skill/S_Koakuma_P_Description,Text,,,"Generate 1 random <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Book</color>.
+<color=#1E8C62>Decipher</color>: Exile this skill, randomly show 3 <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Books</color>, choose 1 to generate.","ランダムな<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>を持つスキルを1枚生成する。
+<color=#1E8C62>解読</color>：このスキルを除外し、ランダムな<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>を持つスキルを3枚提示し、その中から1枚選んで手札に加える","生成1本随机的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>。
+<color=#1E8C62>解读</color>：放逐该技能，随机展示3本<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>，选择其中1本生成。","生成1本隨機的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>。
+<color=#1E8C62>解讀</color>：放逐該技能，隨機展示3本<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>，選擇其中1本生成。"
+Skill/S_Koakuma_P_Name,Text,,,"""Mysterious Magic Book""",「謎の魔法書」,「谜之魔法书」,「謎之魔法書」
+Skill/S_Koakuma_P_R_0_Description,Text,,,"<color=#919191>""—What is written in the book will be reproduced in reality. Yes, no matter what it is.""
+
+If it's a bittersweet love story, you'll experience a miraculous encounter.
+If it's an amazing sci-fi novel, tomorrow a vampire will appear before you.
+If it's a slightly scary horror story, a ghost will beckon behind you.
+That kind of book opens stories in reality.
+
+""This is the 《Magic Book》.""
+
+Please read the story of a small library swayed by fresh, vibrant youth and painful emotions.
+
+Experience Yuyuko Saigyouji's stubbornness.
+Witness Tsukasa Getsuei's cuteness.
+See Rio Fushimi's strength.
+Feel Hikari Hinata's radiance.
+
+Well—let's fall in love on paper.</color>","<color=#919191>「――本に書いてあることが、現実に再現されてしまいます。そう、どんなことでさえも」
+
+甘酸っぱい恋愛系のお話なら、奇跡のようなラブロマンスが。
+驚きのファンタジー小説ならば、明日には吸血鬼が現れて。
+ちょっぴり怖いホラー系の物語ならば、あなたの後ろで幽霊が手招きする。
+その本は、現実に物語を開くのだ。
+
+「それが『魔法の本』」
+
+みずみずしいほどの青春と、せつない感情に揺さぶられた、小さな図書館の物語を。
+
+さぁ、――キミと本との恋をしよう。</color>","<color=#919191>“——书中所记载的内容会再现现实。无论是怎样的内容都一样。”
+
+假如是青涩的恋爱佳话，你会体验一场奇迹般的邂逅。
+假如是惊人的科幻小说，明天吸血鬼就会出现在你眼前。
+假如是有一点儿吓人的恐怖故事，幽灵会在你的身后向你招手。
+那种书在现实开启故事。
+
+“这就是《魔法之书》。”
+
+请阅览在清新跃动的青春，和苦闷难过的感情中起伏的，小小图书馆的故事。
+
+领略游行寺夜子的逞强。
+目睹月社妃的可爱。
+见识伏见理央的坚强。
+感受日向彼方的光芒。
+
+好啦——让我们来谈一场纸上之恋吧。</color>","<color=#919191>“——書中所記載的內容會再現現實。無論是怎樣的內容都一樣。”
+
+假如是青澀的戀愛佳話，你會體驗一場奇跡般的邂逅。
+假如是驚人的科幻小說，明天吸血鬼就會出現在你眼前。
+假如是有一點兒嚇人的恐怖故事，幽靈會在你的身後向你招手。
+那種書在現實開啟故事。
+
+“這就是《魔法之書》。”
+
+請閱覽在清新躍動的青春，和苦悶難過的感情中起伏的，小小圖書館的故事。
+
+領略遊行寺夜子的逞強。
+目睹月社妃的可愛。
+見識伏見理央的堅強。
+感受日向彼方的光芒。
+
+好啦——讓我們來談一場紙上之戀吧。</color>"
+Skill/S_Koakuma_P_R_0_Name,Text,,,"""Lapis Lazuli's Fantasy Library""",「ラピスラズリの幻想図書館」,「青金石的幻想图书馆」,「青金石的幻想圖書館」
+Skill/S_Koakuma_P_R_Description,Text,,,"Unusable.
+While this skill is in hand, unlock the true name of all <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Books</color> that enter hand, and reduce the turn count of ""discard after X turns"" by 1.
+
+&a","使用不可。
+このスキルが手札にある間に、手札に<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>を持つスキルが加わるたび、その真の名前を明らかにし、Xターン後に捨てるターンを1減少する。
+
+&a","无法使用。
+这个技能在手中时，揭露所有进入手中的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>的真名，并使X回合后弃牌的回合计数减少1。
+
+&a","無法使用。
+這個技能在手中時，揭露所有進入手中的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>的真名，並使X回合後棄牌的回合計數減少1。
+
+&a"
+Skill/S_Koakuma_P_R_Name,Text,,,"""Lapis Lazuli Book""",「瑠璃の書」,「青金石之书」,「青金石之書」
+Skill/S_Koakuma_R_0_Description,Text,,,Placed on top of deck at battle start.,戦闘開始時、デッキの一番上に置く。,战斗开始时置于牌库顶。,戰鬥開始時置於牌庫頂。
+Skill/S_Koakuma_R_0_Name,Text,,,"""Nameless Demon""",「名もなき悪魔」,「无名的恶魔」,「無名的惡魔」
+Skill/S_Koakuma_R_1_Description,Text,,,"Trigger the targeted skill's <color=#1E8C62>Decipher</color>.
+If the targeted skill is a <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Book</color> and has triggered <color=#1E8C62>Decipher</color>, unlock its true name.
+<color=#ED8B9A>Magic 1</color>: Add 1 cost 1 Art Sign ""Forced Art Interference"" to hand, with discard after 1 turn and exile.","対象のスキルが持つ<color=#1E8C62>解読</color>を発動する。
+対象のスキルが<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>を持ち、その<color=#1E8C62>解読</color>効果が発動している場合、その真の名前を明らかにする。
+<color=#ED8B9A>魔力1</color>：コストが1で除外と1ターン後に捨てるを持つ「術符-強制術式介入」を手札に1枚加える。","触发指向技能的<color=#1E8C62>解读</color>。
+如果指向的技能为<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>并且已经触发了<color=#1E8C62>解读</color>，则解放其的真名。
+<color=#ED8B9A>魔力1</color>：将1张费用消耗为1的术符「强制术式介入」置入手中，附带1回合后弃牌与放逐。","觸發指向技能的<color=#1E8C62>解讀</color>。
+如果指向的技能為<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>並且已經觸發了<color=#1E8C62>解讀</color>，則解放其的真名。
+<color=#ED8B9A>魔力1</color>：將1張費用消耗為1的術符「強制術式介入」置入手中，附帶1回合後棄牌與放逐。"
+Skill/S_Koakuma_R_1_Name,Text,,,"Art Sign ""Forced Art Interference""",術符「強制術式介入」,术符「强制术式介入」,術符「強制術式介入」
+Skill/S_Koakuma_R_2_Description,Text,,,"<color=#ED8B9A>Magic 3</color>: Cast ""Magic-Jack Bomb"" once targeting all enemies. Repeat until <color=#ED8B9A>Magic</color> is insufficient.
+If only one target, additionally cast Magic ""Jack Bomb"" as a critical hit.","<color=#ED8B9A>魔力3</color>：すべての敵を対象に「魔法-ジャックボム」を1回発動する。これを<color=#ED8B9A>魔力</color>が足りなくなるまで繰り返す。
+対象が1体のみの場合、発動する「魔法-ジャックボム」はクリティカルする。","<color=#ED8B9A>魔力3</color>：释放1次指向所有敌人的“魔法「杰克爆弹」”。重复进行直至<color=#ED8B9A>魔力</color>不够消耗。
+若只有一个目标，追加释放的“魔法「杰克爆弹」”将以暴击形式命中。","<color=#ED8B9A>魔力3</color>：釋放1次指向所有敵人的魔法「傑克爆彈」。重複進行直至<color=#ED8B9A>魔力</color>不夠消耗。
+若只有一個目標，追加釋放的魔法「傑克爆彈」將以暴擊形式命中。"
+Skill/S_Koakuma_R_2_Name,Text,,,"""Midnight Magic Carnival""",「ミッドナイトマジックカーニバル」,「午夜魔法狂欢节」,「午夜魔法狂歡節」
+Skill/S_Koakuma_R_P_0_Description,Text,,,"Placed on top of deck at battle start.
+Only Koakuma can use this skill.
+Exile the targeted skill, prioritize drawing 1 skill of the exiled skill's owner. Grant [Witch's Contract] buff to the exiled skill's owner.
+If the exiled skill's owner is self, only grant self [Familiar Contract] buff.","戦闘開始時、デッキの一番上に置く。
+このスキルは小悪魔のみが使用できる。
+対象のスキルを除外し、そのスキルの所有者に[魔女の契約]を与え、その味方のスキルを優先して1枚引く。
+除外したスキルの所有者が自身の場合、自身に[使い魔契約]を与える。","战斗开始时置于牌库顶。
+只有小恶魔能使用本技能。
+放逐指向的技能，优先抽取指向的技能的拥有者的一个技能。给予放逐技能的拥有者[魔女契约]增益。
+如果放逐的技能的拥有者为自身，则只给予自身[使魔契约]增益。","戰鬥開始時置於牌庫頂。
+只有小惡魔能使用本技能。
+放逐指向的技能，優先抽取指向的技能的擁有者的一個技能。給予放逐技能的擁有者[魔女契約]增益。
+如果放逐的技能的擁有者為自身，則只給予自身[使魔契約]增益。"
+Skill/S_Koakuma_R_P_0_Name,Text,,,"Contract ""Koakuma Contract""",契約「小悪魔契約」,契约「小恶魔契约」,契約「小惡魔契約」
+Skill/S_Koakuma_R_P_1_Description,Text,,,"Placed on top of deck at battle start.
+Only Koakuma can use this skill.
+Exile the targeted skill, prioritize drawing 1 skill of the exiled skill's owner.
+Add 1 ""Lapis Lazuli Book"" to hand.","戦闘開始時、デッキの一番上に置く。
+このスキルは小悪魔のみが使用できる。
+対象のスキルを除外し、そのスキルの所有者のスキルを優先して1枚引く。
+「瑠璃の書」を手札に1枚加える。","战斗开始时置于牌库顶。
+只有小恶魔能使用本技能。
+放逐指向的技能，优先抽取指向的技能的拥有者的1个技能。
+将1本「青金石之书」置入手中。","戰鬥開始時置於牌庫頂。
+只有小惡魔能使用本技能。
+放逐指向的技能，優先抽取指向的技能的擁有者的1個技能。
+將1本「青金石之書」置入手中。
+"
+Skill/S_Koakuma_R_P_1_Name,Text,,,"Contract ""Librarian Contract""",契約「司書契約」,契约「司书契约」,契約「司書契約」
+Skill/S_Koakuma_R_P_2_Description,Text,,,"Placed on top of deck at battle start.
+Only Koakuma can use this skill, can only target skills owned by Patchouli.
+Exile the targeted skill, prioritize drawing 1 of Patchouli's skills, grant Patchouli [Witch's Contract] buff.
+Add 1 ""Lapis Lazuli Book"" to hand.
+
+<i><color=#919191>Ara~ Koakuma, what are you trying to do~</color></i>","戦闘開始時、デッキの一番上に置く。
+このスキルは小悪魔のみが使用でき、パチュリーが所有者のスキルのみを対象にできる。
+対象のスキルを除外し、パチュリーに[魔女の契約]を与え、スキパチュリーのスキルを優先して1枚引く。
+「瑠璃の書」を手札に1枚加える。
+
+<i><color=#919191>あ～小悪魔、どうするの～</color></i>","战斗开始时置于牌库顶。
+只有小恶魔能使用本技能，只能指向持有者为帕秋莉的技能。
+放逐指向的技能，优先抽取1个帕秋莉的技能，给予帕秋莉[魔女契约]增益。
+将1本「青金石之书」置入手中。
+
+<i><color=#919191>啊啦~小恶魔，你想干什么啊~</color></i>","戰鬥開始時置於牌庫頂。
+只有小惡魔能使用本技能，只能指向持有者為帕秋莉的技能。
+放逐指向的技能，優先抽取1個帕秋莉的技能，給予帕秋莉[魔女契約]增益。
+將1本「青金石之書」置入手中。
+
+<i><color=#919191>啊啦~小惡魔，你想幹什麼啊~</color></i>"
+Skill/S_Koakuma_R_P_2_Name,Text,,,"Contract ""Familiar and Witch""",契約「使い魔と魔女」,契约「使魔与魔女」,契約「使魔與魔女」
+Skill/S_Koakuma_TempSkill_0_Description,Text,,,,,无伤害。,無傷害。
+Skill/S_Koakuma_TempSkill_0_Name,Text,,,,,特效技能,特效技能
+SkillExtended/Ex_Koakuma_GhostBook_Des,Text,,,The damage and healing amount of the next skill used increases by 30%.,次に使用するスキルのダメージと回復量が30%増加する。,下一个使用的技能伤害量、恢复量增加30%。,下一個使用的技能傷害量、恢復量增加30%。
+SkillExtended/Ex_Koakuma_GhostBook_Name,Text,,,Book of the Dead,死者の書,亡灵之书,亡靈之書
+SkillExtended/SE_Koakuma_0_EnforceString,Text,,,,,,
+SkillExtended/SE_Koakuma_0_Name,Text,,,"After use, Koakuma gains twice the consumed cost in <color=#ED8B9A>Magic</color>.",使用後、消費したコストの2倍の<color=#ED8B9A>魔力</color>を小悪魔が得る。,使用后，根据消耗的费用，使小恶魔获得两倍的<color=#ED8B9A>魔力</color>。,使用後，根據消耗的費用，使小惡魔獲得兩倍的<color=#ED8B9A>魔力</color>。
+SkillExtended/SE_Koakuma_1_EnforceString,Text,,,,,,
+SkillExtended/SE_Koakuma_1_Name,Text,,,Perform a <color=#46E178>Read</color>.,<color=#46E178>閲覧</color>を1回発動する。,进行1次<color=#46E178>阅读</color>。,進行1次<color=#46E178>閱讀</color>。
+SkillExtended/SE_Koakuma_Knight_0_EnforceString,Text,,,,,,
+SkillExtended/SE_Koakuma_Knight_0_Name,Text,,,,,使用后，根据消耗的费用，使小恶魔剑士获得两倍的<color=#ED8B9A>魔力</color>。,
+SkillExtended/SE_Koakuma_Knight_1_EnforceString,Text,,,,,,
+SkillExtended/SE_Koakuma_Knight_1_Name,Text,,,,,使用后，刷新自己的固定能力并在下次使用前费用消耗降低1点。,
+SkillKeyword/Koakuma_Knight_Concerto_Desc,Text,,,,,使用时，消耗自身的<color=#87CEFA>[协奏]</color>增益以触发后续中的额外效果。（没有<color=#87CEFA>协奏</color>增益时不生效）,
+SkillKeyword/Koakuma_Knight_Concerto_Name,Text,,,,,<color=#87CEFA>协奏</color>,
+SkillKeyword/Koakuma_Knight_P_FakeMagic_Desc,Text,,,,,此类技能擅长实现各种奇思妙想的效果，还会消耗<color=#87CEFA>[协奏]</color>增益进一步强化技能。,
+SkillKeyword/Koakuma_Knight_P_FakeMagic_Name,Text,,,,,<color=#FFD700>仿魔技能</color>,
+SkillKeyword/Koakuma_Knight_P_MagicCard_Desc,Text,,,,,此类技能擅长与「亡灵之书」协同作战，被放逐时还会产生额外的效果。,
+SkillKeyword/Koakuma_Knight_P_MagicCard_Name,Text,,,,,<color=#8A2BE2>魔符技能</color>,
+SkillKeyword/Koakuma_Knight_P_MagicDevice_Desc,Text,,,,,此类技能擅长强力地输出与削弱敌人，还会消耗<color=#ED8B9A>魔力</color>与<color=#87CEFA>[协奏]</color>增益造成更高的伤害。,
+SkillKeyword/Koakuma_Knight_P_MagicDevice_Name,Text,,,,,<color=#800080>魔导技能</color>,
+SkillKeyword/Koakuma_Knight_P_Music_Desc,Text,,,,,此类技能擅长治疗和辅助队伍，还会获得额外的<color=#87CEFA>[协奏]</color>增益。,
+SkillKeyword/Koakuma_Knight_P_Music_Name,Text,,,,,<color=#90EE90>乐曲技能</color>,
+SkillKeyword/Koakuma_Knight_P_Sword_Desc,Text,,,,,此类技能擅长调度放逐牌库中的技能并连段输出，还会消耗<color=#ED8B9A>魔力</color>获得额外的效果。,
+SkillKeyword/Koakuma_Knight_P_Sword_Name,Text,,,,,<color=#FF4500>剑技技能</color>,
+SkillKeyword/Koakuma_MagicBook_Collect_Desc,Text,,,"Randomly show 7 skills from Exile deck, remove up to 3 of them. Show a number of <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Books</color> equal to the number removed, choose 1 <sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Book</color> and shuffle it into draw pile.
+If no skills can be removed or none chosen, shuffle in 1 ""Mysterious Magic Book"" instead.","除外デッキにあるランダムなスキルを7枚提示し、最大3枚まで選んで削除する。削除した枚数<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>を持つスキルを提示し、1枚選んでデッキに加えてシャッフルする。
+削除するスキルがないか削除しない場合、「謎の魔法書」を1枚加えてシャッフルする。","从放逐牌库中随机展示7个技能，从中移除最多3个技能。展示移除数量的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>，从中选择1本<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>并将其洗入抽牌堆中。
+如果没有技能可以移除或者没有选择移除技能，改为洗入1本「谜之魔法书」。","從放逐牌庫中隨機展示7個技能，從中移除最多3個技能。展示移除數量的<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>，從中選擇1本<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>並將其洗入抽牌堆中。
+如果沒有技能可以移除或者沒有選擇移除技能，改為洗入1本「謎之魔法書」。"
+SkillKeyword/Koakuma_MagicBook_Collect_Name,Text,,,<color=#7A7AFF>Magic Book Collection</color>,<color=#7A7AFF>魔法書収集</color>,<color=#7A7AFF>魔法书收集</color>,<color=#7A7AFF>魔法書收集</color>
+SkillKeyword/Koakuma_MagicBook_Desc,Text,,,"A type of skill with special effects.
+Knowing its true name allows it to demonstrate greater power.","特殊な効果を持つスキルの一種。
+真名を知ることで、より強力な力を発揮する。","拥有特殊效果的一类技能。
+知晓了它的真名后，可以展现出更强大的力量。","擁有特殊效果的一類技能。
+知曉了它的真名後，可以展現出更強大的力量。"
+SkillKeyword/Koakuma_MagicBook_Name,Text,,,"<sprite name=""Koakuma_MagicBook""><color=#4876FF>Magic Book</color>","<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法の本</color>","<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法书</color>","<sprite name=""Koakuma_MagicBook""><color=#4876FF>魔法書</color>"
+SkillKeyword/Koakuma_Magic_Desc,Text,,,"When used, consume X <color=#ED8B9A>Magic</color> to trigger additional effects. (No effect if <color=#ED8B9A>Magic</color> insufficient)",使用時、<color=#ED8B9A>魔力</color>をX消費して、追加効果を発動する。(<color=#ED8B9A>魔力</color>が足りない場合、効果を発動しない),使用时，消耗X点<color=#ED8B9A>魔力</color>以触发后续中的额外效果。（<color=#ED8B9A>魔力</color>不足则不生效）,使用時，消耗X點<color=#ED8B9A>魔力</color>以觸發後續中的額外效果。（<color=#ED8B9A>魔力</color>不足則不生效）
+SkillKeyword/Koakuma_Magic_Name,Text,,,<color=#ED8B9A>Magic X</color>,<color=#ED8B9A>魔力X</color>,<color=#ED8B9A>魔力X</color>,<color=#ED8B9A>魔力X</color>
+SkillKeyword/Koakuma_Read_Desc,Text,,,"Show the top 3 skills of deck in order, choose 1 to add to hand.
+If a skill is chosen, then place 1 skill from hand to bottom of deck.","デッキの上から3枚のスキルを提示し、その中から1つ選んで手札に加えるかを選ぶ。
+その後、手札に加える場合は手札のスキルを1枚選んでデッキの一番下に戻す。","按顺序展示抽牌堆顶的3个技能，可以选择其中1个技能，将其抽取到手中。
+随后，如果选择了技能抽取，则将手中的1个技能置入抽牌堆底。","按順序展示抽牌堆頂的3個技能，可以選擇其中1個技能，將其抽取到手中。
+隨後，如果選擇了技能抽取，則將手中的1個技能置入抽牌堆底。"
+SkillKeyword/Koakuma_Read_Name,Text,,,<color=#46E178>Read</color>,<color=#46E178>閲覧</color>,<color=#46E178>阅读</color>,<color=#46E178>閱讀</color>
+SkillKeyword/Koakuma_Readed_Desc,Text,,,"When this skill enters hand via ""<color=#46E178>Read</color>"", triggers additional effects.",このスキルが<color=#46E178>閲覧</color>の効果で手札に加わったとき、追加効果が発動する。,这个技能通过“<color=#46E178>阅读</color>”而进入手牌时，将触发的额外效果。,這個技能通過“<color=#46E178>閱讀</color>”而進入手牌時，將觸發的額外效果。
+SkillKeyword/Koakuma_Readed_Name,Text,,,<color=#1E8C62>Decipher</color>,<color=#1E8C62>解読</color>,<color=#1E8C62>解读</color>,<color=#1E8C62>解讀</color>
+UnlockWindow/Unlock_Koakuma_Knight_UnlockString,Text,,,,,새로운 파티원 사용가능!,

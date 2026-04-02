@@ -1,0 +1,130 @@
+{
+    "AkiMinoriko": {
+        "_gdeSchema": "Character",
+        "Role": "Role_Support",
+        "PassiveClassName": "AkiSister.P_AkiMinoriko",
+        "PassiveUnlockLV1": false,
+        "name": "秋穰子",
+        "Gender": 1,
+        "face": "AkiMinoriko\\AkiMinorikoBattleFace.png",
+        "MAXHP": {
+            "x": 20,
+            "y": 38
+        },
+        "ATK": {
+            "x": 12,
+            "y": 23
+        },
+        "CRI": {
+            "x": 0,
+            "y": 10
+        },
+        "REG": {
+            "x": 10,
+            "y": 22
+        },
+        "DODGE": {
+            "x": 6,
+            "y": 16
+        },
+        "DEF": {
+            "x": 0,
+            "y": 0
+        },
+        "HIT": {
+            "x": 98,
+            "y": 118
+        },
+        "HIT_DOT": {
+            "x": 12,
+            "y": 52
+        },
+        "RES_DOT": {
+            "x": 5,
+            "y": 45
+        },
+        "RES_DEBUFF": {
+            "x": 5,
+            "y": 45
+        },
+        "RES_CC": {
+            "x": 5,
+            "y": 45
+        },
+        "HIT_CC": {
+            "x": 0,
+            "y": 40
+        },
+        "HIT_DEBUFF": {
+            "x": 0,
+            "y": 40
+        },
+        "SkinName": "秋穰子",
+        "SkinDesc": "秋穰子的日常穿着。宽袖的黄色上衣搭配橙红色围裙。\n“纵使秋色易逝，也要好好享受这飘满香味的季节啊~”",
+        "SelectInfo": "秋穰子是掌管幻想乡秋天的八百万神之一，掌管着丰收，是丰收之神。作为丰裕与收成的象征，性格比较朴素开朗，没什么神的威严。\n\n秋穰子是擅长运用飘香的番薯为队友强化的支援型角色。她会战斗中生成特殊技能<color=#D1EEEE>「收实者的梨樱草」</color>并为手牌赋予<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>。\r\n<color=#D1EEEE>「收实者的梨樱草」</color>可以向队友施加<color=#FFA500>[香气]</color>或对敌人施加<color=#42417B>[枯萎]</color>。而<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>虽然会导致手中的技能无法长时间留存，但是通过合理的运用，可以大幅强化秋穰子自己和队友的痛苦成功率。\r\n判断战斗的局势，通过灵活运用这两种能力，在扭曲之地举办一场如这飘香的番薯一般迷人的祭典吧！\r\n\r\n作为强大的支援能力的代价，秋穰子会影响手中的技能的留存，并大幅拖慢牌库的运转速度，因此要特别注意提升卡组的运转能力哦！",
+        "PassiveName": "丰裕与收成的象征",
+        "PassiveDes": "每回合抽取技能前，向牌库底置入1张<color=#D1EEEE>「收实者的梨樱草」</color>，获得1次等待次数，为手中最下面的技能添加<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>（2回合后弃牌）。（若目标技能已附带<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>则向上顺延）\r\n使用带有<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>的技能后，获得1层[甜香如故]（下次抽取技能时，优先从牌库底抽取并解除1层该增益）。\n当交换或丢弃带有<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>的技能时，向随机友军施加1层<color=#FFA500>[香气]</color>（优先选择<color=#FFA500>[香气]</color>层数未满的友军）。\r\n<color=#919191>-等级达到5级后，展现自己的决心。</color>",
+        "CollectionSprite_Cover": "AkiMinoriko\\AkiMinorikoCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "AkiMinoriko\\AkiMinorikoCollectionSprite_SkillFace.png",
+        "StatView_Difficult": 3,
+        "StatView_Dot": 2,
+        "StatView_Atk": 1,
+        "StatView_Heal": 2,
+        "StatView_Sup": 2,
+        "PassiveIcon": "AkiMinoriko\\AkiMinorikoPassiveIcon.png",
+        "CampSD": [
+            "AkiMinoriko\\AkiMinorikoCampSD0.png",
+            "AkiMinoriko\\AkiMinorikoCampSD1.png",
+            "AkiMinoriko\\AkiMinorikoCampSD2.png",
+            "AkiMinoriko\\AkiMinorikoCampSD3.png"
+        ],
+        "GoodGift": [
+            "Gift_Fan",
+            "Drink_Wi",
+            "Gift_Mugwort",
+            "Gift_Magazine"
+        ],
+        "FirstSkill": "S_AkiMinoriko_1",
+        "CampSelectWord": "又是一个丰收的季节呢！",
+        "Text_Field_GetItem": [
+            "丰收，让人感到喜悦呢！"
+        ],
+        "Text_Battle_Kill": [
+            "你也好好休息一下怎么样？"
+        ],
+        "Text_Battle_AllyND": [
+            "要吃一个刚摘的苹果吗？会好受一点。"
+        ],
+        "Text_Battle_Idle": [
+            "感到累了的话，之后就先休息一下吧。"
+        ],
+        "Text_Battle_ND": [
+            "我也要枯萎了吗……"
+        ],
+        "Text_Battle_Start": [
+            "如果你们要破坏作物的话，我是不会坐视不管的！"
+        ],
+        "Text_Battle_Cri": [
+            "枯萎吧！"
+        ],
+        "Text_Battle_Healed": [
+            "作为感谢……要吃烤红薯吗？"
+        ],
+        "Text_Field_Idle": [
+            "现在这个季节，妖怪之山上会飘满烤红薯的香气，十分诱人呢。"
+        ],
+        "Text_Field_Potion_P": [
+            "和烤红薯一起吃，味道真不错啊~"
+        ],
+        "Text_PharosLeader": [
+            "我就是比你更受大家的喜爱啊！",
+            "就算是这样……我也很羡慕姐姐的……",
+            "反对我的人，都给我腐烂吧！"
+        ],
+        "Text_Witch": [
+            "就算诅咒我，也没有什么好处的哦……",
+            "我分你一点烤红薯，别诅咒我好吗……"
+        ],
+        "Text_MasterTarget": "这最后一个番薯，就留给你了……"
+    }
+}

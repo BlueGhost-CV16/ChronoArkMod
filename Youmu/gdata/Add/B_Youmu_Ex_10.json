@@ -1,0 +1,17 @@
+{
+    "B_Youmu_Ex_10": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "ClassName": "Youmu.B_Youmu_Ex_10",
+        "BuffTag": "null",
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_Ex_10_Icon.png",
+        "Name": "「待宵反射卫星斩」",
+        "MaxStack": 3,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "每当敌人瞄准友军时，<b>抢先在敌人行动前</b>攻击，对其进行该增益层数次数的&a（80%攻击力）点伤害的反击。\n回合结束时，如果符卡层数为&b（该增益的层数）层及以上，消耗&b（该增益的层数）层符卡并延长1回合持续时间。",
+        "LifeTime": 2
+    }
+}

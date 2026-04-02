@@ -1,0 +1,20 @@
+{
+    "Youmu_Swim": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "Youmu",
+        "SkinName": "戏水幽人剑士-妖梦",
+        "SkinDesc": "这件泳衣几乎每天都在穿，是水上游戏的必需品，也是妖梦的最爱。\n腰部和肩部的带子上固定着两把刀，她每天都会玩到半人之体疲惫不堪。\n因为总是穿这一件，洗衣服都赶不上。",
+        "FaceSprite": "Assets/Images/Youmu_Swim/Youmu_SwimBattleFace.png",
+        "CollectionSprite_Cover": "Assets/Images/Youmu/YoumuCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "Assets/Images/Youmu/YoumuCollectionSprite_SkillFace.png",
+        "BattleChar": "Assets/Images/Youmu_Swim/Youmu_SwimBattleChar.prefab",
+        "FaceOriginChar": "Assets/Images/Youmu_Swim/Youmu_SwimFaceOriginChar.prefab",
+        "FaceSmallChar": "Assets/Images/Youmu_Swim/Youmu_SwimFaceSmallChar.prefab",
+        "CampSD": [
+            "Assets/Images/Youmu/YoumuCampSD0.png",
+            "Assets/Images/Youmu/YoumuCampSD1.png",
+            "Assets/Images/Youmu/YoumuCampSD2.png",
+            "Assets/Images/Youmu/YoumuCampSD3.png"
+        ]
+    }
+}

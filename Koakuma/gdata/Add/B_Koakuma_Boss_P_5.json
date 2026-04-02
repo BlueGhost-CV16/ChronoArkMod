@@ -1,0 +1,17 @@
+{
+    "B_Koakuma_Boss_P_5": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Boss_P_5",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "芙蓉石的长年隔绝",
+        "Description": "受到攻击后，治疗自身&a（&b%攻击力）点生命值。\n攻击命中目标时，向目标施加该增益。\n调查员身上的该增益只提供三分之一的属性与治疗，同时额外拥有&c点（该增益持有者的50%攻击力）每回合伤害。\n\n<color=#919191>发着猩红光芒的芙蓉石。\n<i>你的血……好香啊……</i></color>",
+        "LifeTime": 3,
+        "MaxStack": 0,
+        "Icon": "B_Koakuma_P_5_1\\B_Koakuma_P_5_1_Icon.png"
+    }
+}

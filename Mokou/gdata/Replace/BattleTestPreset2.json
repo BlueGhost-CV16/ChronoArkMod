@@ -1,0 +1,75 @@
+{
+    "BattleTestPreset2": {
+        "_gdeSchema": "Preset",
+        "Party": [
+            "Momori",
+            "Leryn",
+            "Sizz",
+            "Mokou"
+        ],
+        "PartySkills": [
+            [
+                "S_Mokou_5",
+                "S_Mokou_5",
+                "S_Mokou_1",
+                "S_Mokou_1",
+                "S_Mokou_2",
+                "S_Mokou_R_3"
+            ],
+            [
+                "S_Leryn_2",
+                "S_Leryn_2",
+                "S_Leryn_2",
+                "S_Leryn_2"
+            ],
+            [
+                "S_Sizz_3",
+                "S_Sizz_3",
+                "S_Sizz_2",
+                "S_Sizz_2"
+            ],
+            [
+                "S_MissChain_8",
+                "S_MissChain_8",
+                "S_MissChain_6",
+                "S_MissChain_6"
+            ]
+        ],
+        "PartyEquip": [
+            [
+                
+            ],
+            [
+                "Guitar"
+            ],
+            [
+                "Guitar"
+            ],
+            [
+                
+            ]
+        ],
+        "AP": 8,
+        "PartyBasicSkill": [
+            "S_Mokou_9",
+            "S_Leryn_2",
+            "S_Sizz_2",
+            "S_MissChain_7"
+        ],
+        "LucySkill": [
+            "S_LucySwimDLC_0",
+            "S_Lucy_15",
+            "S_LucyD_14",
+            "S_LucyD_12",
+            "S_LucyD_12",
+            "S_Kaguya_LucyRare"
+        ],
+        "ConsumeItems": [
+            "Bread",
+            "GoldenApple",
+            "GoldenApple",
+            "GoldenApple"
+        ],
+        "Level": 4
+    }
+}

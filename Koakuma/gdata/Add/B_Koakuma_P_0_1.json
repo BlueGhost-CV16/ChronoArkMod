@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_P_0_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_P_0_1",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "翡翠的排挤原理",
+        "Description": "每当使用手中自己的技能时受到&a点（4%最大体力值）痛苦伤害。",
+        "LifeTime": 3,
+        "Icon": "B_Koakuma_P_0_1\\B_Koakuma_P_0_1_Icon.png"
+    }
+}

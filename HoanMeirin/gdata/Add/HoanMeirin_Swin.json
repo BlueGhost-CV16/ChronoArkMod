@@ -1,0 +1,15 @@
+{
+    "HoanMeirin_Swin": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "HoanMeirin",
+        "SkinName": "色彩鲜艳大胆的门卫-红美铃",
+        "SkinDesc": "这位红魔馆的门卫成功躲过了可怕女仆长的严厉监视，终于获得了短暂的夏日假期。\n换上唯一一件泳装享受泳池时光，逛遍路边摊，甚至在水里锻炼！\n虽然高喊着要创造最棒的夏日回忆，其实在水边清爽地午睡才是她真正的目标。",
+        "FaceSprite": "HoanMeirin_Swin\\HoanMeirin_SwinBattleFace.png",
+        "CampSD": [
+            "HoanMeirin\\HoanMeirinCampSD0.png",
+            "HoanMeirin\\HoanMeirinCampSD1.png",
+            "HoanMeirin\\HoanMeirinCampSD2.png",
+            "HoanMeirin\\HoanMeirinCampSD3.png"
+        ]
+    }
+}

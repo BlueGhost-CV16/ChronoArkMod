@@ -1,0 +1,24 @@
+{
+    "RE_DaiyouseiHouse": {
+        "_gdeSchema": "RandomEvent",
+        "Script": "CirnoAndDaiyousei.RE_DaiyouseiHouse",
+        "RareEvent": false,
+        "SpecialAppearance": false,
+        "ItemSlotView": false,
+        "Name": "妖精之家",
+        "Desc": "和<b>特殊精英怪们</b>战斗。\n胜利时获得特别奖励。\n<b>（确定奖励：钥匙）</b>",
+        "EventDetails": "妖精们进进出出的地方。\n房子附近可以看到不少小妖精们的身影。",
+        "MainImage": "RE_DaiyouseiHouse\\RE_DaiyouseiHouseMainImage.png",
+        "MainImage_2Stage": "RE_DaiyouseiHouse\\RE_DaiyouseiHouseMainImage_2Stage.png",
+        "MainImage_3Stage": "RE_DaiyouseiHouse\\RE_DaiyouseiHouseMainImage_3Stage.png",
+        "UseButton": [
+            "靠近一点看看……"
+        ],
+        "UseButtonTooltip": [
+            "与大妖精们战斗！"
+        ],
+        "OrderStrings": [
+            "妖精们一拥而散，这里只有一间什么东西都不剩下的小屋了。"
+        ]
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "B_AkiMinoriko_R_2_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_AkiMinoriko_R_2_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_AkiMinoriko_R_2_S\\B_AkiMinoriko_R_2_S_Icon.png",
+        "Description": "本场战斗中，<color=#42417B>[枯萎]</color>的施加可以超过上限。\r\n超过层数上限的<color=#42417B>[枯萎]</color>降低的命中率变为二分之一。\r\n超过上限的<color=#42417B>[枯萎]</color>会在回合结束时以二分之一的伤害结算，随后移除超过上限的<color=#42417B>[枯萎]</color>。",
+        "Name": "谷物神的允诺"
+    }
+}

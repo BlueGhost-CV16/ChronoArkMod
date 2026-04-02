@@ -1,0 +1,55 @@
+{
+    "S_Operator_Phase1_0": {
+        "Target": "enemy",
+        "Particle": "Assets/Operator_BossMod-ModtheArk/SkillParticle/MyLaser.prefab",
+        "Effect_Target": "SE_Operator_Phase1_0",
+        "Name": "死亡射线",
+        "_gdeSchema": "Skill"
+    },
+    "SE_Operator_Phase1_0": {
+        "DMG_Per": 80,
+        "Buffs": [
+            "B_Operator_Phase1_0"
+        ],
+        "HIT": 100,
+        "BuffPlusTagPer": [
+            100
+        ],
+        "_gdeSchema": "SkillEffect"
+    },
+    "B_Operator_Phase1_0": {
+        "Debuff": true,
+        "Name": "惧怕射线",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_Phase1_0",
+        "LifeTime": 3,
+        "MaxStack": 10,
+        "Icon": "Assets/Operator_BossMod-ModtheArk/B_Operator_Phase1_0.png",
+        "BuffTag": "Debuff",
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    },
+    "S_Operator_Phase1_0_Double": {
+        "Target": "enemy_PlusRandom",
+        "Particle": "Assets/Operator_BossMod-ModtheArk/SkillParticle/MyLaser.prefab",
+        "Effect_Target": "SE_Operator_Phase1_0",
+        "Name": "死亡射线",
+        "_gdeSchema": "Skill"
+    },
+    "S_Operator_TimeCore_0": {
+        "Target": "enemy",
+        "Particle": "Assets/Operator_BossMod-ModtheArk/SkillParticle/MyLaser.prefab",
+        "Effect_Target": "SE_Operator_Phase1_0",
+        "Name": "死亡射线",
+        "_gdeSchema": "Skill",
+        "SkillExtended": [
+            "OperatorBossMod_Remake.S_Operator_TimeCore_0"
+        ],
+        "Category": "null",
+        "NotCount": false,
+        "Disposable": false
+    }
+}

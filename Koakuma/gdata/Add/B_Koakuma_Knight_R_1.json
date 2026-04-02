@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_Knight_R_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Knight_R_1",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "永世的摇篮",
+        "Description": "本场战斗中召唤的所有「亡灵之书」变更为“继承召唤者77%最大体力值、攻击力、治疗力”。\n揭露所有进入手中的拥有者是「亡灵之书」的<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>的真名。",
+        "Icon": "B_Koakuma_Knight_R_1\\B_Koakuma_Knight_R_1_Icon.png"
+    }
+}

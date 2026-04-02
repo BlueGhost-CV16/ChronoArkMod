@@ -1,0 +1,40 @@
+{
+    "S_Koakuma_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Rare": false,
+        "Target": "all_ally",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "魔符「月夜的轮回」",
+        "Description": "该技能被抽取时，<color=#ED8B9A>魔力8</color>：放逐该技能，将一张“魔符「月下的舞踏」”加入手中。\r\n\r\n<color=#1E8C62>解读</color>：获得4点<color=#ED8B9A>魔力</color>。",
+        "UseAp": 2,
+        "User": "Koakuma",
+        "Effect_Target": "SE_T_S_Koakuma_4",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_4"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Magic",
+            "Koakuma_Readed"
+        ],
+        "PlusSkillView": "S_Koakuma_4_0",
+        "Image_0": "S_Koakuma_4\\S_Koakuma_4_Image_0.png",
+        "Image_1": "S_Koakuma_4\\S_Koakuma_4_Image_1.png",
+        "Image_2": "S_Koakuma_4\\S_Koakuma_4_Image_2.png",
+        "Effect_Self": "SE_S_S_Koakuma_4"
+    }
+}

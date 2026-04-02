@@ -1,0 +1,34 @@
+{
+    "S_Daiyousei_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Joey/Joey_6",
+        "Target": "all_enemy",
+        "NotCount": true,
+        "Name": "迷雾「浓雾笼罩的湖面」",
+        "Description": "使用时对所有友军施加仅持续1回合的[浓雾笼罩]。",
+        "UseAp": 1,
+        "Image_0": "S_Daiyousei_1\\S_Daiyousei_1_Image_0.png",
+        "Image_1": "S_Daiyousei_1\\S_Daiyousei_1_Image_1.png",
+        "Image_2": "S_Daiyousei_1\\S_Daiyousei_1_Image_2.png",
+        "Effect_Target": "SE_T_S_Daiyousei_1",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Daiyousei_1"
+        ],
+        "User": "Daiyousei",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

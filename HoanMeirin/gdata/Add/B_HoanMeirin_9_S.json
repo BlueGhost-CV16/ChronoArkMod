@@ -1,0 +1,12 @@
+{
+    "B_HoanMeirin_9_S": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_9_S",
+        "BuffTag": "null",
+        "Icon": "B_HoanMeirin_9_S\\B_HoanMeirin_9_S_Icon.png",
+        "Name": "飞花落叶",
+        "LifeTime": 2,
+        "Description": "如果自身不是红美铃，使红美铃被动中的[连环击]失效，并使自身获得被动[连环击]。",
+        "IsFieldBuff": false
+    }
+}

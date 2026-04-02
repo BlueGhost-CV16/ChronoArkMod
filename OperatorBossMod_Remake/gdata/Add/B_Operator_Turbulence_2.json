@@ -1,0 +1,15 @@
+{
+    "B_Operator_Turbulence_2": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "时间膨胀",
+        "Description": "时间停滞减益变为使用3次等待机会后解除。",
+        "Icon": "B_Operator_Turbulence_2/B_Operator_Turbulence_2_Icon.png"
+    }
+}

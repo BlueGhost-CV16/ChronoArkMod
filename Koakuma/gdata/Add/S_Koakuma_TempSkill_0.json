@@ -1,0 +1,28 @@
+{
+    "S_Koakuma_TempSkill_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/LastBoss/S_LBossFirst_0",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "特效技能",
+        "Description": "无伤害。",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_TempSkill_0"
+        ]
+    }
+}

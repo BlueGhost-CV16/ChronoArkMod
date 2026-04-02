@@ -1,0 +1,18 @@
+{
+    "SE_T_S_Mokou_R_4": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "Buffs": [
+            "B_Mokou_T_R_4",
+            "B_Taunt",
+            "B_Taunt",
+            "B_Taunt"
+        ],
+        "BuffPlusTagPer": [
+            150,
+            35,
+            35,
+            35
+        ]
+    }
+}

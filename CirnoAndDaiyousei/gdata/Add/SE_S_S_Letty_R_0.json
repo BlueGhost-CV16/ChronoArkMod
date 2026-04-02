@@ -1,0 +1,11 @@
+{
+    "SE_S_S_LettyWhiterock_R_0": {
+        "_gdeSchema": "SkillEffect",
+        "Buffs": [
+            "B_LettyWhiterock_R_S_0"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

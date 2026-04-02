@@ -1,0 +1,42 @@
+{
+    "S_Koakuma_Knight_P_Sword_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/LastBoss/S_LBossFirst_3",
+        "Target": "enemy",
+        "Name": "剑技「魔剑·交剑」",
+        "Description": "使用时，如果<color=#ED8B9A>魔力</color>不足4点，放逐这个技能。\n这个技能进入放逐牌库时，移除自身并向弃牌库中置入“剑技「魔剑·短兵相接」”。\n<color=#ED8B9A>魔力4</color>：可以从放逐牌库中选择1个非稀有技能拿回手中。",
+        "UseAp": 2,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": true,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_Sword_4"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Magic"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_Sword"
+        ],
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_Sword_4",
+        "Effect_Self": "SE_S_S_Koakuma_Knight_P_Sword_4",
+        "PlusSkillView": "S_Koakuma_Knight_P_Sword_5",
+        "Image_0": "S_Koakuma_Knight_P_Sword_4\\S_Koakuma_Knight_P_Sword_4_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_Sword_4\\S_Koakuma_Knight_P_Sword_4_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_Sword_4\\S_Koakuma_Knight_P_Sword_4_Image_2.png"
+    }
+}

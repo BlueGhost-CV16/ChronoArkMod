@@ -1,0 +1,14 @@
+{
+    "myKey": "RE_IceSword",
+    "myField": "MainImage_2Stage",
+    "myValues": {
+        "pivot01": {
+            "x": 0.51600647,
+            "y": 0.296336383
+        }
+    },
+    "MyChangeType": "RandomEventImage",
+    "myKeys": [
+        
+    ]
+}

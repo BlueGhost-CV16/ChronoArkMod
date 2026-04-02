@@ -1,0 +1,15 @@
+{
+    "B_Operator_Turbulence_4": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "OperatorBossMod_Remake.B_Operator_Turbulence_4",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "直面未来",
+        "Description": "每回合等待、交换次数+1。",
+        "Icon": "B_Operator_Turbulence_4/B_Operator_Turbulence_4_Icon.png"
+    }
+}

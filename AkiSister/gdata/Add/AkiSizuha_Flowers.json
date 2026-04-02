@@ -1,0 +1,11 @@
+{
+    "AkiSizuha_Flowers": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Unique",
+        "name": "秋福寿草",
+        "Description": "受到痛苦伤害时，进行一次闪避判定，如果成功则使受到的伤害变为0。\n闪避判定失败后，额外进行一次闪避判定并以额外判定的结果作为最终的结果。（额外的闪避判定不会再次触发额外判定）\n\n<color=#00FFFF>嫩黄色的可爱小花，纪念勇于为他人献身之人。</color>",
+        "image": "Item\\AkiSizuha_Flowers_image.png",
+        "NoDrop": true,
+        "Equip_Script": "AkiSister.AkiSizuha_Flowers"
+    }
+}

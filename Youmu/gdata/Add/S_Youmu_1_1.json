@@ -1,0 +1,18 @@
+{
+    "S_Youmu_1_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "self",
+        "NoDrop": true,
+        "Name": "瞑斩「心之眼」",
+        "Image_0": "Assets/Images/Skill/S_Youmu_1_1/S_Youmu_1_1_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_1_1/S_Youmu_1_1_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_1_1/S_Youmu_1_1_Image_2.png",
+        "Effect_Target": "null",
+        "Effect_Self": "SE_S_S_Youmu_1_1",
+        "IgnoreTaunt": false,
+        "Track": false,
+        "PlusSkillView": "S_Youmu_P"
+    }
+}

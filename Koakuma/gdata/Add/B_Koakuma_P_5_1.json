@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_P_5_1": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Koakuma.B_Koakuma_P_5_1",
+        "BuffTag": "null",
+        "Name": "芙蓉石的长年隔绝",
+        "Description": "攻击时造成伤害的&a%转化为体力值。\n自身的所有技能可以在无法行动状态下使用。\n攻击命中目标时，向目标施加该增益。\n敌人身上的该增益只提供一半的属性与吸血，同时额外拥有&b点（该增益持有者的100%攻击力）每回合伤害。",
+        "LifeTime": 2,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_Koakuma_P_5_1\\B_Koakuma_P_5_1_Icon.png"
+    }
+}

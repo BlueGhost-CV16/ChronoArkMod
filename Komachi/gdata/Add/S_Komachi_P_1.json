@@ -1,0 +1,20 @@
+{
+    "S_Komachi_P_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Charon/ShadowPriest_9_0",
+        "Target": "enemy",
+        "NotCount": true,
+        "NoDrop": true,
+        "Except": true,
+        "Track": false,
+        "Name": "灵符「上天无路的地缚灵」",
+        "Description": "",
+        "IgnoreTaunt": true,
+        "Effect_Target": "SE_T_S_Komachi_P_1",
+        "PlusSkillView": "S_Komachi_P_2",
+        "Image_0": "S_Komachi_P_1\\S_Komachi_P_1_Image_0.png",
+        "Image_1": "S_Komachi_P_1\\S_Komachi_P_1_Image_1.png",
+        "Image_2": "S_Komachi_P_1\\S_Komachi_P_1_Image_2.png"
+    }
+}

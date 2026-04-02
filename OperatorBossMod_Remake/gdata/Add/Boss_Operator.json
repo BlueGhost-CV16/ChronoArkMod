@@ -1,0 +1,45 @@
+{
+    "Boss_Operator": {
+        "maxhp": 1200,
+        "atk": 20,
+        "def": 20,
+        "cri": 0,
+        "dodge": -20,
+        "hit": 120,
+        "name": "操纵者",
+        "Skills": [
+            "S_Operator_Phase1_0",
+            "S_Operator_PhaseChange",
+            "S_Operator_Phase1_1",
+            "S_Azar_0",
+            "S_Azar_0",
+            "S_Azar_0",
+            "S_Operator_FinalControl",
+            "S_Operator_Phase3",
+            "S_Operator_Phase5Half",
+            "S_Operator_Phase1_0_Double",
+            "S_Operator_PhaseChange_New"
+        ],
+        "BattleObject": "Assets/Operator_BossMod-ModtheArk/MainBoss_Battle/MainBoss_Battle_P5.prefab",
+        "AI": "OperatorBossMod_Remake.AI_Operator",
+        "Passives": [
+            "P_Operator_Pillar_main",
+            "P_Operator_0"
+        ],
+        "Boss": true,
+        "reg": 0,
+        "spd": 1,
+        "RES_CC": 50,
+        "RES_DEBUFF": 50,
+        "RES_DOT": 50,
+        "PlusActCount": [
+            1,
+            1,
+            1
+        ],
+        "CollactionEnemy": 4,
+        "CollactionSprite_Cover": "Assets/Operator_BossMod-ModtheArk/Operator_Colle_New.png",
+        "EnemyStory": "掌管着所有时间模块，如果有人进入了他的视线，趁着模块启动的空余抓紧逃跑，不然就会被无情的剥夺时间。",
+        "_gdeSchema": "Enemy"
+    }
+}

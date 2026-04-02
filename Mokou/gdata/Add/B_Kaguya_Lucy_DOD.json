@@ -1,0 +1,10 @@
+{
+    "B_Kaguya_Lucy_DOD": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Mokou.B_Kaguya_Lucy_DOD",
+        "BuffTag": "null",
+        "Name": "神宝「无限的生命之泉」",
+        "Icon": "Assets/Images/Buff/Kaguya/B_Kaguya_Lucy_DOD_Icon.png",
+        "LifeTime": 1
+    }
+}

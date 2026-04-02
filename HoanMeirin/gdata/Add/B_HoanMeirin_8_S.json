@@ -1,0 +1,16 @@
+{
+    "B_HoanMeirin_8_S": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_8_S",
+        "BuffTag": "null",
+        "Icon": "B_HoanMeirin_8_S\\B_HoanMeirin_8_S_Icon.png",
+        "Description": "闪避下一次攻击。",
+        "Name": "幻影步",
+        "LifeTime": 0,
+        "IsFieldBuff": true,
+        "Hide": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

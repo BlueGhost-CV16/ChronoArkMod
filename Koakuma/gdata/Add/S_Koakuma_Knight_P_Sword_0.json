@@ -1,0 +1,25 @@
+{
+    "S_Koakuma_Knight_P_Sword_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "Name": "剑技「起势动作」",
+        "Description": "随机将1张剑技技能加入手中，附带虚无和2回合后弃牌。\n<color=#87CEFA>协奏</color>：改为随机展示3张剑技技能，从中选择1个加入手中，附带虚无和2回合后弃牌。",
+        "NotCount": true,
+        "NoDrop": true,
+        "NoBasicSkill": true,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_Sword_0"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Knight_Concerto"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_Sword"
+        ],
+        "Image_0": "S_Koakuma_Knight_P_Sword_0\\S_Koakuma_Knight_P_Sword_0_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_Sword_0\\S_Koakuma_Knight_P_Sword_0_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_Sword_0\\S_Koakuma_Knight_P_Sword_0_Image_2.png"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "SE_S_S_Daiyousei_2": {
+        "_gdeSchema": "SkillEffect",
+        "Buffs": [
+            "B_Daiyousei_S_2"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

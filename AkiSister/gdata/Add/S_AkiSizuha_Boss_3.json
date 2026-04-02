@@ -1,0 +1,32 @@
+{
+    "S_AkiSizuha_Boss_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/littleMaid_1",
+        "Target": "enemy",
+        "Description": "根据手牌中的<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>的数量，向随机敌人重复释放。",
+        "Name": "秋符「秋风的骑袭」",
+        "Effect_Target": "SE_T_S_AkiSizuha_Boss_3",
+        "SkillExtended": [
+            "AkiSister.S_AkiSizuha_Boss_3"
+        ],
+        "Image_0": "S_AkiSizuha_3\\S_AkiSizuha_3_Image_0.png",
+        "Image_1": "S_AkiSizuha_3\\S_AkiSizuha_3_Image_1.png",
+        "Image_2": "S_AkiSizuha_3\\S_AkiSizuha_3_Image_2.png",
+        "EnemyPreview": true,
+        "UnknownTarget": true,
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false
+    }
+}

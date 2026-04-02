@@ -1,0 +1,37 @@
+{
+    "S_Komachi_R_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Charon/ShadowPriest_7",
+        "Rare": true,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": true,
+        "NoDrop": false,
+        "IgnoreTaunt": true,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "换命「不惜身命，可惜身命」\r\n",
+        "UseAp": 3,
+        "User": "Komachi",
+        "Description": "无法使用。\r\n<color=#FF1493>距离0~4</color>：可以使用。\r\n将自身的体力极限恢复至最大体力值，交换自身与敌人的生命值百分比。",
+        "Counting": 0,
+        "SkillExtended": [
+            "Komachi.S_Komachi_R_0"
+        ],
+        "Image_0": "S_Komachi_R_0\\S_Komachi_R_0_Image_0.png",
+        "Image_1": "S_Komachi_R_0\\S_Komachi_R_0_Image_1.png",
+        "Image_2": "S_Komachi_R_0\\S_Komachi_R_0_Image_2.png",
+        "PlusKeyWords": [
+            "Komachi_Distance"
+        ]
+    }
+}

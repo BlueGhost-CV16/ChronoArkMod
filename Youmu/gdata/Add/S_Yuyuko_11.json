@@ -1,0 +1,32 @@
+{
+    "S_Yuyuko_11": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/S2_MBoss0_0",
+        "Target": "all_enemy",
+        "NoDrop": true,
+        "EnemyPreview": true,
+        "Name": "樱符「完全墨染的樱花 -开花-」",
+        "Description": "释放时消灭场上所有的幽灵，每消灭1个该技能的倍率提升30%并对所有敌人造成30%攻击力的痛苦伤害。",
+        "Effect_Target": "SE_T_S_Yuyuko_11",
+        "Except": false,
+        "Track": true,
+        "Image_0": "Assets/Images/Skill/S_Yuyuko_11/S_Yuyuko_11_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Yuyuko_11/S_Yuyuko_11_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Yuyuko_11/S_Yuyuko_11_Image_2.png",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "IgnoreTaunt": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Fatal": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Youmu.S_Yuyuko_11"
+        ]
+    }
+}

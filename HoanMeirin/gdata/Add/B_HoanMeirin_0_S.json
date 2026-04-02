@@ -1,0 +1,17 @@
+{
+    "B_HoanMeirin_0_S": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_0_S",
+        "BuffTag": "null",
+        "Name": "虎劲",
+        "Icon": "B_HoanMeirin_0_S\\B_HoanMeirin_0_S_Icon.png",
+        "Description": "使用自身的攻击/治疗技能后解除1层。",
+        "LifeTime": 2,
+        "MaxStack": 4,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

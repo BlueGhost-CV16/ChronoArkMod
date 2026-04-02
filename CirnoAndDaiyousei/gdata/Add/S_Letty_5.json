@@ -1,0 +1,19 @@
+{
+    "S_LettyWhiterock_5": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/SnowGiant_0",
+        "Target": "enemy",
+        "NoDrop": true,
+        "EnemyPreview": true,
+        "Name": "寒符「Lingering Cold」",
+        "Description": "优先指向拥有最多[<color=#FFFAFA>寒气</color>]减益的目标。\n延长目标所有减益1回合。",
+        "Image_0": "S_LettyWhiterock_5\\S_LettyWhiterock_5_Image_0.png",
+        "Image_1": "S_LettyWhiterock_5\\S_LettyWhiterock_5_Image_1.png",
+        "Image_2": "S_LettyWhiterock_5\\S_LettyWhiterock_5_Image_2.png",
+        "Effect_Target": "SE_T_S_LettyWhiterock_5",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_LettyWhiterock_5"
+        ]
+    }
+}

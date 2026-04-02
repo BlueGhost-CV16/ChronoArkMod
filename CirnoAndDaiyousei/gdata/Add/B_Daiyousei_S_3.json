@@ -1,0 +1,12 @@
+{
+    "B_Daiyousei_S_3": {
+        "_gdeSchema": "Buff",
+        "IsFieldBuff": false,
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_S_3",
+        "BuffTag": "null",
+        "Name": "新叶生长",
+        "Icon": "B_Daiyousei_S_3\\B_Daiyousei_S_3_Icon.png",
+        "MaxStack": 0,
+        "LifeTime": 3
+    }
+}

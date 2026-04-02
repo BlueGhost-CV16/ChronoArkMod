@@ -1,0 +1,13 @@
+{
+    "SE_T_S_Koakuma_Boss_P_11": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 35,
+        "Buffs": [
+            "B_Koakuma_P_11_0"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

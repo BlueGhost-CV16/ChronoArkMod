@@ -1,0 +1,17 @@
+{
+    "B_Yuyuko_S_R": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Youmu.B_Yuyuko_S_R",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "满开",
+        "LifeTime": 0,
+        "MaxStack": 6,
+        "Icon": "Assets/Images/Buff/Yuyuko/B_Yuyuko_S_R_Icon.png",
+        "Description": "回合结束时，获得一层该增益。\n该增益达到6层后，下一回合释放<i><color=#EfC0CB>「西行寺无余涅槃」</i></color>并于回合结束时死亡。\nLunatic难度：受到的伤害降低，降低量随着回合数的增加而减少。"
+    }
+}

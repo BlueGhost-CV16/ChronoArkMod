@@ -1,0 +1,1829 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|e:\\steamlibrary\\steamapps\\common\\chrono ark\\mod\\mod projects\\youmu\\buff\\b_youmu_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\character\\p_youmu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:character\\p_youmu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_1_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_1_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_10_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_10_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_r_2_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_r_2_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_r_2_achieve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_r_2_achieve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_r_2_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_r_2_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skillextended\\youmu_ex_counterenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skillextended\\youmu_ex_counterenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_roukanken_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_roukanken_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_r_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_r_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_ex_r_2_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_ex_r_2_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_hakurouken_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_hakurouken_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_2_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_2_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_ex_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_ex_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_sc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_sc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_ex_lucyd_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_ex_lucyd_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_lucyd_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_lucyd_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_lucyd_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_lucyd_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\ex_ability\\ex_ability_youmu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:ex_ability\\ex_ability_youmu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\ex_ability\\yuyuko_position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:ex_ability\\yuyuko_position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_limit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_limit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\youmu_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:youmu_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\enemy\\yuyuko.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:enemy\\yuyuko.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_8_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_8_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_s_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_s_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_s_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_s_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\ex_ability\\ip_scupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:ex_ability\\ip_scupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\item_equip\\yuyuko_fan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:item_equip\\yuyuko_fan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_ex_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_ex_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skillextended\\skillen_youmu_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skillextended\\skillen_youmu_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\youmu_stageplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:youmu_stageplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\ex_ability\\battleevent_yuyuko.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:ex_ability\\battleevent_yuyuko.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_s_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_s_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\ex_ability\\bv_youmu_moon_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:ex_ability\\bv_youmu_moon_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_soul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_soul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\skillextended_youmu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\skillextended_youmu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_7_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_7_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_8_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_8_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_10_base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_10_base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_8_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_8_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skillextended\\se_youmu_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skillextended\\se_youmu_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skillextended\\se_youmu_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skillextended\\se_youmu_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\item_equip\\youmu_roukanken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:item_equip\\youmu_roukanken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\item_equip\\youmu_hakurouken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:item_equip\\youmu_hakurouken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_p_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_p_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_s_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_s_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_s_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_s_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_s_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_s_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_s_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_s_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_s_r.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_s_r.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_t_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_t_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\randomevent\\event_saigyouayakash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:randomevent\\event_saigyouayakash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_fan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_fan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\youmu_moditemkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:youmu_moditemkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_hakurouken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_hakurouken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_youmu_limit_boss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_youmu_limit_boss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skillextended\\skillen_youmu_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skillextended\\skillen_youmu_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skillextended\\se_yuyuko_s_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skillextended\\se_yuyuko_s_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_yuyuko_r_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_yuyuko_r_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_lunatic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_lunatic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_10_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_10_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\ex_ability\\ip_scused.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:ex_ability\\ip_scused.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\enemy\\enemy_saigyouayakashi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:enemy\\enemy_saigyouayakashi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_r_3_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_r_3_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\buff\\b_yuyuko_ghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:buff\\b_yuyuko_ghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_r_3_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_r_3_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\skill\\s_youmu_ex_r_3_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35F9C2B2-962E-4762-9E3D-F9611CF76BE1}|Youmu.csproj|solutionrelative:skill\\s_youmu_ex_r_3_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "S_Youmu_7.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_7.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_7.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_7.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_7.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T06:35:33.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "S_Yuyuko_R_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_R_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_R_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_R_2.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_R_2.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAuwBwAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T09:55:12.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "S_Youmu_R_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_R_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_R_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_R_2.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_R_2.cs",
+              "ViewState": "AQIAAGgAAAAAAAAAAAAcwIUAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-21T05:06:37.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "S_Youmu_Ex_R_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_R_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_R_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_R_2.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_R_2.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAkwB8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-21T17:02:37.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "P_Youmu.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Character\\P_Youmu.cs",
+              "RelativeDocumentMoniker": "Character\\P_Youmu.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Character\\P_Youmu.cs",
+              "RelativeToolTip": "Character\\P_Youmu.cs",
+              "ViewState": "AQIAAF0AAAAAAAAAAAAYwHIAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-27T06:13:03.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "B_Youmu_1_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_1_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_1_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_1_S.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_1_S.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABwAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-19T04:26:38.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "B_Youmu_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_P.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_P.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_P.cs",
+              "ViewState": "AQIAAHEAAAAAAAAAAAAcwIwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T09:11:22.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "B_Youmu_P_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_P_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_P_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_P_0.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_P_0.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAB8AAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-18T10:09:42.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "B_Youmu_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_0.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-18T18:32:49.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "S_Youmu_8.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_8.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_8.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_8.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_8.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAALcAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T09:49:51.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "S_Youmu_9.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_9.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_9.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_9.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_9.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAKQAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T12:46:24.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "S_Youmu_Ex.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex.cs",
+              "ViewState": "AQIAAIYAAAAAAAAAAAAAAIYAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T09:18:54.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "S_Youmu_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_6.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_6.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_6.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAkwDAAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T13:18:42.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "S_Youmu_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_5.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_5.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABYAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T18:37:38.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "S_Youmu_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_4.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_4.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAACcAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T16:15:58.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "S_Youmu_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_3.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_3.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAKYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T14:07:12.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "S_Youmu_10_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_10_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_10_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_10_0.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_10_0.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABcAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T01:54:40.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "S_Youmu_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_2.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAH8AAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T08:35:26.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "S_Youmu_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_1.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACUAAABoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T06:42:00.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "S_Youmu_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_0.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_0.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAACUAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-18T18:42:42.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "S_Youmu_10.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_10.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_10.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_10.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_10.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T14:11:54.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "S_Youmu_Ex_7.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_7.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_7.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_7.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_7.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T07:56:32.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "B_Youmu_R_2_T.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_R_2_T.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_R_2_T.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_R_2_T.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_R_2_T.cs",
+              "ViewState": "AQIAANoAAAAAAAAAAAAuwAkBAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-21T17:44:26.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "B_Youmu_R_2_Achieve.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_R_2_Achieve.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_R_2_Achieve.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_R_2_Achieve.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_R_2_Achieve.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAB8AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T18:22:33.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Youmu_Ex_CounterEnemy.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\SkillExtended\\Youmu_Ex_CounterEnemy.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\Youmu_Ex_CounterEnemy.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\SkillExtended\\Youmu_Ex_CounterEnemy.cs",
+              "RelativeToolTip": "SkillExtended\\Youmu_Ex_CounterEnemy.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T00:27:55.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "B_Youmu_R_EX.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_R_EX.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_R_EX.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_R_EX.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_R_EX.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAqwBcAAAB2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-26T16:41:17.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "B_Youmu_Roukanken_T.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Roukanken_T.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_Roukanken_T.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Roukanken_T.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_Roukanken_T.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-15T07:31:27.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "B_Youmu_R_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_R_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_R_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_R_1.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_R_1.cs",
+              "ViewState": "AQIAAEoAAAAAAAAAAAAuwGAAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T16:18:26.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "B_Youmu_R_2_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_R_2_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_R_2_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_R_2_S.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_R_2_S.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAEwBkAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-21T17:39:05.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "B_Youmu_Ex_R_2_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Ex_R_2_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_Ex_R_2_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Ex_R_2_S.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_Ex_R_2_S.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-27T09:19:11.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "B_Youmu_Hakurouken_T.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Hakurouken_T.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_Hakurouken_T.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Hakurouken_T.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_Hakurouken_T.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxQAAABjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-15T07:25:22.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "B_Youmu_Ex_10.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Ex_10.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_Ex_10.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Ex_10.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_Ex_10.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAADwvy0AAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T03:40:26.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "B_Youmu_2_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_2_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_2_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_2_S.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_2_S.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxoAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T11:48:15.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "B_Youmu_10.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_10.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_10.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_10.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_10.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAswDgAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T03:34:51.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "B_Youmu_SC.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_SC.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_SC.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_SC.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_SC.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAswBMAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-22T09:30:13.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "B_Youmu_Ex_LucyD_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Ex_LucyD_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_Ex_LucyD_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Ex_LucyD_1.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_Ex_LucyD_1.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-27T15:54:00.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "S_Youmu_Ex_LucyD_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_LucyD_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_LucyD_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_LucyD_1.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_LucyD_1.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAACYAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T10:26:46.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "S_Youmu_LucyD_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_LucyD_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_LucyD_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_LucyD_1.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_LucyD_1.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAuwCEAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T10:14:08.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Yuyuko_Position.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\EX_ability\\Yuyuko_Position.cs",
+              "RelativeDocumentMoniker": "EX_ability\\Yuyuko_Position.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\EX_ability\\Yuyuko_Position.cs",
+              "RelativeToolTip": "EX_ability\\Yuyuko_Position.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-25T07:21:54.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "EX_ability_Youmu.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\EX_ability\\EX_ability_Youmu.cs",
+              "RelativeDocumentMoniker": "EX_ability\\EX_ability_Youmu.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\EX_ability\\EX_ability_Youmu.cs",
+              "RelativeToolTip": "EX_ability\\EX_ability_Youmu.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAAAmwGEAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T17:12:30.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "B_Youmu_Limit.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Limit.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_Limit.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Limit.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_Limit.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAACEAAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-03T08:16:49.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Youmu_Plugin.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Youmu_Plugin.cs",
+              "RelativeDocumentMoniker": "Youmu_Plugin.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Youmu_Plugin.cs",
+              "RelativeToolTip": "Youmu_Plugin.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAADwv2oBAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T11:45:19.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "B_Yuyuko_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_P.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_P.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_P.cs",
+              "ViewState": "AQIAAHgBAAAAAAAAAAAAAJUBAABKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-22T05:33:15.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Yuyuko.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Enemy\\Yuyuko.cs",
+              "RelativeDocumentMoniker": "Enemy\\Yuyuko.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Enemy\\Yuyuko.cs",
+              "RelativeToolTip": "Enemy\\Yuyuko.cs",
+              "ViewState": "AQIAANcAAAAAAAAAAAAAwO4AAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T16:48:13.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "S_Yuyuko_9.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_9.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_9.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_9.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_9.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAuwCIAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-22T15:19:57.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "S_Yuyuko_8_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_8_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_8_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_8_0.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_8_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-25T07:02:39.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "S_Yuyuko_8.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_8.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_8.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_8.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_8.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAiwB8AAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-22T14:46:31.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "S_Yuyuko_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_5.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_5.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAAABoAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-21T17:50:42.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "S_Yuyuko_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_3.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-22T14:48:00.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "S_Yuyuko_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_6.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_6.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_6.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAApwCYAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-22T08:24:36.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "B_Yuyuko_S_7.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_7.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_S_7.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_7.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_S_7.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAApwB4AAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-22T13:24:50.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "S_Yuyuko_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_4.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_4.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAhwDEAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-21T09:49:34.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "B_Yuyuko_S_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_S_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_1.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_S_1.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAApwBwAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T13:23:01.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IP_SCUpdate.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\EX_ability\\IP_SCUpdate.cs",
+              "RelativeDocumentMoniker": "EX_ability\\IP_SCUpdate.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\EX_ability\\IP_SCUpdate.cs",
+              "RelativeToolTip": "EX_ability\\IP_SCUpdate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvw0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-16T09:35:25.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "S_Yuyuko_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_2.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_2.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAAABIAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T15:42:09.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "S_Yuyuko_11.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_11.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_11.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_11.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_11.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAcwCQAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-22T16:37:51.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "S_Yuyuko_10.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_10.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_10.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_10.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_10.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAACUAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-22T15:40:07.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "S_Yuyuko_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_0.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_0.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAkwCYAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T09:15:01.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Yuyuko_Fan.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Item_Equip\\Yuyuko_Fan.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\Yuyuko_Fan.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Item_Equip\\Yuyuko_Fan.cs",
+              "RelativeToolTip": "Item_Equip\\Yuyuko_Fan.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAowCIAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-25T15:17:35.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "B_Youmu_Ex_R_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Ex_R_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_Ex_R_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Ex_R_1.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_Ex_R_1.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAqwBgAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T17:14:23.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "S_Yuyuko_R_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_R_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_R_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_R_1.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_R_1.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAkwBwAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T09:45:45.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "SkillEn_Youmu_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\SkillExtended\\SkillEn_Youmu_0.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SkillEn_Youmu_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\SkillExtended\\SkillEn_Youmu_0.cs",
+              "RelativeToolTip": "SkillExtended\\SkillEn_Youmu_0.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAAwC0AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T11:44:46.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Youmu_StagePlugin.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Youmu_StagePlugin.cs",
+              "RelativeDocumentMoniker": "Youmu_StagePlugin.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Youmu_StagePlugin.cs",
+              "RelativeToolTip": "Youmu_StagePlugin.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAABVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T18:06:48.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "B_Yuyuko_S_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_S_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_0.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_S_0.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvyEAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-22T06:35:01.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "B_Yuyuko_P_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_P_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_P_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_P_0.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_P_0.cs",
+              "ViewState": "AQIAADQAAAAAAAAAAAAUwE8AAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-22T08:26:52.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "BV_Youmu_Moon_EX.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\EX_ability\\BV_Youmu_Moon_EX.cs",
+              "RelativeDocumentMoniker": "EX_ability\\BV_Youmu_Moon_EX.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\EX_ability\\BV_Youmu_Moon_EX.cs",
+              "RelativeToolTip": "EX_ability\\BV_Youmu_Moon_EX.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T15:43:11.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "BattleEvent_Yuyuko.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\EX_ability\\BattleEvent_Yuyuko.cs",
+              "RelativeDocumentMoniker": "EX_ability\\BattleEvent_Yuyuko.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\EX_ability\\BattleEvent_Yuyuko.cs",
+              "RelativeToolTip": "EX_ability\\BattleEvent_Yuyuko.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-21T15:10:01.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "B_Youmu_Soul.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Soul.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_Soul.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Soul.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_Soul.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAACuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-18T16:52:56.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "SkillExtended_Youmu.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\SkillExtended_Youmu.cs",
+              "RelativeDocumentMoniker": "Skill\\SkillExtended_Youmu.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\SkillExtended_Youmu.cs",
+              "RelativeToolTip": "Skill\\SkillExtended_Youmu.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T09:06:50.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "S_Youmu_7_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_7_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_7_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_7_0.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_7_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T06:56:03.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "S_Youmu_Ex_8_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_8_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_8_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_8_0.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_8_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAgwCMAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T10:19:10.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "S_Youmu_10_Base.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_10_Base.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_10_Base.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_10_Base.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_10_Base.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T15:17:20.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "S_Youmu_Ex_8_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_8_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_8_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_8_1.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_8_1.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAADoAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T12:09:02.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "S_Youmu_Ex_9.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_9.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_9.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_9.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_9.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T13:58:01.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "SE_Youmu_9.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\SkillExtended\\SE_Youmu_9.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SE_Youmu_9.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\SkillExtended\\SE_Youmu_9.cs",
+              "RelativeToolTip": "SkillExtended\\SE_Youmu_9.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAcwDwAAABtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-16T15:42:44.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Youmu_Roukanken.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Item_Equip\\Youmu_Roukanken.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\Youmu_Roukanken.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Item_Equip\\Youmu_Roukanken.cs",
+              "RelativeToolTip": "Item_Equip\\Youmu_Roukanken.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAAADgAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T12:23:46.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Youmu_Hakurouken.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Item_Equip\\Youmu_Hakurouken.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\Youmu_Hakurouken.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Item_Equip\\Youmu_Hakurouken.cs",
+              "RelativeToolTip": "Item_Equip\\Youmu_Hakurouken.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAswCEAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T12:34:08.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "SE_Youmu_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\SkillExtended\\SE_Youmu_5.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SE_Youmu_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\SkillExtended\\SE_Youmu_5.cs",
+              "RelativeToolTip": "SkillExtended\\SE_Youmu_5.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAuwB8AAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-16T11:50:08.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "B_Youmu_P_T.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_P_T.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_P_T.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_P_T.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_P_T.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAACAAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T16:46:55.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "B_Yuyuko_S_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_6.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_S_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_6.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_S_6.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAC8AAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-22T08:13:31.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "B_Yuyuko_S_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_S_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_3.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_S_3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADUAAABHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-21T08:00:56.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "B_Yuyuko_S_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_2.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_S_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_2.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_S_2.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAswDwAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T15:33:40.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "B_Yuyuko_S_10.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_10.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_S_10.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_10.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_S_10.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAnwB0AAABJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-27T04:34:37.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "B_Yuyuko_S_R.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_R.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_S_R.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_S_R.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_S_R.cs",
+              "ViewState": "AQIAADcAAAAAAAAAAAAAwEoAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T09:23:12.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "B_Yuyuko_T_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_T_3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_T_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_T_3.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_T_3.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAABIwBoAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-21T08:36:28.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "B_Yuyuko_T.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_T.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_T.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_T.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_T.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAuwC8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T18:15:51.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Event_SaigyouAyakash.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\RandomEvent\\Event_SaigyouAyakash.cs",
+              "RelativeDocumentMoniker": "RandomEvent\\Event_SaigyouAyakash.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\RandomEvent\\Event_SaigyouAyakash.cs",
+              "RelativeToolTip": "RandomEvent\\Event_SaigyouAyakash.cs",
+              "ViewState": "AQIAAH8AAAAAAAAAAAAIwJEAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T18:41:03.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "B_Yuyuko_Fan.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_Fan.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_Fan.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_Fan.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_Fan.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-25T15:49:04.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "S_Youmu_Ex_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_5.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_5.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAswEEAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T19:01:04.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "Youmu_ModItemKeys.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Youmu_ModItemKeys.cs",
+              "RelativeDocumentMoniker": "Youmu_ModItemKeys.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Youmu_ModItemKeys.cs",
+              "RelativeToolTip": "Youmu_ModItemKeys.cs",
+              "ViewState": "AQIAAKMBAAAAAAAAAABIwLsBAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-22T10:10:54.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "B_Youmu_Hakurouken.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Hakurouken.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_Hakurouken.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Hakurouken.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_Hakurouken.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAqwCYAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T12:50:04.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "B_Youmu_Limit_Boss.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Limit_Boss.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Youmu_Limit_Boss.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Youmu_Limit_Boss.cs",
+              "RelativeToolTip": "Buff\\B_Youmu_Limit_Boss.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAABIwCAAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-27T12:54:08.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "S_Youmu_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_R_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_R_3.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_R_3.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAABIwDMAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T05:42:51.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "S_Youmu_R_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_R_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_R_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_R_1.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_R_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABIwBkAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-21T16:41:02.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "S_Youmu_Ex_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_2.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_2.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAQwDwAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T12:30:05.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "SkillEn_Youmu_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\SkillExtended\\SkillEn_Youmu_1.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SkillEn_Youmu_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\SkillExtended\\SkillEn_Youmu_1.cs",
+              "RelativeToolTip": "SkillExtended\\SkillEn_Youmu_1.cs",
+              "ViewState": "AQIAAFwAAAAAAAAAAABIwHMAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-26T13:37:34.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "SE_Yuyuko_S_8.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\SkillExtended\\SE_Yuyuko_S_8.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SE_Yuyuko_S_8.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\SkillExtended\\SE_Yuyuko_S_8.cs",
+              "RelativeToolTip": "SkillExtended\\SE_Yuyuko_S_8.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-22T14:56:48.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "S_Yuyuko_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_R_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_R_3.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_R_3.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAiwCYAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T09:57:14.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "S_Yuyuko_R_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_R_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Yuyuko_R_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Yuyuko_R_0.cs",
+              "RelativeToolTip": "Skill\\S_Yuyuko_R_0.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvx4AAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T09:27:54.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "S_Youmu_Ex_R_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_R_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_R_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_R_1.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_R_1.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAABIwB4AAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-21T16:44:22.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "S_Youmu_Ex_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_R_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_R_3.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_R_3.cs",
+              "ViewState": "AQIAAEQAAAAAAAAAAAAqwFYAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T05:43:03.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "S_Youmu_Ex_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_3.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_3.cs",
+              "ViewState": "AQIAAGAAAAAAAAAAAAAYwHcAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T14:51:00.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "B_Yuyuko_Lunatic.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_Lunatic.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_Lunatic.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_Lunatic.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_Lunatic.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxgAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T16:25:13.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "S_Youmu_Ex_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_0.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-19T18:56:12.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "S_Youmu_Ex_10.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_10.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_10.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_10.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_10.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAIwBgAAACGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-20T14:36:47.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "S_Youmu_Ex_10_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_10_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_10_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_10_0.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_10_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T01:53:27.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "IP_SCUsed.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\EX_ability\\IP_SCUsed.cs",
+              "RelativeDocumentMoniker": "EX_ability\\IP_SCUsed.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\EX_ability\\IP_SCUsed.cs",
+              "RelativeToolTip": "EX_ability\\IP_SCUsed.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvwwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-16T15:41:39.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "Enemy_SaigyouAyakashi.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Enemy\\Enemy_SaigyouAyakashi.cs",
+              "RelativeDocumentMoniker": "Enemy\\Enemy_SaigyouAyakashi.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Enemy\\Enemy_SaigyouAyakashi.cs",
+              "RelativeToolTip": "Enemy\\Enemy_SaigyouAyakashi.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAgwCYAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-24T12:15:29.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "S_Youmu_Ex_R_3_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_R_3_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_R_3_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_R_3_0.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_R_3_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T06:20:47.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "B_Yuyuko_Ghost.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_Ghost.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Yuyuko_Ghost.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Buff\\B_Yuyuko_Ghost.cs",
+              "RelativeToolTip": "Buff\\B_Yuyuko_Ghost.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAABiwBkAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-19T10:26:08.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "S_Youmu_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_P.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_P.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_P.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T10:25:03.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "S_Youmu_Ex_R_3_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_R_3_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_R_3_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_R_3_1.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_R_3_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T06:22:07.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "S_Youmu_Ex_R_3_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_R_3_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Youmu_Ex_R_3_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\Youmu\\Skill\\S_Youmu_Ex_R_3_2.cs",
+              "RelativeToolTip": "Skill\\S_Youmu_Ex_R_3_2.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAqwCoAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-22T06:23:26.813Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

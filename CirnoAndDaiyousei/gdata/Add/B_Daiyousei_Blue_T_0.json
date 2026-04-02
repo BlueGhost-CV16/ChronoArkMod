@@ -1,0 +1,19 @@
+{
+    "B_Daiyousei_Blue_T_0": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_0",
+        "BuffTag": "Debuff",
+        "LifeTime": 2,
+        "Name": "<color=#B0E0E6>冻伤</color>",
+        "Icon": "B_Daiyousei_Blue_T_0\\B_Daiyousei_Blue_T_0_Icon.png",
+        "MaxStack": 4,
+        "Debuff": true,
+        "TagPer": 80,
+        "Description": "自身被施加超过层数上限的<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益时，如果不处于无法行动状态，立即对自身施加1次<color=#00BFFF>冻结</color>。如果成功施加，则解除自身的<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益。",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

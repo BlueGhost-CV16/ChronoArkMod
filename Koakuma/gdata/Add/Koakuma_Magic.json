@@ -1,0 +1,7 @@
+{
+    "Koakuma_Magic": {
+        "_gdeSchema": "SkillKeyword",
+        "Name": "<color=#ED8B9A>魔力X</color>",
+        "Desc": "使用时，消耗X点<color=#ED8B9A>魔力</color>以触发后续中的额外效果。（<color=#ED8B9A>魔力</color>不足则不生效）"
+    }
+}

@@ -1,0 +1,255 @@
+{
+    "CampDial_Daiyousei_Hein": {
+        "CharA": "Daiyousei",
+        "CharB": "Hein",
+        "Dialogues": [
+            "[A]哇哇哇，不要再伤害自己了。",
+            "[B]这可是我的战斗方式，你懂什么！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Joey": {
+        "CharA": "Daiyousei",
+        "CharB": "Joey",
+        "Dialogues": [
+            "[B]嗯……我的治愈药水在哪里呢……",
+            "[A]你要找的是这个吗？",
+            "[B]噢，谢，谢谢你。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Sizz": {
+        "CharA": "Daiyousei",
+        "CharB": "Sizz",
+        "Dialogues": [
+            "[A]好可爱的人偶啊~它叫什么名字？",
+            "[B]这是伊芙哦~",
+            "[A]伊芙你好~"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Trisha": {
+        "CharA": "Daiyousei",
+        "CharB": "Trisha",
+        "Dialogues": [
+            "[A]特丽莎小姐，要喝茶吗？",
+            "[B]额，谢谢，我其实不是很习惯喝茶……"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Miss": {
+        "CharA": "Daiyousei",
+        "CharB": "MissChain",
+        "Dialogues": [
+            "[B]大~妖~精~",
+            "[A]哇哇哇，怎么突然抱住我了。",
+            "[B]大妖精小小的好可爱啊~"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Azar": {
+        "CharA": "Daiyousei",
+        "CharB": "Azar",
+        "Dialogues": [
+            "[B]奇怪，为什么方舟里会有妖精出现？"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Lian": {
+        "CharA": "Daiyousei",
+        "CharB": "Lian",
+        "Dialogues": [
+            "[A]莉安，你刚刚受伤了吧，让我来包扎一下~",
+            "[B]好，谢谢你。大妖精真是温柔呢。",
+            "[A]莉安你也是哦。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Pheonix": {
+        "CharA": "Daiyousei",
+        "CharB": "Pheonix",
+        "Dialogues": [
+            "[B]本凤凰饿了！我要吃面包！",
+            "[A]给~新鲜出炉的樱花面包~",
+            "[B]真香！你以后就是我的专属厨师了！",
+            "[A]好~"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Priest": {
+        "CharA": "Daiyousei",
+        "CharB": "Priest",
+        "Dialogues": [
+            "[A]修女小姐在祈祷啊。我也来一起吧~",
+            "[B]我在祈祷我们的调查平安无事。",
+            "[A]那我也祈祷我们能够平平安安吧~"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Iron": {
+        "CharA": "Daiyousei",
+        "CharB": "Prime",
+        "Dialogues": [
+            "[B]站在我的身后，我会保护好你们的。",
+            "[A]我会加油援助的！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_SilverStein": {
+        "CharA": "Daiyousei",
+        "CharB": "SilverStein",
+        "Dialogues": [
+            "[B]在迷雾中会看不见敌人，很麻烦呢。",
+            "[A]敌人也看不见我们呢！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Huz": {
+        "CharA": "Daiyousei",
+        "CharB": "Queen",
+        "Dialogues": [
+            "[A]治疗真的需要这么粗暴的吗？",
+            "[B]这也是一种治疗的手段呢。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Narhan": {
+        "CharA": "Daiyousei",
+        "CharB": "Control",
+        "Dialogues": [
+            "[B]你们真是内心和外表完全一模一样呢？",
+            "[A]嗯？在说什么呢？",
+            "[B]没事，能再给我一个面包吗？",
+            "[A]好~"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Johan": {
+        "CharA": "Daiyousei",
+        "CharB": "Mement",
+        "Dialogues": [
+            "[B]爱丽丝。我一定会找到你……",
+            "[A]虽然我不认识，不过能找到就好了呢。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Leryn": {
+        "CharA": "Daiyousei",
+        "CharB": "Leryn",
+        "Dialogues": [
+            "[A]蕾琳是教数学的老师吗？",
+            "[B]我是研究所所长啦，不过数学是也是会的。",
+            "[A]那你能教琪露诺数学吗？",
+            "[B]啊哈哈，要教她好像有点困难……"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Momori": {
+        "CharA": "Daiyousei",
+        "CharB": "Momori",
+        "Dialogues": [
+            "[B]欸~☆好可爱的小家伙啊！过来让我抱抱你~☆",
+            "[A]哇哇哇~",
+            "[B]好软啊☆当我的抱枕怎么样！☆",
+            "[A]咕，要不能呼吸惹……"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Cirno": {
+        "CharA": "Daiyousei",
+        "CharB": "Cirno",
+        "Dialogues": [
+            "[A]琪…露…诺，你跑太快啦，等一下我啦。",
+            "[B]太慢了！要追不上大太法师了！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Patchouli": {
+        "CharA": "Daiyousei",
+        "CharB": "Patchouli",
+        "Dialogues": [
+            "[B]啊，疼疼疼，今天的运动量又超标了。",
+            "[A]帕秋莉小姐平时就应该多锻炼锻炼嘛。",
+            "[B]有小恶魔在，不需要我动手的啦。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_RemiliaScarlet": {
+        "CharA": "Daiyousei",
+        "CharB": "RemiliaScarlet",
+        "Dialogues": [
+            "[A]红茶好了，蕾米小姐~",
+            "[B]真想让你和咲夜一样成为红魔馆的女仆啊。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_FlandreScarlet": {
+        "CharA": "Daiyousei",
+        "CharB": "FlandreScarlet",
+        "Dialogues": [
+            "[B]大酱，我们一起玩吧！",
+            "[A]要先做完今天的功课才能玩哦。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_IzayoiSakuya": {
+        "CharA": "Daiyousei",
+        "CharB": "IzayoiSakuya",
+        "Dialogues": [
+            "[A]咲夜小姐，红茶好了哦~",
+            "[B]嗯，好香！",
+            "[B]要不你也来做红魔馆的女仆吧。",
+            "[A]怎么连咲夜都这么说！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Reisen": {
+        "CharA": "Daiyousei",
+        "CharB": "Reisen",
+        "Dialogues": [
+            "[B]如果有解决不了的疑难杂症，我们这里有专门针对妖精的药水……",
+            "[A]推、推销员？！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Mokou": {
+        "CharA": "Daiyousei",
+        "CharB": "Mokou",
+        "Dialogues": [
+            "[A]哇！这不是伤痕累累吗，快躺下了休息一下吧。",
+            "[B]没事，这点小伤，都已经习惯了。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Youmu": {
+        "CharA": "Daiyousei",
+        "CharB": "Youmu",
+        "Dialogues": [
+            "[A]妖梦小姐的厨艺好好啊，这个烤面包真好吃。",
+            "[B]我觉得大酱你的手艺很好就是了。",
+            "[B]要一起进行料理修行，精进手艺吗？",
+            "[A]真的可以吗！那我就恭敬不如从命了。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_TouhouAlice": {
+        "CharA": "Daiyousei",
+        "CharB": "TouhouAlice",
+        "Dialogues": [
+            "[B]如果别的妖精都像你一样懂事",
+            "[B]我会少很多麻烦事的吧。",
+            "[A]啊哈哈哈，别的妖精们受你关照了。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Daiyousei_Eirin": {
+        "CharA": "Daiyousei",
+        "CharB": "Eirin",
+        "Dialogues": [
+            "[B]即使是在妖精中，你也是十分特殊的存在呢。",
+            "[A]有，有吗？我觉得大家都一样呢。",
+            "[B]没有察觉到吗……你总有一天会知道的。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    }
+}

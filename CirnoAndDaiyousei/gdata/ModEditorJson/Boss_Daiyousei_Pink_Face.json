@@ -1,0 +1,23 @@
+{
+    "myKey": "Boss_Daiyousei_Pink",
+    "myField": "Face",
+    "myValues": {
+        "path": "Boss_Daiyousei_Pink\\Boss_Daiyousei_PinkFace.png",
+        "offsetMax": {
+            "x": 413.17572,
+            "y": 127.262169
+        },
+        "offsetMin": {
+            "x": -414.82428,
+            "y": -872.7378
+        },
+        "pivot": {
+            "x": 0.498541355,
+            "y": 0.8671481
+        }
+    },
+    "MyChangeType": "Face",
+    "myKeys": [
+        
+    ]
+}

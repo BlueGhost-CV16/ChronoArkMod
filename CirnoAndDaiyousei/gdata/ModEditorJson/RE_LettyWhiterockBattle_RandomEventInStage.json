@@ -1,0 +1,11 @@
+{
+    "myKey": null,
+    "myField": "RandomEventList",
+    "myValues": {
+        "RE_Key": "RE_LettyWhiterockBattle"
+    },
+    "MyChangeType": "RandomEventInStage",
+    "myKeys": [
+        "Stage3"
+    ]
+}

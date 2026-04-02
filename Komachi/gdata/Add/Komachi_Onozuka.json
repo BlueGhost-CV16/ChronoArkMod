@@ -1,0 +1,15 @@
+{
+    "Komachi_Onozuka": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "Komachi",
+        "SkinName": "江户子气质的死神-小野塚小町",
+        "SkinDesc": "被四季监视而努力工作的小町，完完全全地展现出了她的威严。\n“你，已经死了哦！”",
+        "FaceSprite": "Komachi_Onozuka\\Komachi_OnozukaBattleFace.png",
+        "CampSD": [
+            "Komachi\\KomachiCampSD0.png",
+            "Komachi\\KomachiCampSD1.png",
+            "Komachi\\KomachiCampSD2.png",
+            "Komachi\\KomachiCampSD3.png"
+        ]
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "Yuyuko": {
+        "_gdeSchema": "Enemy",
+        "hit": 106,
+        "Boss": true,
+        "name": "西行寺幽幽子",
+        "maxhp": 160,
+        "reg": 16,
+        "spd": 2,
+        "PlusActCount": [
+            1,
+            1
+        ],
+        "RES_CC": 6,
+        "atk": 14,
+        "def": 12,
+        "dodge": 6,
+        "RES_DOT": 6,
+        "RES_DEBUFF": 16,
+        "cri": 0,
+        "BattleObject": "Assets/Images/Yuyuko/YuyukoBattleObject.prefab",
+        "CollactionSprite_Cover": "Assets/Images/Yuyuko/YuyukoCollactionSprite_Cover.png",
+        "YuyukoFace": "",
+        "Face": "Assets/Images/Yuyuko/YuyukoFace.prefab",
+        "CollactionEnemy": 5,
+        "SubName": "天衣无缝的亡灵",
+        "EnemyStory": "她是住在冥界白玉楼的西行寺家的大小姐。她以亡灵的身姿存世千年以上，是极其少见的长寿亡灵。\r\n她对人无怨恨，并且拥有操纵死之后的幽灵的能力，被命令管理幽灵。\n她的性格开朗，而且给人呆呆的感觉，十分慢性子，任性妄为。她行事轻浮，整天游手好闲，看不出所想的事情，总是做出让人很困扰的行动，以捉弄妖梦为乐。\n\n<color=#919191>这样的她，怎么可能会出现在红色荒野这种地方？</color>",
+        "NotCursed": true,
+        "Passives": [
+            "B_Yuyuko_P"
+        ],
+        "AI": "Youmu.Yuyuko",
+        "Skills": [
+            "S_Yuyuko_0",
+            "S_Yuyuko_1",
+            "S_Yuyuko_2",
+            "S_Yuyuko_3",
+            "S_Yuyuko_4",
+            "S_Yuyuko_5",
+            "S_Yuyuko_6",
+            "S_Yuyuko_7",
+            "S_Yuyuko_8",
+            "S_Yuyuko_9",
+            "S_Yuyuko_10"
+        ]
+    }
+}

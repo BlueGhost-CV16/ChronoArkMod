@@ -1,0 +1,32 @@
+{
+    "S_Yuyuko_8": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Charon/ShadowPriest_6",
+        "Target": "enemy",
+        "NoDrop": true,
+        "EnemyPreview": true,
+        "Name": "蝶符「凤蝶纹的死枪」",
+        "Description": "攻击后，若目标不是濒死状态，则再次攻击目标，这次额外的攻击将造成痛苦伤害。",
+        "Effect_Target": "SE_T_S_Yuyuko_8",
+        "Image_0": "Assets/Images/Skill/S_Yuyuko_8/S_Yuyuko_8_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Yuyuko_8/S_Yuyuko_8_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Yuyuko_8/S_Yuyuko_8_Image_2.png",
+        "SkillExtended": [
+            "Youmu.S_Yuyuko_8"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "UnknownTarget": false
+    }
+}

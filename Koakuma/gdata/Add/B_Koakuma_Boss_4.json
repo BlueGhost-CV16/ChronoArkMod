@@ -1,0 +1,19 @@
+{
+    "B_Koakuma_Boss_4": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Boss_4",
+        "BuffTag": "Debuff",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "受到治疗后减少1层。",
+        "Name": "重伤",
+        "LifeTime": 2,
+        "MaxStack": 5,
+        "Debuff": true,
+        "TagPer": 100,
+        "Icon": "B_Koakuma_Boss_4\\B_Koakuma_Boss_4_Icon.png"
+    }
+}

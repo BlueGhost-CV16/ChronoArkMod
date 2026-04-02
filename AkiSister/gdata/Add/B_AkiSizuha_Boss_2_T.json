@@ -1,0 +1,17 @@
+{
+    "B_AkiSizuha_Boss_2_T": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_AkiSizuha_Boss_2_T",
+        "BuffTag": "Debuff",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_AkiSizuha_Boss_2_T\\B_AkiSizuha_Boss_2_T_Icon.png",
+        "Name": "凋零",
+        "Debuff": true,
+        "TagPer": 100,
+        "LifeTime": 2
+    }
+}

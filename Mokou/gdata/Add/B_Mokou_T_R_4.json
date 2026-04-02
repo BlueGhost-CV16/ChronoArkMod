@@ -1,0 +1,19 @@
+{
+    "B_Mokou_T_R_4": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Mokou.B_Mokou_T_R_4",
+        "BuffTag": "DOT",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "<color=orange>「月岩笠的诅咒」</color>",
+        "Description": "自身对&target造成的伤害降低20%，受到来自&target的伤害降低50%。\n击中&target时，如果其有<color=purple><sprite name=\"Mokou_B_Mokou_T_1\">烧伤</color>，转移其的1层<color=purple><sprite name=\"Mokou_B_Mokou_T_1\">烧伤</color>到自己身上。\n击杀时或者持续时间结束后，将“<color=orange>时效「月岩笠的诅咒」</color>”技能放入牌库。",
+        "Icon": "Assets/Images/Buff/Mokou/B_Mokou_T_R_4_Icon.png",
+        "Debuff": true,
+        "TagPer": 0,
+        "LifeTime": 9,
+        "Tick": "SE_Tick_B_Mokou_T_R_4"
+    }
+}

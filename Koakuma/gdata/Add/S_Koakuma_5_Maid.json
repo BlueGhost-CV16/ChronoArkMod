@@ -1,0 +1,14 @@
+{
+    "S_Koakuma_5_Maid": {
+        "_gdeSchema": "VFXSkill",
+        "MySkill": "S_Koakuma_5",
+        "Image_0": "S_Koakuma_5_Maid\\S_Koakuma_5_Maid_Image_0.png",
+        "SkillImage": [
+            "S_Koakuma_5_Maid\\S_Koakuma_5_Maid_Image_0.png",
+            "S_Koakuma_5_Maid\\S_Koakuma_5_Maid_Image_1.png",
+            "S_Koakuma_5_Maid\\S_Koakuma_5_Maid_Image_2.png"
+        ],
+        "Image_1": "S_Koakuma_5_Maid\\S_Koakuma_5_Maid_Image_1.png",
+        "Image_2": "S_Koakuma_5_Maid\\S_Koakuma_5_Maid_Image_2.png"
+    }
+}

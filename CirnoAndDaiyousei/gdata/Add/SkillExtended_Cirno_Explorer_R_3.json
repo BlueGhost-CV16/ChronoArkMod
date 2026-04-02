@@ -1,0 +1,15 @@
+{
+    "SkillExtended_Cirno_Explorer_R_3": {
+        "_gdeSchema": "SkillExtended",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "Name": "不懈探索",
+        "Des": "该技能的费用消耗降低1点。",
+        "ClassName": "CirnoAndDaiyousei.SkillExtended_Cirno_Explorer_R_3",
+        "Drop": false,
+        "EnforceString": "",
+        "NeedCharacter": "",
+        "Debuff": false,
+        "IsIcon": "SkillExtended_Cirno_Explorer_R_3\\SkillExtended_Cirno_Explorer_R_3_Icon.png"
+    }
+}

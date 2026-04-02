@@ -1,0 +1,9 @@
+{
+    "SE_HoanMeirin_DragonStar_0_S": {
+        "_gdeSchema": "SkillExtended",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "Name": "龙星-治疗！",
+        "ClassName": "HoanMeirin.SE_HoanMeirin_DragonStar_0_S"
+    }
+}

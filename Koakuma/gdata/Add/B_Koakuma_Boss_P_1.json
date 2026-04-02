@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_Boss_P_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Boss_P_1",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "红宝石的天作之合",
+        "Description": "受到下一次伤害后，恢复相当于伤害量2倍的生命值，然后解除该增益。\n\n<color=#919191>发着虚假红光的红宝石。\n<i>即使是虚假的宝石，也能给人们带来属于自己的价值。</i></color>",
+        "LifeTime": 0,
+        "Icon": "B_Koakuma_P_1_1\\B_Koakuma_P_1_1_Icon.png"
+    }
+}

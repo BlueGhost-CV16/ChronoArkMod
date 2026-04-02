@@ -1,0 +1,11 @@
+{
+    "Yuyuko_Fan": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Legendary",
+        "image": "Assets/Images/Item/Yuyuko_Fan_image.png",
+        "name": "西行妖之殇",
+        "Description": "造成非痛苦伤害时，给予敌人最大生命值-2%(<sprite=0>150%)的弱化减益，最多叠加10层。\n\n<color=#919191>「富士见之女，于西行妖满开时，分开幽明境（意为死亡），其魂将安息于白玉楼中，封印西行妖之花，以是为结界。可能的话，望不会再次遭受痛苦，永久忘却轮回转生…」</color>",
+        "NoDrop": true,
+        "Equip_Script": "Youmu.Yuyuko_Fan"
+    }
+}

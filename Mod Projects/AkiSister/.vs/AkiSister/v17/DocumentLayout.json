@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|e:\\steamlibrary\\steamapps\\common\\chrono ark\\mod\\mod projects\\akisister\\akisister_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|solutionrelative:akisister_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|e:\\steamlibrary\\steamapps\\common\\chrono ark\\mod\\mod projects\\akisister\\character\\p_akisizuha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|solutionrelative:character\\p_akisizuha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\character\\p_akiminoriko.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|solutionrelative:character\\p_akiminoriko.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\buff\\b_akisizuha_p_0_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|solutionrelative:buff\\b_akisizuha_p_0_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\buff\\b_akiminoriko_p_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|solutionrelative:buff\\b_akiminoriko_p_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AkiSister_Plugin.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\AkiSister_Plugin.cs",
+              "RelativeDocumentMoniker": "AkiSister_Plugin.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\AkiSister_Plugin.cs*",
+              "RelativeToolTip": "AkiSister_Plugin.cs*",
+              "ViewState": "AQIAAKIAAAAAAAAAAAA5wOsAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T14:15:32.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "P_AkiSizuha.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Character\\P_AkiSizuha.cs",
+              "RelativeDocumentMoniker": "Character\\P_AkiSizuha.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Character\\P_AkiSizuha.cs",
+              "RelativeToolTip": "Character\\P_AkiSizuha.cs",
+              "ViewState": "AQIAAGkAAAAAAAAAAAAcwIMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T09:11:11.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "P_AkiMinoriko.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Character\\P_AkiMinoriko.cs",
+              "RelativeDocumentMoniker": "Character\\P_AkiMinoriko.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Character\\P_AkiMinoriko.cs",
+              "RelativeToolTip": "Character\\P_AkiMinoriko.cs",
+              "ViewState": "AQIAAGwAAAAAAAAAAAAYwHwAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T09:07:45.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "B_AkiSizuha_P_0_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Buff\\B_AkiSizuha_P_0_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_AkiSizuha_P_0_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Buff\\B_AkiSizuha_P_0_S.cs",
+              "RelativeToolTip": "Buff\\B_AkiSizuha_P_0_S.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAADwvycAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:40:14.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "B_AkiMinoriko_P_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Buff\\B_AkiMinoriko_P_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_AkiMinoriko_P_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Buff\\B_AkiMinoriko_P_S.cs",
+              "RelativeToolTip": "Buff\\B_AkiMinoriko_P_S.cs",
+              "ViewState": "AQIAAHQAAAAAAAAAAAAgwIMAAABKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:38:57.612Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

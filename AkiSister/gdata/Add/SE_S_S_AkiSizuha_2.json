@@ -1,0 +1,15 @@
+{
+    "SE_S_S_AkiSizuha_2": {
+        "_gdeSchema": "SkillEffect",
+        "Buffs": [
+            "B_AkiSizuha_P_S",
+            "B_AkiSizuha_P_S",
+            "B_AkiSizuha_P_S"
+        ],
+        "BuffPlusTagPer": [
+            0,
+            0,
+            0
+        ]
+    }
+}

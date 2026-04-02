@@ -1,0 +1,38 @@
+{
+    "S_Koakuma_P": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Rare": false,
+        "Target": "Misc",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "「谜之魔法书」",
+        "Description": "生成1本随机的<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>。\r\n<color=#1E8C62>解读</color>：放逐该技能，随机展示3本<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>，选择其中1本生成。",
+        "UseAp": 1,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_P"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Readed"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Image_0": "S_Koakuma_P\\S_Koakuma_P_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png",
+        "Image_2": "S_Koakuma_P\\S_Koakuma_P_Image_2.png"
+    }
+}

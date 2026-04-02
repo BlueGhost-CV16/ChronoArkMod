@@ -1,0 +1,23 @@
+{
+    "myKey": "Mokou_BambooGuider",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "Mokou_BambooGuider\\Mokou_BambooGuiderFaceSmallChar.png",
+        "offsetMax": {
+            "x": 412.672363,
+            "y": 145.832886
+        },
+        "offsetMin": {
+            "x": -385.087219,
+            "y": -927.181152
+        },
+        "pivot": {
+            "x": 0.4801637,
+            "y": 0.840241969
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

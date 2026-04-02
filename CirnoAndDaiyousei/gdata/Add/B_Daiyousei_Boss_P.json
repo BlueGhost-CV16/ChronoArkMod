@@ -1,0 +1,15 @@
+{
+    "B_Daiyousei_Boss_P": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_Boss_P",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_Daiyousei_Boss_P\\B_Daiyousei_Boss_P_Icon.png",
+        "Name": "无名的妖精公主",
+        "Description": "友军受到攻击后，立刻对其进行一次&a（10%治疗力）的治疗。"
+    }
+}

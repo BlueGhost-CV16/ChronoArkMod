@@ -1,0 +1,31 @@
+{
+    "S_Cirno_R_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Rare": true,
+        "Target": "self",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "霜符「Frost Columns」",
+        "Description": "",
+        "Effect_Self": "SE_S_S_Cirno_R_1",
+        "UseAp": 2,
+        "Image_0": "S_Cirno_R_1\\S_Cirno_R_1_Image_0.png",
+        "Image_1": "S_Cirno_R_1\\S_Cirno_R_1_Image_1.png",
+        "Image_2": "S_Cirno_R_1\\S_Cirno_R_1_Image_2.png",
+        "User": "Cirno"
+    }
+}

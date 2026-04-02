@@ -1,0 +1,20 @@
+{
+    "B_Koakuma_7": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_7",
+        "BuffTag": "Debuff",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "眩目疼痛",
+        "Description": "",
+        "Tick": "SE_Tick_B_Koakuma_7",
+        "Debuff": true,
+        "TagPer": 100,
+        "MaxStack": 5,
+        "LifeTime": 4,
+        "Icon": "B_Koakuma_7\\B_Koakuma_7_Icon.png"
+    }
+}

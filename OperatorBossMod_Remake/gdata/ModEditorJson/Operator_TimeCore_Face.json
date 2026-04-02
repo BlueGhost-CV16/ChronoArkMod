@@ -1,0 +1,23 @@
+{
+    "myKey": "Operator_TimeCore",
+    "myField": "Face",
+    "myValues": {
+        "path": "Operator_TimeCore\\Operator_TimeCoreFace.png",
+        "offsetMax": {
+            "x": 518.4104,
+            "y": 471.8952
+        },
+        "offsetMin": {
+            "x": -350.1414,
+            "y": -686.7392
+        },
+        "pivot": {
+            "x": 0.400792837,
+            "y": 0.5878899
+        }
+    },
+    "MyChangeType": "Face",
+    "myKeys": [
+        
+    ]
+}

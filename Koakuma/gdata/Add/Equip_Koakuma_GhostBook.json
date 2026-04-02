@@ -1,0 +1,10 @@
+{
+    "Equip_Koakuma_GhostBook": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Unique",
+        "name": "亡灵之书",
+        "Description": "每回合开始时，<color=#ED8B9A>魔力1</color>：自身下一个使用的技能伤害量、恢复量增加30%。\n战斗开始时获得3点<color=#ED8B9A>魔力</color>，敌人死亡时获得1点<color=#ED8B9A>魔力</color>。",
+        "image": "Item\\Equip_Koakuma_GhostBook_image.png",
+        "Equip_Script": "Koakuma.Equip_Koakuma_GhostBook"
+    }
+}

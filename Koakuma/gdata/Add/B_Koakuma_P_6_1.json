@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_P_6_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_P_6_1",
+        "BuffTag": "null",
+        "UseSkillDebuff": true,
+        "Caution": false,
+        "Name": "黑珍珠的求爱信号",
+        "Description": "重复释放自身出手的技能。\n每次重复释放时，有概率释放失败并解除该增益。\n初始概率为0%，每次重复释放都会使这个概率增加14%。\n当前概率：&a%。",
+        "LifeTime": 1,
+        "Icon": "B_Koakuma_P_6_1\\B_Koakuma_P_6_1_Icon.png"
+    }
+}

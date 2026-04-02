@@ -1,0 +1,22 @@
+{
+    "Cirno_Image": {
+        "_gdeType_Moded": "Bool",
+        "aModed": true,
+        "_gdeIsList_Sprites": 1,
+        "_gdeType_Sprites": "Sprite",
+        "Sprites": [
+            "Assets/ModAssets/Cirno/Cirno_ExplorerBattleFace.png"
+        ],
+        "_gdeSchema": "ImageDatas"
+    },
+    "Daiyousei_Image": {
+        "_gdeType_Moded": "Bool",
+        "aModed": true,
+        "_gdeIsList_Sprites": 1,
+        "_gdeType_Sprites": "Sprite",
+        "Sprites": [
+            "Assets/ModAssets/Daiyousei/Daiyousei_HopeBattleFace.png"
+        ],
+        "_gdeSchema": "ImageDatas"
+    }
+}

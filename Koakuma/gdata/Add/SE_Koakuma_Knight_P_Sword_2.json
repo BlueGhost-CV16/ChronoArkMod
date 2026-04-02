@@ -1,0 +1,8 @@
+{
+    "SE_Koakuma_Knight_P_Sword_2": {
+        "_gdeSchema": "SkillExtended",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "ClassName": "Koakuma.SE_Koakuma_Knight_P_Sword_2"
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "S_Youmu_10": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Target": "self",
+        "Track": false,
+        "Name": "反射下界斩",
+        "Description": "<color=#EfC0CB>符卡升级：2——「待宵反射卫星斩」</color>",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "AutoDelete": 0,
+        "User": "Youmu",
+        "UseAp": 2,
+        "PlusKeyWords": [
+            "Card"
+        ],
+        "SkillExtended": [
+            "Youmu.S_Youmu_10"
+        ],
+        "PlusSkillView": "S_Youmu_Ex_10",
+        "Image_0": "Assets/Images/Skill/S_Youmu_10/S_Youmu_10_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_10/S_Youmu_10_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_10/S_Youmu_10_Image_2.png",
+        "Effect_Self": "SE_S_S_Youmu_10"
+    }
+}

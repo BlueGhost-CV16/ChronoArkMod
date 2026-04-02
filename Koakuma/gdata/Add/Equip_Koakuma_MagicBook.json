@@ -1,0 +1,10 @@
+{
+    "Equip_Koakuma_MagicBook": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Rare",
+        "name": "普通的魔法书",
+        "Description": "每回合结束时，<color=#ED8B9A>魔力1</color>：连锁治疗自身&a（75%治疗力）点体力值。战斗开始时获得2点<color=#ED8B9A>魔力</color>。",
+        "image": "Item\\Equip_Koakuma_MagicBook_image.png",
+        "Equip_Script": "Koakuma.Equip_Koakuma_MagicBook"
+    }
+}

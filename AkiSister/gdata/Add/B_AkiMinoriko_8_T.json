@@ -1,0 +1,19 @@
+{
+    "B_AkiMinoriko_8_T": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_AkiMinoriko_8_T",
+        "BuffTag": "DOT",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "霉变",
+        "Icon": "B_AkiMinoriko_8_T\\B_AkiMinoriko_8_T_Icon.png",
+        "Description": "受到伤害量增加的幅度等同于该减益的持续时间。\r\n每当自身被施加超过层数上限的<color=#42417B>[枯萎]</color>时，使该减益的持续时间增加1回合。",
+        "LifeTime": 3,
+        "Tick": "SE_Tick_B_AkiMinoriko_8_T",
+        "Debuff": true,
+        "TagPer": 100
+    }
+}

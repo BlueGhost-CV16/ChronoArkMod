@@ -1,0 +1,17 @@
+{
+    "AkiSizuha_God": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "AkiSizuha",
+        "SkinName": "傺叶红雨-秋静叶",
+        "SkinDesc": "秋静叶参加收获祭时所穿的衣服，是她作为红叶神时的正装。\n“这次的收获祭圆满结束了，我也很开心呢。”",
+        "FaceSprite": "AkiSizuha_God\\AkiSizuha_GodBattleFace.png",
+        "CollectionSprite_Cover": "AkiSizuha_God\\AkiSizuha_GodCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "AkiSizuha_God\\AkiSizuha_GodCollectionSprite_SkillFace.png",
+        "CampSD": [
+            "AkiSizuha_God\\AkiSizuha_GodCampSD0.png",
+            "AkiSizuha_God\\AkiSizuha_GodCampSD1.png",
+            "AkiSizuha_God\\AkiSizuha_GodCampSD2.png",
+            "AkiSizuha_God\\AkiSizuha_GodCampSD3.png"
+        ]
+    }
+}

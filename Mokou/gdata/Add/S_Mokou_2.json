@@ -1,0 +1,38 @@
+{
+    "S_Mokou_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Twins/HeliaEffect_2",
+        "Rare": false,
+        "Target": "all_enemy",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "藤原「灭罪寺院伤」",
+        "Description": "<color=orange>过热：3——对具有<color=purple><sprite name=\"Mokou_B_Mokou_T_1\">烧伤</color>的目标施加[灭罪]而非[发怒！]。获得[蓬莱人形]增益。</color>\n给与所有敌人[发怒！]。\n如果只有1个目标，给予的层数+1。",
+        "UseAp": 2,
+        "User": "Mokou",
+        "Effect_Target": "SE_T_S_Mokou_2",
+        "Effect_Self": "SE_S_S_Mokou_2",
+        "SkillExtended": [
+            "Mokou.S_Mokou_2"
+        ],
+        "Image_0": "Assets/Images/Skill/S_Mokou_2/S_Mokou_2_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Mokou_2/S_Mokou_2_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Mokou_2/S_Mokou_2_Image_2.png",
+        "PlusKeyWords": [
+            "exburn"
+        ]
+    }
+}

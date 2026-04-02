@@ -1,0 +1,23 @@
+{
+    "myKey": "Koakuma_Maid",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "Koakuma_Maid\\Koakuma_MaidFaceSmallChar.png",
+        "pivot": {
+            "x": 0.512448847,
+            "y": 0.8146749
+        },
+        "offsetMin": {
+            "x": -192.418823,
+            "y": -628.5829
+        },
+        "offsetMax": {
+            "x": 179.104614,
+            "y": 136.13092
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

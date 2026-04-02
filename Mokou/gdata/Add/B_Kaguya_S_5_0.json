@@ -1,0 +1,15 @@
+{
+    "B_Kaguya_S_5_0": {
+        "_gdeSchema": "Buff",
+        "Cantdisable": true,
+        "ClassName": "",
+        "BuffTag": "null",
+        "Name": "难题目标",
+        "Icon": "Assets/Images/Buff/Kaguya/B_Kaguya_S_5_0_Icon.png",
+        "Description": "使用该角色的技能即可受到难题的连锁治疗。",
+        "UseSkillDebuff": true,
+        "LifeTime": 1,
+        "Debuff": false,
+        "TagPer": 0
+    }
+}

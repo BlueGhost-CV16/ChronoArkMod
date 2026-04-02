@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_P_0_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_P_0_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "LifeTime": 2,
+        "Name": "翡翠的加护",
+        "Description": "",
+        "Icon": "B_Koakuma_P_0_0\\B_Koakuma_P_0_0_Icon.png"
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "S_Youmu_R_2_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/Wilderness/Samurai_0",
+        "Rare": true,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": true,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": true,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "炯眼剑",
+        "Image_0": "Assets/Images/Skill/S_Youmu_R_2_0/S_Youmu_R_2_0_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_R_2_0/S_Youmu_R_2_0_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_R_2_0/S_Youmu_R_2_0_Image_2.png",
+        "Counting": 0,
+        "Effect_Target": "SE_T_S_Youmu_R_2_0",
+        "PlusSkillView": "",
+        "SkillExtended": [
+            "Youmu.S_Youmu_R_2_0"
+        ]
+    }
+}

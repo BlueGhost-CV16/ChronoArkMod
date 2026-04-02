@@ -1,0 +1,12 @@
+{
+    "B_HoanMeirin_Knife_0": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_Knife_0",
+        "BuffTag": "Debuff",
+        "Name": "散气",
+        "Description": "受到暴击概率根据自身所带有的减益的“命中率减少”效果提升。\n受到的暴击伤害根据自身所带有的减益的“回避率减少”效果提升。",
+        "Debuff": true,
+        "TagPer": 200,
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_5icon/1_5 (13)"
+    }
+}

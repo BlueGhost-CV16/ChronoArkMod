@@ -1,0 +1,41 @@
+{
+    "S_Koakuma_Knight_P_MagicDevice_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Trisha/Trisha_new_3",
+        "Target": "enemy",
+        "Name": "魔导「足下致猝裂隙打击」",
+        "Description": "<color=#87CEFA>协奏</color>：额外对所有敌人施加2层重伤。\n<color=#ED8B9A>魔力4</color>：额外对所有敌人施加2层重伤。",
+        "UseAp": 1,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_MagicDevice_2"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Knight_Concerto",
+            "Koakuma_Magic"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_MagicDevice"
+        ],
+        "Image_0": "S_Koakuma_Knight_P_MagicDevice_2\\S_Koakuma_Knight_P_MagicDevice_2_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_MagicDevice_2\\S_Koakuma_Knight_P_MagicDevice_2_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_MagicDevice_2\\S_Koakuma_Knight_P_MagicDevice_2_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_MagicDevice_2"
+    }
+}

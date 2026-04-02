@@ -1,0 +1,6 @@
+{
+    "MSBuildPath": "D:\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\MSBuild.exe",
+    "dnSpyPath": "C:\\Users\\BlueGhost\\Downloads\\dnSpy-net-win64\\dnSpy.exe",
+    "ChronoArkPath": "E:/SteamLibrary/steamapps/common/Chrono Ark/ChronoArk_Data/Managed",
+    "ConsoleConfig": "[LogShowLog][AssertShowLog][WarningShowLog][ErrorShowLog][ExceptionShowLog][ExceptionShowStackTrace][GameStarting]"
+}

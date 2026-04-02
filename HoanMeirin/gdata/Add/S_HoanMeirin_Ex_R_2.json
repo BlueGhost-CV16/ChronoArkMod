@@ -1,0 +1,33 @@
+{
+    "S_HoanMeirin_Ex_R_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Lian/Lian_7",
+        "Target": "enemy",
+        "NotCount": true,
+        "Name": "华符「彩光莲华掌」",
+        "Image_0": "S_HoanMeirin_Ex_R_2\\S_HoanMeirin_Ex_R_2_Image_0.png",
+        "Image_1": "S_HoanMeirin_Ex_R_2\\S_HoanMeirin_Ex_R_2_Image_1.png",
+        "Image_2": "S_HoanMeirin_Ex_R_2\\S_HoanMeirin_Ex_R_2_Image_2.png",
+        "Effect_Target": "SE_T_S_HoanMeirin_Ex_R_2",
+        "UseAp": 1,
+        "Description": "基于暴击率与闪避率以及本场战斗激活的<color=#EE3B3B>蓄势</color>次数，进行一次&a点伤害的追加攻击。",
+        "Rare": true,
+        "NoDrop": true,
+        "IgnoreTaunt": true,
+        "Track": true,
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_Ex_R_2"
+        ],
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

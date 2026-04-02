@@ -1,0 +1,23 @@
+{
+    "S_Koakuma_P_R_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": true,
+        "Target": "self",
+        "NotCount": true,
+        "Disposable": true,
+        "NoDrop": true,
+        "Name": "「青金石的幻想图书馆」",
+        "Description": "<color=#919191>“——书中所记载的内容会再现现实。无论是怎样的内容都一样。”\n\n假如是青涩的恋爱佳话，你会体验一场奇迹般的邂逅。\n假如是惊人的科幻小说，明天吸血鬼就会出现在你眼前。\n假如是有一点儿吓人的恐怖故事，幽灵会在你的身后向你招手。\n那种书在现实开启故事。\n\n“这就是《魔法之书》。”\n\n请阅览在清新跃动的青春，和苦闷难过的感情中起伏的，小小图书馆的故事。\n\n领略游行寺夜子的逞强。\n目睹月社妃的可爱。\n见识伏见理央的坚强。\n感受日向彼方的光芒。\n\n好啦——让我们来谈一场纸上之恋吧。</color>",
+        "SkillExtended": [
+            "Koakuma.Skill_Extended_SelectBook"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Effect_Self": "SE_S_S_Koakuma_P_R_0",
+        "Image_0": "S_Koakuma_P_R_0\\S_Koakuma_P_R_0_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png"
+    }
+}

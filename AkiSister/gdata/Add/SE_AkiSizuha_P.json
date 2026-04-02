@@ -1,0 +1,14 @@
+{
+    "SE_AkiSizuha_P": {
+        "_gdeSchema": "SkillExtended",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "Name": " <sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>",
+        "Drop": false,
+        "EnforceString": "",
+        "NeedCharacter": "",
+        "IsIcon": "SE_AkiSizuha_P\\SE_AkiSizuha_P_Icon.png",
+        "ClassName": "AkiSister.SE_AkiSizuha_P",
+        "Des": "2回合后弃牌。"
+    }
+}

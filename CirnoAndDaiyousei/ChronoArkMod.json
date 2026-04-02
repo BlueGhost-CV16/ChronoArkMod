@@ -1,0 +1,34 @@
+{
+    "id": "CirnoAndDaiyousei",
+    "Uploader": "BlueGhost",
+    "Visibility": "Public",
+    "Title": "【CN/KR/JP/EN】琪露诺与大妖精 ~ 东方红魔乡",
+    "DefaultAssetBundlePath": "cirnoanddaiyouseiunityassetbundle",
+    "Author": "BlueGhost",
+    "Version": "1.4.7",
+    "Description": "为了拯救被夺走的妖精公主「大妖精」，勇者「琪露诺」义无反顾地加入了扭曲之地的调查团，踏上寻找「大妖精」之路！",
+    "Cover": "CirnoAndDaiyouseiCover.png",
+    "TagList": [
+        "Characters",
+        "Enemy"
+    ],
+    "ChangeNote": "1.4.7\n修复了饼干剑及其升级武器不能无法在铁匠铺与废铁/有用的废铁/金苹果合成的问题。（我说按照描述本来不能才是对的！）",
+    "WorkShopId": "3306916201",
+    "OnlyUploadFiles": true,
+    "ModSettingEntries": [
+        {
+            "SettingType": "ToggleSetting",
+            "SettingKey": "LettyWhiterock_Awoke",
+            "DisplayName": "始终播放变身对话",
+            "Description": "蕾蒂战中，即使已经解锁了琪露诺和大妖精的皮肤，也会播放二人的对话。",
+            "InitValue": false
+        },
+        {
+            "SettingType": "ToggleSetting",
+            "SettingKey": "LettyWhiterock_Event",
+            "DisplayName": "强制蕾蒂事件出现",
+            "Description": "（实验性功能）开启后，选择事件时，如果没有选过蕾蒂事件，会强制出现一个蕾蒂事件。",
+            "InitValue": false
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "SkillEn_AkiSizuha_0": {
+        "_gdeSchema": "SkillExtended",
+        "Drop": true,
+        "EnforceString": "1费及以上的技能",
+        "NeedCharacter": "AkiSizuha",
+        "Name": "根据支付的费用，向手中置入相应数量的<color=#D1EEEE>「牧凋人的杏棠花」</color>。",
+        "ClassName": "AkiSister.SkillEn_AkiSizuha_0"
+    }
+}

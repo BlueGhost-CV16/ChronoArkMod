@@ -1,0 +1,25 @@
+{
+    "S_Koakuma_Knight_P_MagicDevice_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "Name": "魔导「制式魔力回路重整」",
+        "Description": "随机将1张魔导技能加入手中，附带虚无和2回合后弃牌。\n<color=#87CEFA>协奏</color>：改为随机展示3张魔导技能，从中选择1个加入手中，附带虚无和2回合后弃牌。",
+        "NotCount": true,
+        "NoDrop": true,
+        "NoBasicSkill": true,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_MagicDevice_0"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Knight_Concerto"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_MagicDevice"
+        ],
+        "Image_0": "S_Koakuma_Knight_P_MagicDevice_0\\S_Koakuma_Knight_P_MagicDevice_0_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_MagicDevice_0\\S_Koakuma_Knight_P_MagicDevice_0_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_MagicDevice_0\\S_Koakuma_Knight_P_MagicDevice_0_Image_2.png"
+    }
+}

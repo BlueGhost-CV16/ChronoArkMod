@@ -1,0 +1,7 @@
+{
+    "Koakuma_Knight_P_Sword": {
+        "_gdeSchema": "SkillKeyword",
+        "Name": "<color=#FF4500>剑技技能</color>",
+        "Desc": "此类技能擅长调度放逐牌库中的技能并连段输出，还会消耗<color=#ED8B9A>魔力</color>获得额外的效果。"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "S_Koakuma_Boss_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/S2_MainBoss_1_2 Right",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "魔符「傲寒摧蜉蝣」",
+        "Description": "",
+        "Image_0": "S_Koakuma_Boss_3\\S_Koakuma_Boss_3_Image_0.png",
+        "Image_1": "S_Koakuma_Boss_3\\S_Koakuma_Boss_3_Image_1.png",
+        "Image_2": "S_Koakuma_Boss_3\\S_Koakuma_Boss_3_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_Boss_3"
+    }
+}

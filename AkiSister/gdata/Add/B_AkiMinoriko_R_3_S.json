@@ -1,0 +1,15 @@
+{
+    "B_AkiMinoriko_R_3_S": {
+        "_gdeSchema": "Buff",
+        "ClassName": "AkiSister.B_AkiMinoriko_R_3_S",
+        "BuffTag": "null",
+        "Name": "金色传说",
+        "Description": "每回合中，第一次抽取不带有<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>的技能时，使其费用消耗降低1点，并为其添加<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>。",
+        "Icon": "B_AkiMinoriko_R_3_S\\B_AkiMinoriko_R_3_S_Icon.png",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

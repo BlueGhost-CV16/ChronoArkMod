@@ -1,0 +1,19 @@
+{
+    "B_Youmu_Limit_Boss": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Youmu_Limit_Boss",
+        "BuffTag": "CrowdControl",
+        "Name": "BOSS-防护结界",
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_Limit_Boss_Icon.png",
+        "LifeTime": 1,
+        "Debuff": true,
+        "TagPer": 120,
+        "EnemyBuffEffect": "BuffEffect/Enemy/Frozen",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "回合开始时解除。"
+    }
+}

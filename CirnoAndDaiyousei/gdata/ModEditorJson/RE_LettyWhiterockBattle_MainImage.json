@@ -1,0 +1,14 @@
+{
+    "myKey": "RE_LettyWhiterockBattle",
+    "myField": "MainImage",
+    "myValues": {
+        "pivot01": {
+            "x": 0.513458669,
+            "y": 0.2455706
+        }
+    },
+    "MyChangeType": "RandomEventImage",
+    "myKeys": [
+        
+    ]
+}

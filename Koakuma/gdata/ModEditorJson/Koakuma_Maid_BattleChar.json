@@ -1,0 +1,23 @@
+{
+    "myKey": "Koakuma_Maid",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Koakuma_Maid\\Koakuma_MaidBattleChar.png",
+        "pivot": {
+            "x": 0.531,
+            "y": 0.7662555
+        },
+        "offsetMin": {
+            "x": -422.885,
+            "y": -1256.07068
+        },
+        "offsetMax": {
+            "x": 373.5086,
+            "y": 383.1615
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

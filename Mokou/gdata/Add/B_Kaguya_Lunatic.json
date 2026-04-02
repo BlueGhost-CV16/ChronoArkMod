@@ -1,0 +1,17 @@
+{
+    "B_Kaguya_Lunatic": {
+        "_gdeSchema": "Buff",
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Mokou.B_Kaguya_Lunatic",
+        "BuffTag": "null",
+        "Name": "Lunatic",
+        "Hide": false,
+        "Icon": "Assets/Images/Buff/Kaguya/B_Kaguya_Lunatic_Icon.png",
+        "Debuff": false,
+        "TagPer": 0,
+        "Description": "每个阶段出现<b>额外的</b>弹幕攻击",
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

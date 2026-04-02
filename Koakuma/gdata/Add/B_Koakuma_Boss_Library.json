@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_Boss_Library": {
+        "_gdeSchema": "Buff",
+        "Hide": true,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Boss_Library",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "",
+        "Name": "幻想图书馆",
+        "Icon": "B_Koakuma_Boss_P\\B_Koakuma_Boss_P_Icon.png"
+    }
+}

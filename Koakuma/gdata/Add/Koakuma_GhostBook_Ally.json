@@ -1,0 +1,70 @@
+{
+    "Koakuma_GhostBook_Ally": {
+        "_gdeSchema": "Character",
+        "Role": "Role_TempAlly",
+        "PassiveClassName": "Koakuma.P_Koakuma_GhostBook",
+        "PassiveUnlockLV1": true,
+        "name": "亡灵之书",
+        "SelectInfo": "",
+        "Gender": 1,
+        "PassiveDes": "",
+        "PassiveName": "",
+        "Off": true,
+        "face": "Koakuma_GhostBook_Ally\\Koakuma_GhostBook_AllyBattleFace.png",
+        "PassiveIcon": "Koakuma_GhostBook_Ally\\Koakuma_GhostBook_AllyPassiveIcon.png",
+        "CollectionSprite_Cover": "Koakuma_GhostBook_Ally\\Koakuma_GhostBook_AllyCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "Koakuma_GhostBook_Ally\\Koakuma_GhostBook_AllyCollectionSprite_SkillFace.png",
+        "MAXHP": {
+            "x": 0,
+            "y": 0
+        },
+        "ATK": {
+            "x": 0,
+            "y": 0
+        },
+        "CRI": {
+            "x": 0,
+            "y": 0
+        },
+        "REG": {
+            "x": 0,
+            "y": 0
+        },
+        "DODGE": {
+            "x": 0,
+            "y": 0
+        },
+        "DEF": {
+            "x": 0,
+            "y": 0
+        },
+        "HIT": {
+            "x": 0,
+            "y": 0
+        },
+        "HIT_DOT": {
+            "x": 0,
+            "y": 0
+        },
+        "RES_DOT": {
+            "x": 0,
+            "y": 0
+        },
+        "RES_DEBUFF": {
+            "x": 0,
+            "y": 0
+        },
+        "RES_CC": {
+            "x": 0,
+            "y": 0
+        },
+        "HIT_CC": {
+            "x": 0,
+            "y": 0
+        },
+        "HIT_DEBUFF": {
+            "x": 0,
+            "y": 0
+        }
+    }
+}

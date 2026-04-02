@@ -1,0 +1,13 @@
+{
+    "SE_T_S_Koakuma_7": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 60,
+        "Buffs": [
+            "B_Koakuma_7"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

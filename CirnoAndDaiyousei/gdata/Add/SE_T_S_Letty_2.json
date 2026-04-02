@@ -1,0 +1,13 @@
+{
+    "SE_T_S_LettyWhiterock_2": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 70,
+        "Buffs": [
+            "B_LettyWhiterock_T_0"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

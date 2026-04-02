@@ -1,0 +1,23 @@
+{
+    "S_Operator_PhaseChange_New": {
+        "Target": "all_enemy",
+        "Particle": "Particle/Lian/Lian_new_1",
+        "Effect_Target": "SE_Operator_PhaseChange_New_T",
+        "Effect_Self": "SE_Operator_PhaseChange_New_S",
+        "Name": "模块读取",
+        "_gdeSchema": "Skill"
+    },
+    "SE_Operator_PhaseChange_New_T": {
+        "DMG_Per": 25,
+        "HIT": 100,
+        "_gdeSchema": "SkillEffect"
+    },
+    "SE_Operator_PhaseChange_New_S": {
+        "Buffs": [
+            "B_Operator_P_0_Boss",
+            "B_Operator_P_0_Boss"
+        ],
+        "HIT": 100,
+        "_gdeSchema": "SkillEffect"
+    }
+}

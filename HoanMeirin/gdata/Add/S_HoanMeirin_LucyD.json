@@ -1,0 +1,36 @@
+{
+    "S_HoanMeirin_LucyD": {
+        "_gdeSchema": "Skill",
+        "Category": "LucySkill",
+        "Particle": "Particle/Buff",
+        "Rare": false,
+        "Target": "ally",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "摸 鱼 时 间 到 ！",
+        "Image_0": "S_HoanMeirin_LucyD\\S_HoanMeirin_LucyD_Image_0.png",
+        "Image_1": "S_HoanMeirin_LucyD\\S_HoanMeirin_LucyD_Image_1.png",
+        "Image_2": "S_HoanMeirin_LucyD\\S_HoanMeirin_LucyD_Image_2.png",
+        "UseAp": 1,
+        "Description": "选择一个效果触发：\n-使指向的目标获得<color=#D1EEEE>沉睡</color>，并优先抽取其的3个技能。\n-使指向的目标获得偷懒，并恢复4点法力值。",
+        "User": "LucyDraw",
+        "LucyPartyDraw": "HoanMeirin",
+        "Effect_Target": "SE_T_S_HoanMeirin_LucyD",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_LucyD"
+        ],
+        "PlusSkillView": "S_HoanMeirin_LucyD_H"
+    }
+}

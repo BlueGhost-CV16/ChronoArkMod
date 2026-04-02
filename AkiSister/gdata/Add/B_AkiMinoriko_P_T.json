@@ -1,0 +1,19 @@
+{
+    "B_AkiMinoriko_P_T": {
+        "_gdeSchema": "Buff",
+        "ClassName": "AkiSister.B_AkiMinoriko_P_T",
+        "BuffTag": "DOT",
+        "Name": "枯萎",
+        "MaxStack": 6,
+        "LifeTime": 4,
+        "Debuff": true,
+        "TagPer": 100,
+        "Tick": "SE_Tick_B_AkiMinoriko_P_T",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_AkiMinoriko_P_T\\B_AkiMinoriko_P_T_Icon.png"
+    }
+}

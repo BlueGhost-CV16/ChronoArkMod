@@ -1,0 +1,11 @@
+{
+    "Cirno_CirnoSword": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Legendary",
+        "name": "琪露诺的圣剑",
+        "image": "Item\\Cirno_CirnoSword_image.png",
+        "Description": "受到攻击后，获得1层“<color=#1E90FF>勇气</color>”增益。\n第三回合开始时，将一张奥义「超⑨武神霸斩」加入手中。\n\n<color=#919191>六把武器组合之后的全新形态，拥有极其强大的破坏力。</color>",
+        "NoDrop": true,
+        "Equip_Script": "CirnoAndDaiyousei.Cirno_CirnoSword"
+    }
+}

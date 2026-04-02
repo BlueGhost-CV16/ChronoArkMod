@@ -1,0 +1,13 @@
+{
+    "B_Cirno_T_9": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_T_9",
+        "BuffTag": "CrowdControl",
+        "Name": "恶作剧！",
+        "Description": "按下回合结束时，对&a使用一张普通攻击，然后解除。",
+        "Icon": "B_Cirno_T_9\\B_Cirno_T_9_Icon.png",
+        "LifeTime": 0,
+        "Debuff": true,
+        "TagPer": 150
+    }
+}

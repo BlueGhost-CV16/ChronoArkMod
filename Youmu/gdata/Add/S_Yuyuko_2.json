@@ -1,0 +1,34 @@
+{
+    "S_Yuyuko_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Public/Public_2",
+        "Target": "all_enemy",
+        "NoDrop": true,
+        "Name": "樱符「Sense of Cherry Blossom」",
+        "Description": "该技能倒计时期间获得[蝴蝶梦之舞]增益。\n当该技能结算完成后，解除[蝴蝶梦之舞]增益。\nLunatic难度：大幅度增加[蝴蝶梦之舞]的增益属性。",
+        "Effect_Target": "SE_T_S_Yuyuko_2",
+        "EnemySkillSpeed": 1,
+        "Image_0": "Assets/Images/Skill/S_Yuyuko_2/S_Yuyuko_2_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Yuyuko_2/S_Yuyuko_2_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Yuyuko_2/S_Yuyuko_2_Image_2.png",
+        "Counting": 0,
+        "UnknownTarget": false,
+        "EnemyPreview": true,
+        "NotCount": false,
+        "NoBasicSkill": false,
+        "SkillExtended": [
+            "Youmu.S_Yuyuko_2"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false
+    }
+}

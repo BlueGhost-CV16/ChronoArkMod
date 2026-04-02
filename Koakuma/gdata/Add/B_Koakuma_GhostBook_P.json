@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_GhostBook_P": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Koakuma.B_Koakuma_GhostBook_P",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "每回合开始时，从以下效果中随机抽取1个生效：&a\n每次行动后，使小恶魔剑士的随机1种属性增加6%。",
+        "Icon": "B_Koakuma_GhostBook_P\\B_Koakuma_GhostBook_P_Icon.png",
+        "Name": "亡灵之书"
+    }
+}

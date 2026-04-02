@@ -1,0 +1,41 @@
+{
+    "S_Koakuma_Knight_P_MagicDevice_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Joey/Joey_new_1",
+        "Target": "enemy",
+        "Name": "魔导「极阻对空制退构筑」",
+        "Description": "同时攻击处于相同嘲讽状态的敌人，但是对主目标以外的敌人只造成一半伤害。\n<color=#87CEFA>协奏</color>：重复释放1次。\n<color=#ED8B9A>魔力4</color>：重复释放1次。",
+        "UseAp": 2,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_MagicDevice_3"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Knight_Concerto",
+            "Koakuma_Magic"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_MagicDevice"
+        ],
+        "Image_0": "S_Koakuma_Knight_P_MagicDevice_3\\S_Koakuma_Knight_P_MagicDevice_3_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_MagicDevice_3\\S_Koakuma_Knight_P_MagicDevice_3_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_MagicDevice_3\\S_Koakuma_Knight_P_MagicDevice_3_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_MagicDevice_3"
+    }
+}

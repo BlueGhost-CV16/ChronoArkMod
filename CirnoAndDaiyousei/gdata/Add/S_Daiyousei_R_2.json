@@ -1,0 +1,33 @@
+{
+    "S_Daiyousei_R_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": true,
+        "Target": "all_ally",
+        "NotCount": true,
+        "Name": "妖符「妖精的领域」",
+        "Description": "",
+        "UseAp": 2,
+        "Disposable": true,
+        "User": "Daiyousei",
+        "Effect_Target": "SE_T_S_Daiyousei_R_2",
+        "Effect_Self": "SE_S_S_Daiyousei_R_2",
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Image_0": "S_Daiyousei_R_2\\S_Daiyousei_R_2_Image_0.png",
+        "Image_1": "S_Daiyousei_R_2\\S_Daiyousei_R_2_Image_1.png",
+        "Image_2": "S_Daiyousei_R_2\\S_Daiyousei_R_2_Image_2.png",
+        "LucyPartyDraw": ""
+    }
+}

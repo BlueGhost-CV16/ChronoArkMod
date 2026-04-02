@@ -1,0 +1,23 @@
+{
+    "S_Koakuma_P_2_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "all_ally",
+        "NotCount": true,
+        "NoDrop": true,
+        "Except": true,
+        "Name": "「蓝宝石的存在证明」",
+        "Description": "使用后，随机解除目标的2个减益。\n\n<color=#919191>哪怕亲生父母忘记了自己，哪怕好友忘记了自己，\n哪怕有人忘记了自己的什么——\n\n——少女也确实有过想贯彻的恋慕。</color>",
+        "Effect_Target": "SE_T_S_Koakuma_P_2_1",
+        "Effect_Self": "SE_S_S_Koakuma_P_2_1",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_P_2_1"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Image_0": "S_Koakuma_P_2_1\\S_Koakuma_P_2_1_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png"
+    }
+}

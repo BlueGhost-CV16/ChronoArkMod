@@ -1,0 +1,1541 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|e:\\steamlibrary\\steamapps\\common\\chrono ark\\mod\\koakuma\\scripts\\item_equip\\equip_koakuma_sword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:item_equip\\equip_koakuma_sword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_boss_p_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_boss_p_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_boss_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_boss_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_ghostbook_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_ghostbook_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_boss_library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_boss_library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_boss_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_boss_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_boss_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_boss_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\koakuma_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:koakuma_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_fakemagic_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_fakemagic_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\enemy\\koakuma_boss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:enemy\\koakuma_boss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_boss_p_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_boss_p_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_boss_p_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_boss_p_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_boss_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_boss_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_boss_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_boss_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_boss_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_boss_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_sword_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_sword_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_knight_p_fakemagic_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_knight_p_fakemagic_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_knight_p_fakemagic_5_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_knight_p_fakemagic_5_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_knight_p_fakemagic_5_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_knight_p_fakemagic_5_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_boss_speak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_boss_speak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\character\\p_koakuma_knight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:character\\p_koakuma_knight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_knight_p_magiccard_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_knight_p_magiccard_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_knight_p_magiccard_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_knight_p_magiccard_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_knight_p_fakemagic_1_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_knight_p_fakemagic_1_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_knight_p_fakemagic_1_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_knight_p_fakemagic_1_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_knight_p_fakemagic_1_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_knight_p_fakemagic_1_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_knight_p_magicdevice_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_knight_p_magicdevice_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_fakemagic_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_fakemagic_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\skill_extended_koakuma_knight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\skill_extended_koakuma_knight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_sword_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_sword_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_sword_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_sword_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_magiccard_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_magiccard_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_magiccard_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_magiccard_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_magiccard_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_magiccard_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_fakemagic_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_fakemagic_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_fakemagic_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_fakemagic_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_sword_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_sword_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_fakemagic_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_fakemagic_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_fakemagic_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_fakemagic_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_sword_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_sword_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_ghostbook_ally_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_ghostbook_ally_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\item_consume\\item_koakuma_sevenmagicstone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:item_consume\\item_koakuma_sevenmagicstone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\item_equip\\equip_koakuma_sevenmagicbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:item_equip\\equip_koakuma_sevenmagicbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_r_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_r_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\character\\p_koakuma_ghostbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:character\\p_koakuma_ghostbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_knight_0_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_knight_0_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_knight_0_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_knight_0_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\ex_ability\\custommethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:ex_ability\\custommethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_lucy_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_lucy_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_magiccard_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_magiccard_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_magicdevice_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_magicdevice_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_magicdevice_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_magicdevice_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_magicdevice_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_magicdevice_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_magicdevice_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_magicdevice_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_music_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_music_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_music_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_music_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_boss_p_r_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_boss_p_r_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\koakuma_moddefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:koakuma_moddefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_p_8_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_p_8_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_magicdevice_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_magicdevice_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_p_sword_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_p_sword_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_p_9_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_p_9_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skillextended\\se_koakuma_knight_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skillextended\\se_koakuma_knight_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skillextended\\se_koakuma_knight_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skillextended\\se_koakuma_knight_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_r_p_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_r_p_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_r_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_r_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_p_r.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_p_r.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_p_9_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_p_9_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_lucy_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_lucy_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_r_p_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_r_p_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_knight_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_knight_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_knight_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_knight_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_p_r_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_p_r_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\character\\p_koakuma_doll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:character\\p_koakuma_doll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_boss_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_boss_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_knight_0_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_knight_0_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\buff\\b_koakuma_boss_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:buff\\b_koakuma_boss_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\skill_extended_magicbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\skill_extended_magicbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\ex_ability\\koakuma_save.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:ex_ability\\koakuma_save.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_boss_p_r.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_boss_p_r.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_boss_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_boss_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skillextended\\se_koakuma_boss_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skillextended\\se_koakuma_boss_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skillextended\\se_koakuma_boss_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skillextended\\se_koakuma_boss_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_p_12_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_p_12_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_p_4_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_p_4_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\skill\\s_koakuma_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}|Koakuma.csproj|solutionrelative:skill\\s_koakuma_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "S_Koakuma_Boss_P_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_P_6.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Boss_P_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_P_6.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Boss_P_6.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvxsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T04:07:32.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "S_Koakuma_Boss_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_P.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Boss_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_P.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Boss_P.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAArwC8AAACiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T07:55:52.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "B_Koakuma_Boss_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Boss_P.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Boss_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Boss_P.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Boss_P.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAYwEkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T04:17:59.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "S_Koakuma_Boss_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Boss_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_4.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Boss_4.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAEcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T07:04:20.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "S_Koakuma_Boss_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Boss_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_5.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Boss_5.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAB0AAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:51:20.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "S_Koakuma_Boss_P_8.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_P_8.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Boss_P_8.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_P_8.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Boss_P_8.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAowB4AAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:19:10.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Equip_Koakuma_Sword.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Item_Equip\\Equip_Koakuma_Sword.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\Equip_Koakuma_Sword.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Item_Equip\\Equip_Koakuma_Sword.cs",
+              "RelativeToolTip": "Item_Equip\\Equip_Koakuma_Sword.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAuwCgAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:30:12.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "B_Koakuma_GhostBook_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_GhostBook_P.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_GhostBook_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_GhostBook_P.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_GhostBook_P.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAQwEoAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T10:22:55.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "B_Koakuma_Boss_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Boss_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Boss_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Boss_0.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Boss_0.cs",
+              "ViewState": "AQIAAJMAAAAAAAAAAADwv6gAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T07:00:17.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "B_Koakuma_Boss_Library.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Boss_Library.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Boss_Library.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Boss_Library.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Boss_Library.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAAwC4AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T10:23:41.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Koakuma_Plugin.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Koakuma_Plugin.cs",
+              "RelativeDocumentMoniker": "Koakuma_Plugin.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Koakuma_Plugin.cs",
+              "RelativeToolTip": "Koakuma_Plugin.cs",
+              "ViewState": "AQIAAGQBAAAAAAAAAAAAAG0BAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T02:36:07.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Koakuma_Boss.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Enemy\\Koakuma_Boss.cs",
+              "RelativeDocumentMoniker": "Enemy\\Koakuma_Boss.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Enemy\\Koakuma_Boss.cs",
+              "RelativeToolTip": "Enemy\\Koakuma_Boss.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAuwDoAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T07:37:24.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "S_Koakuma_Knight_P_FakeMagic_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_FakeMagic_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_FakeMagic_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_FakeMagic_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_FakeMagic_0.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvxoAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T14:01:59.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "S_Koakuma_Boss_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Boss_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_2.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Boss_2.cs",
+              "ViewState": "AQIAACoAAAAAAAAAAAAcwCgAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T04:17:56.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "S_Koakuma_Boss_P_9.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_P_9.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Boss_P_9.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_P_9.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Boss_P_9.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAswB4AAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:19:14.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "S_Koakuma_Knight_P_Sword_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Sword_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_Sword_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Sword_3.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_Sword_3.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAAwCwAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:51:01.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "B_Koakuma_Knight_P_FakeMagic_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_FakeMagic_2.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Knight_P_FakeMagic_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_FakeMagic_2.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Knight_P_FakeMagic_2.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAAwCUAAACXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:25:01.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "B_Koakuma_Knight_P_FakeMagic_5_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_FakeMagic_5_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Knight_P_FakeMagic_5_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_FakeMagic_5_0.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Knight_P_FakeMagic_5_0.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvxoAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:30:48.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "B_Koakuma_Boss_Speak.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Boss_Speak.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Boss_Speak.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Boss_Speak.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Boss_Speak.cs",
+              "ViewState": "AQIAANYAAAAAAAAAAAAswOEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T14:49:54.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "P_Koakuma_Knight.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Character\\P_Koakuma_Knight.cs",
+              "RelativeDocumentMoniker": "Character\\P_Koakuma_Knight.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Character\\P_Koakuma_Knight.cs",
+              "RelativeToolTip": "Character\\P_Koakuma_Knight.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAIwDQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T15:11:08.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "B_Koakuma_Knight_P_MagicCard_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_MagicCard_4.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Knight_P_MagicCard_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_MagicCard_4.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Knight_P_MagicCard_4.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvx0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T15:41:55.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "B_Koakuma_Knight_P_FakeMagic_5_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_FakeMagic_5_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Knight_P_FakeMagic_5_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_FakeMagic_5_1.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Knight_P_FakeMagic_5_1.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAqwBwAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:31:30.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "B_Koakuma_Knight_P_MagicCard_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_MagicCard_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Knight_P_MagicCard_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_MagicCard_1.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Knight_P_MagicCard_1.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAhwB4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T14:09:03.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "B_Koakuma_Knight_P_FakeMagic_1_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_FakeMagic_1_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Knight_P_FakeMagic_1_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_FakeMagic_1_0.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Knight_P_FakeMagic_1_0.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAADwvyUAAABvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T02:57:13.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "B_Koakuma_Knight_P_FakeMagic_1_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_FakeMagic_1_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Knight_P_FakeMagic_1_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_FakeMagic_1_1.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Knight_P_FakeMagic_1_1.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAqwBwAAACQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T15:32:56.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "B_Koakuma_Knight_P_FakeMagic_1_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_FakeMagic_1_2.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Knight_P_FakeMagic_1_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_FakeMagic_1_2.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Knight_P_FakeMagic_1_2.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAqwBwAAACQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T15:38:27.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "B_Koakuma_Knight_P_MagicDevice_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_MagicDevice_5.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Knight_P_MagicDevice_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_P_MagicDevice_5.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Knight_P_MagicDevice_5.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxoAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:03:56.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "S_Koakuma_Knight_P_FakeMagic_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_FakeMagic_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_FakeMagic_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_FakeMagic_5.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_FakeMagic_5.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAA+wFwAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T15:02:28.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Skill_Extended_Koakuma_Knight.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\Skill_Extended_Koakuma_Knight.cs",
+              "RelativeDocumentMoniker": "Skill\\Skill_Extended_Koakuma_Knight.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\Skill_Extended_Koakuma_Knight.cs",
+              "RelativeToolTip": "Skill\\Skill_Extended_Koakuma_Knight.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAQwDkAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T12:54:44.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "S_Koakuma_Knight_P_Sword_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Sword_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_Sword_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Sword_5.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_Sword_5.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAADwvyYAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T16:17:03.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "S_Koakuma_Knight_P_Sword_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Sword_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_Sword_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Sword_1.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_Sword_1.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvyUAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T04:08:13.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "S_Koakuma_Knight_P_MagicCard_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicCard_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_MagicCard_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicCard_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_MagicCard_0.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAADwvx8AAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T13:11:13.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "S_Koakuma_Knight_P_MagicCard_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicCard_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_MagicCard_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicCard_1.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_MagicCard_1.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAcwD0AAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T13:40:18.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "S_Koakuma_Knight_R_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_R_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_R_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_R_1.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_R_1.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvxkAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T15:20:43.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "S_Koakuma_Knight_P_MagicCard_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicCard_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_MagicCard_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicCard_5.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_MagicCard_5.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAUwF4AAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T12:28:52.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "S_Koakuma_Knight_P_FakeMagic_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_FakeMagic_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_FakeMagic_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_FakeMagic_2.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_FakeMagic_2.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAuwDoAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T04:09:51.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "S_Koakuma_Knight_P_FakeMagic_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_FakeMagic_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_FakeMagic_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_FakeMagic_1.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_FakeMagic_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvx8AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T03:18:09.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "S_Koakuma_Knight_P_Sword_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Sword_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_Sword_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Sword_4.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_Sword_4.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAQwEsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T05:11:06.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "S_Koakuma_Knight_P_FakeMagic_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_FakeMagic_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_FakeMagic_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_FakeMagic_3.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_FakeMagic_3.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAAwFYAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:23:30.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "S_Koakuma_Knight_P_FakeMagic_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_FakeMagic_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_FakeMagic_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_FakeMagic_4.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_FakeMagic_4.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAuwCgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T14:21:13.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "B_Koakuma_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_4.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_4.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_4.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAADwvygAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:26:01.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "S_Koakuma_GhostBook_Ally_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_GhostBook_Ally_P.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_GhostBook_Ally_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_GhostBook_Ally_P.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_GhostBook_Ally_P.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAADwvzAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T04:04:30.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "S_Koakuma_Knight_P_Sword_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Sword_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_Sword_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Sword_2.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_Sword_2.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvzQAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T05:02:17.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Item_Koakuma_SevenMagicStone.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Item_Consume\\Item_Koakuma_SevenMagicStone.cs",
+              "RelativeDocumentMoniker": "Item_Consume\\Item_Koakuma_SevenMagicStone.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Item_Consume\\Item_Koakuma_SevenMagicStone.cs",
+              "RelativeToolTip": "Item_Consume\\Item_Koakuma_SevenMagicStone.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvx0AAABIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:44:05.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Equip_Koakuma_SevenMagicBook.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Item_Equip\\Equip_Koakuma_SevenMagicBook.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\Equip_Koakuma_SevenMagicBook.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Item_Equip\\Equip_Koakuma_SevenMagicBook.cs",
+              "RelativeToolTip": "Item_Equip\\Equip_Koakuma_SevenMagicBook.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAADwvxkAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:32:25.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "B_Koakuma_Knight_0_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_0_6.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Knight_0_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_0_6.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Knight_0_6.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxkAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T04:00:19.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "P_Koakuma_GhostBook.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Character\\P_Koakuma_GhostBook.cs",
+              "RelativeDocumentMoniker": "Character\\P_Koakuma_GhostBook.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Character\\P_Koakuma_GhostBook.cs",
+              "RelativeToolTip": "Character\\P_Koakuma_GhostBook.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:32:09.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "S_Koakuma_Knight_R_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_R_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_R_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_R_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_R_0.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAADwvzQAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T17:02:09.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "B_Koakuma_Knight_0_7.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_0_7.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Knight_0_7.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_0_7.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Knight_0_7.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvx0AAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T03:59:53.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "S_Koakuma_Knight_R_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_R_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_R_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_R_2.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_R_2.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvx8AAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T16:37:32.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "S_Koakuma_Knight_Lucy_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_Lucy_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_Lucy_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_Lucy_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_Lucy_0.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAcwC4AAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T15:53:29.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CustomMethods.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\EX_ability\\CustomMethods.cs",
+              "RelativeDocumentMoniker": "EX_ability\\CustomMethods.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\EX_ability\\CustomMethods.cs",
+              "RelativeToolTip": "EX_ability\\CustomMethods.cs",
+              "ViewState": "AQIAADQBAAAAAAAAAAAWwFIBAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:09:27.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "S_Koakuma_Knight_P_MagicCard_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicCard_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_MagicCard_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicCard_3.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_MagicCard_3.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvyEAAABsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T02:53:33.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "S_Koakuma_Knight_P_MagicDevice_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicDevice_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_MagicDevice_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicDevice_5.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_MagicDevice_5.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAIwDwAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T03:13:11.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "S_Koakuma_Knight_P_MagicDevice_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicDevice_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_MagicDevice_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicDevice_4.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_MagicDevice_4.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAxwCQAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:42:43.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "S_Koakuma_Knight_P_MagicDevice_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicDevice_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_MagicDevice_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicDevice_2.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_MagicDevice_2.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvx4AAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T06:00:02.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "S_Koakuma_Knight_P_Music_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Music_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_Music_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Music_1.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_Music_1.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvx0AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T04:24:59.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "S_Koakuma_Knight_P_MagicDevice_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicDevice_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_MagicDevice_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicDevice_1.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_MagicDevice_1.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAuwCQAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T05:29:08.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "S_Koakuma_Boss_P_R_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_P_R_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Boss_P_R_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_P_R_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Boss_P_R_0.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAAwDoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:44:18.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "S_Koakuma_Knight_P_Music_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Music_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_Music_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Music_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_Music_0.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAADwvxwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T07:23:10.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Koakuma_ModDefinition.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Koakuma_ModDefinition.cs",
+              "RelativeDocumentMoniker": "Koakuma_ModDefinition.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Koakuma_ModDefinition.cs",
+              "RelativeToolTip": "Koakuma_ModDefinition.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAADwvwYAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T15:39:04.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "S_Koakuma_P_8_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_P_8_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_P_8_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_P_8_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_P_8_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvx4AAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:50:50.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "S_Koakuma_Knight_P_MagicDevice_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicDevice_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_MagicDevice_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_MagicDevice_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_MagicDevice_0.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvykAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T05:28:42.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "S_Koakuma_Knight_P_Sword_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Sword_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_P_Sword_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_P_Sword_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_P_Sword_0.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvy4AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T02:51:41.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "S_Koakuma_P_9_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_P_9_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_P_9_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_P_9_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_P_9_0.cs",
+              "ViewState": "AQIAAEwAAAAAAAAAAAAIwGgAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:19:21.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "SE_Koakuma_Knight_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\SkillExtended\\SE_Koakuma_Knight_1.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SE_Koakuma_Knight_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\SkillExtended\\SE_Koakuma_Knight_1.cs",
+              "RelativeToolTip": "SkillExtended\\SE_Koakuma_Knight_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvx4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:59:57.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "SE_Koakuma_Knight_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\SkillExtended\\SE_Koakuma_Knight_0.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SE_Koakuma_Knight_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\SkillExtended\\SE_Koakuma_Knight_0.cs",
+              "RelativeToolTip": "SkillExtended\\SE_Koakuma_Knight_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T07:25:40.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "S_Koakuma_Knight_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_1.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_1.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAADwvyAAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T04:41:44.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "S_Koakuma_Lucy_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Lucy_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Lucy_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Lucy_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Lucy_0.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAswBkAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:19:17.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "S_Koakuma_P_9_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_P_9_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_P_9_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_P_9_1.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_P_9_1.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAqwBwAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:19:25.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "S_Koakuma_P_R.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_P_R.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_P_R.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_P_R.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_P_R.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAmwFoAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:19:29.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "S_Koakuma_R_P_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_R_P_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_R_P_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_R_P_1.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_R_P_1.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAswCsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:19:41.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "S_Koakuma_R_P_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_R_P_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_R_P_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_R_P_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_R_P_0.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAswC0AAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:19:34.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "S_Koakuma_8.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_8.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_8.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_8.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_8.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAABIwCUAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:19:06.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "S_Koakuma_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_4.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_4.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADsAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T06:18:31.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "S_Koakuma_R_P_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_R_P_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_R_P_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_R_P_2.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_R_P_2.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAkwC0AAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T17:12:04.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "S_Koakuma_Knight_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Knight_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Knight_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Knight_0.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAYwBQAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T16:05:38.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "B_Koakuma_Knight_R_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_R_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Knight_R_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_R_1.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Knight_R_1.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAiwC0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T15:23:26.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "B_Koakuma_P_R_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_P_R_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_P_R_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_P_R_0.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_P_R_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxQAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T15:40:00.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "P_Koakuma_Doll.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Character\\P_Koakuma_Doll.cs",
+              "RelativeDocumentMoniker": "Character\\P_Koakuma_Doll.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Character\\P_Koakuma_Doll.cs",
+              "RelativeToolTip": "Character\\P_Koakuma_Doll.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAABowCMAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T05:36:10.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "S_Koakuma_Boss_8.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_8.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Boss_8.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_8.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Boss_8.cs",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAIwFgAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:59:11.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "B_Koakuma_Knight_0_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_0_4.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Knight_0_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Knight_0_4.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Knight_0_4.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxoAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:58:29.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "B_Koakuma_Boss_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Boss_4.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Koakuma_Boss_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Buff\\B_Koakuma_Boss_4.cs",
+              "RelativeToolTip": "Buff\\B_Koakuma_Boss_4.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABUwBcAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T02:10:05.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Skill_Extended_MagicBook.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\Skill_Extended_MagicBook.cs",
+              "RelativeDocumentMoniker": "Skill\\Skill_Extended_MagicBook.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\Skill_Extended_MagicBook.cs",
+              "RelativeToolTip": "Skill\\Skill_Extended_MagicBook.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAAwBwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T11:19:12.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Koakuma_Save.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\EX_ability\\Koakuma_Save.cs",
+              "RelativeDocumentMoniker": "EX_ability\\Koakuma_Save.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\EX_ability\\Koakuma_Save.cs",
+              "RelativeToolTip": "EX_ability\\Koakuma_Save.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABiwFcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T09:36:48.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "S_Koakuma_Boss_P_R.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_P_R.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Boss_P_R.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_P_R.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Boss_P_R.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAD0AAACDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T15:23:27.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "S_Koakuma_Boss_P_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_P_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_Boss_P_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_Boss_P_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_Boss_P_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABYwBwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T07:06:35.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "S_Koakuma_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_5.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_5.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvxMAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T10:39:30.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "SE_Koakuma_Boss_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\SkillExtended\\SE_Koakuma_Boss_1.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SE_Koakuma_Boss_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\SkillExtended\\SE_Koakuma_Boss_1.cs",
+              "RelativeToolTip": "SkillExtended\\SE_Koakuma_Boss_1.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAmwCoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T13:39:08.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "SE_Koakuma_Boss_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\SkillExtended\\SE_Koakuma_Boss_0.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SE_Koakuma_Boss_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\SkillExtended\\SE_Koakuma_Boss_0.cs",
+              "RelativeToolTip": "SkillExtended\\SE_Koakuma_Boss_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T09:41:29.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "S_Koakuma_P_12_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_P_12_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_P_12_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_P_12_1.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_P_12_1.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAADwvxsAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T06:41:16.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "S_Koakuma_P_4_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_P_4_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_P_4_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_P_4_0.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_P_4_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxUAAABTAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T09:55:05.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "S_Koakuma_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_1.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_1.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAgwCAAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T10:44:14.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "S_Koakuma_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_3.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_3.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAAwDgAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T10:42:50.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "S_Koakuma_R_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_R_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Koakuma_R_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Koakuma\\Scripts\\Skill\\S_Koakuma_R_1.cs",
+              "RelativeToolTip": "Skill\\S_Koakuma_R_1.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAQwFcAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T10:48:39.871Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+    "S_Koakuma_Knight_P_MagicCard_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/S2_MainBoss_1_2 Right",
+        "Target": "enemy",
+        "Name": "魔符「傲寒摧蜉蝣」",
+        "Description": "使用后，队伍中每有1个「亡灵之书」，恢复1点费用。\n这个技能进入放逐牌库后，根据「亡灵之书」队友的数量，恢复相应数量的费用。",
+        "UseAp": 2,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_MagicCard_2"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_MagicCard"
+        ],
+        "Image_0": "S_Koakuma_Knight_P_MagicCard_2\\S_Koakuma_Knight_P_MagicCard_2_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_MagicCard_2\\S_Koakuma_Knight_P_MagicCard_2_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_MagicCard_2\\S_Koakuma_Knight_P_MagicCard_2_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_MagicCard_2"
+    }
+}

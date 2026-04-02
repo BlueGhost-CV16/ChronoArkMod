@@ -1,0 +1,10 @@
+{
+    "B_Cirno_Explorer_R_3_Record": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_Explorer_R_3_Record",
+        "BuffTag": "null",
+        "Name": "「不懈探索」-记录",
+        "Icon": "B_Cirno_Explorer_R_3_Record\\B_Cirno_Explorer_R_3_Record_Icon.png",
+        "Description": "不懈探索已经记录过的技能：&a"
+    }
+}

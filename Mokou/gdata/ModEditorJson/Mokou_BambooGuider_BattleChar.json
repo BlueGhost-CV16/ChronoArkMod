@@ -1,0 +1,23 @@
+{
+    "myKey": "Mokou_BambooGuider",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Mokou_BambooGuider\\Mokou_BambooGuiderBattleChar.png",
+        "offsetMax": {
+            "x": 586.965332,
+            "y": 332.334747
+        },
+        "offsetMin": {
+            "x": -581.034668,
+            "y": -1238.66528
+        },
+        "pivot": {
+            "x": 0.4974612,
+            "y": 0.788456559
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

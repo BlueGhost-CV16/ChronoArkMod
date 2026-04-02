@@ -1,0 +1,18 @@
+{
+    "Queue_LettyWhiterock": {
+        "_gdeSchema": "EnemyQueue",
+        "CustomBGM": true,
+        "UseCustomPosition": true,
+        "Pos": [
+            {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ],
+        "CustomeFogTurn": 16,
+        "Enemys": [
+            "Boss_LettyWhiterock"
+        ]
+    }
+}

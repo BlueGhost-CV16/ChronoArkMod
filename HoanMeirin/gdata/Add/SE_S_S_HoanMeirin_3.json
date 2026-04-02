@@ -1,0 +1,11 @@
+{
+    "SE_S_S_HoanMeirin_3": {
+        "_gdeSchema": "SkillEffect",
+        "Buffs": [
+            "B_HoanMeirin_3_S"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

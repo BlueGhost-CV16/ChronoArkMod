@@ -1,0 +1,15 @@
+{
+    "B_Youmu_R_2_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Youmu.B_Youmu_R_2_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_R_2_S_Icon.png",
+        "Name": "持刀格挡",
+        "Description": "无法行动。"
+    }
+}

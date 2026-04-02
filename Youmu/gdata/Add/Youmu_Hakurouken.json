@@ -1,0 +1,10 @@
+{
+    "Youmu_Hakurouken": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Legendary",
+        "name": "白楼剑",
+        "image": "Assets/Images/Item/Youmu_Hakurouken_image.png",
+        "Description": "造成的伤害+3。\n造成非痛苦伤害时，给予敌人防御力-4%(<sprite=0>100%)的破甲减益，持续3回合，最多叠加5层。\n\n<color=#919191>可以斩断对方的迷惘，对幽灵使用会成佛；对人使用一说锋利度较差会有点痛，一说可以斩断活着的人类。</color>",
+        "Equip_Script": "Youmu.Youmu_Hakurouken"
+    }
+}

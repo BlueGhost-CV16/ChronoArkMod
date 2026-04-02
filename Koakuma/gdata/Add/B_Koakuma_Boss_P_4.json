@@ -1,0 +1,17 @@
+{
+    "B_Koakuma_Boss_P_4": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Boss_P_4",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "磷灰石的怠惰现象",
+        "Description": "抽取技能时，如果该增益的层数等于3层，则丢弃抽取的技能并解除此增益（视为通过交换丢弃）。\n\n<color=#919191>发着怠惰绿光的磷灰石。\n<i>你所经历的平平无奇的日常，可能是别人梦寐以求的每一天。</i></color>",
+        "LifeTime": 0,
+        "MaxStack": 3,
+        "Icon": "B_Koakuma_P_4_1\\B_Koakuma_P_4_1_Icon.png"
+    }
+}

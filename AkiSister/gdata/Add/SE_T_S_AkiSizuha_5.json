@@ -1,0 +1,13 @@
+{
+    "SE_T_S_AkiSizuha_5": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 80,
+        "Buffs": [
+            "B_AkiSizuha_5_T"
+        ],
+        "BuffPlusTagPer": [
+            20
+        ]
+    }
+}

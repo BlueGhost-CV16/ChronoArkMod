@@ -1,0 +1,15 @@
+{
+    "B_Youmu_Soul": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Youmu_Soul",
+        "BuffTag": "Debuff",
+        "Name": "引导攻击",
+        "Description": "受到来自妖梦的伤害时，伤害增加&a。",
+        "MaxStack": 5,
+        "LifeTime": 3,
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_Soul_Icon.png",
+        "Debuff": true,
+        "TagPer": 100,
+        "Hide": false
+    }
+}

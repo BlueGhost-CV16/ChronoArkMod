@@ -1,0 +1,10 @@
+{
+    "B_HoanMeirin_DragonStar_1_S": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_DragonStar_1_S",
+        "BuffTag": "null",
+        "Name": "龙星-攻击！",
+        "Description": "下一个自身使用的攻击技能伤害量增加50%。\n触发后解除。",
+        "Icon": "B_HoanMeirin_DragonStar_1_S\\B_HoanMeirin_DragonStar_1_S_Icon.png"
+    }
+}

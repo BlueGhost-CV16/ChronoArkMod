@@ -1,0 +1,41 @@
+{
+    "S_AkiMinoriko_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "all_ally",
+        "NotCount": true,
+        "Name": "秋符「秋日的誓还」",
+        "Description": "为手中最下面的技能添加<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>。\r\n若目标技能已附带<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>则向上顺延。",
+        "User": "AkiMinoriko",
+        "UseAp": 1,
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Effect_Target": "SE_T_S_AkiMinoriko_4",
+        "SKillExtendedItem": [
+            "SE_AkiMinoriko_P"
+        ],
+        "PlusSkillView": "S_AkiMinoriko_P",
+        "Image_0": "S_AkiMinoriko_4\\S_AkiMinoriko_4_Image_0.png",
+        "Image_1": "S_AkiMinoriko_4\\S_AkiMinoriko_4_Image_1.png",
+        "Image_2": "S_AkiMinoriko_4\\S_AkiMinoriko_4_Image_2.png",
+        "SkillExtended": [
+            "AkiSister.S_AkiMinoriko_4"
+        ],
+        "PlusKeyWords": [
+            "EX_AkiMinoriko_Potatoes"
+        ]
+    }
+}

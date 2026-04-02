@@ -1,0 +1,11 @@
+{
+    "S_Operator_Turbulence_Ex": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "Name": "成为光",
+        "Description": "觉醒并击败操纵者，获得本场战斗的胜利。",
+        "Image_0": "S_Operator_Turbulence_Ex/S_Operator_Turbulence_Ex_Image_0.png"
+    }
+}

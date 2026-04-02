@@ -1,0 +1,32 @@
+{
+    "S_Koakuma_7_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/Boss/BombClown_1",
+        "Rare": false,
+        "Target": "all_enemy",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "魔法「杰克爆弹」",
+        "Description": "",
+        "User": "",
+        "PlusKeyWords": [
+            "Koakuma_Magic"
+        ],
+        "Effect_Target": "SE_T_S_Koakuma_7",
+        "UseAp": 0,
+        "Counting": 0
+    }
+}

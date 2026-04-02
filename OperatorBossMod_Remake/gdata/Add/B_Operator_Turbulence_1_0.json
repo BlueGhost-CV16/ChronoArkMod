@@ -1,0 +1,9 @@
+{
+    "B_Operator_Turbulence_1_0": {
+        "_gdeSchema": "Buff",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_Turbulence_1_0",
+        "BuffTag": "null",
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7_buff (4)",
+        "Name": "攻击力上升"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "LettyWhiterockGift": {
+        "_gdeSchema": "Item_Passive",
+        "name": "寒气结晶",
+        "image": "Item\\LettyWhiterockGift_image.png",
+        "NoDrop": true,
+        "LastAreaNoDrop": true,
+        "LastBattleNoDrop": true,
+        "Description": "回合开始时，给予所有敌人1层[<color=#FFFAFA>寒气</color>]。\n受到攻击后，给予攻击者1层[<color=#FFFAFA>寒气</color>]。\n受到带有寒气的敌人攻击时，敌人每拥有1层[<color=#FFFAFA>寒气</color>]，受到的伤害降低9.9%。\n该遗物施加的[<color=#FFFAFA>寒气</color>]的持续时间延长1回合。",
+        "passive_script": "CirnoAndDaiyousei.LettyWhiterockGift"
+    }
+}

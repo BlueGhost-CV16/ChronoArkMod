@@ -1,0 +1,10 @@
+{
+    "SE_Komachi_1": {
+        "_gdeSchema": "SkillExtended",
+        "Name": "<color=#FF1493>距离0~5</color>：抽取1个技能；<color=#FF1493>距离6~10</color>：恢复1点法力值。",
+        "Drop": true,
+        "EnforceString": "",
+        "NeedCharacter": "Komachi",
+        "ClassName": "Komachi.SE_Komachi_1"
+    }
+}

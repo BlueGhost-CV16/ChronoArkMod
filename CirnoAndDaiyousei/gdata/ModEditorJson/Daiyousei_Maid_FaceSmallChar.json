@@ -1,0 +1,23 @@
+{
+    "myKey": "Daiyousei_Maid",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "Daiyousei_Maid\\Daiyousei_MaidFaceSmallChar.png",
+        "offsetMax": {
+            "x": 128.274353,
+            "y": 102.608818
+        },
+        "offsetMin": {
+            "x": -182.186279,
+            "y": -350.042755
+        },
+        "pivot": {
+            "x": 0.5802804,
+            "y": 0.760967255
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

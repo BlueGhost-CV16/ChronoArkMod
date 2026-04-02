@@ -1,0 +1,38 @@
+{
+    "S_HoanMeirin_6": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "self",
+        "IgnoreTaunt": false,
+        "Name": "幻符「华想梦葛」",
+        "Description": "该技能使用后陷入<color=#D1EEEE>沉睡</color>。\n<color=#EE3B3B>蓄势</color>：可以在<color=#D1EEEE>沉睡</color>状态下使用，如若此做，延长自身的<color=#D1EEEE>沉睡</color>1回合。额外获得一层[梦乡]。",
+        "Effect_Target": "SE_T_S_HoanMeirin_6",
+        "Fatal": false,
+        "Effect_Self": "null",
+        "Image_0": "S_HoanMeirin_6\\S_HoanMeirin_6_Image_0.png",
+        "Image_1": "S_HoanMeirin_6\\S_HoanMeirin_6_Image_1.png",
+        "Image_2": "S_HoanMeirin_6\\S_HoanMeirin_6_Image_2.png",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "UseAp": 2,
+        "User": "HoanMeirin",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_6"
+        ],
+        "PlusKeyWords": [
+            "Charged"
+        ]
+    }
+}

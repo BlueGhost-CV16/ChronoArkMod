@@ -1,0 +1,24 @@
+{
+    "Enemy_Yuyuko_Ghost": {
+        "_gdeSchema": "Enemy",
+        "hit": 85,
+        "Skills": [
+            "S_Yuyuko_Ghost_0"
+        ],
+        "name": "幽灵",
+        "maxhp": 18,
+        "atk": 5,
+        "dodge": -5,
+        "spd": 1,
+        "AI": "Youmu.Enemy_Yuyuko_Ghost",
+        "BattleObject": "Assets/Images/Enemy_Yuyuko_Ghost/GhostBattleObject.prefab",
+        "CollactionSprite_Cover": "Assets/Images/Enemy_Yuyuko_Ghost/Enemy_Yuyuko_GhostCollactionSprite_Cover.png",
+        "Face": "Assets/Images/Enemy_Yuyuko_Ghost/Enemy_Yuyuko_GhostFace.prefab",
+        "SubName": "幽灵",
+        "EnemyStory": "",
+        "cri": -10,
+        "Passives": [
+            "B_Yuyuko_Ghost"
+        ]
+    }
+}

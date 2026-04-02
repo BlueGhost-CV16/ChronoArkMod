@@ -1,0 +1,12 @@
+{
+    "B_Youmu_P_0": {
+        "_gdeSchema": "Buff",
+        "IsFieldBuff": false,
+        "ClassName": "Youmu.B_Youmu_P_0",
+        "BuffTag": "null",
+        "Name": "符卡能量",
+        "Description": "叠加到4层时，解除该增益并获得1层符卡层数。",
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_P_0_Icon.png",
+        "MaxStack": 4
+    }
+}

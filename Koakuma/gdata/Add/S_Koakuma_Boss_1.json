@@ -1,0 +1,29 @@
+{
+    "S_Koakuma_Boss_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/S_TheLight_2",
+        "Rare": false,
+        "Target": "all_enemy",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "魔符「焰源地狱魔女」",
+        "Description": "",
+        "Effect_Target": "SE_T_S_Koakuma_Boss_1",
+        "Image_0": "S_Koakuma_Boss_1\\S_Koakuma_Boss_1_Image_0.png",
+        "Image_1": "S_Koakuma_Boss_1\\S_Koakuma_Boss_1_Image_1.png",
+        "Image_2": "S_Koakuma_Boss_1\\S_Koakuma_Boss_1_Image_2.png"
+    }
+}

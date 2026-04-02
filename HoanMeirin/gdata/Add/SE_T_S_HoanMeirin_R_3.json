@@ -1,0 +1,14 @@
+{
+    "SE_T_S_HoanMeirin_R_3": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 120,
+        "DMG_Per": 160,
+        "DMG_Base": 0,
+        "HEAL_MaxHpPer": 0,
+        "HEAL_Per": 0,
+        "HEAL_Base": 0,
+        "CRI": 10,
+        "ForceHeal": false,
+        "ChainHeal": false
+    }
+}

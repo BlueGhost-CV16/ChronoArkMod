@@ -1,0 +1,15 @@
+{
+    "B_Kaguya_S_6": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Mokou.B_Kaguya_S_6",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "「永夜归返」",
+        "Description": "本阶段内，辉夜会在接下来的5回合内发出强大的攻击并在发出最后一次攻击的回合结束时死亡。<color=#red>\n本阶段内，我方不会因为团灭而失败。</color>\n如果每回合结束时没有造成角色死亡，获得额外的奖励。\n如果完成了辉夜的难题，回合开始时获得相对应的露西的帮助。\n成功完成的回合数：&a\n辉夜会在每回合开始时恢复全部生命值。辉夜失去生命值时，生成相当于其失去的生命值20%的防护墙。",
+        "Icon": "Assets/Images/Buff/Kaguya/B_Kaguya_S_6_Icon.png"
+    }
+}

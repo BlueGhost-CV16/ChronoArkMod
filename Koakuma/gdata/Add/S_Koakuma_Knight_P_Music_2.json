@@ -1,0 +1,38 @@
+{
+    "S_Koakuma_Knight_P_Music_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "all_ally",
+        "Name": "红魔「悲怆第∅乐章」",
+        "Description": "每指向1个「亡灵之书」，恢复1点法力值。",
+        "UseAp": 2,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_Music_2"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_Music"
+        ],
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_Music_2",
+        "Effect_Self": "SE_S_S_Koakuma_Knight_P_Music_2",
+        "Image_0": "S_Koakuma_Knight_P_Music_2\\S_Koakuma_Knight_P_Music_2_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_Music_2\\S_Koakuma_Knight_P_Music_2_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_Music_2\\S_Koakuma_Knight_P_Music_2_Image_2.png"
+    }
+}

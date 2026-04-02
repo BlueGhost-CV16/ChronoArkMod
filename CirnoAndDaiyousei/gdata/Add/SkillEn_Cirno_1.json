@@ -1,0 +1,12 @@
+{
+    "SkillEn_Cirno_1": {
+        "_gdeSchema": "SkillExtended",
+        "Drop": true,
+        "EnforceString": "",
+        "NeedCharacter": "Cirno",
+        "Name": "该技能可在无法行动状态下使用。使用时进行1次<color=#6A5ACD>探底</color>。",
+        "ClassName": "CirnoAndDaiyousei.SkillEn_Cirno_1",
+        "AlwaysParticle": false,
+        "IsOnesInit": false
+    }
+}

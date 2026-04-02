@@ -1,0 +1,14 @@
+{
+    "B_Daiyousei_Lunatic": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_Lunatic",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_Daiyousei_Lunatic\\B_Daiyousei_Lunatic_Icon.png",
+        "Name": "愤怒的妖精们！"
+    }
+}

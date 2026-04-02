@@ -1,0 +1,23 @@
+{
+    "myKey": "HoanMeirin",
+    "myField": "FaceOriginChar",
+    "myValues": {
+        "path": "HoanMeirin\\HoanMeirinFaceOriginChar.png",
+        "offsetMax": {
+            "x": 423.8604,
+            "y": 235.257935
+        },
+        "offsetMin": {
+            "x": -576.07135,
+            "y": -1179.26282
+        },
+        "pivot": {
+            "x": 0.574710548,
+            "y": 0.8298844
+        }
+    },
+    "MyChangeType": "FaceOriginChar",
+    "myKeys": [
+        
+    ]
+}

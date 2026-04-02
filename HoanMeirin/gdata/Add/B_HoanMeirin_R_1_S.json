@@ -1,0 +1,10 @@
+{
+    "B_HoanMeirin_R_1_S": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_R_1_S",
+        "BuffTag": "null",
+        "Name": "猛虎内劲",
+        "Description": "每回合开始时，获得1层虎劲。",
+        "Icon": "B_HoanMeirin_R_1_S\\B_HoanMeirin_R_1_S_Icon.png"
+    }
+}

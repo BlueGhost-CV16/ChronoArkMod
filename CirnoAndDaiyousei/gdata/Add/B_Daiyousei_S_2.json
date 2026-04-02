@@ -1,0 +1,15 @@
+{
+    "B_Daiyousei_S_2": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_S_2",
+        "BuffTag": "null",
+        "Name": "种子萌发",
+        "Icon": "B_Daiyousei_S_2\\B_Daiyousei_S_2_Icon.png",
+        "Description": "回合开始时，优先抽取自己的一个治疗技能，然后解除该增益。",
+        "IsFieldBuff": true,
+        "Hide": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

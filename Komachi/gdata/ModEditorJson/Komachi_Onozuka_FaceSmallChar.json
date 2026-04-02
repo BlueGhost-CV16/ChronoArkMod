@@ -1,0 +1,23 @@
+{
+    "myKey": "Komachi_Onozuka",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "Komachi_Onozuka\\Komachi_OnozukaFaceSmallChar.png",
+        "offsetMax": {
+            "x": 532.4238,
+            "y": 204.577942
+        },
+        "offsetMin": {
+            "x": -560.475464,
+            "y": -855.24176
+        },
+        "pivot": {
+            "x": 0.5109743,
+            "y": 0.80169487
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

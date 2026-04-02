@@ -1,0 +1,34 @@
+{
+    "S_Cirno_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/ST4/Guard_2_0",
+        "Rare": false,
+        "Target": "all_onetarget",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": true,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "冰块「Cold Sprinkler」",
+        "Description": "如果该技能指向的目标是友军，恢复1点法力值，<color=#6A5ACD>探底</color>一次，并<color=#00BFFF>冻结</color>选择的技能的拥有者。",
+        "Effect_Target": "SE_T_S_Cirno_2",
+        "Image_0": "S_Cirno_2\\S_Cirno_2_Image_0.png",
+        "Image_1": "S_Cirno_2\\S_Cirno_2_Image_1.png",
+        "Image_2": "S_Cirno_2\\S_Cirno_2_Image_2.png",
+        "UseAp": 2,
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Cirno_2"
+        ],
+        "User": "Cirno"
+    }
+}

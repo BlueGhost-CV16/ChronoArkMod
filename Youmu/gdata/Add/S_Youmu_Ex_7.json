@@ -1,0 +1,38 @@
+{
+    "S_Youmu_Ex_7": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Ilya/Ilya_5",
+        "Target": "enemy",
+        "NotCount": true,
+        "IgnoreTaunt": true,
+        "Name": "转生剑「圆心流转斩」",
+        "Description": "<color=#4D5AAF>符卡消耗：3</color>\n重复释放该技能5次。\n重复释放完后如果目标仍未死亡，才会对目标施加保护结界干扰减益。",
+        "UseAp": 2,
+        "Effect_Target": "SE_T_S_Youmu_Ex_7",
+        "SkillExtended": [
+            "Youmu.S_Youmu_Ex_7"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "User": "",
+        "Image_0": "Assets/Images/Skill/S_Youmu_Ex_7/S_Youmu_Ex_7_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_Ex_7/S_Youmu_Ex_7_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_Ex_7/S_Youmu_Ex_7_Image_2.png",
+        "PlusKeyWords": [
+            "SC_Cost",
+            "SC"
+        ]
+    }
+}

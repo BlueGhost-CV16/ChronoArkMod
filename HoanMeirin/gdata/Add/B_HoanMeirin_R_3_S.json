@@ -1,0 +1,16 @@
+{
+    "B_HoanMeirin_R_3_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "HoanMeirin.B_HoanMeirin_R_3_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "符卡使用中",
+        "Icon": "B_HoanMeirin_R_3_S\\B_HoanMeirin_R_3_S_Icon.png",
+        "Description": "无法行动。",
+        "LifeTime": 1
+    }
+}

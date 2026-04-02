@@ -1,0 +1,23 @@
+{
+    "myKey": "AkiSizuha_God",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "AkiSizuha_God\\AkiSizuha_GodFaceSmallChar.png",
+        "offsetMax": {
+            "x": 366.576355,
+            "y": 122.188484
+        },
+        "offsetMin": {
+            "x": -420.2005,
+            "y": -704.257751
+        },
+        "pivot": {
+            "x": 0.531495631,
+            "y": 0.845388353
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

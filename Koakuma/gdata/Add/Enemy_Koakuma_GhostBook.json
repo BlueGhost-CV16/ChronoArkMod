@@ -1,0 +1,34 @@
+{
+    "Enemy_Koakuma_GhostBook": {
+        "_gdeSchema": "Enemy",
+        "hit": 107,
+        "Passives": [
+            "B_Koakuma_GhostBook_P"
+        ],
+        "Skills": [
+            "S_Koakuma_Boss_P_0",
+            "S_Koakuma_Boss_P_1",
+            "S_Koakuma_Boss_P_2",
+            "S_Koakuma_Boss_P_3",
+            "S_Koakuma_Boss_P_4",
+            "S_Koakuma_Boss_P_5",
+            "S_Koakuma_Boss_P_6",
+            "S_Koakuma_Boss_P_7",
+            "S_Koakuma_Boss_P_8",
+            "S_Koakuma_Boss_P_9",
+            "S_Koakuma_Boss_P_10",
+            "S_Koakuma_Boss_P_11",
+            "S_Koakuma_Boss_P_12"
+        ],
+        "name": "怨灵之书",
+        "maxhp": 277,
+        "atk": 10,
+        "reg": 14,
+        "def": 7,
+        "dodge": 7,
+        "RES_CC": 17,
+        "RES_DEBUFF": 17,
+        "RES_DOT": 17,
+        "cri": 7
+    }
+}

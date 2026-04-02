@@ -1,0 +1,11 @@
+{
+    "B_Cirno_S_6": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_S_6",
+        "BuffTag": "null",
+        "Name": "冻伤疗法",
+        "LifeTime": 2,
+        "Icon": "B_Cirno_S_6\\B_Cirno_S_6_Icon.png",
+        "Description": ""
+    }
+}

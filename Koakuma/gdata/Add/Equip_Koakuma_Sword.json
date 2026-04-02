@@ -1,0 +1,10 @@
+{
+    "Equip_Koakuma_Sword": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Legendary",
+        "name": "绯月之下的恶魔之剑",
+        "Description": "其他友军使用固定技能时，自身获得1点<color=#ED8B9A>魔力</color>。\n每当敌人瞄准其他友军时，<color=#ED8B9A>魔力2</color>：<b>抢先在敌人行动前</b>，对其释放“剑技「迅捷剑技」”<color=#FF7A33>（攻击力的77%）</color>。\n该装备的属性会增加相当于装备者<color=#ED8B9A>魔力</color>的数值。",
+        "image": "Item\\Equip_Koakuma_Sword_image.png",
+        "Equip_Script": "Koakuma.Equip_Koakuma_Sword"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "B_Yuyuko_Lunatic": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Yuyuko_Lunatic",
+        "BuffTag": "null",
+        "Name": "Lunatic难度",
+        "Icon": "Assets/Images/Buff/Yuyuko/B_Yuyuko_Lunatic_Icon.png",
+        "Description": "部分符卡受到强化。"
+    }
+}

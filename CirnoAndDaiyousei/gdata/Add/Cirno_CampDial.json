@@ -1,0 +1,229 @@
+{
+    "CampDial_Cirno_Hein": {
+        "CharA": "Cirno",
+        "CharB": "Hein",
+        "Dialogues": [
+            "[B]我可是调查员中最强大的！",
+            "[A]最强大的当然是我！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Joey": {
+        "CharA": "Cirno",
+        "CharB": "Joey",
+        "Dialogues": [
+            "[A]这个饮料好甜耶！你能再给我一瓶吗~",
+            "[B]这是药水！不是什么饮料！",
+            "[A]好喝的东西就是饮料嘛~"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Sizz": {
+        "CharA": "Cirno",
+        "CharB": "Sizz",
+        "Dialogues": [
+            "[A]好可爱的人偶~我要把它冻住！",
+            "[B]为什么啊！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Miss": {
+        "CharA": "Cirno",
+        "CharB": "MissChain",
+        "Dialogues": [
+            "[B]琪露诺，靠过来~让我抱抱你~",
+            "[A]哇，好热！要融化了……"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Azar": {
+        "CharA": "Cirno",
+        "CharB": "Azar",
+        "Dialogues": [
+            "[A]来玩吧~我们来捉迷藏怎么样~",
+            "[B]（不是很想搭理她的样子）"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Lian": {
+        "CharA": "Cirno",
+        "CharB": "Lian",
+        "Dialogues": [
+            "[A]我可是妖精中最强的！",
+            "[B]所谓的最强可不只是说说而已啊。",
+            "[B]你距离你说的最强，还差得远呢。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Iron": {
+        "CharA": "Cirno",
+        "CharB": "Prime",
+        "Dialogues": [
+            "[B]每个人都会有要守护的人。",
+            "[B]你也不例外。",
+            "[A]我每天自由自在地生活就很满足了呢。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Charon": {
+        "CharA": "Cirno",
+        "CharB": "ShadowPriest",
+        "Dialogues": [
+            "[B]灵魂也是可以被冻住的吗？",
+            "[A]看不见的东西我冻不了啦。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_SilverStein": {
+        "CharA": "Cirno",
+        "CharB": "SilverStein",
+        "Dialogues": [
+            "[B]我的手榴弹是不是不小心砸到人了呢……"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Huz": {
+        "CharA": "Cirno",
+        "CharB": "Queen",
+        "Dialogues": [
+            "[A]哇，我不要被抽！我怕疼。",
+            "[B]……我会尽量下手轻一点的。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Narhan": {
+        "CharA": "Cirno",
+        "CharB": "Control",
+        "Dialogues": [
+            "[B]能够无忧无虑地生活，真好啊。",
+            "[A]来玩吧来玩吧！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Johan": {
+        "CharA": "Cirno",
+        "CharB": "Mement",
+        "Dialogues": [
+            "[B]你见过我的爱人爱丽丝吗？",
+            "[A]爱丽丝吗？我和她打过一架耶，她的人偶好强的。",
+            "[B]……嗯？"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Ilya": {
+        "CharA": "Cirno",
+        "CharB": "Ilya",
+        "Dialogues": [
+            "[B]好冰的冷气，你的能力好像比我要强啊。",
+            "[A]当然了！因为我是最强的啊！",
+            "[B]真好啊，这么自信……"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Leryn": {
+        "CharA": "Cirno",
+        "CharB": "Leryn",
+        "Dialogues": [
+            "[B]过来过来，我来教你数学怎么样？",
+            "[A]数学的话，慧音老师教过我，我会！",
+            "[B]那我考考你，1+1等于几啊？",
+            "[A]当然是⑨啦！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Momori": {
+        "CharA": "Cirno",
+        "CharB": "Momori",
+        "Dialogues": [
+            "[B]欸~☆要不要加入我的桃梨团啊？里面有很多好玩的人哦~☆",
+            "[A]真的吗真的吗！我要加入！",
+            "[B]好耶☆我们来玩吧！☆",
+            "[A]好☆"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Daiyousei": {
+        "CharA": "Cirno",
+        "CharB": "Daiyousei",
+        "Dialogues": [
+            "[A]出发！今天要去哪里搞恶作剧呢！",
+            "[B]这不好吧，琪露诺，等下又要被骂了……"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Patchouli": {
+        "CharA": "Cirno",
+        "CharB": "Patchouli",
+        "Dialogues": [
+            "[A]你的周围，好多超自然现象啊。",
+            "[B]你想要的话，我也可以把你变为超自然现象哦。"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_RemiliaScarlet": {
+        "CharA": "Cirno",
+        "CharB": "RemiliaScarlet",
+        "Dialogues": [
+            "[A]不觉得多余的动作太多了么—？ 嘿嘿",
+            "[B]妖精什么的真是令人火大呢"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_FlandreScarlet": {
+        "CharA": "Cirno",
+        "CharB": "FlandreScarlet",
+        "Dialogues": [
+            "[B]妖精什么的不会被破坏掉，真是最好的朋友了呢。",
+            "[A]你不要靠近我啊！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_IzayoiSakuya": {
+        "CharA": "Cirno",
+        "CharB": "IzayoiSakuya",
+        "Dialogues": [
+            "[B]把我们家的花园弄得一团糟的就是你吧。",
+            "[B]作为补偿，要不要让你来收拾残局呢。",
+            "[A]我才不要在你家打工呢！"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Reisen": {
+        "CharA": "Cirno",
+        "CharB": "Reisen",
+        "Dialogues": [
+            "[A]哎呀？兔子的话夏天不是会变茶色么？",
+            "[B]你也想变成水吗？"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Mokou": {
+        "CharA": "Cirno",
+        "CharB": "Mokou",
+        "Dialogues": [
+            "[B]你这个散发着热气的家伙，不要靠近我啊",
+            "[A]你才是，散发着冷气的家伙，别靠近我"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_Youmu": {
+        "CharA": "Cirno",
+        "CharB": "Youmu",
+        "Dialogues": [
+            "[B]冰要是胡乱使劲的话就会碎裂，想干净地斩断很难呢。",
+            "[A]和幽灵还是相处不来……"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    },
+    "CampDial_Cirno_TouhouAlice": {
+        "CharA": "Cirno",
+        "CharB": "TouhouAlice",
+        "Dialogues": [
+            "[A]你的人偶都是有心的",
+            "[A]这样妖精可没法钻进去！",
+            "[B]把你和人偶们混在一起的话",
+            "[B]谁都不会注意到的吧……"
+        ],
+        "_gdeSchema": "SimpleCampDialogue"
+    }
+}

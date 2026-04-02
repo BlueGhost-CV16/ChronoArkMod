@@ -1,0 +1,17 @@
+{
+    "Cirno_Fumo": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "Cirno",
+        "_gdeType_Character": "Character",
+        "_gdeType_SkinName": "String",
+        "SkinName": "Fumo-琪露诺",
+        "SkinDesc": "Fumo?Fumo……Fumo!",
+        "FaceSprite": "Cirno_Fumo\\Cirno_FumoBattleFace.png",
+        "CampSD": [
+            "Cirno_Fumo\\Cirno_FumoCampSD0.png",
+            "Cirno_Fumo\\Cirno_FumoCampSD1.png",
+            "Cirno_Fumo\\Cirno_FumoCampSD2.png",
+            "Cirno_Fumo\\Cirno_FumoCampSD3.png"
+        ]
+    }
+}

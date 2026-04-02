@@ -1,0 +1,17 @@
+{
+    "B_Koakuma_Boss_7": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Boss_7",
+        "BuffTag": "Debuff",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "造成伤害后，对&a以伤害量的15%进行治疗。\n回合结束时解除。",
+        "Name": "恶魔的代偿",
+        "Debuff": true,
+        "TagPer": 120,
+        "Icon": "B_Koakuma_Boss_7\\B_Koakuma_Boss_7_Icon.png"
+    }
+}

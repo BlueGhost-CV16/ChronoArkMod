@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <AssemblyName>HoanMeirin2025527123544</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <ReferencePath>E:/SteamLibrary/steamapps/common/Chrono Ark/ChronoArk_Data/Managed</ReferencePath>
+    <ProjectGuid>{1B780F15-B1B5-4B35-A378-F41F22109053}</ProjectGuid>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp-firstpass">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Beardy.BeardsGridLayoutGroup.Runtime">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DOTween">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Mono.Security">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="mscorlib">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="netstandard">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="NLog">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="RestSharp">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="spine-unity-examples">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="spine-unity">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="StovePCSDK.NET">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Configuration">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Configuration.Install">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.StackTrace">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.EnterpriseServices">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Globalization.Extensions">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IdentityModel">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IdentityModel.Selectors">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression.FileSystem">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Messaging">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Http">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Numerics">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.DurableInstancing">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Xml">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Discovery">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Internals">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Transactions">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.ApplicationServices">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Services">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xaml">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XPath.XDocument">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Common.Runtime">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.SpriteShape.Runtime">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Addressables">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Analytics.DataPrivacy">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Analytics.StandardEvents">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.InternalAPIEngineBridge.001">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.MemoryProfiler">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Postprocessing.Runtime">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.ResourceManager">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.ScriptableBuildPipeline">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AccessibilityModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AIModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ARModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.BaselibModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ClothModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ClusterInputModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ClusterRendererModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CrashReportingModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.FileSystemHttpModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GameCenterModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GridModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.HotReloadModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.LocalizationModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.Networking">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PerformanceReportingModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ProfilerModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.Purchasing">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ScreenCaptureModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SharedInternalsModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpatialTracking">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteMaskModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteShapeModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.StreamingModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.StyleSheetsModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SubstanceModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainPhysicsModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TilemapModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.Timeline">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TimelineModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TLSModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIElementsModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UmbraModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UNETModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityAnalyticsModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityConnectModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityTestProtocolModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAssetBundleModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAudioModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestTextureModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestWWWModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VehiclesModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VFXModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VideoModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VRModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.WindModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.XRModule">
+      <Private>False</Private>
+    </Reference>
+    <!-- Extra Reference Start-->
+    <Reference Include="0Harmony">
+      <HintPath>..\..\HoanMeirin\Assemblies\0Harmony.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Cecil">
+      <HintPath>..\..\HoanMeirin\Assemblies\Mono.Cecil.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Cecil.Mdb">
+      <HintPath>..\..\HoanMeirin\Assemblies\Mono.Cecil.Mdb.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Cecil.Pdb">
+      <HintPath>..\..\HoanMeirin\Assemblies\Mono.Cecil.Pdb.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Cecil.Rocks">
+      <HintPath>..\..\HoanMeirin\Assemblies\Mono.Cecil.Rocks.dll</HintPath>
+    </Reference>
+    <Reference Include="MonoMod.RuntimeDetour">
+      <HintPath>..\..\HoanMeirin\Assemblies\MonoMod.RuntimeDetour.dll</HintPath>
+    </Reference>
+    <Reference Include="MonoMod.Utils">
+      <HintPath>..\..\HoanMeirin\Assemblies\MonoMod.Utils.dll</HintPath>
+    </Reference>
+<!-- Extra Reference End-->
+  </ItemGroup>
+    <!-- Compile ItemGroup Start-->
+  <ItemGroup>
+    <Compile Include="HoanMeirin_ModDefinition.cs" />
+    <Compile Include="HoanMeirin_ModItemKeys.cs" />
+    <Compile Include="HoanMeirin_Plugin.cs" />
+    <Compile Include="HoanMeirin_WeaponPlugin.cs" />
+    <Compile Include="Buff\B_HoanMeirin_0_S.cs" />
+    <Compile Include="Buff\B_HoanMeirin_0_T.cs" />
+    <Compile Include="Buff\B_HoanMeirin_10_S.cs" />
+    <Compile Include="Buff\B_HoanMeirin_10_T.cs" />
+    <Compile Include="Buff\B_HoanMeirin_3_S.cs" />
+    <Compile Include="Buff\B_HoanMeirin_5_T.cs" />
+    <Compile Include="Buff\B_HoanMeirin_6_0_T.cs" />
+    <Compile Include="Buff\B_HoanMeirin_6_S.cs" />
+    <Compile Include="Buff\B_HoanMeirin_6_T.cs" />
+    <Compile Include="Buff\B_HoanMeirin_7_0_T.cs" />
+    <Compile Include="Buff\B_HoanMeirin_8_S.cs" />
+    <Compile Include="Buff\B_HoanMeirin_9_S.cs" />
+    <Compile Include="Buff\B_HoanMeirin_9_T.cs" />
+    <Compile Include="Buff\B_HoanMeirin_DragonStar_0_S.cs" />
+    <Compile Include="Buff\B_HoanMeirin_DragonStar_1_S.cs" />
+    <Compile Include="Buff\B_HoanMeirin_Knife.cs" />
+    <Compile Include="Buff\B_HoanMeirin_Knife_0.cs" />
+    <Compile Include="Buff\B_HoanMeirin_Komachi.cs" />
+    <Compile Include="Buff\B_HoanMeirin_P.cs" />
+    <Compile Include="Buff\B_HoanMeirin_R_1_S.cs" />
+    <Compile Include="Buff\B_HoanMeirin_R_2_0_S.cs" />
+    <Compile Include="Buff\B_HoanMeirin_R_2_S.cs" />
+    <Compile Include="Buff\B_HoanMeirin_R_3_0_S.cs" />
+    <Compile Include="Buff\B_HoanMeirin_R_3_S.cs" />
+    <Compile Include="Character\P_HoanMeirin.cs" />
+    <Compile Include="EX_ability\BV_HoanMeirin_EX.cs" />
+    <Compile Include="EX_ability\CustomMethods.cs" />
+    <Compile Include="Item_Equip\HoanMeirin_DragonStar.cs" />
+    <Compile Include="Item_Equip\HoanMeirin_DragonStarKnife.cs" />
+    <Compile Include="Item_Equip\HoanMeirin_DragonStarKnife_0.cs" />
+    <Compile Include="obj\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs" />
+    <Compile Include="Skill\Skill_Extended_HoanMeirin.cs" />
+    <Compile Include="Skill\S_HoanMeirin_0.cs" />
+    <Compile Include="Skill\S_HoanMeirin_1.cs" />
+    <Compile Include="Skill\S_HoanMeirin_10.cs" />
+    <Compile Include="Skill\S_HoanMeirin_2.cs" />
+    <Compile Include="Skill\S_HoanMeirin_3.cs" />
+    <Compile Include="Skill\S_HoanMeirin_4.cs" />
+    <Compile Include="Skill\S_HoanMeirin_5.cs" />
+    <Compile Include="Skill\S_HoanMeirin_6.cs" />
+    <Compile Include="Skill\S_HoanMeirin_7.cs" />
+    <Compile Include="Skill\S_HoanMeirin_8.cs" />
+    <Compile Include="Skill\S_HoanMeirin_9.cs" />
+    <Compile Include="Skill\S_HoanMeirin_Ex_10.cs" />
+    <Compile Include="Skill\S_HoanMeirin_Ex_1_0.cs" />
+    <Compile Include="Skill\S_HoanMeirin_Ex_1_1.cs" />
+    <Compile Include="Skill\S_HoanMeirin_Ex_4.cs" />
+    <Compile Include="Skill\S_HoanMeirin_Ex_7.cs" />
+    <Compile Include="Skill\S_HoanMeirin_Ex_8.cs" />
+    <Compile Include="Skill\S_HoanMeirin_Ex_R_2.cs" />
+    <Compile Include="Skill\S_HoanMeirin_Ex_R_3_0.cs" />
+    <Compile Include="Skill\S_HoanMeirin_Ex_R_3_1.cs" />
+    <Compile Include="Skill\S_HoanMeirin_Ex_R_3_2.cs" />
+    <Compile Include="Skill\S_HoanMeirin_Ex_R_3_3.cs" />
+    <Compile Include="Skill\S_HoanMeirin_LucyD.cs" />
+    <Compile Include="Skill\S_HoanMeirin_R_1.cs" />
+    <Compile Include="Skill\S_HoanMeirin_R_2.cs" />
+    <Compile Include="Skill\S_HoanMeirin_R_3.cs" />
+    <Compile Include="SkillExtended\SE_HoanMeirin_0.cs" />
+    <Compile Include="SkillExtended\SE_HoanMeirin_1.cs" />
+    <Compile Include="SkillExtended\SE_HoanMeirin_DragonStar_0_S.cs" />
+    <Compile Include="SkillExtended\SE_HoanMeirin_DragonStar_1_S.cs" />
+  </ItemGroup>
+  <!-- Compile ItemGroup End-->
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

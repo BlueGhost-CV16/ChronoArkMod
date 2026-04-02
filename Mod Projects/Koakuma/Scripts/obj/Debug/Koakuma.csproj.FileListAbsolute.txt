@@ -1,0 +1,23 @@
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\Koakuma\Scripts\obj\Debug\Koakuma.csproj.AssemblyReference.cache
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\Koakuma\Scripts\obj\Debug\Koakuma.csproj.CoreCompileInputs.cache
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\Koakuma\Scripts\obj\Debug\Koakuma2025323184640.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\Koakuma\Scripts\obj\Debug\Koakuma2025323184640.pdb
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\bin\Debug\Koakuma2026120220725.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\bin\Debug\Koakuma2026120220725.pdb
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\bin\Debug\0Harmony.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\bin\Debug\BasicMethods.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\bin\Debug\Mono.Cecil.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\bin\Debug\Mono.Cecil.Mdb.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\bin\Debug\Mono.Cecil.Pdb.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\bin\Debug\Mono.Cecil.Rocks.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\bin\Debug\MonoMod.RuntimeDetour.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\bin\Debug\MonoMod.Utils.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\bin\Debug\System.Core.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\bin\Debug\EOS.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\bin\Debug\DynamicEmitAPI.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\bin\Debug\EOS.xml
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\obj\Debug\Koakuma.csproj.AssemblyReference.cache
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\obj\Debug\Koakuma.csproj.CoreCompileInputs.cache
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\obj\Debug\Koakuma.csproj.Up2Date
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\obj\Debug\Koakuma2026120220725.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Koakuma\Scripts\obj\Debug\Koakuma2026120220725.pdb

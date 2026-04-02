@@ -1,0 +1,34 @@
+{
+    "S_HoanMeirin_Ex_8": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Target": "self",
+        "UseAp": 0,
+        "Name": "幻影连携",
+        "Description": "由自身重复释放最后一个出手的技能（不包括无法战斗的友方技能、露西技能、稀有技能与幻影连携）。\n<color=#EE3B3B>蓄势</color>：将该技能变为未<color=#EE3B3B>蓄势</color>状态，并变为幻影步法。",
+        "NoDrop": true,
+        "Effect_Target": "SE_T_S_HoanMeirin_Ex_8",
+        "Image_0": "S_HoanMeirin_Ex_8\\S_HoanMeirin_Ex_8_Image_0.png",
+        "Image_1": "S_HoanMeirin_Ex_8\\S_HoanMeirin_Ex_8_Image_1.png",
+        "Image_2": "S_HoanMeirin_Ex_8\\S_HoanMeirin_Ex_8_Image_2.png",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_Ex_8"
+        ],
+        "IgnoreTaunt": false,
+        "Fatal": false,
+        "NotCount": true,
+        "PlusSkillView": "S_HoanMeirin_8",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

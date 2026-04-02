@@ -1,0 +1,23 @@
+{
+    "myKey": "Komachi",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "Komachi\\KomachiFaceSmallChar.png",
+        "offsetMax": {
+            "x": 317.771149,
+            "y": 161.117981
+        },
+        "offsetMin": {
+            "x": -222.742462,
+            "y": -534.076355
+        },
+        "pivot": {
+            "x": 0.4083346,
+            "y": 0.760199845
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

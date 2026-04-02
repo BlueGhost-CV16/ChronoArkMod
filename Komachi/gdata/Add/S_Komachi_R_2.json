@@ -1,0 +1,32 @@
+{
+    "S_Komachi_R_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Rare": true,
+        "Target": "skill",
+        "Track": false,
+        "Name": "脱魂的仪式",
+        "Description": "抽取1个技能。\r\n本场战斗中，在计算<color=#FF1493>距离</color>时，被选择的技能及其同名的技能，可以不计入<color=#FF1493>距离</color>。",
+        "User": "Komachi",
+        "NotCount": true,
+        "SkillExtended": [
+            "Komachi.S_Komachi_R_2"
+        ],
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Image_0": "S_Komachi_R_2\\S_Komachi_R_2_Image_0.png",
+        "Image_1": "S_Komachi_R_2\\S_Komachi_R_2_Image_1.png",
+        "Image_2": "S_Komachi_R_2\\S_Komachi_R_2_Image_2.png"
+    }
+}

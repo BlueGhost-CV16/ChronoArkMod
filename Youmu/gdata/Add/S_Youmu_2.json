@@ -1,0 +1,40 @@
+{
+    "S_Youmu_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/slash4",
+        "Target": "self",
+        "NotCount": true,
+        "User": "Youmu",
+        "LucyPartyDraw": "",
+        "Name": "心抄斩",
+        "Description": "<color=#EfC0CB>符卡升级：2——樱花剑「闪闪散华」</color>\n使用后本回合内可再释放一次。",
+        "Effect_Target": "SE_T_S_Youmu_2",
+        "SkillExtended": [
+            "Youmu.S_Youmu_2"
+        ],
+        "Image_0": "Assets/Images/Skill/S_Youmu_2/S_Youmu_2_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_2/S_Youmu_2_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_2/S_Youmu_2_Image_2.png",
+        "UseAp": 1,
+        "NoDrop": false,
+        "PlusSkillView": "S_Youmu_Ex_2",
+        "Except": false,
+        "PlusKeyWords": [
+            "Card"
+        ],
+        "Basic": false,
+        "IgnoreTaunt": false,
+        "Track": false,
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoBasicSkill": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Effect_Self": "SE_S_S_Youmu_2"
+    }
+}

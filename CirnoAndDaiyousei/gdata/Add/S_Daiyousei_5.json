@@ -1,0 +1,35 @@
+{
+    "S_Daiyousei_5": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "ally",
+        "NotCount": false,
+        "Name": "无名「无名之实的成熟」",
+        "User": "Daiyousei",
+        "UseAp": 1,
+        "Image_0": "S_Daiyousei_5\\S_Daiyousei_5_Image_0.png",
+        "Image_1": "S_Daiyousei_5\\S_Daiyousei_5_Image_1.png",
+        "Image_2": "S_Daiyousei_5\\S_Daiyousei_5_Image_2.png",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Description": "本回合每消耗了1层“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”，重复释放1次（最多重复释放3次）。\n本回合消耗的“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”的层数为：&a",
+        "Effect_Target": "SE_T_S_Daiyousei_5",
+        "Effect_Self": "null",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Daiyousei_5"
+        ]
+    }
+}

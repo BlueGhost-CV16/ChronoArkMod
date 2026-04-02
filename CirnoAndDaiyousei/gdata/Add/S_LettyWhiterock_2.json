@@ -1,0 +1,20 @@
+{
+    "S_LettyWhiterock_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/Boss/Casino/CasinoNarhan_0",
+        "Target": "enemy_PlusRandom",
+        "NoDrop": true,
+        "Track": false,
+        "EnemyPreview": true,
+        "Name": "冬符「Flower Wither Away」",
+        "Description": "该技能对[<color=#FFFAFA>寒气</color>]层数不小于6的目标将造成痛苦伤害。",
+        "Effect_Target": "SE_T_S_LettyWhiterock_2",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_LettyWhiterock_2"
+        ],
+        "Image_0": "S_LettyWhiterock_2\\S_LettyWhiterock_2_Image_0.png",
+        "Image_1": "S_LettyWhiterock_2\\S_LettyWhiterock_2_Image_1.png",
+        "Image_2": "S_LettyWhiterock_2\\S_LettyWhiterock_2_Image_2.png"
+    }
+}

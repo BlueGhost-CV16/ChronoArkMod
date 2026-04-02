@@ -1,0 +1,23 @@
+{
+    "myKey": "AkiSizuha",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "AkiSizuha\\AkiSizuhaBattleChar.png",
+        "offsetMax": {
+            "x": 478.143463,
+            "y": 386.645477
+        },
+        "offsetMin": {
+            "x": -630.5796,
+            "y": -1210.55457
+        },
+        "pivot": {
+            "x": 0.568744,
+            "y": 0.757922947
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "Koakuma_Swim": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "Koakuma",
+        "SkinName": "夏日庆典-小恶魔",
+        "SkinDesc": "正值夏日，红魔馆众人都穿上了泳装享受假日。幻想乡里没有大海？这并不重要！\n“帕秋莉大人！来一起玩玩水，运动运动吧！”",
+        "FaceSprite": "Koakuma_Swim\\Koakuma_SwimBattleFace.png",
+        "CampSD": [
+            "Koakuma_Swim\\Koakuma_SwimCampSD0.png",
+            "Koakuma_Swim\\Koakuma_SwimCampSD1.png",
+            "Koakuma_Swim\\Koakuma_SwimCampSD2.png",
+            "Koakuma_Swim\\Koakuma_SwimCampSD3.png"
+        ],
+        "VFXChangeSkill": [
+            "S_Koakuma_5_Swim"
+        ]
+    }
+}

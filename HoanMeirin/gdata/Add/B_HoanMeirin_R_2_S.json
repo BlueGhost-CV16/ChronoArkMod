@@ -1,0 +1,17 @@
+{
+    "B_HoanMeirin_R_2_S": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_R_2_S",
+        "BuffTag": "null",
+        "Name": "以柔克刚",
+        "Description": "",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_HoanMeirin_R_2_S\\B_HoanMeirin_R_2_S_Icon.png",
+        "LifeTime": 3,
+        "MaxStack": 5
+    }
+}

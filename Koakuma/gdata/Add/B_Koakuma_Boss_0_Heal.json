@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_Boss_0_Heal": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Boss_0_Heal",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "在&a个倒计时内，自身受到的所有伤害变为0并恢复相当于伤害量的生命值。",
+        "Name": "以书护体",
+        "Icon": "Image/Buff/Skill_Icon_Pack/blue/blue_35",
+        "EnemyBuffEffect": "BuffEffect/Enemy/KingBarriar"
+    }
+}

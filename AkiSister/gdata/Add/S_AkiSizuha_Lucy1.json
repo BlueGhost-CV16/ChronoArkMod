@@ -1,0 +1,34 @@
+{
+    "S_AkiSizuha_Lucy1": {
+        "_gdeSchema": "Skill",
+        "Category": "LucySkill",
+        "Particle": "Particle/impact",
+        "Rare": false,
+        "Target": "Misc",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "「枫叶红尽染」",
+        "Description": "抽取2个技能，并为其添加<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>。\r\n如果抽取的技能已经拥有了<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>，将其丢弃并再次抽取技能（最多重复2次）。",
+        "User": "LucyDraw",
+        "LucyPartyDraw": "AkiSizuha",
+        "UseAp": 0,
+        "SkillExtended": [
+            "AkiSister.S_AkiSizuha_Lucy1"
+        ],
+        "Image_0": "S_AkiSizuha_Lucy1\\S_AkiSizuha_Lucy1_Image_0.png",
+        "Image_1": "S_AkiSizuha_Lucy1\\S_AkiSizuha_Lucy1_Image_1.png",
+        "Image_2": "S_AkiSizuha_Lucy1\\S_AkiSizuha_Lucy1_Image_2.png"
+    }
+}

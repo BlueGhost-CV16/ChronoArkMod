@@ -1,0 +1,16 @@
+{
+    "B_HoanMeirin_9_T": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_9_T",
+        "BuffTag": "null",
+        "Icon": "B_HoanMeirin_9_T\\B_HoanMeirin_9_T_Icon.png",
+        "Name": "星影圆舞",
+        "LifeTime": 2,
+        "Description": "自身触发的[连环击]的命中率提升100%，附带致命。",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "myKey": "Daiyousei_Fumo",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Daiyousei_Fumo\\Daiyousei_FumoBattleChar.png",
+        "offsetMax": {
+            "x": 479.507324,
+            "y": 198.665
+        },
+        "offsetMin": {
+            "x": -461.492676,
+            "y": -1001.335
+        },
+        "pivot": {
+            "x": 0.4904279,
+            "y": 0.834445834
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

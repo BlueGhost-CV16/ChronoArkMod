@@ -1,0 +1,34 @@
+{
+    "S_Youmu_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/LastBoss/LBossFirst_2",
+        "Target": "enemy",
+        "NotCount": true,
+        "Name": "弦月斩",
+        "Description": "如果在本场战斗已经使用过了「弦月斩」，重复释放一次。",
+        "UseAp": 1,
+        "User": "Youmu",
+        "Image_0": "Assets/Images/Skill/S_Youmu_4/S_Youmu_4_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_4/S_Youmu_4_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_4/S_Youmu_4_Image_2.png",
+        "Effect_Target": "SE_T_S_Youmu_4",
+        "Track": true,
+        "IgnoreTaunt": true,
+        "SkillExtended": [
+            "Youmu.S_Youmu_4"
+        ],
+        "NoDrop": false,
+        "Fatal": false,
+        "NoBasicSkill": false,
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "Basic": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

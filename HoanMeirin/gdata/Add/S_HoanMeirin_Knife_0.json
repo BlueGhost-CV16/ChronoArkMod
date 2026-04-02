@@ -1,0 +1,11 @@
+{
+    "S_HoanMeirin_Knife_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/slash2",
+        "Target": "Misc",
+        "NoDrop": false,
+        "Name": "强力反击",
+        "Effect_Target": "SE_T_S_HoanMeirin_Knife_0"
+    }
+}

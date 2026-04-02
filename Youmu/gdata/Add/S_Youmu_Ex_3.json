@@ -1,0 +1,27 @@
+{
+    "S_Youmu_Ex_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Hein/S_Hein_0",
+        "Target": "enemy",
+        "NotCount": true,
+        "UseAp": 1,
+        "Name": "奥义「西行春风斩」",
+        "Description": "<color=#4D5AAF>符卡消耗：2</color>\n重复释放本技能1次。\n同时攻击除该目标外一个随机目标。\n如果只攻击一个目标，本次攻击必定暴击。",
+        "User": "",
+        "Effect_Target": "SE_T_S_Youmu_Ex_3",
+        "SkillExtended": [
+            "Youmu.S_Youmu_Ex_3"
+        ],
+        "Image_0": "Assets/Images/Skill/S_Youmu_Ex_3/S_Youmu_Ex_3_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_Ex_3/S_Youmu_Ex_3_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_Ex_3/S_Youmu_Ex_3_Image_2.png",
+        "NoDrop": true,
+        "PlusKeyWords": [
+            "SC_Cost",
+            "SC"
+        ],
+        "Rare": false,
+        "NoBasicSkill": false
+    }
+}

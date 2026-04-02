@@ -1,0 +1,34 @@
+{
+    "S_Koakuma_P_12_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Target": "self",
+        "NotCount": true,
+        "NoDrop": true,
+        "Except": true,
+        "Name": "「紫翠玉之书」",
+        "Description": "随机展示弃牌库3个技能，选择其中1个抽入手牌，并将剩余的技能洗入抽牌库。",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_P_12_0"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "PlusSkillView": "S_Koakuma_P_12_1",
+        "Image_0": "S_Koakuma_P_12_0\\S_Koakuma_P_12_0_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "IgnoreTaunt": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "myKey": "Koakuma_Mikuji",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "Koakuma_Mikuji\\Koakuma_MikujiFaceSmallChar.png",
+        "offsetMax": {
+            "x": 401.4862,
+            "y": 145.337524
+        },
+        "offsetMin": {
+            "x": -227.132385,
+            "y": -675.715332
+        },
+        "pivot": {
+            "x": 0.3580873,
+            "y": 0.8161784
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

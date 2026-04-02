@@ -1,0 +1,1129 @@
+Key,Type,Desc,Korean,English,Japanese,Chinese,Chinese-TW [zh-tw]
+Buff/B_Cirno_0_Description,Text,,"중첩상한에 도달한 상태에서<color=#B0E0E6>동상</color>이 적용될 경우,
+행동불가 상태가 아니면 즉시<color=#00BFFF>동결</color>이 적용되고 <color=#B0E0E6>동상</color>이 제거됩니다.","When <color=#B0E0E6>Frostbite</color> is applied while the stack limit is reached, if not in an incapacitated state, <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#00BFFF>Freeze</color> is immediately applied and <color=#B0E0E6>Frostbite</color> is removed.","自身にストックの上限を超える<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>が与えられたときに行動不能状態でない場合、自身に<color=#00BFFF>凍結</color>を1ストック与える。この効果発動時、自身が持つ<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>を除去する。","自身被施加超过层数上限的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益时，如果不处于无法行动状态，立即对自身施加1次<color=#00BFFF>冻结</color>。如果成功施加，则解除自身的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益。","被施加超過層數上限的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益時，若不處於無法行動狀態，則對自身施加 1 次<color=#00BFFF>凍結</color>。
+因此效果而成功施加<color=#00BFFF>凍結</color>時，解除自身的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益。"
+Buff/B_Cirno_0_Name,Text,,<color=#B0E0E6>동상</color>,"<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color>","<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>","<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>","<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>"
+Buff/B_Cirno_Explorer_0_Name,Text,,<color=#1E90FF>용기</color>,<color=#1E90FF>Courage</color>,<color=#1E90FF>勇気</color>,<color=#1E90FF>勇气</color>,<color=#1E90FF>勇氣</color>
+Buff/B_Cirno_Explorer_1_Description,Text,,"&target 이외의 대상은 공격할 수 없습니다. 
+대상 공격 시 중첩이 1 감소합니다.","Cannot attack targets other than &target.
+When attacking the target, stacks are reduced by 1.","&target以外を攻撃できない。
+&targetを攻撃したとき、ストックが1減少する。","无法攻击&target以外的目标。
+攻击目标时减少1层。","無法攻擊&target以外的敵人。
+攻擊目標時減少 1 層。"
+Buff/B_Cirno_Explorer_1_Name,Text,,탐측！,Probing!,だうじんぐ！,探测！,探測！
+Buff/B_Cirno_Explorer_R_3_0_Description,Text,,"카드 변경 시, <color=#6A5ACD>보물찾기</color>가 시행됩니다.
+<color=#6A5ACD>보물찾기</color>시 선택한 카드의 비용은 0이 됩니다.","When changing cards, <color=#6A5ACD>Dredge</color> is performed.
+The cost of the card chosen during <color=#6A5ACD>Dredge</color> becomes 0.","スキルを交換するたびに<color=#6A5ACD>海底探査</color>を発動する。
+<color=#6A5ACD>海底探査</color>の効果でスキルを選んだ場合、そのスキルのコストを0にする。","每次换牌前，先进行一次<color=#6A5ACD>探底</color>。
+每次<color=#6A5ACD>探底</color>时，如果选择了牌，令该牌费用变为0。","每次交換技能前，<color=#6A5ACD>探底</color> 1 次。
+<color=#6A5ACD>探底</color>選擇的技能費用變為 0 點。"
+Buff/B_Cirno_Explorer_R_3_0_Name,Text,,「위대한 여로」,「Grand Gallery」,「ぐらんがりばー」,「壮绝旅途」,「壯絕旅途」
+Buff/B_Cirno_Explorer_R_3_Description,Text,,"카드 변경 시, <color=#6A5ACD>보물찾기</color>가 시행됩니다.
+각 턴 종료 시, 해당 턴에서 <color=#6A5ACD>보물찾기</color> 횟수가 3회 이상인 경우 모든 ""<color=#1E90FF>용기</color>"" 버프 중첩 수에 따라 손에 있는 소모마나가 위에서 아래로 1씩 감소합니다.
+이런 식으로 최소 9가지 스킬의 비용을 줄이면 세기의 위대한 발견을 하게 됩니다.","When changing cards, <color=#6A5ACD>Dredge</color> is performed.
+At the end of each turn, if <color=#6A5ACD>Dredge</color> was performed 3 or more times that turn, reduce the cost of skills in hand from top to bottom by 1 for each stack of all """"<color=#1E90FF>Courage</color>"""" buffs consumed.
+If the cost of at least 9 different skills is reduced this way, make a great discovery of the century.","スキルを交換するたびに<color=#6A5ACD>海底探査</color>を発動する。
+毎ターン終了時、そのターン中に3回以上<color=#6A5ACD>海底探査</color>を発動している場合、所持する<color=#1E90FF>勇気</color>のストックをすべて消費し、消費したストック数に等しい枚数、手札にあるコストが高いものから順番にスキルのコストが1減少する。この効果でコストが減少したスキルの種類が9種類以上なら「世紀の大発見」を発動する。","每次交换或弃牌前，先进行一次<color=#6A5ACD>探底</color>。
+每回合结束时，如果本回合内<color=#6A5ACD>探底</color>的次数不少于3次，消耗所有“<color=#1E90FF>勇气</color>”增益层数并根据消耗的层数使手中的技能从上到下依次费用消耗减少1点。
+如果以此方式让至少9个不同的技能减少了费用，进行世纪的大发现！","每次交換技能或棄牌前，<color=#6A5ACD>探底</color> 1 次。
+回合結束時，若本回合內至少<color=#6A5ACD>探底</color>了 3 次，則移除自身的<color=#1E90FF>勇氣</color>增益，並從手中最上方開始，使與移除量等額的技能費用減少 1 點。
+若以此效果使至少 9 個不同的技能的費用減少，則進行世紀的大發現！"
+Buff/B_Cirno_Explorer_R_3_Name,Text,,「끝없는 탐험」,「Endless Exploration」,「らすとりさーち」,「不懈探索」,「不懈探索」
+Buff/B_Cirno_Explorer_R_3_Record_Description,Text,,「끝없는 탐험」중 찾아낸 기록：&a,Records found during 「Endless Exploration」: &a,らすとりさーちにより記録されたスキル：&a,不懈探索已经记录过的技能：&a,不懈探索已經生效過的技能：&a
+Buff/B_Cirno_Explorer_R_3_Record_Name,Text,,「끝없는 탐험」 - 기록,「Endless Exploration」 - Record,「らすとりさーち」-記録,「不懈探索」-记录,「不懈探索」-記錄
+Buff/B_Cirno_Explorer_Tem_Description,Text,,,Temporarily gain the passive [Gathered Courage].,一時的にパッシブ[集結する勇気]を得る。,暂时获得被动[凝聚的勇气之力]。,暫時獲得被動[凝聚的勇氣之力]。
+Buff/B_Cirno_Explorer_Tem_Name,Text,,,Courage Heart,勇気の心,勇气之心,勇氣之心
+Buff/B_Cirno_Lucy3_Description,Text,,"이번 턴, <color=#00BFFF>동결</color>이 발생할 때마다 마나가 1씩 회복되고 스킬이 1개 소모됩니다. 
+남은 시간: &a","This turn, each time <color=#00BFFF>Freeze</color> occurs, recover 1 Mana and draw 1 skill.
+Remaining times: &a","このターン中<color=#00BFFF>凍結</color>が与えられるたび、マナを1回復してスキルを1枚引く。
+残り回数：&a","本回合内，每产生一次<color=#00BFFF>冻结</color>，回复1点费用并抽取1个技能。
+剩余次数：&a","本回合內，場上每成功施加 1 次<color=#00BFFF>凍結</color>，則恢復 1 點法力值，並抽取 1 個技能。
+剩餘可觸發次數：&a"
+Buff/B_Cirno_Lucy3_Name,Text,,얼음 개구리！,Frozen Frog!,凍ったカエル！,冻青蛙！,凍青蛙！
+Buff/B_Cirno_S_4_Description,Text,,"공격 적중 시 대상이 살아있으면 <color=#B0E0E6>동상</color>[&a%]을 대상에게 부여합니다.
+<color=#B0E0E6>동상</color>부여에 성공하면 1중첩 감소됩니다.","When attack hits, if the target is alive, apply <color=#B0E0E6>Frostbite</color>[&a%] to the target.
+If <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color> is successfully applied, reduce stacks by 1.","攻撃命中後、対象が生存している場合<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>[&a%]を対象に与える。
+<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>を与えた場合、ストックが1減少する。","攻击命中后若目标仍然存活，则对目标施加<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益[&a%]。
+成功施加<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益时减少1层。","攻擊命中後若目標仍然存活，則對目標施加<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益(<sprite=2>&a%)。
+成功施加<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益時減少 1 層。"
+Buff/B_Cirno_S_4_Name,Text,,얼음칼날,Icicle Sword,アイシクルソード,冰冻刀刃,冰凍刀刃
+Buff/B_Cirno_S_6_Description,Text,,,,,,
+Buff/B_Cirno_S_6_Name,Text,,동상치료,Frostbite Treatment,凍傷の治療,冻伤疗法,凍傷療法
+Buff/B_Cirno_S_R_1_Description,Text,,"적이 아군을 표적으로 삼을 때마다 <b>적을 미리 공격</b>하여 <color=#B0E0E6>동상</color>1중첩을 부여하고 &a(공격력 50%)의 피해를 줍니다.
+<color=#B0E0E6>동상</color>중첩 수가 2개 이하인 경우, 대신 <color=#B0E0E6>동상</color>2중첩을 부여하고 &b(공격력 80%)의 피해를 줍니다.","Each time an enemy targets an ally, <b>preemptively attack</b> that enemy, applying 1 stack of <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color> and dealing &a (50% ATK) damage.
+If the target's <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color> stacks are 2 or less, instead apply 2 stacks of <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color> and deal &b (80% ATK) damage.","敵が味方を攻撃するたび、<b>その敵が攻撃する前に先制して攻撃を行い</b>、攻撃者に<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>を1ストック与えて&a(攻撃力の50%)のダメージで反撃する。
+対象が持つ<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>のストックが3以下の場合、代わりに<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>を2ストック与えて&b(攻撃力の80%)のダメージで反撃する。","每当敌人瞄准友军时，<b>抢先在敌人行动前</b>攻击，给予其1层<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益与&a（50%攻击力）点伤害；如果其的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益层数不大于3层，改为给予其2层<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益与&b（80%攻击力）点伤害。","每當敵人瞄準友軍時，<b>搶先在敵人行動前</b>攻擊，造成&a點傷害<color=#FF7A33>(攻擊力的50%)</color>並施加 1 層<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益。
+若目標的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益不多於 3 層，則改為造成&b點傷害<color=#FF7A33>(攻擊力的80%)</color>並施加 2 層<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益。"
+Buff/B_Cirno_S_R_1_Name,Text,,「프로스트 칼럼스(Frost Columns)」,「Frost Columns」,「フロストコラムス」,「Frost Columns」,「Frost Columns」
+Buff/B_Cirno_S_R_2_Description,Text,,"<color=#00BFFF>동결</color>되면 적에게 공격받을 확률이 높아집니다.
+공격을 받았을 때 <color=#00BFFF>동결</color>상태라면 공격자에게 &a(공격력 50%)의 피해로 반격하고 <color=#B0E0E6>동상</color>을 1중첩 부여합니다.","When <color=#00BFFF>Frozen</color>, chance to be attacked by enemies increases.
+When attacked, if in <color=#00BFFF>Frozen</color> state, counterattack the attacker for &a (50% ATK) damage and apply 1 stack of <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color>.","自身に与えられる<color=#00BFFF>凍結</color>の効果が[完璧な防御]に強化される。
+自身が<color=#00BFFF>凍結</color>を持つ場合、敵から攻撃を受ける確率が増加する。
+攻撃を受けたとき、自身が<color=#00BFFF>凍結</color>を持つ場合、攻撃者に<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>を1ストック与えて&a(攻撃力の50%)のダメージを与える。","自身施加的<color=#00BFFF>冻结</color>效果强化为完美防御。
+自身处于<color=#00BFFF>冻结</color>时，更容易受到敌人攻击。
+受到攻击时，如果自身处于<color=#00BFFF>冻结</color>，反击攻击者&a（50%攻击力）点伤害并施加1层<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益。","自身施加的<color=#00BFFF>凍結</color>減益由「防禦力+50%」變為完美防禦。
+自身持有<color=#00BFFF>凍結</color>減益時，更容易受到敵人攻擊。
+受到攻擊時，若自身持有<color=#00BFFF>凍結</color>減益，則反擊：造成 &a 點傷害<color=#FF7A33>(攻擊力的50%)</color>並施加 1 層<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益。"
+Buff/B_Cirno_S_R_2_Name,Text,,「퍼펙트 프리즈(Perfect Freeze)」,「Perfect Freeze」,「パーフェクトフリーズ」,「Perfect Freeze」,「Perfect Freeze」
+Buff/B_Cirno_S_R_3_Description,Text,,"이 전투에서 <color=#00BFFF>동결</color>된 동안 행동할 수 있습니다.
+적을 공격 시 <color=#B0E0E6>동상</color>을 1중첩 부여합니다.
+자신에게 <color=#B0E0E6>동상</color>을 부여한 후, 대상이 <color=#B0E0E6>동상</color>을 3중첩 이상 보유하고 있는 경우, 통찰 1중첩이 추가로 부여됩니다.","During this battle, you can act while <color=#00BFFF>Frozen</color>.
+When attacking an enemy, apply 1 stack of <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color>.
+After applying <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color>, if the target has 3 or more stacks of <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color>, additionally apply 1 stack of Insight.","この戦闘中、<color=#00BFFF>凍結</color>を持つ場合でも行動できる。
+敵を攻撃時、対象に<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>を1ストック与える。
+自身が<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>を与えた後、対象が持つ<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>のストック数が3以上の場合、対象に[洞察]を1ストック与える。","本场战斗中，自己可以在<color=#00BFFF>冻结</color>的状态下行动。
+攻击敌人时，给予1层<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益。
+自身施加<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益后，如果目标的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益层数不少于3层，额外施加1层洞察。","自身持有的<color=#00BFFF>凍結</color>減益不會造成「無法行動」。
+攻擊敵人時，施加 1 層<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益。
+自身施加<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益後，若目標的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益層數不少於 3 層，則施加 1 層洞察。"
+Buff/B_Cirno_S_R_3_Name,Text,,「프로스트 킹(Frost King)」,「Frost King」,「フロストキング」,「Frost King」,「Frost King」
+Buff/B_Cirno_T_1_Description,Text,,"행동불가。
+적이 <color=#00BFFF>동결</color>에서 해제되면 '방해 저항'을 4중첩 부여합니다.
+아군이 <color=#00BFFF>동결</color>을 해제하면 '방해 저항'이 부여되지 않습니다.","Incapacitated.
+When an enemy is released from <color=#00BFFF>Freeze</color>, grants 4 stacks of 'Interference Resistance'.
+When an ally releases <color=#00BFFF>Freeze</color>, 'Interference Resistance' is not granted.","行動不能。
+敵が<color=#00BFFF>凍結</color>を除去した場合、[妨害レジスト増加]が4ストック与えられる。
+味方が<color=#00BFFF>凍結</color>を除去した場合、[妨害レジスト増加]は与えられない。","无法行动。
+当敌方解除<color=#00BFFF>冻结</color>时，只会叠加4层干扰抗性。
+当友方解除<color=#00BFFF>冻结</color>时，不会叠加干扰抗性。","無法行動。
+怪物解除<color=#00BFFF>凍結</color>時，只會施加 4 層干擾抵抗力提升。
+調查員解除<color=#00BFFF>凍結</color>時，不會施加干擾抵抗力提升。"
+Buff/B_Cirno_T_1_Name,Text,,<color=#00BFFF>동결</color>,<color=#00BFFF>Freeze</color>,<color=#00BFFF>凍結</color>,<color=#00BFFF>冻结</color>,<color=#00BFFF>凍結</color>
+Buff/B_Cirno_T_8_Name,Text,,과냉각,Supercooling,過冷却,过冷,過冷
+Buff/B_Cirno_T_9_Description,Text,,턴 종료를 누르면 &a에게 일반공격을 하고 해제됩니다。,"When pressing Turn End, perform a normal attack on &a and then remove this effect.",ターン終了を押したとき、&aに「基本攻撃」を発動する。効果発動後、これを除去する。,按下回合结束时，对&a使用一张普通攻击，然后解除。,按下「回合結束」時解除，並對&a使用「基礎攻擊」。
+Buff/B_Cirno_T_9_Name,Text,,짖궃은 장난！,Mischievous Prank!,悪戯！,恶作剧！,惡作劇！
+Buff/B_Daiyousei_0_Description,Text,,"&a의 치료를 받았을 때 체력이 꽉 차 있지 않은 경우, 이 버프를 1중첩 소모하여 치유량이 &b(&a 치유력의 39%)만큼 증가합니다.","When receiving healing from &a, if HP is not full, consume 1 stack of this buff to increase healing received by &b (39% of &a's Healing Power).",&aから回復を受けるときに自身の体力が最大でない場合、ストックを1消費してその回復量を&b(&aの治癒力の39%)増加する。,受到&a的治疗时，如果自身体力值未满，消耗1层此增益使治疗量增加&b（&a的39%治疗力）点。,受到&a治療時，若體力值未滿，則減少 1 層，並使治療量增加&b點<color=#FF7A33>(&a治療力的39%)</color>。
+Buff/B_Daiyousei_0_Name,Text,,<color=#00FF7F>다이쨩의 지원</color>,"<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>","<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>","<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>","<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>"
+Buff/B_Daiyousei_Blue_P_Description,Text,,,"When attacked, applies 1 stack of <sprite name=""""CirnoAndDaiyousei_B_Cirno_0""""><color=#B0E0E6>Frostbite</color> to the attacker.","攻撃を受けたとき、攻撃者に<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>を1ストック与える。","受到攻击后，给予攻击者1层<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益。","受到攻擊後，對攻擊者施加 1 層<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益。"
+Buff/B_Daiyousei_Blue_P_Name,Text,,,Unnamed Fairy Knight,名も無き妖精の騎士,无名的妖精骑士,無名的妖精騎士
+Buff/B_Daiyousei_Blue_Speek_Name,Text,,,,,,
+Buff/B_Daiyousei_Blue_T_0_Description,Text,,,"When self is applied <sprite name=""""CirnoAndDaiyousei_B_Cirno_0""""><color=#B0E0E6>Frostbite</color> exceeding the stack limit while not incapacitated, immediately applies <color=#00BFFF>Freeze</color> to self. If <color=#00BFFF>Freeze</color> is applied, removes all <sprite name=""""CirnoAndDaiyousei_B_Cirno_0""""><color=#B0E0E6>Frostbite</color> from self.","自身にストックの上限を超える<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>が与えられたときに自身が行動不能状態でない場合、即座に自身に<color=#00BFFF>凍結</color>を与える。<color=#00BFFF>凍結</color>を与えた場合、自身が持つ<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>をすべて除去する。","自身被施加超过层数上限的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益时，如果不处于无法行动状态，立即对自身施加1次<color=#00BFFF>冻结</color>。如果成功施加，则解除自身的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益。","被施加超過層數上限的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益時，若不處於無法行動狀態，則對自身施加 1 次<color=#00BFFF>凍結</color>。
+因此效果而成功施加<color=#00BFFF>凍結</color>時，解除自身的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益。"
+Buff/B_Daiyousei_Blue_T_0_Name,Text,,,<color=#B0E0E6>Frostbite</color>,<color=#B0E0E6>凍傷</color>,<color=#B0E0E6>冻伤</color>,<color=#B0E0E6>凍傷</color>
+Buff/B_Daiyousei_Boss_P_Description,Text,,,"After an ally is attacked, immediately heals them once for &a (10% Healing Power).",味方が攻撃を受けた後、その味方を1回、&a(治癒力の10%)回復する,友军受到攻击后，立刻对其进行一次&a（10%治疗力）的治疗。,友軍受到攻擊後，以治療力的10%對其進行治療。
+Buff/B_Daiyousei_Boss_P_Name,Text,,,Unnamed Fairy Princess,名も無き妖精の王女,无名的妖精公主,無名的妖精公主
+Buff/B_Daiyousei_CirnoSpeek_Description,Text,,,,,,
+Buff/B_Daiyousei_CirnoSpeek_Name,Text,,,Unnamed Fairy Princess,名も無き妖精の王女,无名的妖精公主,無名的妖精公主
+Buff/B_Daiyousei_EX_Name,Text,,인터페이스 활성화 시 숨겨진 버프,Interface Activation Hidden Buff,インターフェース活性化隠しバフ,接口启动隐藏buff,介面啟動隱藏buff
+Buff/B_Daiyousei_Hope_0_Name,Text,,<color=#00FA9A>희망</color>,<color=#00FA9A>Hope</color>,<color=#00FA9A>希望</color>,<color=#00FA9A>希望</color>,<color=#00FA9A>希望</color>
+Buff/B_Daiyousei_Hope_R_3_0_Name,Text,,<color=#00FA9A>희망</color>,<color=#00FA9A>Hope</color>,<color=#00FA9A>希望</color>,<color=#00FA9A>希望</color>,<color=#00FA9A>希望</color>
+Buff/B_Daiyousei_Hope_R_3_Description,Text,,"다른 아군이 단일 적에게 스킬을 발동 시, 대요정이 추가공격을 합니다.
+이 추가공격은 ""<color=#00FF7F>다이쨩의 지원</color>""을 소모하지 않으며,  ""<color=#00FA9A>희망</color>""도 획득하지 않습니다.
+이 전투동안 추가공격으로 입힌 피해량의 절반만큼 자신을 연쇄 치유합니다.
+매 턴마다 ""희망「불타는 희망의 힘」""(비용 0)을 얻습니다","When another ally uses a skill on a single enemy, Daiyousei performs a follow-up attack.
+This follow-up attack does not consume <color=#00FF7F>Daiyousei's Support</color> and does not grant <color=#00FA9A>Hope</color>.
+During this battle, chain heal yourself for half the damage dealt by follow-up attacks.
+Each turn, gain 1 ""Hope「Burning Power of Hope」"" (Cost 0, Except).","他の味方が単体の敵を対象とするスキルを使用したとき、自身は反撃扱いの追撃を行う。この追撃は<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>のストックを消費せず、<color=#00FA9A>希望</color>を得ることができない。
+この戦闘中、反撃は、与えたダメージの50%で自身を連鎖治癒する。
+毎ターン開始時、コストが0で除外を持つ「希望-燃える希望の力」を1枚手札に加える。","其他友军释放技能指向单个敌人时，自身会对其进行一次视作被动反击的追击。该追击不会消耗“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”，同时也不会获得“<color=#00FA9A>希望</color>”。
+本场战斗内，被动的反击会连锁治疗自身相当于伤害量一半的治疗量。
+每回合将一张费用为0，附带放逐的希望「灼热的希望之力」置入手中。","其他友軍釋放技能指向單個敵人時，自身對其進行一次視作被動反擊的追擊。該追擊不會消耗<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>，同時也不會獲得“<color=#00FA9A>希望</color>”。
+本場戰鬥內，被動的反擊會連鎖治療自身相當於傷害量一半的治療量。
+每回合將一張費用為0，附帶放逐的希望「灼熱的希望之力」置入手中。"
+Buff/B_Daiyousei_Hope_R_3_Name,Text,,「희망향」,「Land of Hope」,「希望の国」,「希望乡」,「希望鄉」
+Buff/B_Daiyousei_Hope_Tem_Description,Text,,,Temporarily gain the special rare skill Nameless「Already Forgotten Fairy Land」.,一時的にレアスキル「無名-忘却の妖精の国」を得る。,暂时获得特殊稀有技能无名「已然忘却的妖精之乡」。,暫時獲得特殊稀有技能「無名「已然忘卻的妖精之鄉」」。
+Buff/B_Daiyousei_Hope_Tem_Name,Text,,,Heart of Hope,希望の心,希望之心,希望之心
+Buff/B_Daiyousei_Lunatic_Name,Text,,,Angry Fairies!,妖精たちの怒り！,愤怒的妖精们！,憤怒的妖精們！
+Buff/B_Daiyousei_P_Description,Text,,,,,,
+Buff/B_Daiyousei_P_Name,Text,,다이쨩의 지원,Daiyousei's Support,大妖精の支援,大酱的援护,大醬的援護
+Buff/B_Daiyousei_Pink_P_Description,Text,,,"When attacked, applies [Shrouded in Dense Fog] to the attacker for 1 turn.",攻撃を受けたとき、攻撃者に1ターンの間[濃霧に包まれる]を与える。,受到攻击后，给予攻击者仅持续1回合的[浓雾笼罩]减益。,受到攻擊後，對攻擊者施加 1 回合的[濃霧籠罩]減益。
+Buff/B_Daiyousei_Pink_P_Name,Text,,,Unnamed Fairy Guard,名も無き妖精の衛兵,无名的妖精禁卫,無名的妖精禁衛
+Buff/B_Daiyousei_Pink_T_0_Name,Text,,,Shrouded in Dense Fog,濃霧に包まれる,浓雾笼罩,濃霧籠罩
+Buff/B_Daiyousei_S_2_Description,Text,,"턴 시작 시, 우선적으로 자신의 치유 스킬 중 하나를 뽑은 후 버프를 제거합니다.","At turn start, draw 1 skill from the deck prioritizing myself's healing skills, and removed.",ターン開始時、自身の回復スキルを優先して1枚引く。その後、これを除去する。,回合开始时，优先抽取自己的一个治疗技能，然后解除该增益。,回合開始時解除，並抽取 1 個技能（優先抽取自身的治療技能）。
+Buff/B_Daiyousei_S_2_Name,Text,,씨앗의 발아,Sprouting Seed,種子の発芽,种子萌发,種子萌發
+Buff/B_Daiyousei_S_3_Name,Text,,어린잎의 성장,Young Leaf Growth,新しい葉の成長,新叶生长,新葉生長
+Buff/B_Daiyousei_S_4_Description,Text,,,,,,
+Buff/B_Daiyousei_S_4_Name,Text,,피어난 야생화,Wildflower Bloom,野花の開花,野花绽放,野花綻放
+Buff/B_Daiyousei_S_5_Description,Text,,"턴 시작시 보유한 “<color=#00FF7F>다이쨩의 지원</color>”의 개수가 3개가 아닐 경우,
+이 버프의 중첩을 소모하여 동일한 수의 “<color=#00FF7F>다이쨩의 지원</color>” 중첩을 얻습니다. 최대 3중첩","At turn start, if the number of ""<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>"" stacks held is not 3, consume stacks of this buff to gain an equal number of ""<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>"" stacks. Max 3 stacks.","ターン開始時、これを持つ者が所持する<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>のストック数が3以下の場合、<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>のストックが3に達するまでこのストックを消費し、消費したストックに等しい<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>のストックを得る。","回合开始时，如果该角色拥有的“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”的增益层数不为3，消耗该增益的层数，获得等量层数的“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”直至3层。","回合開始時，若自身的<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>的層數少於 3 層，則最多減少等同於差值的此增益層數，並獲得與減少值等額層數的<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>。"
+Buff/B_Daiyousei_S_5_Name,Text,,참 잘했어요,Fruitful,豊かな実り,硕果累累,碩果累累
+Buff/B_Daiyousei_S_7_Description,Text,,"""<color=#00FF7F>다이쨩의 지원</color>""이 있으면 회복게이지 보호 효과를 얻습니다.","If you have ""<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>"", gain Healing Gauge Protected effect.","自身が<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>を持つ場合、回復ゲージ保護を得る。","如果自身拥有“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”，获得体力极限保护。","持有<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>時，獲得「保護體力極限」。"
+Buff/B_Daiyousei_S_7_Name,Text,,반짝이는 잔물결,Sparkling Ripples,粼粼波光,粼粼波光,粼粼波光
+Buff/B_Daiyousei_S_8_Description,Text,,"자신이 받는피해는 30%감소되며, 이 피해량은 &a이 대신 받습니다.
+자신이 치유되면 &a도 치유량의 절반만큼의 치유를 받습니다.
+""<color=#00FF7F>다이쨩의 지원</color>""이 자신에게 부여되면 &a에게도 부여됩니다.","Damage taken is reduced by 30%, and &a takes that damage instead.
+When you are healed, &a is also healed for half the amount.
+When ""<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>"" is granted to you, it is also granted to &a.","自身が受けるダメージを30%軽減し、その減少させたダメージを&aが受ける。
+自身が回復を受けたとき、&aも同時に50%の回復を受ける。
+自身が<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>を得たとき、&aも同時に得る。","自身受到的伤害减少30%并由&a承受该部分伤害。
+自身受到治疗时，&a同时受到相当于一半的治疗量的治疗。
+自身被施加“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”时，同时向&a施加。","受到傷害時，由&a以痛苦傷害的形式分攤30%傷害。
+受到治療時，&a同時受到相當於治療量50%的治療。
+被施加<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>時，同時向&a施加。"
+Buff/B_Daiyousei_S_8_Name,Text,,「호수 속 소녀의 수호자」,「Guardian of the Lake Maiden」,「湖の乙女の守護者」,「湖中少女的守护者」,「湖中少女的守護者」
+Buff/B_Daiyousei_S_R_2_0_Description,Text,,이 전투에서 대요정의 패시브는 피해를 입었을 때 추가발동합니다.,"In this battle, Daiyousei's passive also activates when taking damage.",この戦闘中にダメージを受けたとき、大妖精のパッシブが発動する。,本场战斗内，大妖精的被动还会在受到伤害时生效。,大妖精的被動能力會在友軍受到傷害時生效。
+Buff/B_Daiyousei_S_R_2_0_Name,Text,,요정들의 수호자,Guardian of Fairies,妖精たちの守護者,妖精们的守护者,妖精們的守護者
+Buff/B_Daiyousei_S_R_2_Description,Text,,,,,,
+Buff/B_Daiyousei_S_R_2_Name,Text,,요정대전쟁！,Great Fairy War!,妖精大戦争！,妖精大战争！,妖精大戰爭！
+Buff/B_Daiyousei_S_R_3_Description,Text,,"자신의 모든 치유력 +1
+턴 시작 시 모든 아군에게 ""<color=#00FF7F>다이쨩의 지원</color>""을 1중첩 부여합니다.","All your Healing Power +1.
+At turn start, grant all allies 1 stack of ""<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>"".","自身が使用するすべての回復スキルの回復量を1増加させる。
+毎ターン開始時、すべての味方に<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>を1ストック与える。","自身的所有治疗量固定增加1点。
+每回合开始时，给予所有友军1层“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”。","自身的所有治療量固定增加 1 點。
+回合開始時，給予所有友軍 1 層<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>。"
+Buff/B_Daiyousei_S_R_3_Name,Text,,「무명의요정공주」,「Unnamed Fairy Princess」,「名も無き妖精の王女」,「无名的妖精公主」,「無名的妖精公主」
+Buff/B_Daiyousei_S_R_Ex_Description,Text,,,"Can act even while under [<color=#00BFFF>Freeze</color>].
+When using a skill costing 2 or more, gain [极olor=#00BFFF>Freeze</color>].
+When taking damage, immediately receive &b (15% of Healing Power) healing from &a.
+When receiving healing, remove 1 random weakening or pain debuff <color=#00BFFF></color>.","<color=#00BFFF>凍結</color>を持つ場合でも行動できる。
+コスト2以上のスキルを使用時、<color=#00BFFF>凍結</color>を得る。
+ダメージを受けたとき、&aから&b(治癒力の15%)の回復を受ける。
+回復を受けたとき、ランダムな衰弱または苦痛デバフが1つ除去される<color=#00BFFF></color>。","可以在[<color=#00BFFF>冻结</color>]状态下行动。
+使用2费及以上的技能时陷入[<color=#00BFFF>冻结</color>]。
+受到伤害时，立即受到&a的&b（15%治疗力）点治疗。
+受到治疗时，随机解除1层弱化减益或痛苦减益<color=#00BFFF></color>。","可以在[<color=#00BFFF>凍結</color>]狀態下行動。
+使用費用為 2 點或以上的技能時陷入[<color=#00BFFF>凍結</color>]。
+受到傷害時，立即受到&a的&b點治療<color=#FF7A33>(治療力的15%)</color>。
+受到治療時，隨機解除 1 層弱化或痛苦減益。"
+Buff/B_Daiyousei_S_R_Ex_Name,Text,,,「Already Forgotten Fairy Land」,「忘却の妖精の国」,「已然忘却的妖精之乡」,「已然忘卻的妖精之鄉」
+Buff/B_Daiyousei_T_1_Description,Text,,,,,,
+Buff/B_Daiyousei_T_1_Name,Text,,짙은안개,Dense Fog,濃霧に包まれる,浓雾笼罩,濃霧籠罩
+Buff/B_LettyWhiterock_Gift_Description,Text,,,,,,
+Buff/B_LettyWhiterock_Gift_Name,Text,,,,,蕾蒂遗物buff,
+Buff/B_LettyWhiterock_P_0_Description,Text,,,,,"每回合开始时，对所有调查员施加1层[<color=#FFFAFA>寒气</color>]。
+<Hard>自身的速度每比调查员方高出1，攻击力与治疗力增加5%。</Hard>",
+Buff/B_LettyWhiterock_P_0_Name,Text,,,,,纷乱冰雨,
+Buff/B_LettyWhiterock_P_1_Description,Text,,,,,<color=#EE2C2C>如果所有敌人的[<color=#FFFAFA>寒气</color>]层数总和不小于&a……</color>,
+Buff/B_LettyWhiterock_P_1_Name,Text,,,,,彻骨深寒,
+Buff/B_LettyWhiterock_P_Description,Text,,,,,"受到攻击后，向攻击者施加1层[<color=#FFFAFA>寒气</color>]。（每回合最多触发3次）
+受到伤害时，如果伤害来源拥有[<color=#FFFAFA>寒气</color>]减益，每拥有1层[<color=#FFFAFA>寒气</color>]减益，受到的伤害减少9.9%；如果伤害来源拥有[残阳]，改为每层减少6.6%。
+<Hard>即使伤害来源拥有[残阳]，拥有的每层[<color=#FFFAFA>寒气</color>]依旧提供9.9%的受到伤害降低。</Hard>
+每损失150点体力值，向所有调查员施加2层[<color=#FFFAFA>寒气</color>]。
+<Hard>改为每损失100点体力值，向所有调查员施加2层[<color=#FFFAFA>寒气</color>]。</Hard>
+当前已损失血量：&a",
+Buff/B_LettyWhiterock_P_Name,Text,,,,,永霜之躯,
+Buff/B_LettyWhiterock_R_S_0_Description,Text,,,,,该角色施加的[<color=#FFFAFA>寒气</color>]的持续时间变为无限。,
+Buff/B_LettyWhiterock_R_S_0_Name,Text,,,,,<color=#E0FFFF>永冬之境</color>,
+Buff/B_LettyWhiterock_S_0_Description,Text,,,,,无效自身的[<color=#FFFAFA>寒气</color>]减益造成的属性值降低。,
+Buff/B_LettyWhiterock_S_0_Name,Text,,,,,残阳,
+Buff/B_LettyWhiterock_T_0_Description,Text,,,,,"每次获得此效果时，各个属性的减少的幅度等同于当前层数（不包括速度）。
+如果拥有[<color=#FFFAFA>寒气</color>]的层数不小于8，且自身不处于[<color=#00BFFF>冻结</color>]状态，被施加[<color=#FFFAFA>寒气</color>]时同时被施加[<color=#00BFFF>冻结</color>]。",
+Buff/B_LettyWhiterock_T_0_Name,Text,,,,,寒气,
+Buff/B_LettyWhiterock_Trace_Name,Text,,,,,自机狙目标,
+Buff/B_Letty_Gift_Description,Text,,,,,,
+Buff/B_Letty_Gift_Name,Text,,,Letty Relic Buff,レティの遺物効果,蕾蒂遗物buff,蕾蒂遺物buff
+Buff/B_Letty_P_0_Description,Text,,,"At the start of each turn, apply 1 stack of [<color=#FFFAFA>Chill</color>] to all investigators.
+<Hard>For every 1 point your Speed is higher than the investigator side, increase ATK and Healing Power by 5%.</Hard>","毎ターン開始時、すべての味方に<color=#FFFAFA>寒気</color>を1ストック与える。
+<Hard>自身のスピードが他の味方より1高くなるたび、攻撃力と治癒力が5%増加する。</Hard>","每回合开始时，对所有调查员施加1层[<color=#FFFAFA>寒气</color>]。
+<Hard>自身的速度每比调查员方高出1，攻击力与治疗力增加5%。</Hard>","回合開始時，對所有調查員施加 1 層[<color=#FFFAFA>寒氣</color>]。
+<Hard>自身的速度比調查員方高時，獲得5%x差值的攻擊力、治療力提升。</Hard>"
+Buff/B_Letty_P_0_Name,Text,,,Disturbing Ice Rain,騒乱氷雨,纷乱冰雨,紛亂冰雨
+Buff/B_Letty_P_1_Description,Text,,,<color=#EE2C2C>If the total stacks of [<color=#FFFAFA>Chill</color>] on all enemies is &a or more……</color>,<color=#EE2C2C>すべての敵が持つ<color=#FFFAFA>寒気</color>のストックの合計が&a以上の場合……</color>,<color=#EE2C2C>如果所有敌人的[<color=#FFFAFA>寒气</color>]层数总和不小于&a……</color>,<color=#EE2C2C>若所有敵人的[<color=#FFFAFA>寒氣</color>]層數總和不少於&a層……</color>
+Buff/B_Letty_P_1_Name,Text,,,Piercing Extreme Cold,身を切る極寒,彻骨深寒,徹骨深寒
+Buff/B_Letty_P_Description,Text,,,"When attacked, apply 1 stack of [<color=#FFFAFA>Chill</color>] to the attacker. (Triggers up to 3 times per turn)
+When taking damage, if the damage source has [<color=#FFFAFA>Chill</color>] debuff, reduce damage taken by 9.9% for each stack of [<color=#FFFAFA>Chill</color>] they have; if the damage source has [Afterglow], instead reduce by 6.6% per stack.
+<Hard>Even if the damage source has [Afterglow], each stack of [<color=#FFFAFA>Chill</color>] still provides 9.9% damage reduction.</Hard>
+For every 150 HP lost, apply 2 stacks of [<color=#FFFAFA>Chill</color>] to all investigators.
+<Hard>Changed to trigger for every 100 HP lost.</Hard>
+Current HP Lost: &a","攻撃を受けたとき、攻撃者に<color=#FFFAFA>寒気</color>を1ストック与える。(1ターンに3回発動)
+ダメージを受けたとき、攻撃者が<color=#FFFAFA>寒気</color>を持つ場合、その<color=#FFFAFA>寒気</color>のストック1ごとに、受けるダメージを9.9%軽減する。攻撃者が[残映]を持つ場合は代わりに、ストック1ごとに受けるダメージを6.6%軽減する。
+<Hard>攻撃者が[残映]を持つ場合でも、受けるダメージを9.9%軽減する。<Hard>
+体力を150失うたびに、すべての敵に<color=#FFFAFA>寒気</color>を2ストック与える。
+<Hard>体力を100失うたびに、すべての敵に<color=#FFFAFA>寒気</color>を2ストック与えるに変更する。</Hard>
+現在失った体力：&a","受到攻击后，向攻击者施加1层[<color=#FFFAFA>寒气</color>]。（每回合最多触发3次）
+受到伤害时，如果伤害来源拥有[<color=#FFFAFA>寒气</color>]减益，每拥有1层[<color=#FFFAFA>寒气</color>]减益，受到的伤害减少9.9%；如果伤害来源拥有[残阳]，改为每层减少6.6%。
+<Hard>即使伤害来源拥有[残阳]，拥有的每层[<color=#FFFAFA>寒气</color>]依旧提供9.9%的受到伤害降低。</Hard>
+每损失150点体力值，向所有调查员施加2层[<color=#FFFAFA>寒气</color>]。
+<Hard>改为每损失100点体力值，向所有调查员施加2层[<color=#FFFAFA>寒气</color>]。</Hard>
+当前已损失血量：&a","每回合僅限 3 次：受到攻擊後，向攻擊者施加 1 層[<color=#FFFAFA>寒氣</color>]。
+受到傷害時，攻擊者每有 1 層[<color=#FFFAFA>寒氣</color>]減益，該傷害便減少9.9%；若攻擊者擁有[殘陽]，改為每層減少6.6%。
+<Hard>不會因為持有[殘陽]而削弱「受傷減少」的效果。</Hard>
+每損失150點體力值，便向所有調查員施加 2 層[<color=#FFFAFA>寒氣</color>]。
+<Hard>改為每損失100點體力值時觸發。</Hard>
+當前已損失體力值：&a"
+Buff/B_Letty_P_Name,Text,,,Eternal Frost Body,悠久霜ノ躰,永霜之躯,永霜之軀
+Buff/B_Letty_R_S_0_Description,Text,,,The duration of [<color=#FFFAFA>Chill</color>] applied by the bearer of this becomes infinite.,これを持つものが与える<color=#FFFAFA>寒気</color>の持続時間が無限になる。,该角色施加的[<color=#FFFAFA>寒气</color>]的持续时间变为无限。,自身施加的[<color=#FFFAFA>寒氣</color>]的持續時間變為無限。
+Buff/B_Letty_R_S_0_Name,Text,,,<color=#E0FFFF>Realm of Endless Winter</color>,<color=#E0FFFF>終わらない冬の領域</color>,<color=#E0FFFF>永冬之境</color>,<color=#E0FFFF>永冬之境</color>
+Buff/B_Letty_S_0_Description,Text,,,Nullifies the stat reduction effects from your own [<color=#FFFAFA>Chill</color>] debuffs.,自身に対する<color=#FFFAFA>寒気</color>のステータス減少効果を無効にする。,无效自身的[<color=#FFFAFA>寒气</color>]减益造成的属性值降低。,自身持有的[<color=#FFFAFA>寒氣</color>]減益造成的「能力值降低」不會生效。
+Buff/B_Letty_S_0_Name,Text,,,Afterglow,残映,残阳,殘陽
+Buff/B_Letty_T_0_Description,Text,,,"Each time this effect is gained, reduce each stat by an amount equal to the current stack count (excluding Speed).
+If you have 8 or more stacks of [<color=#FFFAFA>Chill</color>] and are not under [<color=#00BFFF>Freeze</color>] state, being applied [<color=#FFFAFA>极ill</color>] will also apply [<color=#00BFFF>Freeze</color>].","これが与えられるたびに、各ステータスがこのストック数に等しい値減少する(スピードは除く)。
+<color=#FFFAFA>寒気</color>のストック数が8以上で、自身が<color=#00BFFF>凍結</color>を持たない場合、<color=#FFFAFA>寒気</color>を得ると同時に<color=#00BFFF>凍結</color>が与えられる。","每次获得此效果时，各个属性的减少的幅度等同于当前层数（不包括速度）。
+如果拥有[<color=#FFFAFA>寒气</color>]的层数不小于8，且自身不处于[<color=#00BFFF>冻结</color>]状态，被施加[<color=#FFFAFA>寒气</color>]时同时被施加[<color=#00BFFF>冻结</color>]。","每次獲得此效果時，各個屬性的減少的幅度等同於當前層數（不包括速度）。
+如果擁有[<color=#FFFAFA>寒氣</color>]的層數不少於 8 層，且自身不處於[<color=#00BFFF>凍結</color>]狀態，被施加[<color=#FFFAFA>寒氣</color>]時同時被施加[<color=#00BFFF>凍結</color>]。"
+Buff/B_Letty_T_0_Name,Text,,,Chill,寒気,寒气,寒氣
+Buff/B_Letty_Trace_Name,Text,,,Aiming at Self,自機狙い,自机狙目标,自機狙目標
+Character/Cirno_CampSelectWord,Text,,"나는 최강이니까, 누구에게도 지지않아！","Because I'm the strongest, I won't lose to anyone!",私は最強だから、誰にも負けない！,因为我是最强的，所以我是绝对不会输给任何人的！,因為我是最強的，所以我是絕對不會輸給任何人的！
+Character/Cirno_PassiveDes,Text,,"적과 조우할 시, <color=#B0E0E6>동상</color>을 1중첩 부여합니다。
+
+시전자가<color=#00BFFF>동결</color>상태가 되면 공격받을 확률이 증가하고,
+피격시 모든 적에게<color=#B0E0E6>동상</color>을 1중첩 부여합니다。","When encountering an enemy, apply 1 stack of <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color>.
+
+When the caster becomes <color=#00BFFF>Frozen</color>, chance to be attacked increases,
+and when hit, apply 1 stack of <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color> to all enemies.","敵が出現したとき、その敵に<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>を1ストック与える。
+
+自身が<color=#00BFFF>凍結</color>を持つ場合、敵から攻撃を受ける確率が増加する。攻撃を受けたとき、攻撃者に<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>を1ストック与える","敌人出现时，对其施加1层<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益。
+
+自身处于<color=#00BFFF>冻结</color>状态时，更容易受到敌人攻击，并且受击时给予所有敌人1层<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益。","敵人出現時，對其施加 1 層<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益。
+
+自身處於<color=#00BFFF>凍結</color>狀態時，更容易受到敵人攻擊，且受到攻擊時對所有敵人施加 1 層<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益。"
+Character/Cirno_PassiveName,Text,,호수 위의 빙정,Ice Fairy on the Lake,湖上の氷精,湖上的冰精,湖上的冰精
+Character/Cirno_SelectInfo,Text,,"치르노는 바보입니다! 다른 정령들과 같이 순진하고 장난을 좋아하는 얼음정령이지만 자신의 힘을 생각하지 않고 장난을 쳐서 매번 고생합니다. 모든 요정들은 아무리 고생해도 조금의 반성조차 없이 장난치는 것을 멈추지 않습니다.
+
+치르노는 매우 뛰어난 방해수단을 가지고 있어 적에게 [<color=#00BFFF>동결</color>]을 부여하여 행동불가로 만들 수 있으며，아군에게[<color=#00BFFF>동결</color>]을 부여하여 보호 할 수도 있습니다.
+따라서，치르노의 운용은 어렵지만, 적절한 활용을 통해 뛰어난 성능을 보입니다.","Cirno is a fool! An ice fairy who, like other fairies, is naive and loves pranks, but she doesn't consider her own strength and gets into trouble every time with her pranks. No matter how much trouble they get into, fairies never reflect even a little and never stop playing pranks.
+
+Cirno possesses excellent control methods, capable of applying [<color=#00BFFF>Freeze</color>] to enemies to incapacitate them, and can also apply [<color=#00BFFF>Freeze</color>] to allies to protect them.
+Therefore, Cirno's operation is difficult, but through proper utilization, she can exhibit excellent performance.","チルノは、おバカな氷の妖精で、他の妖精と同じように純粋で、いたずらが大好きである。自分の力を無視していたずらをするため、毎回苦しんでいる。他の妖精と同じく、どれだけ苦しんでも反省せず、次もいたずらを続ける。 
+
+チルノは強力な行動制御を持ち、敵に<color=#00BFFF>凍結</color>を与えて妨害を行ったり、味方に<color=#00BFFF>凍結</color>を与えて守ることもできる。このようにチルノの運用は非常に難しいが、使いこなせば大きな結果を生み出すだろう。","琪露诺是冰之妖精，脑子有些笨笨的，和其他妖精一样天真，喜欢恶作剧。她从不考虑自己的力量就去恶作剧，因而每次都会吃苦头。对于全部妖精来说，无论吃多少苦头也不会反省一点,下次就继续恶作剧了。
+
+琪露诺拥有着十分强力的控制手段，可以向敌人施加[<color=#00BFFF>冻结</color>]以控制敌人的行动，当然也可以向友军施加[<color=#00BFFF>冻结</color>]以保护友军。因此，琪露诺的操作难度较大，但是通过合理的运用可以发挥出巨大的作用。","琪露諾是冰之妖精，腦子有些笨笨的，和其他妖精一樣天真，喜歡惡作劇。她從不考慮自己的力量就去惡作劇，因而每次都會吃苦頭。對於全部妖精來說，無論吃多少苦頭也不會反省一點,下次就繼續惡作劇了。
+
+琪露諾擁有著十分強力的控制手段，可以向敵人施加[<color=#00BFFF>凍結</color>]以控制敵人的行動，當然也可以向友軍施加[<color=#00BFFF>凍結</color>]以保護友軍。因此，琪露諾的操作難度較大，但是通過合理的運用可以發揮出巨大的作用。"
+Character/Cirno_SkinDesc,Text,,"환상향에서 치르노의 평소 모습。
+“오늘은 어디서 장난 칠까~”","Cirno's usual appearance in Gensokyo.
+""Where should I play a prank today~?""","幻想郷でのチルノのいつもの姿。 
+「今日はどこでイタズラしようかな～」 ","琪露诺在幻想乡中平时的样子。
+“今天要去哪里恶作剧呢~”","琪露諾在幻想鄉中平時的樣子。
+「今天要去哪裡惡作劇呢～」"
+Character/Cirno_Text_Battle_AllyND_0,Text,,으응..아냐…！,Ugh.. No…!,うそー......！,不是吧……！,不是吧……！
+Character/Cirno_Text_Battle_Cri_0,Text,,"하하, 잡았다~","Haha, gotcha~",ふふーん、使っちゃうよ！,呵呵，抓住你了~,呵呵，抓住你了～
+Character/Cirno_Text_Battle_Cri_1,Text,,그럼 이건 어때！,Then how about this!,この一撃ならどうだ！,这一击又如何呢！,這一擊又如何呢！
+Character/Cirno_Text_Battle_Cri_2,Text,,"얼리지도 못하는 주제에
+잘난 척하지 말라고!",Don't act all high and mighty when you can't even freeze me!,これでも食らえ！,吃我这一招吧！,吃我這一招吧！
+Character/Cirno_Text_Battle_Healed_0,Text,,나는 지지않아！최강인걸！,I won't lose! I'm the strongest!,あたいは負けないぞ！,我可不会认输的哦！,我可不會認輸的哦！
+Character/Cirno_Text_Battle_Healed_1,Text,,나 지금 진지해！,I'm serious now!,本気で行くよ！,我要认真起来了！,我要認真起來了！
+Character/Cirno_Text_Battle_Idle_0,Text,,무엇을 얼려볼까나~,What should I freeze~,何を凍らせればいいの。,要把什么东西冻上好呢~,要把什麼東西凍上好呢～
+Character/Cirno_Text_Battle_Kill_0,Text,,당연한거야~,Only natural~,当然の結果！,理所应当~,理所應當~
+Character/Cirno_Text_Battle_Kill_1,Text,,"약하네~
+준비운동의 준비도 안 돼!",Too weak~ Not even a warm-up!,楽勝楽勝。,轻轻松松~,輕輕鬆鬆～
+Character/Cirno_Text_Battle_ND_0,Text,,"아파..,",Ouch..,いててててて......。,疼疼疼……,疼疼疼……
+Character/Cirno_Text_Battle_ND_1,Text,,녹아버릴거 같아……,I think I'm melting...,溶けちゃいそう......。,要融化了……,要融化了……
+Character/Cirno_Text_Battle_Start_0,Text,,환상향 요정의 힘 맛보라구！,Taste the power of a Gensokyo fairy!,幻想郷の妖精の力、見せてやるんだから！,见识一下幻想乡妖精的力量吧！,見識一下幻想鄉妖精的力量吧！
+Character/Cirno_Text_Battle_Start_1,Text,,이기는건 나야！,I'm the one who'll win!,最後に勝つのはあたい！,最后会胜出的，是我！,最後會勝出的，是我！
+Character/Cirno_Text_Field_GetItem_0,Text,,"이거, 얼려버려도 될까나~",I wonder if I can freeze this~,これ凍らせてもいい？,我能把这个东西冻上吗~,我能把這個東西凍住嗎～
+Character/Cirno_Text_Field_Idle_0,Text,,"빙수, 같이 먹을래？","Shaved ice, want to eat together?",かき氷、一緒に食べる？,刨冰，一起吃吗？,刨冰，一起吃嗎？
+Character/Cirno_Text_Field_Potion_P_0,Text,,"헤헤, 군고구마 맛있어~","Hehe, roasted sweet potatoes are delicious~",えへへ、焼き芋っておいしいよねー。,嘿嘿嘿，烤红薯真好吃啊~,嘿嘿嘿，烤紅薯真好吃啊～
+Character/Cirno_Text_MasterTarget,Text,,내 얼음이 최고로 단단하다지만.. 저건 무리무리……,Even though my ice is the hardest... that's impossible……,最強の氷なのに、攻撃に耐えられないの？,哪怕再坚固的冰，也无法抵挡所有攻击吗……,哪怕再堅固的冰，也無法抵擋所有攻擊嗎……
+Character/Cirno_Text_PharosLeader_0,Text,,"이 몸, 최강！",I'm the strongest!,あたい最強！,我是最强的！,我是最強的！
+Character/Cirno_Text_PharosLeader_1,Text,,감기 걸리지 마！,Don't catch a cold!,風邪なんてひくなよ！,可不要感冒了哦！,可不要感冒了哦！
+Character/Cirno_Text_PharosLeader_2,Text,,나는 최강이네 !,This is my power!,これがあたいの力！,这就是我的力量！,這就是我的力量！
+Character/Cirno_Text_Witch_0,Text,,나한테 이런걸 주려하다니 얼려버릴거야！,Trying to give this to me? I'll freeze you!,それを使うなら、凍らせてやる！,你敢把这东西给我我就把你给冻上！,你敢把這東西給我，我就把你給凍結！
+Character/Cirno_Text_Witch_1,Text,,아아아！얼릴 수 없는 것 따윈 없어！,Aaaa! There's nothing I can't freeze!,ああああ！ みんな凍らせてやる！,啊啊啊！看我把你们全部都冻上！,啊啊啊！看我把你們全部都凍住！
+Character/Cirno_name,Text,,치르노,Cirno,チルノ,琪露诺,琪露諾
+Character/Daiyousei_CampSelectWord,Text,,"네, 저를 원하시는건가요？열심히 할게요……","Yes, did you want me? I'll do my best……",はい、私の出番ですか？頑張ります…,要，要选我吗？我会加油的……,要、要選我嗎？我會加油的……
+Character/Daiyousei_PassiveDes,Text,,"아군이 공격을 받을 때, 대요정이 즉시 치유력의10%의 회복량으로 치유를 합니다。","When an ally is attacked, Daiyousei immediately heals them for 10% of her Healing Power.",すべての味方は攻撃を受けたとき、大妖精の治癒力の10%の回復を1回受ける。,所有友方在受到攻击后，大妖精会立即对其进行一次10%治疗力的治疗。,友軍受到攻擊後，大妖精以治療力的10%對其治療。
+Character/Daiyousei_PassiveName,Text,,자연의요정,Fairy of Nature,自然の妖精,自然的妖精,自然的妖精
+Character/Daiyousei_SelectInfo,Text,,"안개의 호수에 사는 요정 공주.
+치르노 및 요정들과 함께 안개의 호수에서 평온하고 평화로운 삶을 살고 있었습니다.
+온화하고 친절하며 사려깊은 그녀는 치르노의 바보 같은 행동들을 오랫동안 뒷수습해왔습니다.
+미스터리 세력에 납치됐다가 치르노에 의해 구출된 뒤 치르노를 따라 방주 안으로 들어왔습니다.
+다른 조사원들에게도 다양한 도움을 주고 있어 많은 사랑을 받고 있습니다.
+
+대요정은 <color=#00FF7F>다이쨩의 지원</color>이라는 고유한 버프를 통해 치유량을 증가시키고 공격을 받은 후 즉시 아군을 치료합니다.
+또한, 버려진 덱을 재활용하여 스킬을 재사용할 수 있게 해주는 뛰어난 지원능력을 가진 지원캐릭터입니다.","A fairy princess living in the Misty Lake.
+She lived a peaceful and tranquil life with Cirno and other fairies at the Misty Lake.
+Gentle, kind, and considerate, she has long been cleaning up after Cirno's foolish actions.
+After being kidnapped by a mysterious force and rescued by Cirno, she followed Cir极 into the Ark.
+She provides various kinds of help to other investigators and is well-loved.
+
+Daiyousei increases healing received and immediately heals allies after they are attacked through her unique buff, <sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>.
+She is also a support character with excellent support abilities, allowing skills to be reused by recycling the discard pile.","霧の湖の妖精の王女。霧の湖でチルノや他の妖精たちと穏やかで平和な生活を送っている。 穏やかで優しく、思いやりがあるが、チルノの様々な無謀な行動の尻拭いをさせられていた。
+謎の勢力に攫われて、チルノに助けられた後、チルノの後を追ってアークに乗り込んだ。 他の調査団員にも様々な援助を行い、皆から慕われている。
+
+大妖精は特殊なバフである<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>により回復量が増加し、攻撃された味方を即座に回復する。また捨て札にあるスキルを手札に加える能力も持つため、強力な回復と支援能力を持ったサポートキャラである。","雾之湖的妖精公主，与琪露诺等妖精在雾之湖过着平静祥和的生活。温柔善良，善解人意，长期为琪露诺的各种笨蛋行为善后。
+被神秘势力所劫持，在被琪露诺救出后，跟随着琪露诺进入了方舟。会为其他调查员提供各种各样的援助，受到了大家的喜爱。
+
+大妖精可以通过技能施加独特增益“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”以增加治疗量，并在友方受到攻击以后立即对其进行治疗；还可以回收弃牌堆中的技能以再次使用，是一个拥有强大治疗能力与支援能力的支援角色。","霧之湖的妖精公主，與琪露諾等妖精在霧之湖過著平靜祥和的生活。
+溫柔善良，善解人意，長期為琪露諾的各種笨蛋行為善後。
+被神秘勢力所劫持，在被琪露諾救出後，跟隨著琪露諾進入了方舟，並藉由各種援助而受到大家的喜愛。
+
+大妖精可以施加獨特增益<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>以增加治療量，並在友軍受到攻擊以後立即進行治療。
+此外，她還能回收棄牌堆中的技能，是一個擁有強大治療能力與支援能力的支援角色。"
+Character/Daiyousei_SkinDesc,Text,,"환상향에서 대요정의 평범한 모습。
+“제가 도와드릴 수 있는 것이 있을까요？”","Daiyousei's ordinary appearance in Gensokyo.
+""Is there anything I can help with?""","幻想郷での大妖精のいつもの姿。 
+「何かお手伝いできることはありますか？」 ","大妖精在幻想乡中平时的样子。
+“有什么我能帮上忙的地方吗？”","大妖精在幻想鄉中平時的樣子。
+「有什麼我能幫上忙的地方嗎？」"
+Character/Daiyousei_Text_Battle_AllyND_0,Text,,"괘, 괜찮아요……",I-It's okay……,いや、大丈夫です......。,没，没事吧……,沒、沒事吧……
+Character/Daiyousei_Text_Battle_Cri_0,Text,,이건 어떠신가요！,How about this!,これはどうですか！,这样如何！,這樣如何！
+Character/Daiyousei_Text_Battle_Healed_0,Text,,"가, 감사합니다！",Th-Thank you!,ありがとうございます！,谢，谢谢你！,謝、謝謝你！
+Character/Daiyousei_Text_Battle_Idle_0,Text,,음.. 적이 있는거 같아요！,Hm.. I think there are still enemies!,えーと、まだまだいるみたいですね！,嗯……好像还有敌人啊！,嗯……好像還有敵人啊！
+Character/Daiyousei_Text_Battle_Kill_0,Text,,도망가지 못하게 할게요！,I won't let you escape!,逃がしませんよ！,不会让你逃走的哦！,不會讓你逃走的哦！
+Character/Daiyousei_Text_Battle_ND_0,Text,,여러분，죄송합니다....조금만..쉴..게요。,"Everyone, I'm sorry...... Let me rest for a bit...",みんな、ごめんなさい…一回休みです。,大家，对不起......让我先休息一会。,大家，對不起......讓我先休息一會。
+Character/Daiyousei_Text_Battle_Start_0,Text,,우와앗，길을 막으면 안되요!!  비켜주세요！,"Whoa, don't block the way!! Please move aside!",わー、邪魔しないで。どいてください！,哇哇，别挡路~。快让开！,哇哇，別擋路～快讓開！
+Character/Daiyousei_Text_Field_GetItem_0,Text,,이것이 바로 자연의 은혜라는걸까요？,Is this what they call nature's bounty?,これは自然の恵みでしょうか？,这就是所谓的自然的恩惠吗？,這就是所謂的自然的恩惠嗎？
+Character/Daiyousei_Text_Field_Idle_0,Text,,이렇게 여유로운 시간을 보낼 수 있다니.. 행복한 하루네요。,Spending time leisurely like this is quite enjoyable.,こうしてのんびり過ごす楽しいですよ。,像这样悠闲度日也是挺愉快的。,像這樣悠閒度日也是挺愉快的。
+Character/Daiyousei_Text_Field_Idle_1,Text,,잠깐 쉬어가는게 어떠신가요?,How about taking a short break?,少し休みましょうか。,稍微休息一下吧。,稍微休息一下吧。
+Character/Daiyousei_Text_Field_Potion_P_0,Text,,후우......뭔가 달콤한게 먹고 싶네요~,Phew...... I want to eat something sweet~,ふぅ、何か甘いものが食べたいなあ。,呼......好想吃什么甜的东西啊~,呼......好想吃什麼甜的東西啊～
+Character/Daiyousei_Text_MasterTarget,Text,,"모두를 지키기 위해서라면, 저는 두려워하지 않을거에요！","If it's to protect everyone, I won't be afraid!",みんなを守るためなら、私は恐れない！,为了保护大家，我是不会害怕的！,為了保護大家，我是不會害怕的！
+Character/Daiyousei_Text_PharosLeader_0,Text,,뭔가 힘이 솟는 것 같아요！,I feel power welling up!,なんだか力が湧いてくる！,总感觉有力量涌出来了！,總感覺有力量湧出來了！
+Character/Daiyousei_Text_PharosLeader_1,Text,,흑..흐윽，제가 부족해서.. 여러분의 짐이 되어버렸어요......죄송해요..죄송해요..,"Sniff.. Sob, because I'm lacking.. I've become a burden to everyone...... I'm sorry.. I'm sorry..",足を引っ張ってしまったでしょうか......。ごめんなさい。,呜呜，我是不是拖后腿了......对不起。,嗚嗚，我是不是拖後腿了？對不起……
+Character/Daiyousei_Text_PharosLeader_2,Text,,이것이 바로 자연의 힘입니다！,This is the power of nature!,これが自然の力です！,这就是大自然的力量！,這就是大自然的力量！
+Character/Daiyousei_Text_Witch_0,Text,,"저, 저주? 잘은 모르겠지만, 제게 맡겨주세요.","A-A curse? I don't really understand, but leave it to me.",呪い、呪い？私に任せてください。,诅，诅咒？虽然不懂什么东西，不过交给我吧。,詛、詛咒？雖然不懂是什麼東西，不過交給我吧。
+Character/Daiyousei_Text_Witch_1,Text,,흑흑.. 계속 제게 저주를 거실 생각이신가요..? 계속..?,Sob sob.. Are you planning to keep cursing me..? Again..?,また呪いをかけるつもりですか？,呜呜，你还要继续给我塞诅咒吗？,嗚嗚，你還要繼續給我塞詛咒嗎？
+Character/Daiyousei_UnlockString,Text,,,"Use Cirno to rescue Daiyousei in the Fairy House event.
+(If Daiyousei is not yet unlocked and Cirno is in the party, this event will definitely occur in 1-2.)","チルノを使用し、妖精の家のイベントで大妖精を救出する。
+(大妖精がアンロックされておらずチルノがチームにいる場合は1-2で必ず発生する。)","使用琪露诺在妖精之家事件中救出大妖精。
+（如果仍未解锁大妖精，且队伍中存在琪露诺，1-2必定出现该事件。）","使用琪露諾在妖精之家事件中救出大妖精。
+（如果仍未解鎖大妖精，且隊伍中存在琪露諾，則迷霧庭院 2 必定出現該事件。）"
+Character/Daiyousei_name,Text,,대요정,Daiyousei,大妖精,大妖精,大妖精
+Character_Skin/Cirno_Explorer_SkinDesc,Text,,"어느 시간선에서 치르노가 성장한 후의 모습.
+세상에 알려지지 않은 수수께끼가 남아있는 한, 그녀의 탐험은 결코 멈추지 않을 것입니다.
+""나는 치르노, 탐험가야. 꼭 너와 이야기하고 싶었어!""","Cirno's appearance after growing up in a certain timeline.
+As long as there are unknown mysteries in the world, her exploration will never stop.
+""I'm Cirno, the explorer. I really wanted to talk to you!""","チルノがとある時間軸で成長した後の姿。世界にまだ知られていない謎がある限り、彼女の探求は決して止まることはない。
+「探検家チルノ。あなたと探検したい！」 ","在某条时间线中琪露诺成长以后的模样。只要世界上还要未知的谜题，她的探索就永远不会止步。
+“探险家琪露诺。很想与你切磋一下呢！”","在某條時間線中琪露諾成長以後的模樣。只要世界上還有未知的謎題，她的探索就永遠不會止步。
+「探險家琪露諾。很想與你切磋一下呢！」"
+Character_Skin/Cirno_Explorer_SkinName,Text,,얼음위의탐험가,Explorer on the Ice,氷上の探検家,冰上的探险家,冰上的探險家
+Character_Skin/Cirno_Fumo_SkinDesc,Text,,,,,Fumo?Fumo……Fumo!,
+Character_Skin/Cirno_Fumo_SkinName,Text,,,,,Fumo-琪露诺,
+Character_Skin/Cirno_Mikuji_SkinDesc,Text,,,"A full-body portrait of Cirno drawn by Reimu Hakurei when making omikuji.
+No matter how you look at it, it looks exactly like the usual Cirno.",,"博丽灵梦在制作御神签时，给琪露诺画的全身像。
+不管怎么看，这和往常的琪露诺完完全全一模一样嘛。","博麗靈夢在製作御神籤時，給琪露諾畫的全身像。
+……無論怎麼看，這和往常的琪露諾完全一模一樣嘛。"
+Character_Skin/Cirno_Mikuji_SkinName,Text,,,Phantom Exist Omikuji - Cirno,,幻存神签-琪露诺,幻存神籤-琪露諾
+Character_Skin/Daiyousei_Fumo_SkinDesc,Text,,,,,Fumo~Fumo!Fumo……,
+Character_Skin/Daiyousei_Fumo_SkinName,Text,,,,,Fumo-大妖精,
+Character_Skin/Daiyousei_Hope_SkinDesc,Text,,"어느 시간선에서 대요정이 성장한 후의 모습.
+치르노를 지키고, 여러분을 지키고, 희망을 지키기 위해 그녀는 손에든 예도를 휘두를 것입니다.
+""부디 느껴주세요, 희망으로 가득 찬 이 따뜻한 마음을.""","Daiyousei's appearance after growing up in a certain timeline.
+To protect Cirno, protect everyone, and protect hope, she will wield the sharp blade in her hand.
+""Please feel it, this warm heart filled with hope.""","ある時間軸で成長した大妖精の姿。 チルノを、みんなを、希望を守るために、彼女はその手の鋭い刃を振るう。
+「希望に満ちた温かい心を感じてください。」  ","在某条时间线中大妖精成长以后的模样。为了守护琪露诺、守护大家、守护希望，她将挥舞手中的利刃。
+“请好好感受一下吧，这颗充满希望的温暖之心。”","在某條時間線中大妖精成長以後的模樣。為了守護琪露諾、守護大家、守護希望，她將揮舞手中的利刃。
+「請好好感受一下吧，這顆充滿希望的溫暖之心。」"
+Character_Skin/Daiyousei_Hope_SkinName,Text,,초환상향급의 희망,Super Gensokyo-class Hope,幻想郷の真の希望,超幻想乡级的希望,超幻想鄉級的希望
+Character_Skin/Daiyousei_Hope_UnlockString,Text,,???,???,???,???,???
+Character_Skin/Daiyousei_Maid_SkinDesc,Text,,,"The maid uniform Daiyousei wore when she temporarily worked as a fairy maid at the Scarlet Devil Mansion thanks to Sakuya's kindness. Although it was only for a short period, both Sakuya and Remilia were impressed by Daiyousei's seriousness and sense of responsibility.",大妖精が咲夜の好意で紅魔館の妖精メイドとして一時的に働いていた際に着ていたメイド服。短い期間ではあったが、咲夜もレミリアも大妖精の真面目さと責任感に感心していた。,在咲夜的热情邀请下，大妖精于红魔馆暂时担任妖精女仆时所穿的女仆装。虽然只是一段短暂的时光，但大妖精的认真负责让咲夜和蕾米莉亚都赞不绝口。,"在咲夜的熱情邀請下，大妖精於紅魔館暫時擔任妖精女僕時所穿的女僕裝。
+雖然只是一段短暫的時光，但大妖精的認真負責讓咲夜和蕾米莉亞都讚不絕口。"
+Character_Skin/Daiyousei_Maid_SkinName,Text,,,Fairy Maid - Daiyousei,妖精メイド-大妖精,妖精女仆-大妖精,妖精女僕-大妖精
+Character_Skin/Daiyousei_Maid_UnlockString,Text,,,???,???,???,???
+Character_Skin/Daiyousei_Mikuji_SkinDesc,Text,,,"A full-body portrait of Daiyousei drawn by Reimu Hakurei when making omikuji.
+Compared to the usual Daiyousei, the Daiyousei in this portrait looks more lively and energetic.",,"博丽灵梦在制作御神签时，给大妖精画的全身像。
+比起平日的大妖精，这时候的大妖精看起来要更加活泼，充满活力。","博丽灵梦在制作御神签时，给大妖精画的全身像。
+比起平日的大妖精，这时候的大妖精看起来要更加活泼，充满活力。
+博麗靈夢在製作御神籤時，給大妖精畫的全身像。
+相較於平常的樣子，畫中的大妖精看起來要更加活潑，充滿活力。"
+Character_Skin/Daiyousei_Mikuji_SkinName,Text,,,Phantom Exist Omikuji - Daiyousei,,幻存神签-大妖精,幻存神签-大妖精
+Enemy/Boss_Daiyousei_Blue_EnemyStory,Text,,,"An unnamed mob that happened to pass by.
+The eldest of the three Daiyousei group, with the ability to manipulate ice to some extent.","偶然通りかかった無名の雑魚。 
+三人組の大妖精の長女で、氷を操る程度の能力を持っている。 ","偶然路过的无名杂鱼。
+大妖精三人组中的老大，拥有少许操作冰的能力。","偶然路過的無名雜魚。
+大妖精三人組中的老大，擁有少許操作冰的能力。"
+Enemy/Boss_Daiyousei_Blue_SubName,Text,,,Blue Daiyousei,藍色の大妖精,蓝大妖精,藍大妖精
+Enemy/Boss_Daiyousei_Blue_name,Text,,,Blue Daiyousei,藍色の大妖精,蓝大妖精,藍大妖精
+Enemy/Boss_Daiyousei_EnemyStory,Text,,,"An unnamed mob that happened to pass by.
+The third (?) of the three Daiyousei group, possessing a gentle fairy heart.","偶然通りかかった無名の雑魚。
+三人組の大妖精の三女(？)は、優しい妖精の心を持っている。 ","偶然路过的无名杂鱼。
+大妖精三人组中的老三（？），拥有温婉的妖精之心。","偶然路過的無名雜魚。
+大妖精三人組中的老三（？），擁有溫婉的妖精之心。"
+Enemy/Boss_Daiyousei_Pink_EnemyStory,Text,,,"An unnamed mob that happened to pass by.
+The second of the three Daiyousei group, with the ability to manipulate mist to some extent.","偶然通りかかった無名の雑魚。 
+三人組の大妖精の次女で、霧を操る程度の能力を持っている。 ","偶然路过的无名杂鱼。
+大妖精三人组中的老二，拥有少许操作雾的能力。","偶然路過的無名雜魚。
+大妖精三人組中的老二，擁有少許操作霧的能力。"
+Enemy/Boss_Daiyousei_Pink_SubName,Text,,,Pink Daiyousei,桃色の大妖精,粉大妖精,粉大妖精
+Enemy/Boss_Daiyousei_Pink_name,Text,,,Pink Daiyousei,桃色の大妖精,粉大妖精,粉大妖精
+Enemy/Boss_Daiyousei_SubName,Text,,,Daiyousei,大妖精,大妖精,大妖精
+Enemy/Boss_Daiyousei_name,Text,,,Daiyousei,大妖精,大妖精,大妖精
+Enemy/Boss_LettyWhiterock_EnemyStory,Text,,,"A strange person seen in the White Graveyard, a fearsome enemy who can freeze people and render them incapacitated.
+It's unknown if it's due to her ability or related to this special place, but her appearance is always accompanied by a very powerful blizzard. This extreme cold would make one lose the will to fight.
+
+<color=#919191>It was clear she wasn't using her full power when fighting the investigators. If she had used her full power, the entire White Graveyard would probably roar for her......</color>","白い墓地に現れた奇妙な人物は、人を凍らせて戦闘不能にする恐ろしい敵だ。 
+彼女の能力なのか、それともこの特別な場所と関係があるのかはわからないが、彼女が現れるときはいつも非常に強力な吹雪を伴う。 このような極寒は戦意を喪失させる。
+
+<color=#919191>彼女が調査団と戦ったとき、全力を出していないのは明らかだった。 もし彼女が全力を出したなら、白い墓場全体が彼女のために咆哮を上げるだろう......</color>","在白色墓地见到的奇怪的人，是能将人冻结陷入战斗不能的可怕敌人。
+不知是由于她出现的缘故，还是和这个特殊的地方有关，她出现的时候总是伴随着十分强大的暴风雪。这种极端的寒冷会使得战意丧失吧。
+
+<color=#919191>和调查员战斗时，很明显她并没有使出全力。如果她真的使出全力，恐怕整片白色墓地都会为她咆哮吧……</color>","在白色墓地見到的怪人，是能將人凍結，使其陷入戰鬥不能的可怕敵人。
+不知道是伴隨著她出現，還是這個特殊地方的關係，她出現的時候總是伴隨著十分強大的暴風雪。這種極端的寒冷會使得戰意喪失吧。
+
+<color=#919191>很明顯，她並沒有使出全力。如果她真的使出全力，恐怕整片白色墓地都會為她咆哮吧……</color>"
+Enemy/Boss_LettyWhiterock_SubName,Text,,,Winter's Forgotten Thing,冬の忘れ物,冬天的遗忘之物,冬天的遺忘之物
+Enemy/Boss_LettyWhiterock_name,Text,,,Letty Whiterock,レティ・ホワイトロック,蕾蒂·霍瓦特洛克,蕾蒂·霍瓦特洛克
+Item_Equip/Cirno_ChocolateSword_Description,Text,,"캠프 파이어에서 <color=#96B9FF>레어</color>등급 이상의 장비와 조합하면 <color=#FFB900>승리의 검</color>으로 업그레이드할 수 있습니다. 
+
+<color=#919191> 정의의 사자가 가졌던 기다란 초콜릿 나이프를 손에 드니까 불이 붙는 듯한 느낌이 들어! </color>","Can be upgraded to <color=#FFB900>Victorious Sword</color> by combining with <color=#96B9FF>Rare</color> or higher grade equipment at the Campfire.
+
+<color=#919191> Holding the long chocolate knife that the champion of justice held gives me a burning feeling! </color>","キャンプファイヤーで<color=#96B9FF>レア</color>以上の装備と組み合わせると、<color=#FFB900>勝者の剣</color>にアップグレードできる。
+
+<color=#919191>正義の使者が持つチョコレートの長剣は、手に持った瞬間に燃え上がるような感触がする！ </color>","在篝火处与<color=#96B9FF>稀有</color>及以上品质的装备合成时升级为<color=#FFB900>中奖剑</color>。
+
+<color=#919191>正义使者手持的巧克力长刀，拿在手里瞬间感觉燃起来了！</color>","在篝火處與<color=#96B9FF>稀有</color>及以上品質的裝備合成時，必定合成為<color=#FFB900>中獎劍</color>。
+
+<color=#919191>正義使者手持的巧克力長刀，拿在手裡瞬間感覺燃起來了！</color>"
+Item_Equip/Cirno_ChocolateSword_name,Text,,초콜릿 칼,Chocolate Knife,チョコレートナイフ,巧克力刀,巧克力刀
+Item_Equip/Cirno_CirnoSword_Description,Text,,"공격을 받으면 [용기]를 1중첩 얻습니다. 
+3번째 턴 시작 시, 오의「초⑨무신패참」을 1장 패에 넣습니다.
+
+<color=#919191>6개의 무기를 조합한 새로운 형태의 무기로, 매우 강력한 파괴력을 가지고 있습니다. </color>","When attacked, gain 1 stack of [Courage].
+At the start of the 3rd turn, add 1 copy of Secret Art「Super ⑨ Musou Hassen」 to your hand.
+
+<color=#919191> A new form combining six weapons, possessing extremely powerful destructive force. </color>","攻撃を受けたとき、<color=#1E90FF>勇気</color>を1ストック得る。
+3ターン目の開始時、「奥義-超⑨武神覇斬」を手札に1枚加える。
+
+<color=#919191>6つの武器を組み合わせた新たな形態で、非常に強力な破壊力を持つ。</color>","受到攻击后，获得1层“<color=#1E90FF>勇气</color>”增益。
+第三回合开始时，将一张奥义「超⑨武神霸斩」加入手中。
+
+<color=#919191>六把武器组合之后的全新形态，拥有极其强大的破坏力。</color>","受到攻擊後，獲得 1 層<color=#1E90FF>勇氣</color>增益。
+第 3 回合開始時，生成 1 個「奧義「超⑨武神霸斬」」。
+
+<color=#919191>六把武器組合之後的全新形態，擁有極其強大的破壞力。</color>"
+Item_Equip/Cirno_CirnoSword_name,Text,,치르노의 성검,Cirno's Holy Sword,チルノの聖剣,琪露诺的圣剑,琪露諾的聖劍
+Item_Equip/Cirno_CookieSword_Description,Text,,"캠프파이어에서 일반등급 이상의 장비와 조합하면 <color=#74FF3E>수박 칼</color>로 업그레이드 할 수 있습니다.
+
+<color=#919191> 외형은 맛있을 것 같지만, 원래 사용자의 정의감이 담겨 있기 때문에 매우 단단합니다. </color>","Can be upgraded to <color=#74FF3E>Watermelon Knife</color> by combining with Normal or higher grade equipment at the Campfire.
+
+<color=#919191> It looks delicious, but it's very hard because it's imbued with the original user's sense of justice. </color>","キャンプファイヤーでノーマル以上の装備と組み合わせると、<color=#74FF3E>スイカナイフ</color>にアップグレードできる。 
+
+<color=#919191>見た目は美味しそうだが、本来の使用者の正義感が込められているため非常に硬くなっている。</color>","在篝火处与普通及以上品质的装备合成时升级为<color=#74FF3E>西瓜刀</color>。
+
+<color=#919191>看起来很好吃，实际上由于被原使用者的正义感所浸染而变得坚硬无比。</color>","在篝火處與普通及以上品質的裝備合成時，必定合成為<color=#74FF3E>西瓜刀</color>。
+
+<color=#919191>看起來很好吃，實際上由於被原使用者的正義感所浸染而變得堅硬無比。</color>"
+Item_Equip/Cirno_CookieSword_name,Text,,비스킷 검,Biscuit Sword,ビスケットソード,饼干剑,餅乾劍
+Item_Equip/Cirno_PopsicleStickSword_Description,Text,,"공격을 받으면 [용기]를 1중첩 얻습니다.
+캠프파이어에서 <color=#FF24E3>영웅</color>등급 이상의 장비와 조합하면 <color=#FFB900>치르노의 성검</color>으로 업그레이드 할 수 있습니다.
+
+<color=#919191>아이스캔디와 같은 모양의 거대한 양손검은 정의의 심판을 부릅니다. 한 번 더 싸워볼까? </color>","When attacked, gain 1 stack of [Courage].
+Can be upgraded to <color=#FFB900>Cirno's Holy Sword</color> by combining with <color=#FF24E3>Heroic</color> or higher grade equipment at the Campfire.
+
+<color=#919191> A giant two-handed sword shaped like an ice pop delivers the judgment of justice. Want to fight another round? </color>","攻撃を受けたとき、<color=#1E90FF>勇気</color>を1ストック得る。
+キャンプファイヤーで<color=#FF24E3>ヒロイック</color>以上の装備と組み合わせると、<color=#FFB900>チルノの聖剣</color>にアップグレードできる。 
+
+<color=#919191>アイスキャンディーのような形をした巨大な両手剣は正義の制裁をもたらす。もう1度戦う？</color>","受到攻击后，获得1层“<color=#1E90FF>勇气</color>”增益。
+在篝火处与<color=#FF24E3>英雄</color>及以上品质的装备合成时升级为<color=#FFB900>琪露诺的圣剑</color>。
+
+<color=#919191>形似冰棒的双手巨剑，带来正义的制裁，想要再来一发吗？</color>","受到攻擊後，獲得 1 層<color=#1E90FF>勇氣</color>增益。
+在篝火處與<color=#FF24E3>英雄</color>及以上品質的裝備合成時，必定合成為<color=#FFB900>琪露諾的聖劍</color>。
+
+<color=#919191>形似冰棒的雙手巨劍，帶來正義的制裁，想要再來一發嗎？</color>"
+Item_Equip/Cirno_PopsicleStickSword_name,Text,,승리의 검,Victorious Sword,勝利の剣,中奖剑,中獎劍
+Item_Equip/Cirno_WatermelonSword_Description,Text,,"캠프파이어에서 <color=#74FF3E>고급</color>등급 이상의 장비와 조합하면 <color=#96B9FF>초콜릿 칼</color>로 업그레이드 할 수 있습니다.
+
+<color=#919191>진짜 수박과 똑같은 모양의 칼, 소유자는 정의감으로 가득 차게 될 것입니다. </color>","Can be upgraded to <color=#96B9FF>Chocolate Knife</color> by combining with <color=#74FF3极>Uncommon</color> or higher grade equipment at the Campfire.
+
+<color=#919191> A knife that looks exactly like a real watermelon; the wielder will feel filled with a sense of justice. </color>","キャンプファイヤーで<color=#74FF3E>アンコモン</color>以上の装備と組み合わせると、<color=#96B9FF>チョコレートナイフ</color>にアップグレードできる。 
+
+<color=#919191>まさにスイカのようなナイフで、所持者は正義感に満ち溢れた気分になるだろう。</color>","在篝火处与<color=#74FF3E>高级</color>及以上品质的装备合成时升级为<color=#96B9FF>巧克力刀</color>。
+
+<color=#919191>名副其实的西瓜模样的刀，持有者会感觉充满正义感。</color>","在篝火處與<color=#74FF3E>高級</color>及以上品質的裝備合成時，必定合成為<color=#96B9FF>巧克力刀</color>。
+
+<color=#919191>名副其實的西瓜模樣的刀，持有者會感覺充滿正義感。</color>"
+Item_Equip/Cirno_WatermelonSword_name,Text,,수박 칼,Watermelon Knife,スイカナイフ,西瓜刀,西瓜刀
+Item_Equip/Daiyousei_Hope_Hair_Accessory_Description,Text,,회복량 0 이상의 회복을 받으면 [희망]을 1중첩 얻습니다.,"When receiving healing of 0 or more, gain 1 stack of [<color=#00FA9A>Hope</color>].",回復量が0以上の回復を受けたとき、<color=#00FA9A>希望</color>を1ストック得る。,受到治疗量大于0的治疗后，获得1层“希望”增益。,裝備者受到治療量大於 0 點的治療後，獲得 1 層<color=#00FA9A>希望</color>增益。
+Item_Equip/Daiyousei_Hope_Hair_Accessory_name,Text,,희망이 가득한 머리장식,Hope-filled Hair Accessory,希望に満ちた髪飾り,充满希望的发饰,充滿希望的髮飾
+Item_Passive/Daiyousei_Hope_Doll_Description,Text,,모든 아군이 0이상의 회복을 받을 때 받는 회복량이 1 증가합니다.,All allies receive 1 additional healing when receiving healing of 0 or more.,すべての味方が受ける回復量が0以上の回復の回復量が1増加する。,所有友军受到的大于0的治疗量增加1点。,所有友軍受到的大於 0 點的治療量增加 1 點。
+Item_Passive/Daiyousei_Hope_Doll_name,Text,,희망이 가득한 인형,Hope-filled Doll,希望に満ちた人形,充满希望的人偶,充滿希望的人偶
+Item_Passive/LettyGift_Description,Text,,,"At the start of each turn, apply 1 stack of [<color=#FFFAFA>Chill</color>] to all enemies.
+When attacked, apply 1 stack of [<color=#FFFAFA>Chill</color>] to the attacker.
+When attacked by an enemy with [<color=#FFFAFA>Chill</color>], reduce damage taken by 9.9% for each stack of [<color=#FFFAFA>Chill</color>] the attacker has.
+The duration of [<color=#FFFAFA>Chill</color>] applied by this relic is extended by 1 turn.","ターン開始時、すべての敵に<color=#FFFAFA>寒気</color>を1ストック与える。
+攻撃を受けたとき、攻撃者に<color=#FFFAFA>寒気</color>を1ストック与える。
+<color=#FFFAFA>寒気</color>を持つ敵から攻撃を受けたとき、攻撃者が所有する<color=#FFFAFA>寒気</color>のストック1ごとに受けるダメージが9.9%減少する。
+","回合开始时，给予所有敌人1层[<color=#FFFAFA>寒气</color>]。
+受到攻击后，给予攻击者1层[<color=#FFFAFA>寒气</color>]。
+受到带有寒气的敌人攻击时，敌人每拥有1层[<color=#FFFAFA>寒气</color>]，受到的伤害降低9.9%。
+该遗物施加的[<color=#FFFAFA>寒气</color>]的持续时间延长1回合。","回合開始時，對所有敵人施加 1 層[<color=#FFFAFA>寒氣</color>]。
+受到攻擊後，對攻擊者施加 1 層[<color=#FFFAFA>寒氣</color>]。
+受到敵人攻擊時，攻擊者每持有 1 層[<color=#FFFAFA>寒氣</color>]，該傷害便減少9.9%。
+此遺物施加的[<color=#FFFAFA>寒气</color>]的持續時間延長 1 回合。"
+Item_Passive/LettyGift_name,Text,,,Chill Crystal,寒気の結晶,寒气结晶,寒氣結晶
+Item_Passive/LettyWhiterockGift_Description,Text,,,,,"回合开始时，给予所有敌人1层[<color=#FFFAFA>寒气</color>]。
+受到攻击后，给予攻击者1层[<color=#FFFAFA>寒气</color>]。
+受到带有寒气的敌人攻击时，敌人每拥有1层[<color=#FFFAFA>寒气</color>]，受到的伤害降低9.9%。
+该遗物施加的[<color=#FFFAFA>寒气</color>]的持续时间延长1回合。",
+Item_Passive/LettyWhiterockGift_name,Text,,,,,寒气结晶,
+RandomEvent/RE_DaiyouseiHouse_Desc,Text,,,"Battle against <b>special elite monsters</b>.
+Victory yields special rewards.
+<b>(Guaranteed reward: Key)</b>","<b>エリートモンスター<b>と戦闘する。
+勝利すると特別な報酬を獲得できる。
+<b>(確定報酬：鍵)<b>","和<b>特殊精英怪们</b>战斗。
+胜利时获得特别奖励。
+<b>（确定奖励：钥匙）</b>","和<b>特殊精英怪們</b>戰鬥。
+勝利時獲得特別獎勵。
+<b>（確定獎勵：鑰匙）</b>"
+RandomEvent/RE_DaiyouseiHouse_EventDetails,Text,,,"A place where fairies come and go.
+Many small fairies can be seen around the house.","妖精達が行き交う場所。
+家の周りにたくさんの小さな妖精の姿が見える。 ","妖精们进进出出的地方。
+房子附近可以看到不少小妖精们的身影。","妖精們進進出出的地方。
+房子附近可以看到不少小妖精們的身影。"
+RandomEvent/RE_DaiyouseiHouse_Name,Text,,,Fairy House,妖精の家,妖精之家,妖精之家
+RandomEvent/RE_DaiyouseiHouse_OrderStrings_0,Text,,,The fairies scattered and fled. Only an empty hut remained.,妖精たちは散り散りになって逃げ出した。残されたのは何もない小屋だけだった。,妖精们一拥而散，这里只有一间什么东西都不剩下的小屋了。,妖精們一擁而散，這裡只有一間什麼東西都不剩下的小屋了。
+RandomEvent/RE_DaiyouseiHouse_UseButtonTooltip_0,Text,,,Battle the Daiyouseis!,大妖精達と戦う！,与大妖精们战斗！,與大妖精們戰鬥！
+RandomEvent/RE_DaiyouseiHouse_UseButton_0,Text,,,Take a closer look……,もっと詳しく見てみる。,靠近一点看看……,靠近一點看看……
+RandomEvent/RE_IceSword_Desc,Text,,「비스킷 검」을 획득합니다.,"Obtain ""Biscuit Sword"".",「ビスケットソード」を獲得。,获得“饼干剑”。,獲得「餅乾劍」。
+RandomEvent/RE_IceSword_Desc_3Stage,Text,,,,,,
+RandomEvent/RE_IceSword_EventDetails,Text,,"단단한 암석에 검이 박혀있다. 
+근처의 석판에는 다음과 같은 말이 새겨져 있다.
+「이 검을 뽑는자가 바로 용사이다!」","A sword? is stuck in hard rock.
+A nearby stone slab is engraved with the following words:
+""He who pulls out this sword shall be the hero!""","硬い石に剣？が刺さっている。
+ 近くの石板に次のような言葉が刻まれていた。
+ 「この剣を抜く者こそ勇者である！」","坚硬的石块上插着一把，剑？
+ 附近的石板上刻着如下文字。
+ “拔出这把剑，你就是勇者啦！”","堅硬的石塊上插著一把……劍？
+附近的石板上刻著如下文字。
+「拔出這把劍，你就是勇者啦！」"
+RandomEvent/RE_IceSword_Name,Text,,「검」이 묻혀진 성지,"Holy Ground Where the ""Sword"" is Buried",「剣」が埋められた聖地,埋“剑”圣地,埋「劍」聖地
+RandomEvent/RE_IceSword_OrderStrings_0,Text,,"검을 뽑은 후, 마음 한 구석에서 용기가 솟아오른다.
+모든 악을 멸망시키자!","After pulling out the sword, courage wells up from a corner of my heart.
+Let's destroy all evil!","剣を抜いた時、心の底から勇気が湧いてきた。
+すべての悪を滅ぼすのだ！","将剑拔出后，一股勇气从心底油然而生。
+让我们去消灭所有的邪恶吧！","將劍拔出後，一股勇氣從心底油然而生。
+讓我們去消滅所有的邪惡吧！"
+RandomEvent/RE_IceSword_OrderStrings_1,Text,,검이 꽂혀있던 자리에는 더 이상 아무것도 없다.....,There is nothing left where the sword was stuck......,剣が刺さっていた場所には、もう何もない......。,原本插着剑的地方此刻空无一物…,原本插著劍的地方，此刻空無一物……
+RandomEvent/RE_IceSword_UseButtonTooltip_0,Text,,「비스킷 검」을 획득합니다.,"Obtain ""Biscuit Sword"".",「ビスケットソード」を獲得。,获得“饼干剑”。,獲得「餅乾劍」。
+RandomEvent/RE_IceSword_UseButton_0,Text,,검을 뽑습니다.,Pull the sword.,剣を抜く,拔剑,拔劍
+RandomEvent/RE_LettyBattle_Desc,Text,,,"Battle the special BOSS ""Letty Whiterock"".
+""Letty Whiterock"" replaces the current area's BOSS.
+If the battle with the current area's BOSS has already ended, this event is invalid.","特別なボス 「レティ・ホワイトロック 」と戦闘を行う。
+「レティ・ホワイトロック」が現在のエリアのボスと入れ替わる。
+既に現在のエリアのボスとの戦闘が終了している場合、このイベントは無効になる。","可与特殊BOSS-“蕾蒂·霍瓦特洛克”战斗
+“蕾蒂·霍瓦特洛克”代替当前区域的BOSS出场。
+若已经和当前区域的BOSS结束战斗，此事件无效。","可與特殊BOSS「蕾蒂·霍瓦特洛克」戰鬥。
+「蕾蒂·霍瓦特洛克」代替當前區域的BOSS出場。
+若已經和當前區域的BOSS結束戰鬥，此事件無效。"
+RandomEvent/RE_LettyBattle_Desc_3Stage,Text,,,,,,
+RandomEvent/RE_LettyBattle_EventDetails,Text,,,"In the already snow-white graveyard, there is a place with abnormally strong wind and snow.
+If you want to investigate, you need to be fully prepared.
+
+(Battle the special BOSS ""Letty Whiterock"".
+""Letty Whiterock"" replaces the current area's BOSS.
+If the battle with the current area's BOSS has already ended, this event is invalid.)","ただでさえ雪で真っ白な墓地に、異常に風雪の強い場所がある。
+調べるのであれば、十分な準備が必要だろう。
+
+(特別なボス 「レティ・ホワイトロック 」と戦闘を行う。
+「レティ・ホワイトロック」が現在のエリアのボスと入れ替わる。
+既に現在のエリアのボスとの戦闘が終了している場合、このイベントは無効になる。)","本就漫天飘雪的白色墓地中，出现了一处风雪异常猛烈的地方。
+如果想要一探究竟，一定要做好十足的准备。
+
+（可与特殊BOSS-“蕾蒂·霍瓦特洛克”战斗
+“蕾蒂·霍瓦特洛克”代替当前区域的BOSS出场。
+若已经和当前区域的BOSS结束战斗，此事件无效。）","本就漫天飄雪的白色墓地中，出現了一處風雪異常猛烈的地方。
+如果想要一探究竟，一定要做好十足的準備。
+
+（可與特殊BOSS「蕾蒂·霍瓦特洛克」戰鬥。
+「蕾蒂·霍瓦特洛克」代替當前區域的BOSS出場。
+若已經和當前區域的BOSS結束戰鬥，此事件無效。）"
+RandomEvent/RE_LettyBattle_Name,Text,,,Land of Extreme Cold,極寒の地,凌冬之地,凜冬之地
+RandomEvent/RE_LettyBattle_OrderStrings_0,Text,,,"We struggled forward through the raging snow and wind. Vaguely, we thought we saw a figure ahead.",雪と風が吹き荒れる中、懸命に前進した。 ぼんやりと、前方に人影が見えたような気がした。,我们冒着漫天的风雪艰难前进。模模糊糊地，好像看到了一个身影在前方。,"我們冒著漫天的風雪艱難前進。
+模模糊糊地，好像看到了一個身影在前方。"
+RandomEvent/RE_LettyBattle_OrderStrings_1,Text,,,"Suddenly, the snow and wind stopped. It seems we ultimately failed to find the cause.",急に雪も風も止んだ。 結局、原因を見つけることができなかったようだ。,风雪已然停息。看来，我们终究是错过了什么。,"風雪已然停息。
+看來，我們終究是錯過了什麼。"
+RandomEvent/RE_LettyBattle_UseButtonTooltip_0,Text,,,"Battle the special BOSS ""Letty Whiterock"".",特別なボス 「レティ・ホワイトロック 」と戦闘を行う。,与特殊BOSS“蕾蒂·霍瓦特洛克”战斗。,與特殊BOSS「蕾蒂·霍瓦特洛克」戰鬥。
+RandomEvent/RE_LettyBattle_UseButton_0,Text,,,Explore the truth,原因を探る,一探究竟,一探究竟
+RandomEvent/RE_LettyWhiterockBattle_Desc,Text,,,,,"可与特殊BOSS-“蕾蒂·霍瓦特洛克”战斗
+“蕾蒂·霍瓦特洛克”代替当前区域的BOSS出场。
+若已经和当前区域的BOSS结束战斗，此事件无效。",
+RandomEvent/RE_LettyWhiterockBattle_Desc_3Stage,Text,,,,,,
+RandomEvent/RE_LettyWhiterockBattle_EventDetails,Text,,,,,"本就漫天飘雪的白色墓地中，出现了一处风雪异常猛烈的地方。
+如果想要一探究竟，一定要做好十足的准备。
+
+（可与特殊BOSS-“蕾蒂·霍瓦特洛克”战斗
+“蕾蒂·霍瓦特洛克”代替当前区域的BOSS出场。
+若已经和当前区域的BOSS结束战斗，此事件无效。）",
+RandomEvent/RE_LettyWhiterockBattle_Name,Text,,,,,凌冬之地,
+RandomEvent/RE_LettyWhiterockBattle_OrderStrings_0,Text,,,,,我们冒着漫天的风雪艰难前进。模模糊糊地，好像看到了一个身影在前方。,
+RandomEvent/RE_LettyWhiterockBattle_OrderStrings_1,Text,,,,,风雪已然停息。看来，我们终究是错过了什么。,
+RandomEvent/RE_LettyWhiterockBattle_UseButtonTooltip_0,Text,,,,,与特殊BOSS“蕾蒂·霍瓦特洛克”战斗。,
+RandomEvent/RE_LettyWhiterockBattle_UseButton_0,Text,,,,,一探究竟,
+SimpleCampDialogue/CampDial_Cirno_Azar_Dialogues_0,Text,,[A]같이 놀자~ 숨바꼭질 어때~,[A] Let's play~ How about hide and seek?  ,[A]来玩吧~我们来捉迷藏怎么样~,[A]来玩吧~我们来捉迷藏怎么样~,[A]來玩吧～我們來捉迷藏怎麼樣？
+SimpleCampDialogue/CampDial_Cirno_Azar_Dialogues_1,Text,,[B]（그는 치르노를 상대하고싶지 않은 듯 하다）,[B] (Not really in the mood to engage with her)  ,[B](不是很想搭理她的样子),[B]（不是很想搭理她的样子）,[B]（不是很想搭理她的樣子）
+SimpleCampDialogue/CampDial_Cirno_Charon_Dialogues_0,Text,,[B]영혼도 얼어붙을 수 있을까？,[B] Can souls be frozen too?  ,[B]灵魂也是可以被冻住的吗？,[B]灵魂也是可以被冻住的吗？,[B]靈魂也是可以被凍住的嗎？
+SimpleCampDialogue/CampDial_Cirno_Charon_Dialogues_1,Text,,[A]나는 보지 못하는 것을 얼릴수는 없는걸.,[A] I can't freeze things I can't see.  ,[A]看不见的东西我冻不了啦。,[A]看不见的东西我冻不了啦。,[A]看不見的東西我凍不了啦。
+SimpleCampDialogue/CampDial_Cirno_Daiyousei_Dialogues_0,Text,,[A]출발！오늘은 어디서 장난을 칠까！,[A] Let's go! Where should we play a prank today!  ,[A]出发！今天要去哪里搞恶作剧呢！,[A]出发！今天要去哪里搞恶作剧呢！,[A]出發！今天要去哪裡搞惡作劇呢！
+SimpleCampDialogue/CampDial_Cirno_Daiyousei_Dialogues_1,Text,,"[B]안 돼, 치르노..나중에 또 혼날 거라구요……","[B] This isn't good, Cirno, you'll get scolded again...  ",[B]这不好吧，琪露诺，等下又要被骂了……,[B]这不好吧，琪露诺，等下又要被骂了……,[B]這不好吧，琪露諾，等下又要被罵了……
+SimpleCampDialogue/CampDial_Cirno_FlandreScarlet_Dialogues_0,Text,,"[B]요정은 맘대로 다뤄도 망가지지 않아, 응, 정말 좋은 친구야.","[B] Fairies can't be destroyed, they really are the best friends.  ",[B]妖精什么的不会被破坏掉，真是最好的朋友了呢。,[B]妖精什么的不会被破坏掉，真是最好的朋友了呢。,[B]妖精什麼的不會被破壞掉，真是最好的朋友了呢。
+SimpleCampDialogue/CampDial_Cirno_FlandreScarlet_Dialogues_1,Text,,[A]나한테 가까이 오지 맛！,[A] Don't come near me!  ,[A]你不要靠近我啊！,[A]你不要靠近我啊！,[A]你不要靠近我啊！
+SimpleCampDialogue/CampDial_Cirno_Hein_Dialogues_0,Text,,[B]내가 바로 조사대의 최강이다.!,[B] I'm the strongest among the investigators!  ,[B]我可是调查员中最强大的！,[B]我可是调查员中最强大的！,[B]我可是調查員中最強大的！
+SimpleCampDialogue/CampDial_Cirno_Hein_Dialogues_1,Text,,[A]이 몸이 역시 최강!,[A] The strongest is obviously me!  ,[A]最强大的当然是我！,[A]最强大的当然是我！,[A]最強大的當然是我！
+SimpleCampDialogue/CampDial_Cirno_Huz_Dialogues_0,Text,,"[A]앗, 채찍질은 싫어! 난 아픈게 싫다구!","[A] Waah, I don't want to be drawn! I'm afraid of pain.  ",[A]哇，我不要被抽！我怕疼。,[A]哇，我不要被抽！我怕疼。,[A]哇，我不要被抽！我怕疼。
+SimpleCampDialogue/CampDial_Cirno_Huz_Dialogues_1,Text,,[B]……좀 더 부드럽게 할 수 있게 노력할게.,[B] ...I'll try to be gentle.  ,[B]……我会尽量下手轻一点的。,[B]……我会尽量下手轻一点的。,[B]……我會儘量下手輕一點的。
+SimpleCampDialogue/CampDial_Cirno_Ilya_Dialogues_0,Text,,"[B]냉기가 너무 춥네요, 당신은 저같은 거보다 능력있으시군요.","[B] Such cold air, your ability seems stronger than mine.  ",[B]好冰的冷气，你的能力好像比我要强啊。,[B]好冰的冷气，你的能力好像比我要强啊。,[B]好冰的冷氣，你的能力好像比我要強啊。
+SimpleCampDialogue/CampDial_Cirno_Ilya_Dialogues_1,Text,,[A]물론! 왜냐면 이 몸은 최강이니까!,[A] Of course! Because I'm the strongest!  ,[A]当然了！因为我是最强的啊！,[A]当然了！因为我是最强的啊！,[A]當然了！因為我是最強的啊！
+SimpleCampDialogue/CampDial_Cirno_Ilya_Dialogues_2,Text,,"[B]대단해요, 자신감이 넘치시는군요......","[B] So nice, to be so confident...  ",[B]真好啊，这么自信……,[B]真好啊，这么自信……,[B]真好啊，這麼自信……
+SimpleCampDialogue/CampDial_Cirno_Iron_Dialogues_0,Text,,[B]누구나 지켜야 할 사람이 있다.,[B] Everyone has someone they want to protect.  ,[B]每个人都会有要守护的人。,[B]每个人都会有要守护的人。,[B]每個人都會有要守護的人。
+SimpleCampDialogue/CampDial_Cirno_Iron_Dialogues_1,Text,,[B]너도 예외는 아니야.,[B] You are no exception.  ,[B]你也不例外。,[B]你也不例外。,[B]你也不例外。
+SimpleCampDialogue/CampDial_Cirno_Iron_Dialogues_2,Text,,[A]매일매일 자유롭게 사는 것만으로 만족해~,[A] I'm satisfied living freely every day.  ,[A]我每天自由自在地生活就很满足了呢。,[A]我每天自由自在地生活就很满足了呢。,[A]我每天自由自在地生活就很滿足了呢。
+SimpleCampDialogue/CampDial_Cirno_IzayoiSakuya_Dialogues_0,Text,,[B]네가 우리 정원을 엉망으로 만든 범인이구나.,[B] You're the one who made a mess of our garden.  ,[B]把我们家的花园弄得一团糟的就是你吧。,[B]把我们家的花园弄得一团糟的就是你吧。,[B]把我們家的花園弄得一團糟的，就是你吧？
+SimpleCampDialogue/CampDial_Cirno_IzayoiSakuya_Dialogues_1,Text,,"[B]어질러놨으면, 이 난장판을 청소해야겠지?","[B] As compensation, how about having you clean up the mess?  ",[B]作为补偿，要不要让你来收拾残局呢。,[B]作为补偿，要不要让你来收拾残局呢。,[B]作為補償，要不要讓你來收拾殘局呢？
+SimpleCampDialogue/CampDial_Cirno_IzayoiSakuya_Dialogues_2,Text,,[A]난 네 집에서 일하고 싶지 않아!,[A] I don't want to work at your place!  ,[A]我才不要在你家打工呢！,[A]我才不要在你家打工呢！,[A]我才不要在你家打工呢！
+SimpleCampDialogue/CampDial_Cirno_Joey_Dialogues_0,Text,,"[A]앗, 이 음료수 달콤하고 맛있어! 한 병 더줘~",[A] This drink is so sweet! Can you give me another bottle~  ,[A]这个饮料好甜耶！你能再给我一瓶吗~,[A]这个饮料好甜耶！你能再给我一瓶吗~,[A]這個飲料好甜耶！你能再給我一瓶嗎～
+SimpleCampDialogue/CampDial_Cirno_Joey_Dialogues_1,Text,,[B]이건 물약이야! 음료수가 아니라고!,[B] This is a potion! Not a drink!  ,[B]这是药水！不是什么饮料！,[B]这是药水！不是什么饮料！,[B]這是藥水！不是什麼飲料！
+SimpleCampDialogue/CampDial_Cirno_Joey_Dialogues_2,Text,,[A]맛있으면 음료수야~,[A] Tasty things are drinks~  ,[A]好喝的东西就是饮料嘛~,[A]好喝的东西就是饮料嘛~,[A]好喝的東西就是飲料嘛～
+SimpleCampDialogue/CampDial_Cirno_Johan_Dialogues_0,Text,,[B]내 사랑스런 앨리스를 만난 적 있니?,[B] Have you seen my beloved Alice?  ,[B]你见过我的爱人爱丽丝吗？,[B]你见过我的爱人爱丽丝吗？,[B]你見過我的愛人愛麗絲嗎？
+SimpleCampDialogue/CampDial_Cirno_Johan_Dialogues_1,Text,,[A]앨리스? 싸워본적 있어! 녀석의 인형은 너무 강해~,"[A] Alice? I fought her once, her dolls are really strong.  ",[A]爱丽丝吗？我和她打过一架耶，她的人偶好强的。,[A]爱丽丝吗？我和她打过一架耶，她的人偶好强的。,[A]愛麗絲嗎？我和她打過一架耶，她的人偶好強的。
+SimpleCampDialogue/CampDial_Cirno_Johan_Dialogues_2,Text,,[B]……음?,[B] ...Huh?  ,[B]……嗯？,[B]……嗯？,[B]……嗯？
+SimpleCampDialogue/CampDial_Cirno_Leryn_Dialogues_0,Text,,"[B]이리와봐, 수학을 가르쳐 줄까?","[B] Come here, let me teach you math, how about it?  ",[B]过来过来，我来教你数学怎么样？,[B]过来过来，我来教你数学怎么样？,[B]過來過來，我來教你數學怎麼樣？
+SimpleCampDialogue/CampDial_Cirno_Leryn_Dialogues_1,Text,,[A]수학? 케-네 선생님이 가르쳐줬는걸? 할 줄 알아!,"[A] Math? Keine-sensei taught me, I know it!  ",[A]数学的话，慧音老师教过我，我会！,[A]数学的话，慧音老师教过我，我会！,[A]數學的話，慧音老師教過我，我會！
+SimpleCampDialogue/CampDial_Cirno_Leryn_Dialogues_2,Text,,"[B]그럼 테스트 한번 해볼게, 1+1은 뭘까?","[B] Then let me test you, what's 1+1?  ",[B]那我考考你，1+1等于几啊？,[B]那我考考你，1+1等于几啊？,[B]那我考考你，1+1等於幾啊？
+SimpleCampDialogue/CampDial_Cirno_Leryn_Dialogues_3,Text,,[A]당연히 ⑨야!,[A] It's ⑨ of course!  ,[A]当然是⑨啦！,[A]当然是⑨啦！,[A]當然是⑨啦！
+SimpleCampDialogue/CampDial_Cirno_Lian_Dialogues_0,Text,,[A]이 몸은 요정들 중 최강!,[A] I'm the strongest among fairies!  ,[A]我可是妖精中最强的！,[A]我可是妖精中最强的！,[A]我可是妖精中最強的！
+SimpleCampDialogue/CampDial_Cirno_Lian_Dialogues_1,Text,,[B]최강은 말로만 되는게 아닙니다.,[B] Being the strongest isn't just about saying it.  ,[B]所谓的最强可不只是说说而已啊。,[B]所谓的最强可不只是说说而已啊。,[B]所謂的最強可不只是說說而已啊。
+SimpleCampDialogue/CampDial_Cirno_Lian_Dialogues_2,Text,,"[B]당신은 진정한 최강이 되기엔, 아직 멀었습니다.",[B] You are still far from being the strongest you claim to be.  ,[B]你距离你说的最强，还差得远呢。,[B]你距离你说的最强，还差得远呢。,[B]你距離你說的最強，還差得遠呢。
+SimpleCampDialogue/CampDial_Cirno_Miss_Dialogues_0,Text,,"[B]치르노, 이리와~ 안아줄게~","[B] Cirno, come here~ let me hug you~  ",[B]琪露诺，靠过来~让我抱抱你~,[B]琪露诺，靠过来~让我抱抱你~,[B]琪露諾，靠過來～讓我抱抱你～
+SimpleCampDialogue/CampDial_Cirno_Miss_Dialogues_1,Text,,"[A]앗, 너무 더워! 녹아버릴거 같아.....","[A] Waah, so hot! I'm melting...  ",[A]哇，好热！要融化了……,[A]哇，好热！要融化了……,[A]哇，好熱！要融化了……
+SimpleCampDialogue/CampDial_Cirno_Mokou_Dialogues_0,Text,,"[A]열기를 뿜어대는 네녀석, 가까이 오지마!","[B] You, radiating heat, don't come near me  ",[B]你这个散发着热气的家伙，不要靠近我啊,[B]你这个散发着热气的家伙，不要靠近我啊,[B]你這個散發著熱氣的傢伙，不要靠近我啊！
+SimpleCampDialogue/CampDial_Cirno_Mokou_Dialogues_1,Text,,"[B]너야말로 냉기를 뿜어대면서, 가까이 오지 마.","[A] You're the one, radiating cold, don't come near me  ",[A]你才是，散发着冷气的家伙，别靠近我,[A]你才是，散发着冷气的家伙，别靠近我,[A]你才是，散發著冷氣的傢伙，別靠近我。
+SimpleCampDialogue/CampDial_Cirno_Momori_Dialogues_0,Text,,[B]안녕~☆ 우리 모모리 그룹에 합류할래? 재밌는 사람들이 많아~☆,[B] Hey~☆ Want to join my Momo-Nashi团? There are lots of fun people inside哦~☆  ,[B]欸~☆要不要加入我的桃梨团啊？里面有很多好玩的人哦~☆,[B]欸~☆要不要加入我的桃梨团啊？里面有很多好玩的人哦~☆,[B]欸～☆要不要加入我的桃梨團啊？裡面有很多好玩的人哦～☆
+SimpleCampDialogue/CampDial_Cirno_Momori_Dialogues_1,Text,,[A]그게 정말이야!? 할래 할래!,[A] Really really! I want to join!  ,[A]真的吗真的吗！我要加入！,[A]真的吗真的吗！我要加入！,[A]真的嗎真的嗎！我要加入！
+SimpleCampDialogue/CampDial_Cirno_Momori_Dialogues_2,Text,,[B]오케이☆ 같이 놀자!☆,[B] Yay☆ Let's play!☆  ,[B]好耶☆我们来玩吧！☆,[B]好耶☆我们来玩吧！☆,[B]好耶☆我們來玩吧！☆
+SimpleCampDialogue/CampDial_Cirno_Momori_Dialogues_3,Text,,[A]좋아☆,[A] Good☆  ,[A]好☆,[A]好☆,[A]好☆
+SimpleCampDialogue/CampDial_Cirno_Narhan_Dialogues_0,Text,,"[B]걱정따위 하지 않고 살 수 있다니, 부럽네.","[B] Being able to live无忧无虑, so nice.  ",[B]能够无忧无虑地生活，真好啊。,[B]能够无忧无虑地生活，真好啊。,[B]能夠無憂無慮地生活，真好啊。
+SimpleCampDialogue/CampDial_Cirno_Narhan_Dialogues_1,Text,,[A]놀자 놀자!,[A] Let's play let's play!  ,[A]来玩吧来玩吧！,[A]来玩吧来玩吧！,[A]來玩吧來玩吧！
+SimpleCampDialogue/CampDial_Cirno_Patchouli_Dialogues_0,Text,,[A]네 주변은 초자연적 현상이 마구마구 일어나네.,[A] There are so many supernatural phenomena around you.  ,[A]你的周围，好多超自然现象啊。,[A]你的周围，好多超自然现象啊。,[A]你的周圍，好多超自然現象啊。
+SimpleCampDialogue/CampDial_Cirno_Patchouli_Dialogues_1,Text,,"[B]원한다면, 널 초자연적 현상으로 바꿔줄 수 있어.","[B] If you want, I can turn you into a supernatural phenomenon too.  ",[B]你想要的话，我也可以把你变为超自然现象哦。,[B]你想要的话，我也可以把你变为超自然现象哦。,[B]你想要的話，我也可以把你變為超自然現象哦。
+SimpleCampDialogue/CampDial_Cirno_Reisen_Dialogues_0,Text,,[A]으응? 토끼는 여름에 갈색으로 변하지 않나?,"[A] Huh? Rabbits turn brown in summer, right?  ",[A]哎呀？兔子的话夏天不是会变茶色么？,[A]哎呀？兔子的话夏天不是会变茶色么？,[A]哎呀？兔子的話，不是會在夏天變成茶色的嗎？
+SimpleCampDialogue/CampDial_Cirno_Reisen_Dialogues_1,Text,,[B]너도 물이 되고 싶니?,[B] Do you want to become water too?  ,[B]你也想变成水吗？,[B]你也想变成水吗？,[B]你也想變成水嗎？
+SimpleCampDialogue/CampDial_Cirno_RemiliaScarlet_Dialogues_0,Text,,[A]똑같은 동작이 너무 많지않아? 헤이헤이~,[A] Don't you think there are too many unnecessary movements—? Hehe  ,[A]不觉得多余的动作太多了么—？ 嘿嘿,[A]不觉得多余的动作太多了么—？ 嘿嘿,[A]不覺得多餘的動作太多了麼？嘿嘿～
+SimpleCampDialogue/CampDial_Cirno_RemiliaScarlet_Dialogues_1,Text,,[B]요정같은 것들은 정말 짜증나.,[B] Fairies are so annoying  ,[B]妖精什么的真是令人火大呢,[B]妖精什么的真是令人火大呢,[B]妖精什麼的，真是令人火大呢。
+SimpleCampDialogue/CampDial_Cirno_SilverStein_Dialogues_0,Text,,[B]내가 수류탄을 잘못 던져 사람을 맞춘걸까...,[B] Did my grenade accidentally hit someone...  ,[B]我的手榴弹是不是不小心砸到人了呢……,[B]我的手榴弹是不是不小心砸到人了呢……,[B]我的手榴彈是不是不小心砸到人了呢……
+SimpleCampDialogue/CampDial_Cirno_Sizz_Dialogues_0,Text,,"[A]앗, 인형 너무 귀여워~ 얼려버릴래!",[A] Such a cute doll~ I'll freeze it!  ,[A]好可爱的人偶~我要把它冻住！,[A]好可爱的人偶~我要把它冻住！,[A]好可愛的人偶～我要把它凍住！
+SimpleCampDialogue/CampDial_Cirno_Sizz_Dialogues_1,Text,,[B]안 돼!,[B] Why?!  ,[B]为什么啊！,[B]为什么啊！,[B]為什麼啊！
+SimpleCampDialogue/CampDial_Cirno_TouhouAlice_Dialogues_0,Text,,[A]네 인형에는 마음이 있어.,[A] Your dolls all have hearts  ,[A]你的人偶都是有心的,[A]你的人偶都是有心的,[A]你的人偶都是有心的。
+SimpleCampDialogue/CampDial_Cirno_TouhouAlice_Dialogues_1,Text,,[A]그래서 요정이 안에 들어갈 수가 없는걸!,[A] This way fairies can't get in!  ,[A]这样妖精可没法钻进去！,[A]这样妖精可没法钻进去！,[A]這樣妖精可沒法鑽進去！
+SimpleCampDialogue/CampDial_Cirno_TouhouAlice_Dialogues_2,Text,,[B]네가 인형들 사이로 숨어들면,[B] If I mix you with the dolls  ,[B]把你和人偶们混在一起的话,[B]把你和人偶们混在一起的话,[B]把你和人偶們混在一起的話，
+SimpleCampDialogue/CampDial_Cirno_TouhouAlice_Dialogues_3,Text,,[B]아무도 눈치 못챌거 같아....,"[B] No one would notice, right...  ",[B]谁都不会注意到的吧……,[B]谁都不会注意到的吧……,[B]誰都不會注意到的吧……
+SimpleCampDialogue/CampDial_Cirno_Youmu_Dialogues_0,Text,,"[B]아무렇게나 힘을 가하면 얼음이 깨져버리기에, 깔끔하게 자르기가 어렵습니다.","[B] Ice will shatter if force is applied recklessly, it's hard to cut cleanly.  ",[B]冰要是胡乱使劲的话就会碎裂，想干净地斩断很难呢。,[B]冰要是胡乱使劲的话就会碎裂，想干净地斩断很难呢。,[B]冰要是胡亂使勁的話就會碎裂，想乾淨地斬斷可很困難呢。
+SimpleCampDialogue/CampDial_Cirno_Youmu_Dialogues_1,Text,,[A]유령이랑은 아무래도 잘 안맞아....,[A] Still can't get along with ghosts...  ,[A]和幽灵还是相处不来……,[A]和幽灵还是相处不来……,[A]和幽靈還是相處不來……
+SimpleCampDialogue/CampDial_Daiyousei_Azar_Dialogues_0,Text,,"[B]이상해, 방주에 왜 요정들이 나타나는거지?","[B] Strange, why would a fairy appear in the Ark?  ",[B]奇怪，为什么方舟里会有妖精出现？,[B]奇怪，为什么方舟里会有妖精出现？,[B]奇怪，為什麼方舟裡會有妖精出現？
+SimpleCampDialogue/CampDial_Daiyousei_Cirno_Dialogues_0,Text,,"[A]치..르..노, 너무 빨라요, 기다려주세요.","[A] Ci...r...no, you're running too fast, wait for me.  ",[A]琪…露…诺，你跑太快啦，等一下我啦。,[A]琪…露…诺，你跑太快啦，等一下我啦。,[A]琪……露……諾，你跑太快啦，等一下我啦。
+SimpleCampDialogue/CampDial_Daiyousei_Cirno_Dialogues_1,Text,,[B]느려 느려! 그래선 다이다라봇치를 따라잡을 수 없다구!,[B] Too slow! Can't catch up with the Daitengu!  ,[B]太慢了！要追不上大太法师了！,[B]太慢了！要追不上大太法师了！,[B]太慢了！要追不上大太法師了！
+SimpleCampDialogue/CampDial_Daiyousei_Eirin_Dialogues_0,Text,,"[B]요정들 중에서, 너는 아주 특별한 존재야.","[B] Even among fairies, you are a very special existence.  ",[B]即使是在妖精中，你也是十分特殊的存在呢。,[B]即使是在妖精中，你也是十分特殊的存在呢。,[B]即使是在妖精中，你也是十分特殊的存在呢。
+SimpleCampDialogue/CampDial_Daiyousei_Eirin_Dialogues_1,Text,,"[A]그, 그런가요? 저는 모두가 똑같은 존재라고 생각해요.",[A] R-really? I think everyone is the same.  ,[A]有，有吗？我觉得大家都一样呢。,[A]有，有吗？我觉得大家都一样呢。,[A]有、有嗎？我覺得大家都一樣呢。
+SimpleCampDialogue/CampDial_Daiyousei_Eirin_Dialogues_2,Text,,[B]눈치채지 못한건가.... 언젠가는 알게될거야.,[B] Haven't you noticed? You will know someday.  ,[B]没有察觉到吗……你总有一天会知道的。,[B]没有察觉到吗……你总有一天会知道的。,[B]沒有察覺到嗎……你總有一天會知道的。
+SimpleCampDialogue/CampDial_Daiyousei_FlandreScarlet_Dialogues_0,Text,,"[B]다이쨩, 같이 놀자!","[B] Daiyousei, let's play together!  ",[B]大酱，我们一起玩吧！,[B]大酱，我们一起玩吧！,[B]大醬，我們一起玩吧！
+SimpleCampDialogue/CampDial_Daiyousei_FlandreScarlet_Dialogues_1,Text,,[A]놀기 전에 오늘의 숙제를 끝내도록 해요.,[A] Need to finish today's homework first before playing.  ,[A]要先做完今天的功课才能玩哦。,[A]要先做完今天的功课才能玩哦。,[A]要先做完今天的功課才能玩哦。
+SimpleCampDialogue/CampDial_Daiyousei_Hein_Dialogues_0,Text,,"[A]아와와, 더 이상 자신을 해치지 마세요.","[A] Waah waah waah, stop hurting yourself.  ",[A]哇哇哇，不要再伤害自己了。,[A]哇哇哇，不要再伤害自己了。,[A]哇哇哇，不要再傷害自己了。
+SimpleCampDialogue/CampDial_Daiyousei_Hein_Dialogues_1,Text,,"[B]니게 내 싸우는 방식이야, 네가 뭘아는듯이 말하는데!","[B] This is my way of fighting, what do you know!  ",[B]这可是我的战斗方式，你懂什么！,[B]这可是我的战斗方式，你懂什么！,[B]這可是我的戰鬥方式，你懂什麼！
+SimpleCampDialogue/CampDial_Daiyousei_Huz_Dialogues_0,Text,,[A]꼭 그렇게 거칠게 치료해야 하는건가요?,[A] Does healing really need to be so rough?  ,[A]治疗真的需要这么粗暴的吗？,[A]治疗真的需要这么粗暴的吗？,[A]治療真的需要這麼粗暴的嗎？
+SimpleCampDialogue/CampDial_Daiyousei_Huz_Dialogues_1,Text,,[B]이것도 일종의 치료수단이야.,[B] This is also a method of healing.  ,[B]这也是一种治疗的手段呢。,[B]这也是一种治疗的手段呢。,[B]這也是一種治療的手段呢。
+SimpleCampDialogue/CampDial_Daiyousei_Iron_Dialogues_0,Text,,"[B]내 뒤에 서있어, 내가 너를 보호해줄게.","[B] Stand behind me, I will protect you all.  ",[B]站在我的身后，我会保护好你们的。,[B]站在我的身后，我会保护好你们的。,[B]站在我的身後，我會保護好你們的。
+SimpleCampDialogue/CampDial_Daiyousei_Iron_Dialogues_1,Text,,[A]제가 도와드릴게요!,[A] I'll do my best to support!  ,[A]我会加油援助的！,[A]我会加油援助的！,[A]我會加油援助的！
+SimpleCampDialogue/CampDial_Daiyousei_IzayoiSakuya_Dialogues_0,Text,,"[A]사쿠야씨, 홍차 준비됐어요~","[A] Miss Sakuya, the tea is ready~  ",[A]咲夜小姐，红茶好了哦~,[A]咲夜小姐，红茶好了哦~,[A]咲夜小姐，紅茶好了哦~
+SimpleCampDialogue/CampDial_Daiyousei_IzayoiSakuya_Dialogues_1,Text,,"[B]음, 좋은 향기!","[B] Hmm, so fragrant!  ",[B]嗯，好香！,[B]嗯，好香！,[B]嗯，好香！
+SimpleCampDialogue/CampDial_Daiyousei_IzayoiSakuya_Dialogues_2,Text,,[B]홍마관의 메이드가 되어보는게 어때?,[B] How about you become a maid at the Scarlet Devil Mansion too.  ,[B]要不你也来做红魔馆的女仆吧。,[B]要不你也来做红魔馆的女仆吧。,[B]要不你也來做紅魔館的女僕吧。
+SimpleCampDialogue/CampDial_Daiyousei_IzayoiSakuya_Dialogues_3,Text,,[A]사쿠야씨까지 그런말 하시면 안돼요!,[A] Why is Sakuya saying that too!  ,[A]怎么连咲夜都这么说！,[A]怎么连咲夜都这么说！,[A]怎麼連咲夜都這麼說！
+SimpleCampDialogue/CampDial_Daiyousei_Joey_Dialogues_0,Text,,[B]흠... 내 회복약이 어디로 간거지...,[B] Hmm... where is my healing potion...  ,[B]嗯……我的治愈药水在哪里呢……,[B]嗯……我的治愈药水在哪里呢……,[B]嗯……我的治癒藥水在哪裡呢……
+SimpleCampDialogue/CampDial_Daiyousei_Joey_Dialogues_1,Text,,[A]이걸 찾고 계신건가요?,[A] Are you looking for this?  ,[A]你要找的是这个吗？,[A]你要找的是这个吗？,[A]你要找的是這個嗎？
+SimpleCampDialogue/CampDial_Daiyousei_Joey_Dialogues_2,Text,,"[B]아, 고, 고마워.","[B] Oh, th-thank you.  ",[B]噢，谢，谢谢你。,[B]噢，谢，谢谢你。,[B]噢，謝、謝謝你。
+SimpleCampDialogue/CampDial_Daiyousei_Johan_Dialogues_0,Text,,"[B]앨리스, 내가 꼭 찾아갈게...",[B] Alice. I will definitely find you...  ,[B]爱丽丝。我一定会找到你……,[B]爱丽丝。我一定会找到你……,[B]愛麗絲。我一定會找到你……
+SimpleCampDialogue/CampDial_Daiyousei_Johan_Dialogues_1,Text,,"[A]비록 그 사람이 누군지 알지는 못하지만, 찾을 수 있다면 좋을거 같아요.","[A] Though I don't know her, I hope you can find her.  ",[A]虽然我不认识，不过能找到就好了呢。,[A]虽然我不认识，不过能找到就好了呢。,[A]雖然我不認識，不過能找到就好了呢。
+SimpleCampDialogue/CampDial_Daiyousei_Leryn_Dialogues_0,Text,,[A]레린은 수학 선생님이신가요?,[A] Is Rarin a math teacher?  ,[A]蕾琳是教数学的老师吗？,[A]蕾琳是教数学的老师吗？,[A]蕾琳是教數學的老師嗎？
+SimpleCampDialogue/CampDial_Daiyousei_Leryn_Dialogues_1,Text,,"[B]나는 연구소장이지만, 수학도 할 수 있어.","[B] I'm the research institute director, but I do know math.  ",[B]我是研究所所长啦，不过数学是也是会的。,[B]我是研究所所长啦，不过数学是也是会的。,[B]我是研究所所長啦，不過我也會數學的。
+SimpleCampDialogue/CampDial_Daiyousei_Leryn_Dialogues_2,Text,,[A]그럼 치르노에게 수학을 가르쳐 주실 수 있나요?,[A] Then can you teach Cirno math?  ,[A]那你能教琪露诺数学吗？,[A]那你能教琪露诺数学吗？,[A]那你能教琪露諾數學嗎？
+SimpleCampDialogue/CampDial_Daiyousei_Leryn_Dialogues_3,Text,,"[B]아하하, 녀석을 가르치는건 좀 힘들거 같은데....","[B] Ahaha, teaching her seems a bit difficult...  ",[B]啊哈哈，要教她好像有点困难……,[B]啊哈哈，要教她好像有点困难……,[B]啊哈哈，要教她好像有點困難……
+SimpleCampDialogue/CampDial_Daiyousei_Lian_Dialogues_0,Text,,"[A]리안, 방금 다치신거 맞죠? 붕대 감아드릴게요~","[A] Rian, you were injured just now, right, let me bandage it~  ",[A]莉安，你刚刚受伤了吧，让我来包扎一下~,[A]莉安，你刚刚受伤了吧，让我来包扎一下~,[A]莉安，你剛剛受傷了吧，讓我來包紮一下～
+SimpleCampDialogue/CampDial_Daiyousei_Lian_Dialogues_1,Text,,"[B]아, 감사합니다. 대요정은 정말 온화하시네요.","[B] Okay, thank you. Daiyousei is so gentle.  ",[B]好，谢谢你。大妖精真是温柔呢。,[B]好，谢谢你。大妖精真是温柔呢。,[B]好，謝謝你。大妖精真是溫柔呢。
+SimpleCampDialogue/CampDial_Daiyousei_Lian_Dialogues_2,Text,,[A]리안도 마찬가지에요.,"[A] Rian, you are too.  ",[A]莉安你也是哦。,[A]莉安你也是哦。,[A]莉安你也是哦。
+SimpleCampDialogue/CampDial_Daiyousei_Miss_Dialogues_0,Text,,[B]대~요~정~,[B] Da~i~you~sei~  ,[B]大~妖~精~,[B]大~妖~精~,[B]大~妖~精~
+SimpleCampDialogue/CampDial_Daiyousei_Miss_Dialogues_1,Text,,"[A]아와와, 왜 갑자기 저를 안으시나요?","[A] Waah waah waah, why the sudden hug.  ",[A]哇哇哇，怎么突然抱住我了。,[A]哇哇哇，怎么突然抱住我了。,[A]哇哇哇，怎麼突然抱住我了。
+SimpleCampDialogue/CampDial_Daiyousei_Miss_Dialogues_2,Text,,[B]대요정 너무너무 귀여워~,[B] Daiyousei is so small and cute~  ,[B]大妖精小小的好可爱啊~,[B]大妖精小小的好可爱啊~,[B]大妖精小小的好可愛啊~
+SimpleCampDialogue/CampDial_Daiyousei_Mokou_Dialogues_0,Text,,[A]앗! 이거 상처 맞으시죠? 어서 누워서 쉬셔야해요.,"[A] Waah! You're badly injured, lie down and rest.  ",[A]哇！这不是伤痕累累吗，快躺下了休息一下吧。,[A]哇！这不是伤痕累累吗，快躺下了休息一下吧。,[A]哇！這不是傷痕累累嗎？快躺下來休息一下吧。
+SimpleCampDialogue/CampDial_Daiyousei_Mokou_Dialogues_1,Text,,"[B]괜찮아, 이정도로 작은상처정돈 익숙해.","[B] It's fine, these minor injuries, I'm used to them.  ",[B]没事，这点小伤，都已经习惯了。,[B]没事，这点小伤，都已经习惯了。,[B]沒事，這點小傷，都已經習慣了。
+SimpleCampDialogue/CampDial_Daiyousei_Momori_Dialogues_0,Text,,[B]오~☆ 요 귀여운 녀석! 이리와 내가 안아줄게~☆,[B] Hey~☆ Such a cute little thing! Come here let me hug you~☆  ,[B]欸~☆好可爱的小家伙啊！过来让我抱抱你~☆,[B]欸~☆好可爱的小家伙啊！过来让我抱抱你~☆,[B]欸～☆好可愛的小傢伙啊！過來讓我抱抱你～☆
+SimpleCampDialogue/CampDial_Daiyousei_Momori_Dialogues_1,Text,,[A]와와와~,[A] Waah waah waah~  ,[A]哇哇哇~,[A]哇哇哇~,[A]哇哇哇～
+SimpleCampDialogue/CampDial_Daiyousei_Momori_Dialogues_2,Text,,[B]부드러워☆다키마쿠라로 써보는건 어떨까!☆,[B] So soft☆ Be my hug pillow怎么样!☆  ,[B]好软啊☆当我的抱枕怎么样！☆,[B]好软啊☆当我的抱枕怎么样！☆,[B]好軟啊☆當我的抱枕怎麼樣！☆
+SimpleCampDialogue/CampDial_Daiyousei_Momori_Dialogues_3,Text,,"[A]구읏, 숨이 안쉬어져...","[A] Gurgle, can't breathe...  ",[A]咕，要不能呼吸惹……,[A]咕，要不能呼吸惹……,[A]咕，要不能呼吸惹……
+SimpleCampDialogue/CampDial_Daiyousei_Narhan_Dialogues_0,Text,,[B]진짜로 겉과 속이 똑같잖아?,"[B] You really are exactly the same inside and out, huh?  ",[B]你们真是内心和外表完全一模一样呢？,[B]你们真是内心和外表完全一模一样呢？,[B]你們真是內心和外表完全一模一樣呢？
+SimpleCampDialogue/CampDial_Daiyousei_Narhan_Dialogues_1,Text,,[A]음? 무슨 말씀이신건가요?,[A] Huh? What are you saying?  ,[A]嗯？在说什么呢？,[A]嗯？在说什么呢？,[A]嗯？在說什麼呢？
+SimpleCampDialogue/CampDial_Daiyousei_Narhan_Dialogues_2,Text,,"[B]아무것도 아니야, 빵 한조각 더 줄래?","[B] Nothing, can you give me another bread?  ",[B]没事，能再给我一个面包吗？,[B]没事，能再给我一个面包吗？,[B]沒事，能再給我一個麵包嗎？
+SimpleCampDialogue/CampDial_Daiyousei_Narhan_Dialogues_3,Text,,[A]네~,[A] Okay~  ,[A]好~,[A]好~,[A]好～
+SimpleCampDialogue/CampDial_Daiyousei_Patchouli_Dialogues_0,Text,,"[B]아, 아파팟, 오늘 운동량이 또 기준치를 넘겨버렸다.","[B] Ah, ouch ouch, overdid the exercise again today.  ",[B]啊，疼疼疼，今天的运动量又超标了。,[B]啊，疼疼疼，今天的运动量又超标了。,[B]啊，疼疼疼，今天的運動量又超標了。
+SimpleCampDialogue/CampDial_Daiyousei_Patchouli_Dialogues_1,Text,,[A]파츄리씨는 운동을 더 많이하셔야 된다고 생각해요.,[A] Miss Patchouli should exercise more usually.  ,[A]帕秋莉小姐平时就应该多锻炼锻炼嘛。,[A]帕秋莉小姐平时就应该多锻炼锻炼嘛。,[A]帕秋莉小姐平時就應該多鍛煉鍛煉嘛。
+SimpleCampDialogue/CampDial_Daiyousei_Patchouli_Dialogues_2,Text,,"[B]소악마가 여기있으니, 아무것도 할 필요 없어.","[B] With Koakuma around, I don't need to lift a finger.  ",[B]有小恶魔在，不需要我动手的啦。,[B]有小恶魔在，不需要我动手的啦。,[B]有小惡魔在，不需要我動手的啦。
+SimpleCampDialogue/CampDial_Daiyousei_Pheonix_Dialogues_0,Text,,[B]배가 고파! 빵이 먹고싶어!,[B] This phoenix is hungry! I want bread!  ,[B]本凤凰饿了！我要吃面包！,[B]本凤凰饿了！我要吃面包！,[B]本鳳凰餓了！我要吃麵包！
+SimpleCampDialogue/CampDial_Daiyousei_Pheonix_Dialogues_1,Text,,[A]여기요~방금 구운 벚꽃빵이에요~,[A] Here~ freshly baked sakura bread~  ,[A]给~新鲜出炉的樱花面包~,[A]给~新鲜出炉的樱花面包~,[A]給～新鮮出爐的櫻花麵包～
+SimpleCampDialogue/CampDial_Daiyousei_Pheonix_Dialogues_2,Text,,[B]맛있어! 넌 이제부터 내 전담 셰프야!,[B] So fragrant! You are now my personal chef!  ,[B]真香！你以后就是我的专属厨师了！,[B]真香！你以后就是我的专属厨师了！,[B]真香！你以後就是我的專屬廚師了！
+SimpleCampDialogue/CampDial_Daiyousei_Pheonix_Dialogues_3,Text,,[A]네~,[A] Okay~  ,[A]好~,[A]好~,[A]好～
+SimpleCampDialogue/CampDial_Daiyousei_Priest_Dialogues_0,Text,,[A]수녀님이 기도하고 계시네요. 저도 같이 할까요~,[A] Sister is praying. I'll join too~  ,[A]修女小姐在祈祷啊。我也来一起吧~,[A]修女小姐在祈祷啊。我也来一起吧~,[A]修女小姐在祈禱啊。我也來祈禱吧～
+SimpleCampDialogue/CampDial_Daiyousei_Priest_Dialogues_1,Text,,[B]조사가 잘 진행되길 기도 중입니다.,[B] I'm praying for our investigation to be safe.  ,[B]我在祈祷我们的调查平安无事。,[B]我在祈祷我们的调查平安无事。,[B]我在祈禱我們的調查平安無事。
+SimpleCampDialogue/CampDial_Daiyousei_Priest_Dialogues_2,Text,,[A]그럼 저도 모두가 무사하길 기도할게요~,[A] Then I'll also pray for our safety~  ,[A]那我也祈祷我们能够平平安安吧~,[A]那我也祈祷我们能够平平安安吧~,[A]那我也祈禱我們能夠平平安安吧～
+SimpleCampDialogue/CampDial_Daiyousei_Reisen_Dialogues_0,Text,,"[B]치료할 수 없는 불치병이 있다면, 여기 요정을 위한 특별한 물약이 있어....","[B] If there are unsolvable疑难杂症, we have potions specifically for fairies here...  ",[B]如果有解决不了的疑难杂症，我们这里有专门针对妖精的药水……,[B]如果有解决不了的疑难杂症，我们这里有专门针对妖精的药水……,[B]如果有解決不了的疑難雜症，我們這裡有專門針對妖精的藥水……
+SimpleCampDialogue/CampDial_Daiyousei_Reisen_Dialogues_1,Text,,"[A]바, 방문판매?!",[A] A-a salesperson?!  ,[A]推、推销员？！,[A]推、推销员？！,[A]推、推銷員？！
+SimpleCampDialogue/CampDial_Daiyousei_RemiliaScarlet_Dialogues_0,Text,,"[A]홍차가 준비되었어요, 레밀리아씨~","[A] The tea is ready, Miss Remi~  ",[A]红茶好了，蕾米小姐~,[A]红茶好了，蕾米小姐~,[A]紅茶好了，蕾米小姐~
+SimpleCampDialogue/CampDial_Daiyousei_RemiliaScarlet_Dialogues_1,Text,,[B]넌 꼭 사쿠야처럼 홍마관의 메이드가 되어줬으면 좋겠는데.,[B] I really want you to become a maid at the Scarlet Devil Mansion like Sakuya.  ,[B]真想让你和咲夜一样成为红魔馆的女仆啊。,[B]真想让你和咲夜一样成为红魔馆的女仆啊。,[B]真想讓你和咲夜一樣成為紅魔館的女僕啊。
+SimpleCampDialogue/CampDial_Daiyousei_SilverStein_Dialogues_0,Text,,[B]안개 속에서 적을 볼 수 없는건 조금 번거로운걸.,"[B] Can't see enemies in the mist, it's troublesome.  ",[B]在迷雾中会看不见敌人，很麻烦呢。,[B]在迷雾中会看不见敌人，很麻烦呢。,[B]在迷霧中會看不見敵人，很麻煩呢。
+SimpleCampDialogue/CampDial_Daiyousei_SilverStein_Dialogues_1,Text,,[A]적도 저희를 볼 수 없답니다!,[A] Enemies can't see us either!  ,[A]敌人也看不见我们呢！,[A]敌人也看不见我们呢！,[A]敵人也看不見我們呢！
+SimpleCampDialogue/CampDial_Daiyousei_Sizz_Dialogues_0,Text,,[A]정말 귀여운 인형이네요~ 이름이 뭔가요?,[A] Such a cute doll~ what's its name?  ,[A]好可爱的人偶啊~它叫什么名字？,[A]好可爱的人偶啊~它叫什么名字？,[A]好可愛的人偶啊～它叫什麼名字？
+SimpleCampDialogue/CampDial_Daiyousei_Sizz_Dialogues_1,Text,,[B]이브랍니다~,[B] This is Eve~  ,[B]这是伊芙哦~,[B]这是伊芙哦~,[B]這是伊芙哦～
+SimpleCampDialogue/CampDial_Daiyousei_Sizz_Dialogues_2,Text,,[A]안녕하세요 이브씨~,[A] Hello Eve~  ,[A]伊芙你好~,[A]伊芙你好~,[A]伊芙你好～
+SimpleCampDialogue/CampDial_Daiyousei_TouhouAlice_Dialogues_0,Text,,[B]다른 요정들도 너 처럼 현명했다면,[B] If other fairies were as sensible as you  ,[B]如果别的妖精都像你一样懂事,[B]如果别的妖精都像你一样懂事,[B]如果別的妖精都像你一樣懂事的話，
+SimpleCampDialogue/CampDial_Daiyousei_TouhouAlice_Dialogues_1,Text,,[B]번거로운 일들이 많이 줄었을거야.,[B] I would have much less trouble.  ,[B]我会少很多麻烦事的吧。,[B]我会少很多麻烦事的吧。,[B]我會少很多麻煩事的吧。
+SimpleCampDialogue/CampDial_Daiyousei_TouhouAlice_Dialogues_2,Text,,"[A]아하하, 다른요정들은 당신의 보살핌을 받고있죠.","[A] Ahahaha, thank you for looking after the other fairies.  ",[A]啊哈哈哈，别的妖精们受你关照了。,[A]啊哈哈哈，别的妖精们受你关照了。,[A]啊哈哈哈，別的妖精們受你關照了。
+SimpleCampDialogue/CampDial_Daiyousei_Trisha_Dialogues_0,Text,,"[A]트리샤씨, 차 좀 드실래요?","[A] Miss Theresa, would you like some tea?  ",[A]特丽莎小姐，要喝茶吗？,[A]特丽莎小姐，要喝茶吗？,[A]特麗莎小姐，要喝茶嗎？
+SimpleCampDialogue/CampDial_Daiyousei_Trisha_Dialogues_1,Text,,"[B]음, 고마워요. 사실 차를 마시는게 익숙하지는 않네요...","[B] Uh, thanks, I'm not really used to drinking tea...  ",[B]额，谢谢，我其实不是很习惯喝茶……,[B]额，谢谢，我其实不是很习惯喝茶……,[B]呃，謝謝，我其實不是很習慣喝茶……
+SimpleCampDialogue/CampDial_Daiyousei_Youmu_Dialogues_0,Text,,[A]요우무씨의 요리 솜씨는 정말 좋네요. 이 토스트 너무 맛있어요~,"[A] Miss Youmu's cooking is so good, this roasted bread is delicious.  ",[A]妖梦小姐的厨艺好好啊，这个烤面包真好吃。,[A]妖梦小姐的厨艺好好啊，这个烤面包真好吃。,[A]妖夢小姐的廚藝好好啊，這個烤麵包真好吃。
+SimpleCampDialogue/CampDial_Daiyousei_Youmu_Dialogues_1,Text,,[B]네 요리솜씨도 정말 좋다고 생각해.,"[B] I think your cooking is very good, Daiyousei.  ",[B]我觉得大酱你的手艺很好就是了。,[B]我觉得大酱你的手艺很好就是了。,[B]我覺得大醬你的手藝也很不錯就是了。
+SimpleCampDialogue/CampDial_Daiyousei_Youmu_Dialogues_2,Text,,[B]함께 요리 연습을 하며 기량을 다져보는게 어때?,[B] Want to do cooking training together to improve our skills?  ,[B]要一起进行料理修行，精进手艺吗？,[B]要一起进行料理修行，精进手艺吗？,[B]要一起進行料理修行，精進手藝嗎？
+SimpleCampDialogue/CampDial_Daiyousei_Youmu_Dialogues_3,Text,,[A]정말이신가요! 기꺼이 그 제안에 응하겠어요.,[A] Really? Then I'll gladly accept.  ,[A]真的可以吗！那我就恭敬不如从命了。,[A]真的可以吗！那我就恭敬不如从命了。,[A]真的可以嗎！那我就恭敬不如從命了。
+Skill/S_Cirno_0_Description,Text,,"목표대상의 <color=#B0E0E6> 동상</color> 중첩수가 2이상이라면, 추가로 '분노' 1중첩을 부여합니다.","If the targeted enemy has ≥2 stacks of <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color>, apply 1 additional stack of 'Enrage'.  ","攻撃対象が持つ<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>のストック数が2以上の場合、[怒！]を1スタック与える。","如果指向的目标拥有的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益层数不少于2层，额外施加1层‘发怒’。","若目標的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益不少於2層，則多施加 1 層<sprite=2>發怒！。"
+Skill/S_Cirno_0_Name,Text,,급속냉동법,Flash Freeze  ,急速冷凍,急冻冷冻法,急凍冷凍法
+Skill/S_Cirno_1_Description,Text,,,,,,
+Skill/S_Cirno_1_Name,Text,,빙부「아이시클 폴(Icicle Fall)」,Ice Sign 「Icicle Fall」  ,氷符「アイシクルフォール」,冰符「Icicle Fall」,冰符「Icicle Fall」
+Skill/S_Cirno_2_Description,Text,,아군을 지정할 경우 <color=#00BFFF>동결</color>을 부여하고 치르노도 같이 <color=#00BFFF>동결</color>됩니다.,"If this skill targets an ally, recover 1 SP, <color=#6A5ACD>Dredge</color> once, and <color=#00BFFF>Freeze</color> the owner of the selected skill.  ",味方を対象とする場合、マナを1回復して<color=#6A5ACD>海底探査</color>を1回発動し、<color=#6A5ACD>海底探査</color>で選んだスキルの所有者に<color=#00BFFF>凍結</color>を与える。,如果该技能指向的目标是友军，恢复1点法力值，<color=#6A5ACD>探底</color>一次，并<color=#00BFFF>冻结</color>选择的技能的拥有者。,若指向友軍，則恢復 1 點法力值，並<color=#6A5ACD>探底</color> 1 次（若有選擇技能，則對其持有者施加<color=#00BFFF>凍結</color>）。
+Skill/S_Cirno_2_Name,Text,,빙괴「콜드 스프링클러(Cold Sprinkler)」,Ice Block 「Cold Sprinkler」  ,氷塊「コールドスプリンクラー」,冰块「Cold Sprinkler」,冰塊「Cold Sprinkler」
+Skill/S_Cirno_3_Name,Text,,동부「프리즈 애트머스피어(Freeze Atmosphere)」,Freeze Sign 「Freeze Atmosphere」  ,凍符「フリーズアトモスフェア」,冻符「Freeze Atmosphere」,凍符「Freeze Atmosphere」
+Skill/S_Cirno_4_Description,Text,,"<color=#6A5ACD>보물찾기</color>를 1회 시행하고, 선택한 스킬의 소유자가 이 스킬의 적용대상인 경우 <color=#00BFFF>동결</color>을 해제합니다.","<color=#6A5ACD>Dredge</color> 1 time. If the owner of the selected skill is the target of this skill, remove their <color=#00BFFF>Freeze</color>.  ",<color=#6A5ACD>海底探査</color>を1回発動し、<color=#6A5ACD>海底探査</color>の効果で選んだスキルの所有者がこのスキルの対象と同じの場合、対象が持つ<color=#00BFFF>凍結</color>を除去する。,<color=#6A5ACD>探底</color>1次，如果选择的技能的拥有者为该技能指向的目标，解除其的<color=#00BFFF>冻结</color>。,<color=#6A5ACD>探底</color> 1 次，且若有選擇技能，其持有者為此技能的目標，則解除其持有的<color=#00BFFF>凍結</color>。
+Skill/S_Cirno_4_Name,Text,,빙부「소드 프리저(Sword Freezer)」,Ice Sign 「Sword Freezer」  ,氷符「ソードフリーザー」,冰符「Sword Freezer」,冰符「Sword Freezer」
+Skill/S_Cirno_5_Description,Text,,"방어무시.
+대상의 <color=#B0E0E6>동상</color>중첩수가 2 이하일 경우 절반의 피해량으로 한번 더 공격합니다.","Ignores Armor.  
+If target has ≥3 stacks of <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color> when used, cast again with half damage."" ","防御力を無視する。
+使用時、対象が持つ<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>のストック数が3以上の場合、50％のダメージで1回繰り返し発動する。","无视防御。
+使用时如果目标拥有的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益层数不少于3层，以一半的伤害再次释放1次。","無視目標防禦力。
+若使用時目標的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益不少於 3 層，則以一半的傷害再生效 1 次。"
+Skill/S_Cirno_5_Name,Text,,냉부「순간냉동빔」,Cold Sign 「Instant Freeze Ray」  ,冷符「瞬間冷凍ビーム」,冷符「瞬间冷冻光线」,冷符「瞬間冷凍光線」
+Skill/S_Cirno_6_Description,Text,,"<color=#6A5ACD>보물찾기</color>를 1회 실행하고, 선택한 스킬의 소유자는 2턴동안 회복게이지가 보호됩니다.
+사용 시, 대상의 오른쪽 캐릭터에게도 시전됩니다.
+대상이 고통 디버프를 가진 경우, 무작위 고통 디버프 1개를 제거합니다.","<color=#6A5ACD>Dredge</color> 1 time. The owner of the selected skill gains Healing Gauge protection for 2 turns.  
+When cast, also cast on the character to the right of the target.  
+If target has an Agony debuff, randomly remove 1 type of Agony debuff."" ","<color=#6A5ACD>海底探査</color>を1回発動し、その効果で選んだスキルの所有者は2ターンの間、回復ゲージ保護を得る。
+使用時、対象の右側の味方も回復ゲージ保護を得る。
+対象が苦痛デバフを持つ場合、対象が持つランダムな苦痛デバフを1つ除去する。","<color=#6A5ACD>探底</color>1次，选择的技能的拥有者于2回合内获得保护体力极限。
+释放时，同时向目标右边的角色释放。
+如果目标拥有痛苦减益，则随机解除1种痛苦减益。","釋放時，同時向目標右邊的角色釋放。
+解除目標的隨機痛苦減益。
+<color=#6A5ACD>探底</color> 1 次，探底選擇技能的持有者獲得 2 回合的保護體力極限。"
+Skill/S_Cirno_6_Name,Text,,치유「냉동요법」,Healing 「Cryotherapy」  ,治療「クライオセラピー」,疗愈「冰冻疗法」,療癒「冰凍療法」
+Skill/S_Cirno_7_Description,Text,,"신속,추방이 부여되고 코스트가 1인 빙부「아이시클 머신건(Icicle Machine Gun)」을 패에 추가합니다.
+대상이<color=#B0E0E6>동상</color>을 2중첩이상 가지고 있다면<color=#6A5ACD>보물찾기</color>를 1회 실행합니다.","Ignores Armor.  
+Add a 1-cost Fast, exiled Ice Sign 「Icicle Machine Gun」 that is discarded after 1 turn to hand.  
+If the targeted enemy has ≥3 stacks of <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color>, <color=#6A5ACD>Dredge</color> 1 time."" ","防御力を無視する。
+コストが1で迅速と除外、1ターン後に捨てられるを持つ「氷符‐アイシクルマシンガン」を手札に1枚加える。
+対象が持つ<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>のストック数が3以上の場合、<color=#6A5ACD>海底探査</color>を1回発動する。","无视防御。
+将一张1费迅速，附带放逐与1回合后弃牌的冰符「Icicle Machine Gun」置入手牌。
+如果指向的目标拥有的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益层数不小于3层，<color=#6A5ACD>探底</color>1次。","無視目標防禦力。
+生成 1 個此技能，費用變為 1 點，附帶迅速、放逐、 1 回合後棄牌。
+若目標的<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益不少於 3 層，則<color=#6A5ACD>探底</color> 1 次。"
+Skill/S_Cirno_7_Name,Text,,빙부「아이시클 머신건(Icicle Machine Gun)」,Ice Sign 「Icicle Machine Gun」  ,氷符「アイシクルマシンガン」,冰符「Icicle Machine Gun」,冰符「Icicle Machine Gun」
+Skill/S_Cirno_8_Description,Text,,"<color=#6A5ACD>보물찾기</color>를 1회 실행합니다。
+대상이 이미 <color=#00BFFF>동결</color>상태라면
+<color=#00BFFF>동결</color>을 해제하고 ""과냉각""을 적용합니다.","<color=#6A5ACD>Dredge</color> 1 time.  
+If the targeted enemy is already <color=#00BFFF>Frozen</color>, remove <color=#00BFFF>Freeze</color> and apply “Supercool”."" ","<color=#6A5ACD>海底探査</color>を1回発動する。
+対象が<color=#00BFFF>凍結</color>を持つ場合、<color=#00BFFF>凍結</color>を除去して[過冷却]を与える。","<color=#6A5ACD>探底</color>1次。
+如果指向的目标已经处于<color=#00BFFF>冻结</color>，解除<color=#00BFFF>冻结</color>并施加“过冷”。","<color=#6A5ACD>探底</color> 1 次。
+若目標持有<color=#00BFFF>凍結</color>減益，則解除<color=#00BFFF>凍結</color>並施加過冷減益。
+（此技能的過冷減益僅在效果中施加）"
+Skill/S_Cirno_8_Name,Text,,동부「마이너스 K(Minus K)」,Freeze Sign 「Minus K」  ,凍符「マイナスK」,冻符「Minus K」,凍符「Minus K」
+Skill/S_Cirno_9_Description,Text,,"모든 적에게 ""분노!"" 1중첩을 부여합니다。
+자신을 제외한 모든 아군에게 ""장난!""을 1중첩 부여합니다。","Apply 1 stack of “Enrage!” to all enemies.  
+Apply 1 stack of “Mischief!” to all allies except self."" ","すべての敵に[怒！]を1ストック与える。
+自身を除くすべての味方に[悪戯！]を1ストック与える。","对所有敌人施加1层“发怒！”。
+对除自己以外的所有友军施加1层“恶作剧！”。","對所有敵人施加 1 層<sprite=2>發怒！。
+對自身以外的所有友軍施加 1 層惡作劇！。"
+Skill/S_Cirno_9_Name,Text,,요부「요정의  장난！」,Fairy Sign 「Fairy's Mischief!」  ,妖符「妖精の悪戯！」,妖符「妖精的恶作剧！」,妖符「妖精的惡作劇！」
+Skill/S_Cirno_9_View_Description,Text,,"모든 적에게 ""분노!"" 1중첩을 부여합니다。
+자신을 제외한 모든 아군에게 ""장난!""을 1중첩 부여합니다。","Apply 1 stack of “Enrage!” to all enemies.  
+Apply 1 stack of “Mischief!” to all allies except self."" ","すべての敵に[怒！]を1ストック与える。
+自身を除くすべての味方に[悪戯！]を1ストック与える。","对所有敌人施加1层“发怒！”。
+对除自己以外的所有友军施加1层“恶作剧！”。","對所有敵人施加 1 層<sprite=2>發怒！。
+對自身以外的所有友軍施加 1 層惡作劇！。"
+Skill/S_Cirno_9_View_Name,Text,,요부「요정의  장난！」,Fairy Sign 「Fairy's Mischief!」  ,妖符「妖精の悪戯！」,妖符「妖精的恶作剧！」,妖符「妖精的惡作劇！」
+Skill/S_Cirno_Explorer_1_Description,Text,,"덱 상단의 스킬 3장의 코스트를 순서대로 추측하고 성공한 횟수에 따라 다음 효과를 순서대로 수행합니다.
+0회:  <color=#6A5ACD>보물찾기</color>를 1회 실행하고, 선택한 스킬의 소유자가 자신일 경우 해당 스킬을 뽑습니다.
+1회 : ""<color=#1E90FF>용기</color>""를 1중첩 소모하고 스킬 1개를 뽑습니다.
+2차 :""<color=#1E90FF>용기</color>""를 1중첩 소모하여 선택한 적에게 ""탐측!”을 1중첩 부여합니다。
+3회 : 덱에서 스킬을 선택하여 비용을 0으로 만들고 패에 넣습니다.","Guess the cost of the top three cards of the deck in order, and execute the following effects based on the number of correct guesses.  
+0: <color=#6A5ACD>Dredge</color> 1 time. If the owner of the selected skill is self, draw that skill.  
+1: Consume 1 stack of “<color=#1E90FF>Courage</color>”, draw 1 skill.  
+2: Consume 1 stack of “<color=#1E90FF>Courage</color>”, apply 1 stack of “Probing!” to the targeted enemy.  
+3: Choose a skill from the deck, set its cost to 0 and add it to hand."" ","デッキの上から3枚のスキルのコストを順番に予想し、当てた予想の回数により以下の効果が発動する。
+0回：<color=#6A5ACD>海底探査</color>を1回発動し、その効果で自身のスキルを選んだ場合、それを引く。
+1回：<color=#1E90FF>勇気</color>のストックを1消費して、スキルを1枚引く。
+2回：<color=#1E90FF>勇気</color>のストックを1消費し、対象の敵に[だうじんぐ！]を1ストック与える。
+3回：デッキからスキルを1枚選んで、そのコストを0にして手札に加える。","按顺序猜测牌库顶三张牌的费用，并根据正确的次数依次执行以下效果。
+0次：进行1次<color=#6A5ACD>探底</color>，如果选择的技能的拥有者为自己，抽取该技能。
+1次：消耗1层“<color=#1E90FF>勇气</color>”增益，抽取1个技能。
+2次：消耗1层“<color=#1E90FF>勇气</color>”增益，给予指向的敌人1层“探测！”。
+3次：选择牌库中一个技能，使其费用变为0并加入手牌。","按順序猜測牌庫頂 3 個技能的費用，並根據正確的次數依序執行以下效果：
+0次以上：<color=#6A5ACD>探底</color> 1 次。若選擇技能的持有者為自己，則抽取該技能。
+1次以上：若自身有<color=#1E90FF>勇氣</color>增益，則減少 1 層，並抽取 1 個技能。
+2次以上：若自身有<color=#1E90FF>勇氣</color>增益，則減少 1 層，並給予目標 1 層探測！。
+3次：選擇牌庫的 1 個技能，將其加入手中，費用變為 0 點。"
+Skill/S_Cirno_Explorer_1_Name,Text,,탐부「탐측분석」,Probe Sign 「Probe Analysis」  ,探符「だうじんぐとあならいず」,探符「探测分析」,探符「探測分析」
+Skill/S_Cirno_Explorer_1_View_Description,Text,,"덱 상단의 스킬 3장의 코스트를 순서대로 추측하고 성공한 횟수에 따라 다음 효과를 순서대로 수행합니다.
+0회:  <color=#6A5ACD>보물찾기</color>를 1회 실행하고, 선택한 스킬의 소유자가 자신일 경우 해당 스킬을 뽑습니다.
+1회 : ""<color=#1E90FF>용기</color>""를 1중첩 소모하고 스킬 1개를 뽑습니다.
+2차 :""<color=#1E90FF>용기</color>""를 1중첩 소모하여 선택한 적에게 ""탐측!”을 1중첩 부여합니다。
+3회 : 덱에서 스킬을 선택하여 비용을 0으로 만들고 패에 넣습니다.","Guess the cost of the top three cards of the deck in order, and execute the following effects based on the number of correct guesses.  
+0: <color=#6A5ACD>Dredge</color> 1 time. If the owner of the selected skill is self, draw that skill.  
+1: Consume 1 stack of “<color=#1E90FF>Courage</color>”, draw 1 skill.  
+2: Consume 1 stack of “<color=#1E90FF>Courage</color>”, apply 1 stack of “Probing!” to the targeted enemy.  
+3: Choose a skill from the deck, set its cost to 0 and add it to hand."" ","デッキの上から3枚のスキルのコストを順番に予想し、当てた予想の回数により以下の効果が発動する。
+0回：<color=#6A5ACD>海底探査</color>を1回発動し、その効果で自身のスキルを選んだ場合、それを引く。
+1回：<color=#1E90FF>勇気</color>のストックを1消費して、スキルを1枚引く。
+2回：<color=#1E90FF>勇気</color>のストックを1消費し、対象の敵に[だうじんぐ！]を1ストック与える。
+3回：デッキからスキルを1枚選んで、そのコストを0にして手札に加える。","按顺序猜测牌库顶三张牌的费用，并根据正确的次数依次执行以下效果。
+0次：进行1次<color=#6A5ACD>探底</color>，如果选择的技能的拥有者为自己，抽取该技能。
+1次：消耗1层“<color=#1E90FF>勇气</color>”增益，抽取1个技能。
+2次：消耗1层“<color=#1E90FF>勇气</color>”增益，给予指向的敌人1层“探测！”。
+3次：选择牌库中一个技能，使其费用变为0并加入手牌。","按順序猜測牌庫頂 3 個技能的費用，並根據正確的次數依序執行以下效果：
+0次以上：<color=#6A5ACD>探底</color> 1 次。若選擇技能的持有者為自己，則抽取該技能。
+1次以上：若自身有<color=#1E90FF>勇氣</color>增益，則減少 1 層，並抽取 1 個技能。
+2次以上：若自身有<color=#1E90FF>勇氣</color>增益，則減少 1 層，並給予目標 1 層探測！。
+3次：選擇牌庫的 1 個技能，將其加入手中，費用變為 0 點。"
+Skill/S_Cirno_Explorer_1_View_Name,Text,,탐부「탐측분석」,Probe Sign 「Probe Analysis」  ,探符「だうじんぐとあならいず」,探符「探测分析」,探符「探測分析」
+Skill/S_Cirno_Explorer_R_3_0_Name,Text,,탐부「위대한 여로」,Probe Sign 「Arduous Journey」  ,探符「ぐらんがりばー」,探符「壮绝旅途」,探符「壯絕旅途」
+Skill/S_Cirno_Explorer_R_3_Description,Text,,"전투 시작 시, 덱 맨 위에 놓습니다.",Placed on top of deck at battle start.  ,戦闘開始時、デッキの一番上に置く。,战斗开始时，放在牌库最上方。,戰鬥開始時，放在牌庫的最上方。
+Skill/S_Cirno_Explorer_R_3_EX_Description,Text,,"이 버프를 제거하고 스킬 「위대한 여로」을 손에 추가합니다. 각 조사자의 레어 스킬을 확인하고, 각 조사자는 1개를 선택합니다. 그 카드를 뽑아 패에 추가하면 비용이 0이 됩니다","Remove 「Persistent Exploration」, add a Probe Sign 「Arduous Journey」 to hand. View the rare skills of each investigator, choose 1 from each and add them to hand, setting their cost to 0.  ",[「らすとりさーち」]を除去し、「探符-ぐらんがりばー」を手札に1枚加える。すべての味方は各自のレアスキルが提示され、それぞれ1枚ずつ選んで手札に加え、そのコストを0にする,解除「不懈探索」，将一张探符「壮绝旅途」加入手牌。查看各个调查员的稀有技能，并从中各选择1张加入手牌，使其费用变为0。,"解除「不懈探索」增益。
+生成 1 個「探符「壯絕旅途」」。
+確認每位友軍的專屬稀有技能，各自選擇 1 個加入手中，費用變為 0 點。"
+Skill/S_Cirno_Explorer_R_3_EX_Name,Text,,세기의 대발견,Century's Great Discovery  ,世紀の大発見,世纪的大发现,世紀的大發現
+Skill/S_Cirno_Explorer_R_3_Name,Text,,탐부「끝없는 탐험」,Probe Sign 「Persistent Exploration」  ,探符「らすとりさーち」,探符「不懈探索」,探符「不懈探索」
+Skill/S_Cirno_Explorer_R_3_View_Description,Text,,"전투 시작 시, 덱 맨 위에 놓습니다.",Placed on top of deck at battle start.  ,戦闘開始時、デッキの一番上に置く。,战斗开始时，放在牌库最上方。,戰鬥開始時，放在牌庫的最上方。
+Skill/S_Cirno_Explorer_R_3_View_Name,Text,,탐부「끝없는 탐험」,Probe Sign 「Persistent Exploration」  ,探符「らすとりさーち」,探符「不懈探索」,探符「不懈探索」
+Skill/S_Cirno_Lucy1_Description,Text,,"스킬을 1개 뽑습니다.
+아군이 <color=#00BFFF>동결</color>될 때마다，해당 아군의 스킬을 우선적으로 1개 뽑습니다.","Draw 1 skill.  
+For each ally that is <color=#00BFFF>Frozen</color>, prioritize drawing 1 skill of that ally."" ","スキルを1枚引く。
+<color=#00BFFF>凍結</color>を持つ味方1人ごとに、その味方のスキルを優先して1枚引く。","抽取1个技能。
+每有一个友军处于<color=#00BFFF>冻结</color>状态，优先抽取1个该友军的技能。","抽取 1 個技能。
+每有 1 個友軍處於<color=#00BFFF>凍結</color>狀態，便抽取 1 個技能（優先抽取該友軍的）。"
+Skill/S_Cirno_Lucy1_Name,Text,,얼음 개구리！,Freeze Frogs!  ,凍ったカエル！,冻青蛙！,凍青蛙！
+Skill/S_Cirno_Lucy2_Description,Text,,스킬 3개를 뽑고，뽑은 스킬의 소유자를<color=#00BFFF>동결</color>시킵니다。,"Draw 3 skills, and <color=#00BFFF>Freeze</color> the owners of the drawn skills.  ",スキルを3枚引く。引いたスキルの所有者に<color=#00BFFF>凍結</color>を与える。,抽取3个技能，并<color=#00BFFF>冻结</color>抽到的技能的拥有者。,抽取 3 個技能，並對抽取技能的持有者施加<color=#00BFFF>凍結</color>。
+Skill/S_Cirno_Lucy2_Name,Text,,겨울잠,Winter Rest  ,冬眠,冬憩,冬憩
+Skill/S_Cirno_Lucy3_Description,Text,,"<color=#6A5ACD>보물찾기</color>을 1회 실행 후, 스킬을 2개 뽑습니다","<color=#6A5ACD>Dredge</color> 1 time, then draw 2 skills.  ",<color=#6A5ACD>海底探査</color>を1回発動して、その後スキルを2枚引く。,<color=#6A5ACD>探底</color>1次，那之后抽取2个技能。,"<color=#6A5ACD>探底</color> 1 次。
+抽取 2 個技能。"
+Skill/S_Cirno_Lucy3_Name,Text,,빙부「퍼펙트 글레이셜리스트(Perfect Glacialist)」,Ice Sign 「Perfect Glacialist」  ,氷符「パーフェクトグレーシェリスト」,冰符「Perfect Glacialist」,冰符「Perfect Glacialist」
+Skill/S_Cirno_R_1_0_Name,Text,,반격,Normal Counter  ,通常反撃,普通反击,普通反擊
+Skill/S_Cirno_R_1_1_Name,Text,,동결「반격」,Frozen Counter  ,凍結反撃,冰冻反击,冰凍反擊
+Skill/S_Cirno_R_1_Description,Text,,,,,,
+Skill/S_Cirno_R_1_Name,Text,,상부「프로스트 칼럼스(Frost Columns)」,Frost Sign 「Frost Columns」  ,霜符「フロストコラムス」,霜符「Frost Columns」,霜符「Frost Columns」
+Skill/S_Cirno_R_2_Description,Text,,,,,,
+Skill/S_Cirno_R_2_Name,Text,,동부「퍼펙트 프리즈(Perfect Freeze)」,Freeze Sign 「Perfect Freeze」  ,凍符「パーフェクトフリーズ」,冻符「Perfect Freeze」,凍符「Perfect Freeze」
+Skill/S_Cirno_R_3_Description,Text,,,,,,
+Skill/S_Cirno_R_3_Name,Text,,빙왕「프로스트 킹(Frost King)」,Ice King 「Frost King」  ,氷王「フロストキング」,冰王「Frost King」,冰王「Frost King」
+Skill/S_Cirno_R_3_View_Description,Text,,,,,,
+Skill/S_Cirno_R_3_View_Name,Text,,빙왕「프로스트 킹(Frost King)」,Ice King 「Frost King」  ,氷王「フロストキング」,冰王「Frost King」,冰王「Frost King」
+Skill/S_Cirno_R_Ex_0_Description,Text,,,,,,
+Skill/S_Cirno_R_Ex_0_Name,Text,,「초⑨무신패참 - 비스킷 검」,「Super ⑨ Musou Hassen - Biscuit Sword」  ,「超⑨武神覇斬-ビスケットソード」,「超⑨武神霸斩-饼干剑」,「超⑨武神霸斬-餅乾劍」
+Skill/S_Cirno_R_Ex_1_Description,Text,,,,,,
+Skill/S_Cirno_R_Ex_1_Name,Text,,「초⑨무신패참 - 초콜릿 검」,「Super ⑨ Musou Hassen - Chocolate Sword」  ,「超⑨武神覇斬-チョコレートナイフ」,「超⑨武神霸斩-巧克力刀」,「超⑨武神霸斬-巧克力刀」
+Skill/S_Cirno_R_Ex_2_Name,Text,,「초⑨무신패참 - 수박 칼」,「Super ⑨ Musou Hassen - Watermelon Sword」  ,「超⑨武神覇斬-スイカナイフ」,「超⑨武神霸斩-西瓜刀」,「超⑨武神霸斬-西瓜刀」
+Skill/S_Cirno_R_Ex_Description,Text,,"사용 시,
+카운트1의 「초⑨무신패참 - 비스킷 검」
+카운트2의 「초⑨무신패참 - 비스킷 검」
+카운트3의 「초⑨무신패참 - 초콜릿 검」
+카운트4의 「초⑨무신패참 - 초콜릿 검」
+카운트5의 「초⑨무신패참 - 수박 칼」
+이 카운트 란에 추가됩니다.","When used,
+Add [Super ⑨ Musou Hassen - Biscuit Sword] with countdown 1,
+[Super ⑨ Musou Hassen - Biscuit Sword] with countdown 2,
+[Super ⑨ Musou Hassen - Chocolate Sword] with countdown 3,
+[Super ⑨ Musou Hassen - Chocolate Sword] with countdown 4,
+[Super ⑨ Musou Hassen - Watermelon Sword] with countdown 5,
+to the countdown bar in order."" ","使用時
+カウントダウン1で「超⑨武神覇斬-ビスケットソード」
+カウントダウン2で「超⑨武神覇斬-ビスケットソード」
+カウントダウン3で「超⑨武神覇斬-チョコレートナイフ」
+カウントダウン4で「超⑨武神覇斬-チョコレートナイフ」
+カウントダウン5で「超⑨武神覇斬-スイカナイフ」
+が順番にカウントダウン欄に追加される。","使用时，
+将倒计时为1的[超⑨武神霸斩-饼干剑]、
+倒计时为2的[超⑨武神霸斩-饼干剑]、
+倒计时为3的[超⑨武神霸斩-巧克力刀]、
+倒计时为4的[超⑨武神霸斩-巧克力刀]、
+倒计时为5的[超⑨武神霸斩-西瓜刀]，
+依次添加到倒计时栏中。",使用時，將倒計時為1/2/3/4/5的[超⑨武神霸斬-餅乾劍/餅乾劍/巧克力刀/巧克力刀/西瓜刀]都加入倒計時欄中。
+Skill/S_Cirno_R_Ex_Name,Text,,오의「초⑨무신패참」,Secret 「Super ⑨ Musou Hassen」  ,奥義「超⑨武神覇斬」,奥义「超⑨武神霸斩」,奧義「超⑨武神霸斬」
+Skill/S_Daiyousei_0_Description,Text,,<color=#6A5ACD>재사용</color>：이번 턴 동안“<color=#00FF7F>다이쨩의 지원</color>”이 최소 3번 발동되었습니다。,"<color=#6A5ACD>Rally</color>: Triggered ""Daiyousei's Support"" at least 3 times this turn.  ","<color=#6A5ACD>再起</color>：このターン中に<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>が3回以上発動している。","<color=#6A5ACD>再起</color>：本回合内，触发了至少3次“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”。","<color=#6A5ACD>再起</color>：本回合內觸發了至少3次<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>效果。"
+Skill/S_Daiyousei_0_Name,Text,,치유「온화한 요정의 마음」,Healing 「Gentle Fairy Heart」  ,治癒「優しき妖精の心」,治愈「温婉的妖精之心」,治癒「溫婉的妖精之心」
+Skill/S_Daiyousei_0_View_Description,Text,,<color=#6A5ACD>재사용</color>：이번 턴 동안“<color=#00FF7F>다이쨩의 지원</color>”이 최소 3번 발동되었습니다。,"<color=#6A5ACD>Rally</color>: Triggered ""Daiyousei's Support"" at least 3 times this turn.  ","<color=#6A5ACD>再起</color>：このターン中に<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>が3回以上発動している。","<color=#6A5ACD>再起</color>：本回合内，触发了至少3次“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”。","<color=#6A5ACD>再起</color>：本回合內觸發了至少3次<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>效果。"
+Skill/S_Daiyousei_0_View_Name,Text,,치유「온화한 요정의 마음」,Healing 「Gentle Fairy Heart」  ,治癒「優しき妖精の心」,治愈「温婉的妖精之心」,治癒「溫婉的妖精之心」
+Skill/S_Daiyousei_1_Description,Text,,"사용 시, 모든 아군에게 1턴동안 지속되는 ""짙은안개""를 부여합니다.","When used, apply [Thick Fog] to all allies for 1 turn.  ",使用時、すべての味方に1ターンの間、[濃霧に包まれる]を与える。,使用时对所有友军施加仅持续1回合的[浓雾笼罩]。,對所有友軍施加 1 回合的濃霧籠罩減益。
+Skill/S_Daiyousei_1_Name,Text,,미무「짙은 안개로 뒤덮인 호수」,Mist 「Mist-Shrouded Lake Surface」  ,迷霧「ミスティ・レイク」,迷雾「浓雾笼罩的湖面」,迷霧「濃霧籠罩的湖面」
+Skill/S_Daiyousei_2_Description,Text,,"""<color=#00FF7F>다이쨩의 지원</color>""이 없는 모든 아군에게 ""<color=#00FF7F>다이쨩의 지원</color>""을 1중첩 제공합니다.
+<color=#6A5ACD>재사용</color>: 모든 아군에게 ""<color=#00FF7F>다이쨩의 지원</color>""이 부여되지 않습니다.","Apply 1 stack of “<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>” to all allies who do not have it.  
+<color=#6A5ACD>Rally</color>: No ally has “<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>”."" ","<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>を持たないすべての味方に、<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>を1ストック与える。
+<color=#6A5ACD>再起</color>：すべての味方が<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>を持たない。","给予所有不拥有“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”的友军1层“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”。
+<color=#6A5ACD>再起</color>：所有友军均不具有“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”。","對未持有<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>的友軍施加 1 層<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>。
+<color=#6A5ACD>再起</color>：所有友軍均不持有<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>。"
+Skill/S_Daiyousei_2_Name,Text,,무명「이름없는 씨앗의 싹」,Nameless 「Germination of the Nameless Seed」  ,無名「名も無き種の芽吹き 」,无名「无名之种的萌芽」,無名「無名之種的萌芽」
+Skill/S_Daiyousei_3_Description,Text,,"버려진 덱에 있는 대상의 스킬을 X개 무작위로 보여줍니다(루시 스킬 및 레어 스킬 제외).
+그 중 스킬 1개를 선택하여 덱 맨 아래에 놓습니다(X는 “<color=#00FF7F>다이쨩의 지원</color>”을 가진 아군의 수).
+대상 이외의 아군은 ""<color=#00FF7F>다이쨩의 지원</color>"" 을 1중첩 얻습니다.
+
+X의 현재 값 : &a","Randomly reveal X skills from the discard pile of the target (excluding Lucy skills and rare skills), choose 1 from among them and place it at the bottom of the deck (X is the number of allies with “<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>”).  
+Give allies other than the target 1 stack of “<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>”.  
+Current X value: &a"" ","捨て札にある対象のランダムなスキルをX枚提示し(ルシースキルとレアスキルは除く)、その中から1つ選んでデッキの一番下に置く(Xはすべての味方が持つ<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>のストック数の合計)。
+対象以外の味方に<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>を1ストック与える。
+現在のXの値：&a","随机展示弃牌库中的目标的X个技能（不包括露西技能和稀有技能），可以从中选择1个技能，将其置于牌库底（X为拥有“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”的友军数量）。
+使目标以外的友军获得1层“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”。
+现在的X值为：&a","展示棄牌堆中目標的隨機&a個技能（持有<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>的友軍數，不包含露西技能和稀有技能），並可以選擇 1 個技能置於牌庫底。
+對目標以外的所有友軍施加 1 層<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>。"
+Skill/S_Daiyousei_3_Name,Text,,무명「이름모를 잎사귀의 성장」,Nameless 「Growth of the Nameless Leaf」  ,無名「名も無き葉の成長」,无名「无名之叶的生长」,無名「無名之葉的生長」
+Skill/S_Daiyousei_4_Description,Text,,"체력이 최대치인 모든 아군에게 ""<color=#00FF7F>다이쨩의 지원</color>""을 1중첩 추가로 부여합니다.","Give all allies with Healing Gauge an additional 1 stack of “<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>”.  ","回復ゲージを持つすべての味方に<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>を1ストック与える。","给予所有拥有体力极限的友军额外1层“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”。","對持有體力極限的所有友軍多施加 1 層<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>。"
+Skill/S_Daiyousei_4_Name,Text,,무명「이름모를 꽃의 개화」,Nameless 「Bloom of the Nameless Flower」  ,無名「名も無き花の開花」,无名「无名之花的绽放」,無名「無名之花的綻放」
+Skill/S_Daiyousei_5_Description,Text,,"이번 턴 ""<color=#00FF7F>다이쨩의 지원</color>""을 1중첩를 소모할 때마다 1회(최대 3회) 추가로 사용됩니다.
+이번 턴에 소모된 ""<color=#00FF7F>다이쨩의 지원</color>"" 중첩 수 : &a","For each stack of “<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>” consumed this turn, recast once (max 3 recasts).  
+Stacks of “<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>” consumed this turn: &a"" ","このターン中に消費した<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>のストック数と同じ回数、繰り返し発動する。(最大3回)
+このターン中に消費した<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>のストック数：&a","本回合每消耗了1层“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”，重复释放1次（最多重复释放3次）。
+本回合消耗的“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”的层数为：&a","本回合內每觸發 1 次<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>效果，便重複釋放 1 次（最多 3 次）。
+本回合內已觸發&a次<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>效果。"
+Skill/S_Daiyousei_5_Name,Text,,무명「이름없는 성숙함」,Nameless 「Ripening of the Nameless Fruit」  ,無名「名も無き実の熟成」,无名「无名之实的成熟」,無名「無名之實的成熟」
+Skill/S_Daiyousei_6_Description,Text,,"버려진 덱에 있는 3*X개의 스킬을 표시합니다(희귀 스킬 제외).
+그 중 X개의 스킬을 선택하여 덱 맨 아래에 놓을 수 있습니다.
+선택한 스킬의 소유자는 ""<color=#00FF7F>다이쨩의지원</color>""을 1중첩 얻습니다.
+(X는 이번 턴 동안 ""<color=#00FF7F>다이쨩의지원</color>""을 발동한 아군 수의 절반).
+동시에 치유 스킬을 무작위로 생성하고 그 스킬에 제외, 2턴후 버려짐을 부여합니다.
+
+이번 턴 동안 ""<color=#00FF7F>다이쨩의 지원</color>""을 발동한 아군 수 : &a
+X의 현재 값 : &b","Usable only when all allies have “<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>”.  
+Reveal all skills in the discard pile (excluding rare skills), choose 1 from among them and place it at the bottom of the deck.  
+Prioritize drawing 1 skill of the chosen skill's owner (if none chosen, do not draw)."" ","すべての味方が<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>保つ場合にのみ使用できる。
+捨て札にあるすべてのスキル(レアスキルは除く)を提示し、その中から1枚選んでデッキの一番下に置くか選ぶ。
+選んだスキルが所有者のスキルを優先して1枚引く(選ばなかった場合、引かない)。","仅当所有友军都拥有“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”时可以使用。
+展示弃牌堆中的所有技能（不包括稀有技能），可以从中选择1个技能，将其置于牌库底。
+优先抽取选择的技能的主人的1个技能（未选择则不抽取）。","僅在所有友軍都持有<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>時才可以使用。
+展示棄牌堆中的所有技能（不包含稀有技能），並可以選擇 1 個置於牌庫底。
+若有將技能置於牌庫底，則抽取 1 個技能（優先抽取選擇技能的持有者的）。"
+Skill/S_Daiyousei_6_Name,Text,,무명「이름없는 요정의 선물」,Nameless 「Gift of the Nameless Fairy」  ,無名「名も無き妖精の贈り物」,无名「无名妖精的赠礼」,無名「無名妖精的贈禮」
+Skill/S_Daiyousei_7_Description,Text,,,,,,
+Skill/S_Daiyousei_7_Name,Text,,수부「안개호수의 반짝이는 잔물결」,Water Sign 「Glimmering Waves of the Misty Lake」  ,水符「霧の湖の煌く光」,水符「雾之湖的粼粼波光」,水符「霧之湖的粼粼波光」
+Skill/S_Daiyousei_8_Description,Text,,,,,,
+Skill/S_Daiyousei_8_Name,Text,,호부「호수 속 소녀의 수호자」,Lake Sign 「Lady of the Lake's Guardian」  ,湖符「湖の乙女の守護者」,湖符「湖中少女的守护者」,湖符「湖中少女的守護者」
+Skill/S_Daiyousei_Blue_0_Name,Text,,,Blue Daiyousei...  ,藍色の大妖精……,蓝大酱……,藍大醬……
+Skill/S_Daiyousei_Blue_1_Name,Text,,,Blue Daiyousei!  ,藍色の大妖精！,蓝大酱！,藍大醬！
+Skill/S_Daiyousei_Boss_0_Name,Text,,,Daiyousei...  ,大妖精……,大酱……,大醬……
+Skill/S_Daiyousei_Boss_1_Name,Text,,,Daiyousei!  ,大妖精！,大酱！,大醬！
+Skill/S_Daiyousei_Hope_0_Description,Text,,"사용 시 ""<color=#00FA9A>희망</color>"" 버프가 있는 경우 1중첩을 소모하고 자신을 &a(39% 치유력)만큼 연쇄 치유합니다.
+<color=#6A5ACD>재사용</color>: 이번 턴,""<color=#00FA9A>희망</color>"" 버프를 2개 이상 획득하였습니다.","If self has “<color=#00FA9A>Hope</color>” when used, consume 1 stack and chain-heal self for &a (39% Heal).  
+<color=#6A5ACD>Rally</color>: Gained at least 2 stacks of “<color=#00FA9A>Hope</color>” this turn."" ","使用したときに自身が<color=#00FA9A>希望</color>を持つ場合、そのストックを1消費して自身を&a(治癒力の39%)で連鎖治癒する。
+<color=#6A5ACD>再起</color>：このターン中、自身が得た<color=#00FA9A>希望</color>のストック数が2以上である。","使用时如果自身有“<color=#00FA9A>希望</color>”增益，消耗1层并连锁治疗自己&a（39%治疗力）点体力。
+<color=#6A5ACD>再起</color>：本回合内，自身获得的“<color=#00FA9A>希望</color>”增益层数不少于2层。","若自身持有<color=#00FA9A>希望</color>增益，則使其減少 1 層，並連鎖治療自身&a點體力值<color=#FF7A33>(治療力的39%)</color>。
+<color=#6A5ACD>再起</color>：本回合內自身獲得的<color=#00FA9A>希望</color>增益之和不少於 2 層。"
+Skill/S_Daiyousei_Hope_0_Name,Text,,희망「불타는 희망의 힘」,Hope 「Scorching Hope's Power」  ,希望「燃える希望の力」,希望「灼热的希望之力」,希望「灼熱的希望之力」
+Skill/S_Daiyousei_Hope_0_View_Description,Text,,"사용 시 ""<color=#00FA9A>희망</color>"" 버프가 있는 경우 1중첩을 소모하고 자신을 &a(39% 치유력)만큼 연쇄 치유합니다.
+<color=#6A5ACD>재사용</color>: 이번 턴,""<color=#00FA9A>희망</color>"" 버프를 2개 이상 획득하였습니다.","If self has “<color=#00FA9A>Hope</color>” when used, consume 1 stack and chain-heal self for &a (39% Heal).  
+<color=#6A5ACD>Rally</color>: Gained at least 2 stacks of “<color=#00FA9A>Hope</color>” this turn."" ","使用したときに自身が<color=#00FA9A>希望</color>を持つ場合、そのストックを1消費して自身を&a(治癒力の39%)で連鎖治癒する。
+<color=#6A5ACD>再起</color>：このターン中、自身が得た<color=#00FA9A>希望</color>のストック数が2以上である。","使用时如果自身有“<color=#00FA9A>希望</color>”增益，消耗1层并连锁治疗自己&a（39%治疗力）点体力。
+<color=#6A5ACD>再起</color>：本回合内，自身获得的“<color=#00FA9A>希望</color>”增益层数不少于2层。","若自身持有<color=#00FA9A>希望</color>增益，則使其減少 1 層，並連鎖治療自身&a點體力值<color=#FF7A33>(治療力的39%)</color>。
+<color=#6A5ACD>再起</color>：本回合內自身獲得的<color=#00FA9A>希望</color>增益之和不少於 2 層。"
+Skill/S_Daiyousei_Hope_0_View_Name,Text,,희망「불타는 희망의 힘」,Hope 「Scorching Hope's Power」  ,希望「燃える希望の力」,希望「灼热的希望之力」,希望「灼熱的希望之力」
+Skill/S_Daiyousei_Hope_P_0_Name,Text,,희망「반격」,Hope Counter  ,希望の反撃,希望反击,希望反擊
+Skill/S_Daiyousei_Hope_R_3_Description,Text,,,,,,
+Skill/S_Daiyousei_Hope_R_3_Name,Text,,희망황「희망향」,Hope Emperor 「Hope Land」  ,希望帝「希望の国」,希望皇「希望乡」,希望皇「希望鄉」
+Skill/S_Daiyousei_Hope_R_3_View_Description,Text,,,,,,
+Skill/S_Daiyousei_Hope_R_3_View_Name,Text,,희망황「희망향」,Hope Emperor 「Hope Land」  ,希望帝「希望の国」,希望皇「希望乡」,希望皇「希望鄉」
+Skill/S_Daiyousei_Lucy1_Description,Text,,"스킬 1개를 뽑습니다.
+이번 턴, 대기시간이 1 증가합니다.
+<color=#6A5ACD>재사용</color>：이번 턴, 최소 7개의 스킬이 사용되었습니다.","Draw 1 skill.  
+Number of swaps this turn increased by 1.  
+<color=#6A5ACD>Rally</color>: Used at least 7 skills from hand this turn."" ","スキルを1枚引く。
+このターン中、交換回数が1増加する。
+<color=#6A5ACD>再起</color>：このターン中にスキルを7枚以上使用する。","抽取1个技能。
+本回合内交换次数增加1次。
+<color=#6A5ACD>再起</color>：本回合至少从手中使用了7个技能。","抽取 1 個技能。
+本回合內技能交換次數增加 1 次。
+<color=#6A5ACD>再起</color>：本回合內從手中使用了至少 7 個技能。"
+Skill/S_Daiyousei_Lucy1_Name,Text,,자연「온 하늘에 만개하는 꽃길」,Nature 「Flower Path Filling the Sky」  ,自然「満天の花道で」,自然「漫天的花道」,自然「漫天的花道」
+Skill/S_Daiyousei_Lucy2_Description,Text,,"스킬 2개를 뽑습니다.
+대요정이 살아있다면, 대요정은 모든 아군에게“<color=#00FF7F>다이쨩의 지원</color>”을 1 부여합니다.","Draw 2 skills.  
+If Daiyousei is alive, Daiyousei gives all allies 1 stack of “<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>”."" ","スキルを2枚引く。
+使用したときに大妖精が生存している場合、すべての味方に<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>を1ストック与える。","抽取2个技能。
+如果大妖精存活，则由大妖精给予全体友军1层“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”。","抽取 2 個技能。
+若大妖精存活，則大妖精為全體友軍施加 1 層<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>。"
+Skill/S_Daiyousei_Lucy2_Name,Text,,자연「다이쨩의 세심한 지원」,Nature 「Daiyousei's Supportful Attention」  ,自然「大妖精の祝福」,自然「大酱的精心照料」,自然「大醬的精心照料」
+Skill/S_Daiyousei_Lucy3_Description,Text,,"버려진 덱에 있는 지정대상의 스킬 3개(희귀스킬 제외)를 무작위로 표시합니다.
+그 중 스킬 1개를 덱 맨 아래에 배치하고 스킬 2개를 뽑습니다.","Randomly reveal 3 skills from the discard pile of the target (excluding rare skills), choose 1 from among them and place it at the bottom of the deck.  
+Then, draw 2 skills."" ","捨て札から対象のランダムなスキルを3枚提示し(レアスキルは除く)その中から1枚選んでデッキの一番下に置くか選ぶ。
+その後、スキルを2枚引く。","随机展示弃牌库中指向目标的3个技能（不包括稀有技能），可以从中选择1个技能，将其置于牌库底。
+随后，抽取2个技能。","展示棄牌堆中目標的隨機 3 個技能（不包含稀有技能），且可以選擇 1 個置於牌庫底。
+抽取 2 個技能。"
+Skill/S_Daiyousei_Lucy3_Name,Text,,요정의여가시간,Fairy's Leisure Time  ,妖精の暇つぶし,妖精的闲暇时光,妖精的閒暇時光
+Skill/S_Daiyousei_Pink_0_Name,Text,,,Pink Daiyousei...  ,桃色の大妖精……,粉大酱……,粉大醬……
+Skill/S_Daiyousei_Pink_1_Name,Text,,,Pink Daiyousei!  ,桃色の大妖精！,粉大酱！,粉大醬！
+Skill/S_Daiyousei_R_1_Description,Text,,"버려진 덱에 있는 모든 스킬을 보여줍니다. 그 중에서 스킬 1개를 선택하여 덱 맨 아래에 놓을 수 있습니다.
+스킬 1개를 뽑습니다.
+모든 아군에게“<color=#00FF7F>다이쨩의 지원</color>”을 부여합니다.
+이 스킬은 사용 시 덱 맨 아래로 이동합니다.
+<color=#6A5ACD>재사용</color>：이번 턴동안“<color=#00FF7F>다이쨩의 지원</color>”이 최소 3번 발동되었습니다。","Reveal all skills in the discard pile, choose 1 from among them and place it at the bottom of the deck.  
+Draw 1 skill.  
+Apply 1 stack of “<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>” to all allies.  
+Place this skill at the bottom of the deck.  
+<color=#6A5ACD>Rally</color>: Triggered ""Daiyousei's Support"" at least 3 times this turn.  
+This skill can <color=#6A5ACD>Rally</color> from the deck."" ","捨て札のスキルをすべて提示しその中から1枚選んでデッキの一番下に置くか選ぶ。
+スキルを1枚引く。
+すべての味方に<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>を1ストック与える。
+このスキルをデッキの一番下に置く。
+<color=#6A5ACD>再起</color>：このターン中に<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>が3回以上発動している。
+このスキルはデッキにある場合でも<color=#6A5ACD>再起</color>のこうかを発動できる。","展示弃牌堆中的所有技能，可以从中选择1个技能，将其置于牌库底。
+抽取1个技能。
+给予所有友军1层“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”。
+将这个技能置于牌库底。
+<color=#6A5ACD>再起</color>：本回合内，触发了至少3次“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”。
+该技能可以从牌库中<color=#6A5ACD>再起</color>。","確認棄牌堆中的所有技能，且可以選擇 1 個置於牌庫底。
+抽取 1 個技能。
+為所有友軍施加 1 層<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>。
+將此技能置於牌庫底。
+<color=#6A5ACD>再起</color>：本回合內觸發至少 3 次<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>效果。
+此技能也能於牌庫內<color=#6A5ACD>再起</color>。"
+Skill/S_Daiyousei_R_1_Name,Text,,자연「사계윤회」,Nature 「Cycle of the Four Seasons」  ,自然「四季はまた廻り」,自然「四季轮回」,自然「四季輪迴」
+Skill/S_Daiyousei_R_2_Description,Text,,,,,,
+Skill/S_Daiyousei_R_2_Name,Text,,요부「요정의영역」,Fairy Sign 「Fairy's Domain」  ,妖符「妖精の領域」,妖符「妖精的领域」,妖符「妖精的領域」
+Skill/S_Daiyousei_R_3_Description,Text,,,,,,
+Skill/S_Daiyousei_R_3_Name,Text,,무명「무명의요정공주」,Nameless 「Nameless Fairy Princess」  ,無名「名も無き妖精の王女」,无名「无名的妖精公主」,無名「無名的妖精公主」
+Skill/S_Daiyousei_R_3_View_Description,Text,,,,,,
+Skill/S_Daiyousei_R_3_View_Name,Text,,무명「무명의요정공주」,Nameless 「Nameless Fairy Princess」  ,無名「名も無き妖精の王女」,无名「无名的妖精公主」,無名「無名的妖精公主」
+Skill/S_Daiyousei_R_Ex_Description,Text,,,,,,
+Skill/S_Daiyousei_R_Ex_Name,Text,,,Nameless 「The Forgotten Fairy Land」  ,無名「忘却の妖精の国」,无名「已然忘却的妖精之乡」,無名「已然忘卻的妖精之鄉」
+Skill/S_LettyWhiterock_0_Description,Text,,,,,优先攻击最后一个出手的技能的角色（露西除外）。,
+Skill/S_LettyWhiterock_0_Name,Text,,,,,寒符「Freezing Sun」,
+Skill/S_LettyWhiterock_1_Description,Text,,,,,,
+Skill/S_LettyWhiterock_1_Name,Text,,,,,寒符「Cold Snap」,
+Skill/S_LettyWhiterock_2_Description,Text,,,,,该技能对[<color=#FFFAFA>寒气</color>]层数不小于6的目标将造成痛苦伤害。,
+Skill/S_LettyWhiterock_2_Name,Text,,,,,冬符「Flower Wither Away」,
+Skill/S_LettyWhiterock_3_Description,Text,,,,,如果指向的目标拥有不小于6层的[<color=#FFFAFA>寒气</color>]减益，向所有敌人施加1层[<color=#FFFAFA>寒气</color>]减益。,
+Skill/S_LettyWhiterock_3_Name,Text,,,,,白符「Undulation Ray」,
+Skill/S_LettyWhiterock_4_Description,Text,,,,,"该技能的治疗量增加X*5%。
+X为所有敌人拥有的[<color=#FFFAFA>寒气</color>]减益层数。",
+Skill/S_LettyWhiterock_4_Name,Text,,,,,怪符「Table Turning」,
+Skill/S_LettyWhiterock_5_Description,Text,,,,,"优先指向拥有最多[<color=#FFFAFA>寒气</color>]减益的目标。
+延长目标所有减益1回合。",
+Skill/S_LettyWhiterock_5_Name,Text,,,,,寒符「Lingering Cold」,
+Skill/S_LettyWhiterock_R_0_Description,Text,,,,,<color=#919191>迷失在这漫天的风雪之中吧！</color>,
+Skill/S_LettyWhiterock_R_0_Name,Text,,,,,冬符「Northern Winner」,
+Skill/S_Letty_0_Description,Text,,,Prioritize attacking the character who used the last skill (excluding Lucy).  ,最後に手札から攻撃スキルを使用した者を優先して攻撃する。(ルシーは除く),优先攻击最后一个出手的技能的角色（露西除外）。,優先攻擊最後一個從手中使用技能的敵人（露西除外）。
+Skill/S_Letty_0_Name,Text,,,Cold Sign 「Freezing Sun」  ,寒符「フリージングサン」,寒符「Freezing Sun」,寒符「Freezing Sun」
+Skill/S_Letty_1_Description,Text,,,,,,
+Skill/S_Letty_1_Name,Text,,,Cold Sign 「Cold Snap」  ,寒符「コールドスナップ」,寒符「Cold Snap」,寒符「Cold Snap」
+Skill/S_Letty_2_Description,Text,,,This skill will deal Agony damage to targets with ≥6 stacks of [<color=#FFFAFA>Chill</color>].  ,このスキルは所持する<color=#FFFAFA>寒気</color>のストック数が6以上の者を対象にし、苦痛ダメージを与える。,该技能对[<color=#FFFAFA>寒气</color>]层数不小于6的目标将造成痛苦伤害。,對[<color=#FFFAFA>寒氣</color>]層數不少於 6 層的目標造成痛苦傷害。
+Skill/S_Letty_2_Name,Text,,,Winter Sign 「Flower Wither Away」  ,冬符「フラワーウィザラウェイ」,冬符「Flower Wither Away」,冬符「Flower Wither Away」
+Skill/S_Letty_3_Description,Text,,,"If the targeted enemy has ≥6 stacks of [<color=#FFFAFA>Chill</color>] debuff, apply 1 stack of [<color=#FFFAFA>Chill</color>] debuff to all enemies.  ",対象が持つ<color=#FFFAFA>寒気</color>のストック数が6以上の場合、すべての敵に[<color=#FFFAFA>寒気</color>]を1ストック与える。,如果指向的目标拥有不小于6层的[<color=#FFFAFA>寒气</color>]减益，向所有敌人施加1层[<color=#FFFAFA>寒气</color>]减益。,若目標的[<color=#FFFAFA>寒氣</color>]減益不少於 6 層，則對所有敵人施加 1 層[<color=#FFFAFA>寒氣</color>]減益。
+Skill/S_Letty_3_Name,Text,,,White Sign 「Undulation Ray」  ,白符「アンデュレイションレイ」,白符「Undulation Ray」,白符「Undulation Ray」
+Skill/S_Letty_4_Description,Text,,,"This skill's healing is increased by X*5%.  
+X is the total stacks of [<color=#FFFAFA>Chill</color>] debuff on all enemies."" ","このスキルの回復量はX*5%増加する。
+Xはすべての敵が持つ<color=#FFFAFA>寒気</color>のストック数の合計である。","该技能的治疗量增加X*5%。
+X为所有敌人拥有的[<color=#FFFAFA>寒气</color>]减益层数。",所有敵人每有 1 層[<color=#FFFAFA>寒氣</color>]減益，此技能的治療量便增加5%。
+Skill/S_Letty_4_Name,Text,,,Mystery Sign 「Table Turning」  ,怪符「テーブルターニング」,怪符「Table Turning」,怪符「Table Turning」
+Skill/S_Letty_5_Description,Text,,,"Prioritize targeting the enemy with the most [<color=#FFFAFA>Chill</color>] debuff stacks.  
+Extend duration of all target's debuffs by 1 turn."" ","最も<color=#FFFAFA>寒気</color>のストック数が多い者を優先して攻撃する。
+対象が持つすべてのデバフの持続時間を1ターン延長する。","优先指向拥有最多[<color=#FFFAFA>寒气</color>]减益的目标。
+延长目标所有减益1回合。","優先攻擊[<color=#FFFAFA>寒氣</color>]減益層數最高的敵人。
+目標持有的減益持續時間延長 1 回合。"
+Skill/S_Letty_5_Name,Text,,,Cold Sign 「Lingering Cold」  ,寒符「リンガリングコールド」,寒符「Lingering Cold」,寒符「Lingering Cold」
+Skill/S_Letty_R_0_Description,Text,,,<color=#919191>Get lost in the漫天风雪!</color>  ,<color=#919191>この吹雪の中で迷いなさい！</color>,<color=#919191>迷失在这漫天的风雪之中吧！</color>,<color=#919191>迷失在這漫天的風雪之中吧！</color>
+Skill/S_Letty_R_0_Name,Text,,,Winter Sign 「Northern Winner」  ,冬符「ノーザンウイナー」,冬符「Northern Winner」,冬符「Northern Winner」
+SkillExtended/SkillEn_Cirno_0_Des,Text,,,,,,
+SkillExtended/SkillEn_Cirno_0_EnforceString,Text,,코스트 2 이상의 공격스킬,Attack skills costing 2 or more  ,コスト2以上の攻撃スキル,2费及以上的攻击技能,費用不低於 2 點的攻擊技能
+SkillExtended/SkillEn_Cirno_0_Name,Text,,"공격 시 방어력을 무시하고, 모든적에게 <color=#B0E0E6>동상</color>을 1 부여합니다.","Ignores Armor. When cast, apply 1 stack of <sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>Frostbite</color> to all enemies.  ","防御力を無視する。使用時、すべての敵に<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>を1ストック与える。","无视防御，释放时给予所有敌人1层<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>冻伤</color>减益。","無視目標防禦力
+使用時，對所有敵人施加 1 層<sprite name=""CirnoAndDaiyousei_B_Cirno_0""><color=#B0E0E6>凍傷</color>減益。"
+SkillExtended/SkillEn_Cirno_1_EnforceString,Text,,,,,,
+SkillExtended/SkillEn_Cirno_1_Name,Text,,"이 스킬은 행동불가 중에도 사용할 수 있습니다.
+<color=#6A5ACD>보물찾기</color> 를 1회 실행합니다.","This skill can be used while incapacitated. When used, <color=#6A5ACD>Dredge</color> 1 time.  ",このスキルは行動不能状態でも使用できる。使用時、<color=#6A5ACD>海底探査</color>を1回発動する。,该技能可在无法行动状态下使用。使用时进行1次<color=#6A5ACD>探底</color>。,"可在無法行動狀態下使用。
+使用時，進行 1 次<color=#6A5ACD>探底</color>。"
+SkillExtended/SkillEn_Daiyousei_0_Des,Text,,,,,,
+SkillExtended/SkillEn_Daiyousei_0_EnforceString,Text,,1코스트 이상의 스킬,Skills costing 1 or more  ,コスト1以上のスキル,1费及以上的技能,費用不低於 1 點的技能
+SkillExtended/SkillEn_Daiyousei_0_Name,Text,,"아군이 ""<color=#00FF7F>다이쨩의 지원</color>""을 1명이라도 가지고 있으면 마나를 1 회복합니다.
+사용 시, 모든 대상에게 1의 고통 피해를 입히고 대요정이 모든 아군을 1회 치료합니다.(회복량 : 대요정의 치유력 10%)","When any ally has “<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>” buff, recover 1 SP. When cast, deal 1 Agony damage to all non-dying targets, then Daiyousei heals all allies for 10% Heal.  ","当任意友军拥有<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>を持つ味方がいる場合、マナを1回復する。使用時、瀕死状態でないすべての対象に1の苦痛ダメージを与える。大妖精が1回すべての味方を治癒力の10%で回復する。","当任意友军拥有“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”增益时，恢复1点法力值。释放时对全体非濒死目标造成1点痛苦伤害，之后由大妖精对所有友军进行1次10%治疗力的治疗。","若任意友軍持有<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>增益，則恢復 1 點法力值。
+對不處於瀕死狀態的所有友軍造成 1 點痛苦傷害，然後大妖精對所有友軍進行 1 次治療力10%的治療。"
+SkillExtended/SkillEn_Daiyousei_1_Des,Text,,,,,,
+SkillExtended/SkillEn_Daiyousei_1_EnforceString,Text,,,,,,
+SkillExtended/SkillEn_Daiyousei_1_Name,Text,,"사용시 대요정이 살아있다면, ""<color=#00FF7F>다이쨩의 지원</color>""이 없는 모든 아군에게 ""<color=#00FF7F>다이쨩의 지원</color>"" 을 1 부여합니다.","When cast, if Daiyousei is still alive, apply 1 stack of “<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>Daiyousei's Support</color>” to all allies who do not have it.  ","使用時に大妖精が生存している場合、<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>を持たないすべての味方に<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大妖精の祝福</color>を1ストック与える。","释放时如果大妖精仍然存活，给予所有不拥有“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”的友军1层“<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大酱的照料</color>”。","若大妖精存活，則給予所有未持有<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>的友軍 1 層<sprite name=""CirnoAndDaiyousei_B_Daiyousei_P""><color=#00FF7F>大醬的照料</color>。"
+SkillExtended/SkillEn_Daiyousei_2_EnforceString,Text,,1코스트 이상의 스킬,Skills costing 1 or more  ,コスト1以上のスキル,1费及以上的技能,費用不低於 1 點的技能
+SkillExtended/SkillEn_Daiyousei_2_Name,Text,,"버려진 덱에 있는 2*X개의 스킬을 무작위로 표시합니다(희귀 스킬 제외). 
+그 중 X개의 스킬을 선택하여 덱 맨 아래에 놓을 수 있습니다. 
+
+(X : 소모마나량)","Randomly reveal 2X skills from the discard pile (excluding rare skills), choose X from among them and place them at the bottom of the deck (X is the cost consumed).  ",捨て札からランダムに2*X枚のスキルを提示し(レアスキルを除く)その中からX枚選んでデッキの一番下に置くか選ぶ(Xは消費したコスト)。,随机展示弃牌堆中2X个技能（不包括稀有技能），可以从中选择X个技能，将其置于牌库底（X为消耗的费用）。,展示棄牌堆中隨機（費用x2）個技能（不包含稀有技能），且可以選擇其中（費用）個技能置於牌庫底。
+SkillExtended/SkillExtended_Cirno_Explorer_R_3_Des,Text,,이 스킬의 비용이 1 감소합니다.,This skill's cost is reduced by 1.  ,このスキルのコストが1減少する。,该技能的费用消耗降低1点。,費用減少 1 點
+SkillExtended/SkillExtended_Cirno_Explorer_R_3_EnforceString,Text,,,,,,
+SkillExtended/SkillExtended_Cirno_Explorer_R_3_Name,Text,,끝없는 탐험,Persistent Exploration  ,らすとりさーち,不懈探索,不懈探索
+SkillKeyword/Dredge_Desc,Text,,"덱 맨 밑 3개의 스킬을 살펴본 후, 하나를 선택하여 덱 맨 위에 배치합니다.","Look at the bottom 3 skills of the draw deck, then you may choose 1 of them to place on top of the deck.  ",デッキの一番下からスキルを3枚提示し、その中から1つ選んでデッキの一番上に置くか選ぶ。,查看抽牌库中最下面的3个技能，然后可以选择其中1个放在牌库的最上方。,確認牌庫底的 3 個技能，且可以選擇 1 個置於牌庫最上方。
+SkillKeyword/Dredge_Name,Text,,<color=#6A5ACD>보물찾기</color>,<color=#6A5ACD>Dredge</color>  ,<color=#6A5ACD>海底探査</color>,<color=#6A5ACD>探底</color>,<color=#6A5ACD>探底</color>
+SkillKeyword/Redraw_End_Desc,Text,,턴이 끝날 때 조건이 충족되면 버려진 덱에 있는 이 카드를 다시 패로 가져옵니다.,"At turn end, if the condition in the suffix is met, this card is drawn back into hand from the discard pile.  ",ターン終了時にこの条件を満たしている場合、このスキルは捨て札から手札に戻る。,回合结束时，如果满足后缀中的条件，会将弃牌库中的此卡重新抽取回手中。,回合結束時，若滿足此條件，則將棄牌堆中的此技能加入手中。
+SkillKeyword/Redraw_End_Name,Text,,<color=#6A5ACD>재사용</color>,<color=#6A5ACD>Rally</color>  ,<color=#6A5ACD>再起</color>,<color=#6A5ACD>再起</color>,<color=#6A5ACD>再起</color>
+UnlockWindow/Unlock_Daiyousei_UnlockString,Text,,새로운 파티원 사용가능!,Unlocked a New Party Member!,新しい調査団員が参入！,새로운 파티원 사용가능!,可招募新的隊員！

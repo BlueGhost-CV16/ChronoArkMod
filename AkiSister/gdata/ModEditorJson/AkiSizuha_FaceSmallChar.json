@@ -1,0 +1,23 @@
+{
+    "myKey": "AkiSizuha",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "AkiSizuha\\AkiSizuhaFaceSmallChar.png",
+        "pivot": {
+            "x": 0.546623,
+            "y": 0.7955995
+        },
+        "offsetMin": {
+            "x": -313.033264,
+            "y": -657.6759
+        },
+        "offsetMax": {
+            "x": 255.91687,
+            "y": 161.940186
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

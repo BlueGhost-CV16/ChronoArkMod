@@ -1,0 +1,41 @@
+{
+    "S_AkiMinoriko_5": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": false,
+        "Target": "ally",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Description": "抽取1张<color=#D1EEEE>「收实者的梨樱草」</color>。\r\n如果牌库中没有<color=#D1EEEE>「收实者的梨樱草」</color>，则改为查看自身所有的尚未学习的专属技能（不包括一次性和放逐技能与秋符「Autumn Sky」），选择其中1个生成。\r\n生成的技能附带<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>与放逐。",
+        "Name": "秋符「Autumn Sky」",
+        "User": "AkiMinoriko",
+        "UseAp": 0,
+        "PlusKeyWords": [
+            "EX_AkiMinoriko_Potatoes"
+        ],
+        "Effect_Target": "SE_T_S_AkiMinoriko_5",
+        "SKillExtendedItem": [
+            "SE_AkiMinoriko_P"
+        ],
+        "SkillExtended": [
+            "AkiSister.S_AkiMinoriko_5"
+        ],
+        "Image_0": "S_AkiMinoriko_5\\S_AkiMinoriko_5_Image_0.png",
+        "Image_1": "S_AkiMinoriko_5\\S_AkiMinoriko_5_Image_1.png",
+        "Image_2": "S_AkiMinoriko_5\\S_AkiMinoriko_5_Image_2.png",
+        "Effect_Self": "null"
+    }
+}

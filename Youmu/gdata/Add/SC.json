@@ -1,0 +1,7 @@
+{
+    "SC": {
+        "_gdeSchema": "SkillKeyword",
+        "Name": "符卡",
+        "Desc": "这个技能造成的伤害不会获得符卡能量。"
+    }
+}

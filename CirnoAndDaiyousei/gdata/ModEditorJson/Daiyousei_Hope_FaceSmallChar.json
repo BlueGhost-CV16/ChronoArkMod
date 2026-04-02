@@ -1,0 +1,23 @@
+{
+    "myKey": "Daiyousei_Hope",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "Daiyousei_Hope\\Daiyousei_HopeFaceSmallChar.png",
+        "pivot": {
+            "x": 0.481259525,
+            "y": 0.8063806
+        },
+        "offsetMin": {
+            "x": -280.351563,
+            "y": -835.056458
+        },
+        "offsetMax": {
+            "x": 297.963257,
+            "y": 193.572815
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

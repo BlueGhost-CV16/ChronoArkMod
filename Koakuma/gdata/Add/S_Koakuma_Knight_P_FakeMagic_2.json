@@ -1,0 +1,40 @@
+{
+    "S_Koakuma_Knight_P_FakeMagic_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Target": "all_ally",
+        "Name": "仿魔「完美的风灵的角笛」",
+        "Description": "随机放逐目标牌库、弃牌库、手牌中的1个技能（优先级：牌库>弃牌库>手牌）。\n如果放逐的技能数量不少于4个，召唤1个「亡灵之书」。\n若目标是「亡灵之书」，则使目标持有的所有增益扩散至其他非「亡灵之书」友军。\n<color=#87CEFA>协奏</color>：恢复1点法力值",
+        "UseAp": 1,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_FakeMagic_2"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Knight_Concerto"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_FakeMagic"
+        ],
+        "Image_0": "S_Koakuma_Knight_P_FakeMagic_2\\S_Koakuma_Knight_P_FakeMagic_2_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_FakeMagic_2\\S_Koakuma_Knight_P_FakeMagic_2_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_FakeMagic_2\\S_Koakuma_Knight_P_FakeMagic_2_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_FakeMagic_2"
+    }
+}

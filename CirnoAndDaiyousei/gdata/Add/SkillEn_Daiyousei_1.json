@@ -1,0 +1,11 @@
+{
+    "SkillEn_Daiyousei_1": {
+        "_gdeSchema": "SkillExtended",
+        "Drop": true,
+        "EnforceString": "",
+        "NeedCharacter": "Daiyousei",
+        "Name": "释放时如果大妖精仍然存活，给予所有不拥有“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”的友军1层“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”。",
+        "Des": "",
+        "ClassName": "CirnoAndDaiyousei.SkillEn_Daiyousei_1"
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "RE_IceSword": {
+        "_gdeSchema": "RandomEvent",
+        "Script": "CirnoAndDaiyousei.RE_IceSword",
+        "EventDetails": "坚硬的石块上插着一把，剑？\n 附近的石板上刻着如下文字。\n “拔出这把剑，你就是勇者啦！”",
+        "Desc_3Stage": "",
+        "Desc": "获得“饼干剑”。",
+        "UseButton": [
+            "拔剑"
+        ],
+        "UseButtonTooltip": [
+            "获得“饼干剑”。"
+        ],
+        "OrderStrings": [
+            "将剑拔出后，一股勇气从心底油然而生。\n让我们去消灭所有的邪恶吧！",
+            "原本插着剑的地方此刻空无一物…"
+        ],
+        "Name": "埋“剑”圣地",
+        "ItemSlotView": true,
+        "UseItemSlot": 1,
+        "RareEvent": true,
+        "MainImage": "RE_IceSword\\RE_IceSwordMainImage.png",
+        "MainImage_2Stage": "RE_IceSword\\RE_IceSwordMainImage_2Stage.png",
+        "MainImage_3Stage": "RE_IceSword\\RE_IceSwordMainImage_3Stage.png",
+        "SpecialAppearance": false
+    }
+}

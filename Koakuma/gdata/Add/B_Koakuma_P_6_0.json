@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_P_6_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_P_6_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": true,
+        "Caution": false,
+        "Name": "黑珍珠的加护",
+        "Description": "重复释放自身下1个出手的技能。\n触发后解除。",
+        "LifeTime": 1,
+        "Icon": "B_Koakuma_P_6_0\\B_Koakuma_P_6_0_Icon.png"
+    }
+}

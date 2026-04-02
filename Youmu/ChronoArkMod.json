@@ -1,0 +1,27 @@
+{
+    "id": "Youmu",
+    "Uploader": "BlueGhost",
+    "Visibility": "Public",
+    "Title": "【CN/JP/EN/KR】魂魄妖梦~东方妖妖梦",
+    "DefaultAssetBundlePath": "youmu_main",
+    "Author": "BlueGhost",
+    "Version": "1.7.15",
+    "Description": "魂魄妖梦，来自系列作品《东方Project》。她是半人半灵（即人类和幽灵的混血），担任白玉楼的园艺师，并兼任冥界大小姐西行寺幽幽子的护卫和剑术指导。\n由于年龄尚小，性格认真直率而不成熟，脑子有些缺根筋，经常被人戏弄。",
+    "Cover": "YoumuCover.png",
+    "TagList": [
+        "Characters",
+        "Enemy"
+    ],
+    "ChangeNote": "1.7.15\n修复了之前不知道哪次修bug时出现的新bug（六根清净斩没效果），现在它恢复正常了。",
+    "WorkShopId": "3252515720",
+    "OnlyUploadFiles": true,
+    "ModSettingEntries": [
+        {
+            "SettingType": "ToggleSetting",
+            "SettingKey": "Yuyuko_Boss",
+            "DisplayName": "关闭荒野的西行妖",
+            "Description": "</b>不会在荒野中再遇见到西行妖。",
+            "InitValue": false
+        }
+    ]
+}

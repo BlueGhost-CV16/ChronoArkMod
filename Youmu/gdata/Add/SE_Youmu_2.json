@@ -1,0 +1,9 @@
+{
+    "SE_Youmu_2": {
+        "_gdeSchema": "SkillExtended",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "ClassName": "Youmu.SE_Youmu_2",
+        "Name": ""
+    }
+}

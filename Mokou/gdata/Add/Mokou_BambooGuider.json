@@ -1,0 +1,15 @@
+{
+    "Mokou_BambooGuider": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "Mokou",
+        "SkinName": "不老不死的竹林引路人-妹红",
+        "SkinDesc": "在迷途竹林中偶然遇见妹红时的装束。\n她不怎么擅长与人相处，就算帮助了人类，也会不说什么就直接离去。",
+        "FaceSprite": "Mokou_BambooGuider\\Mokou_BambooGuiderBattleFace.png",
+        "CampSD": [
+            "Mokou\\MokouCampSD0.png",
+            "Mokou\\MokouCampSD1.png",
+            "Mokou\\MokouCampSD2.png",
+            "Mokou\\MokouCampSD3.png"
+        ]
+    }
+}

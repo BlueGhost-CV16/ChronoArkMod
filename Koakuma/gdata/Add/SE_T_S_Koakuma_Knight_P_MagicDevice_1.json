@@ -1,0 +1,7 @@
+{
+    "SE_T_S_Koakuma_Knight_P_MagicDevice_1": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 160
+    }
+}

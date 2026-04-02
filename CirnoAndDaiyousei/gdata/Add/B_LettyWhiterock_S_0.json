@@ -1,0 +1,16 @@
+{
+    "B_LettyWhiterock_S_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "CirnoAndDaiyousei.B_LettyWhiterock_S_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "残阳",
+        "Icon": "B_LettyWhiterock_S_0\\B_LettyWhiterock_S_0_Icon.png",
+        "Description": "无效自身的[<color=#FFFAFA>寒气</color>]减益造成的属性值降低。",
+        "LifeTime": 2
+    }
+}

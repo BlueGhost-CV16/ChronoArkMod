@@ -1,0 +1,38 @@
+{
+    "S_HoanMeirin_7": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/Golem_2",
+        "Target": "all_enemy",
+        "IgnoreTaunt": false,
+        "Fatal": false,
+        "UseAp": 1,
+        "NotCount": true,
+        "Disposable": true,
+        "NoBasicSkill": true,
+        "PlusKeyWords": [
+            "Charged"
+        ],
+        "Effect_Target": "SE_T_S_HoanMeirin_7",
+        "Name": "黄震脚",
+        "Description": "如果暴击，延长目标所有弱化减益1回合并额外施加[眩晕]。\n<color=#EE3B3B>蓄势</color>：升级为彩华「虹色太极拳」。",
+        "User": "HoanMeirin",
+        "Image_0": "S_HoanMeirin_7\\S_HoanMeirin_7_Image_0.png",
+        "Image_1": "S_HoanMeirin_7\\S_HoanMeirin_7_Image_1.png",
+        "Image_2": "S_HoanMeirin_7\\S_HoanMeirin_7_Image_2.png",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "NoDrop": false,
+        "Except": false,
+        "Basic": false,
+        "Track": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_7"
+        ],
+        "PlusSkillView": "S_HoanMeirin_Ex_7"
+    }
+}

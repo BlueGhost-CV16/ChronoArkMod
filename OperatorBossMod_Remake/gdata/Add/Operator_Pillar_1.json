@@ -1,0 +1,26 @@
+{
+    "Operator_Pillar_1": {
+        "maxhp": 500,
+        "atk": 20,
+        "def": 20,
+        "cri": 0,
+        "dodge": -20,
+        "hit": 100,
+        "name": "操纵者左前支撑柱",
+        "Skills": [
+            "S_Idle"
+        ],
+        "BattleObject": "Assets/Operator_BossMod-ModtheArk/1Pillar/1Pillar.prefab",
+        "AI": "OperatorBossMod_Remake.AI_Operator_Pillar",
+        "Passives": [
+            "P_Operator_Pillar_1"
+        ],
+        "Boss": true,
+        "reg": 0,
+        "spd": 1,
+        "RES_CC": 20,
+        "RES_DEBUFF": 20,
+        "RES_DOT": 20,
+        "_gdeSchema": "Enemy"
+    }
+}

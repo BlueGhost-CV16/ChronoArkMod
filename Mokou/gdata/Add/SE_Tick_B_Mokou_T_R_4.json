@@ -1,0 +1,7 @@
+{
+    "SE_Tick_B_Mokou_T_R_4": {
+        "_gdeSchema": "SkillEffect",
+        "DMG_Base": 3,
+        "DMG_Per": 15
+    }
+}

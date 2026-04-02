@@ -1,0 +1,15 @@
+{
+    "B_AkiSizuha_Boss_6_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "AkiSister.B_AkiSizuha_Boss_6_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "「金色传说」",
+        "Icon": "B_AkiSizuha_Boss_6_S\\B_AkiSizuha_Boss_6_S_Icon.png",
+        "MaxStack": 5
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "B_Komachi_4": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Komachi.B_Komachi_4",
+        "BuffTag": "CrowdControl",
+        "Name": "无间",
+        "Debuff": true,
+        "TagPer": 100,
+        "Description": "&stun\n回合结束时解除。\n该角色行动后，该减益获得无法行动效果。（如果该减益导致该敌人跳过了行动，解除后获得6层干扰抗性）\r",
+        "EnemyBuffEffect": "BuffEffect/Enemy/Stun",
+        "Icon": "Image/Buff/Skill_Icon_Pack/yellow/yellow_01",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

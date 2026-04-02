@@ -1,0 +1,185 @@
+{
+    "Youmu": {
+        "_gdeSchema": "Character",
+        "Role": "Role_DPS",
+        "PassiveClassName": "Youmu.P_Youmu",
+        "PassiveUnlockLV1": false,
+        "name": "魂魄妖梦",
+        "MAXHP": {
+            "x": 20,
+            "y": 32
+        },
+        "REG": {
+            "x": 7,
+            "y": 12
+        },
+        "ATK": {
+            "x": 14,
+            "y": 25
+        },
+        "CRI": {
+            "x": 3,
+            "y": 15
+        },
+        "DODGE": {
+            "x": 0,
+            "y": 10
+        },
+        "DEF": {
+            "x": 0,
+            "y": 0
+        },
+        "HIT": {
+            "x": 98,
+            "y": 122
+        },
+        "HIT_DEBUFF": {
+            "x": 10,
+            "y": 50
+        },
+        "HIT_CC": {
+            "x": 5,
+            "y": 45
+        },
+        "RES_DOT": {
+            "x": 0,
+            "y": 40
+        },
+        "RES_DEBUFF": {
+            "x": 3,
+            "y": 43
+        },
+        "RES_CC": {
+            "x": -5,
+            "y": 35
+        },
+        "HIT_DOT": {
+            "x": 0,
+            "y": 40
+        },
+        "SkinName": "魂魄妖梦",
+        "SkinDesc": "魂魄妖梦的日常穿着。\n“我的剑，会斩断一切挡在我面前的敌人！”",
+        "PassiveDes": "每使用两个手中的妖梦的技能，会对随机目标使用一张“半灵冲撞”（33%攻击力），并刷新固定能力。\n妖梦每次使用非符卡技能造成非痛苦伤害或者受到伤害时叠加一层符卡能量，符卡能量叠加至4层时获得1层符卡层数，部分卡牌可以消耗符卡层数获得更加强力的效果。",
+        "PassiveName": "半人半灵",
+        "Gender": 1,
+        "face": "Assets/Images/Youmu/YoumuBattleFace.png",
+        "CollectionSprite_Cover": "Assets/Images/Youmu/YoumuCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "Assets/Images/Youmu/YoumuCollectionSprite_SkillFace.png",
+        "BattleChar": "Assets/Images/Youmu/YoumuBattleChar.prefab",
+        "FaceOriginChar": "Assets/Images/Youmu/YoumuFaceOriginChar.prefab",
+        "FaceSmallChar": "Assets/Images/Youmu/YoumuFaceSmallChar.prefab",
+        "StatView_Difficult": 3,
+        "StatView_Atk": 3,
+        "StatView_Debuff": 2,
+        "PassiveIcon": "Assets/Images/Youmu/YoumuPassiveIcon.png",
+        "SelectInfo": "魂魄妖梦是半人半灵（即人类和幽灵的混血），担任白玉楼的园艺师，并兼任冥界大小姐西行寺幽幽子的护卫和剑术指导。\n作为白玉楼的园艺师，她大多数时间位于冥界，主要负责庭院的巡逻和修剪工作，有时也会外出购物或处理冥界事务。业余时间则会在白玉楼修行剑术。\n半灵部分可以按照自身的意志活动，并且能放出一定规模的弹幕，以协助本体作战。\n\n魂魄妖梦可以通过积累符卡层数，将卡牌升级成强大的符卡，拥有强大的进攻能力。",
+        "Text_Field_Potion_P": [
+            "一起来吃点樱饼吧！"
+        ],
+        "Text_Field_Idle": [
+            "稍微休息一下吧。",
+            "冥界的樱花也很美呢，真是赏花的好天气啊。"
+        ],
+        "Text_Battle_ND": [
+            "这下真是痛啊……",
+            "呜呜呜，大意了……",
+            "下一次…的…话……",
+            "之后就拜托你们了……"
+        ],
+        "Text_Battle_AllyND": [
+            "还没结束……还有机会！",
+            "呜呜，这下不妙了……",
+            "没事吧？"
+        ],
+        "Text_Battle_Kill": [
+            "这真是轻轻松松呢~"
+        ],
+        "Text_Battle_Cri": [
+            "这招怎样！",
+            "既然这样，这招如何？",
+            "就是现在！！！"
+        ],
+        "Text_Field_GetItem": [
+            "刀已经很锋利了呢"
+        ],
+        "Text_Battle_Start": [
+            "要上了哦！",
+            "决一胜负吧！",
+            "到我的回合了！"
+        ],
+        "Text_PharosLeader": [
+            "斩不掉的东西，是不存在的！",
+            "呜呜，这下不妙了啊……",
+            "妨碍我的东西，都斩掉！"
+        ],
+        "CampSelectWord": "您叫我吗？当然已经准备好了！",
+        "Text_Battle_Idle": [
+            "准备好了吗？"
+        ],
+        "Text_Battle_Healed": [
+            "就让我来逆转给你看！",
+            "这样下去的话……还没完！"
+        ],
+        "Text_Witch": [
+            "没，没事的！就让我来吧。",
+            "呜呜，局势渐渐变得不妙了呢……"
+        ],
+        "_gdeIsList_Text_MasterTarget": 0,
+        "Text_MasterTarget": "露西就由我来保护！",
+        "_gdeType_Text_MasterTarget": "String",
+        "StatView_CC": 1,
+        "StatView_Def": 1,
+        "_gdeType_CanFriendShip": "Bool",
+        "_gdeIsList_CanFriendShip": 0,
+        "Dialogue_NomalGiftTalk": [
+            
+        ],
+        "Dialogue_GoodGiftTalks": [
+            
+        ],
+        "GoodGift": [
+            "Drink_Sa",
+            "Gift_Cake",
+            "Gift_Fan",
+            "Gift_Mugwort"
+        ],
+        "CanFriendShip": true,
+        "_gdeType_GoodGift": "Item_Friendship",
+        "_gdeIsList_GoodGift": 1,
+        "_gdeType_Dialogue_GoodGiftTalks": "String",
+        "_gdeIsList_Dialogue_GoodGiftTalks": 1,
+        "_gdeType_Dialogue_NomalGiftTalk": "String",
+        "_gdeIsList_Dialogue_NomalGiftTalk": 0,
+        "Dialogue_FriendShipLVTalks": [
+            
+        ],
+        "_gdeType_Dialogue_FriendShipLVTalks": "String",
+        "_gdeIsList_Dialogue_FriendShipLVTalks": 1,
+        "_gdeType_FriendShipSprite": "Sprite",
+        "_gdeIsList_FriendShipSprite": 0,
+        "_gdeType_CampSelectWord": "String",
+        "_gdeIsList_CampSelectWord": 0,
+        "Dialogue_LastStory": "",
+        "_gdeType_Dialogue_LastStory": "String",
+        "_gdeIsList_Dialogue_LastStory": 0,
+        "_gdeType_FaceSmallChar": "GameObject",
+        "_gdeIsList_FaceSmallChar": 0,
+        "Dialogue_TrueEnd": [
+            
+        ],
+        "_gdeType_Dialogue_TrueEnd": "String",
+        "_gdeIsList_Dialogue_TrueEnd": 1,
+        "_gdeType_Dialogue_Final": "String",
+        "_gdeIsList_Dialogue_Final": 0,
+        "_gdeType_Text_Witch": "String",
+        "_gdeIsList_Text_Witch": 1,
+        "CampSD": [
+            "Assets/Images/Youmu/YoumuCampSD0.png",
+            "Assets/Images/Youmu/YoumuCampSD1.png",
+            "Assets/Images/Youmu/YoumuCampSD2.png",
+            "Assets/Images/Youmu/YoumuCampSD3.png"
+        ],
+        "FirstSkill": "S_Youmu_1",
+        "FixedBasicSkill": "S_Youmu_0"
+    }
+}

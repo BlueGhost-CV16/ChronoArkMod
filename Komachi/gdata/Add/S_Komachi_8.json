@@ -1,0 +1,23 @@
+{
+    "S_Komachi_8": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "self",
+        "NotCount": true,
+        "Name": "灵符「到处都是的浮游灵」",
+        "Description": "向手中置入2张灵符「懒惰而生的浮游灵」。\r\n<color=#FF1493>距离0~4</color>：额外向手中置入1张灵符「懒惰而生的浮游灵」。",
+        "UseAp": 1,
+        "User": "Komachi",
+        "SkillExtended": [
+            "Komachi.S_Komachi_8"
+        ],
+        "PlusSkillView": "S_Komachi_P_2",
+        "Image_0": "S_Komachi_8\\S_Komachi_8_Image_0.png",
+        "Image_1": "S_Komachi_8\\S_Komachi_8_Image_1.png",
+        "Image_2": "S_Komachi_8\\S_Komachi_8_Image_2.png",
+        "PlusKeyWords": [
+            "Komachi_Distance"
+        ]
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "Operator_TimeCore": {
+        "_gdeSchema": "Enemy",
+        "hit": 100,
+        "name": "时空核心",
+        "maxhp": 100,
+        "RES_CC": 30,
+        "RES_DEBUFF": 30,
+        "RES_DOT": 30,
+        "Skills": [
+            "S_Operator_TimeCore_0",
+            "S_Operator_TimeCore_1"
+        ],
+        "atk": 20,
+        "Passives": [
+            "B_Operator_TimeCore_P"
+        ],
+        "AI": "OperatorBossMod_Remake.Operator_TimeCore"
+    }
+}

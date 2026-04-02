@@ -1,0 +1,16 @@
+{
+    "S_Komachi_3_Ex": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "IgnoreTaunt": false,
+        "Track": false,
+        "Fatal": false,
+        "Name": "死符「区别死者的镰刀」",
+        "Image_0": "S_Komachi_3_Ex\\S_Komachi_3_Ex_Image_0.png",
+        "Image_1": "S_Komachi_3_Ex\\S_Komachi_3_Ex_Image_1.png",
+        "Image_2": "S_Komachi_3_Ex\\S_Komachi_3_Ex_Image_2.png",
+        "NoDrop": true
+    }
+}

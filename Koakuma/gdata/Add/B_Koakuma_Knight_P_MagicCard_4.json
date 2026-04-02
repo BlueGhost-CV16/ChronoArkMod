@@ -1,0 +1,18 @@
+{
+    "B_Koakuma_Knight_P_MagicCard_4": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Knight_P_MagicCard_4",
+        "BuffTag": "Debuff",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "恶魔的低语",
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7_buff (13)",
+        "Debuff": true,
+        "TagPer": 100,
+        "Tick": "SE_Tick_B_Koakuma_Knight_P_MagicCard_4",
+        "LifeTime": 4
+    }
+}

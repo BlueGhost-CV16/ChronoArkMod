@@ -1,0 +1,22 @@
+{
+    "S_Koakuma_P_10_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "skill",
+        "NotCount": true,
+        "NoDrop": true,
+        "Except": true,
+        "Name": "「黑曜石之书」",
+        "Description": "只能指向<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>，解放指向<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>的真名。",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_P_10_0"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "PlusSkillView": "S_Koakuma_P_10_1",
+        "Image_0": "S_Koakuma_P_10_0\\S_Koakuma_P_10_0_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png"
+    }
+}

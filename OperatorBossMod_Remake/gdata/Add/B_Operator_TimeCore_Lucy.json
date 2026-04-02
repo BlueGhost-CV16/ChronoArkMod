@@ -1,0 +1,11 @@
+{
+    "B_Operator_TimeCore_Lucy": {
+        "_gdeSchema": "Buff",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_TimeCore_Lucy",
+        "BuffTag": "null",
+        "Description": "每回合可用最大法力值增加。",
+        "Name": "增加最大法力值",
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7_buff (15)",
+        "Hide": false
+    }
+}

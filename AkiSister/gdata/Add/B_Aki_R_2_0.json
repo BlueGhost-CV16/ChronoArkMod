@@ -1,0 +1,15 @@
+{
+    "B_Aki_R_2_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_Aki_R_2_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "秋日的消亡",
+        "Description": "如果自身拥有[秋日]，自身施加<color=#42417B>[枯萎]</color>时，额外施加1层<color=#42417B>[凋零]</color>。",
+        "Icon": "B_Aki_R_2_0\\B_Aki_R_2_0_Icon.png"
+    }
+}

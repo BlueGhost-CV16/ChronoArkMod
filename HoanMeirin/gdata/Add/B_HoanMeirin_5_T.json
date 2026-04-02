@@ -1,0 +1,18 @@
+{
+    "B_HoanMeirin_5_T": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "HoanMeirin.B_HoanMeirin_5_T",
+        "BuffTag": "Debuff",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "震气",
+        "LifeTime": 4,
+        "MaxStack": 4,
+        "Debuff": true,
+        "TagPer": 100,
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7_buff (7)"
+    }
+}

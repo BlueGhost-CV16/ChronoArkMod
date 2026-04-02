@@ -1,0 +1,28 @@
+{
+    "myKey": "Enemy_Koakuma_GhostBook",
+    "myField": "BattleObject",
+    "myValues": {
+        "path": "Enemy_Koakuma_GhostBook\\Enemy_Koakuma_GhostBookMainImage.png",
+        "Animation": "None",
+        "Pivot": {
+            "x": 0.5089962,
+            "y": 0.08508107
+        },
+        "Head": {
+            "x": 0.5,
+            "y": 0.5
+        },
+        "Center": {
+            "x": 0.5,
+            "y": 0.5
+        },
+        "UI": {
+            "x": 0.517982066,
+            "y": 0.0971432
+        }
+    },
+    "MyChangeType": "EnemyBattleObject",
+    "myKeys": [
+        
+    ]
+}

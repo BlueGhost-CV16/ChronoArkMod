@@ -1,0 +1,17 @@
+{
+    "Cirno_Mikuji": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "Cirno",
+        "_gdeType_Character": "Character",
+        "_gdeType_SkinName": "String",
+        "SkinName": "幻存神签-琪露诺",
+        "SkinDesc": "博丽灵梦在制作御神签时，给琪露诺画的全身像。\n不管怎么看，这和往常的琪露诺完完全全一模一样嘛。",
+        "FaceSprite": "Cirno_Mikuji\\Cirno_MikujiBattleFace.png",
+        "CampSD": [
+            "Cirno\\CirnoCampSD0.png",
+            "Cirno\\CirnoCampSD1.png",
+            "Cirno\\CirnoCampSD2.png",
+            "Cirno\\CirnoCampSD3.png"
+        ]
+    }
+}

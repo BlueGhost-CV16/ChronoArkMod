@@ -1,0 +1,135 @@
+{
+    "HoanMeirin": {
+        "_gdeSchema": "Character",
+        "Role": "Role_DPS",
+        "PassiveClassName": "HoanMeirin.P_HoanMeirin",
+        "PassiveUnlockLV1": false,
+        "name": "红美铃",
+        "SelectInfo": "红美铃是中国妖怪，身穿中国风的服装，使用中国武术，担任着红魔馆的门卫。虽然她的种族为妖怪，但她的外表和谈吐与人类没有任何区别。\r\n性格开朗率直，有些热血。偶尔会偷懒和发牢骚。\n\n红美铃是专精爆发伤害的暴击型输出手。\n通过合理的操作分配技能，在红美铃<color=#D1EEEE>沉睡</color>时<color=#EE3B3B>蓄势</color>待发，醒来之后打出爆发输出。或者灵活运用<color=#D1EEEE>沉睡</color>下的技能，避实击虚，逢击而避，帮助队伍躲避敌人的攻击。\n但若是未能好好利用，红美铃的<color=#D1EEEE>沉睡</color>会让队伍捉襟见肘，因此操作难度较大。",
+        "CollectionSprite_Cover": "HoanMeirin\\HoanMeirinCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "HoanMeirin\\HoanMeirinCollectionSprite_SkillFace.png",
+        "face": "HoanMeirin\\HoanMeirinBattleFace.png",
+        "PassiveIcon": "HoanMeirin\\HoanMeirinPassiveIcon.png",
+        "PassiveDes": "<b><color=#D1EEEE>沉睡</color>的门卫</b>-战斗开始时，陷入[<color=#D1EEEE>沉睡</color>]并优先抽取一个自身的技能。\n回合开始时，如果上一个回合内自身使用过手中的攻击技能，陷入[<color=#D1EEEE>沉睡</color>]；如果此时已经处于<color=#D1EEEE>沉睡</color>状态，延长1回合<color=#D1EEEE>沉睡</color>时间。\n（<color=#D1EEEE>沉睡</color>：闪避率+15%，持续1回合，无法行动，受到伤害后解除）\n\n<b>连环击</b>-红美铃闪避后或造成暴击伤害时，会进行一次追加攻击（25%攻击力）（基于暴击率和闪避率小幅提升伤害值）（不会重复触发）。",
+        "PassiveName": "色彩艳丽的门卫",
+        "MAXHP": {
+            "x": 22,
+            "y": 38
+        },
+        "ATK": {
+            "x": 14,
+            "y": 25
+        },
+        "DODGE": {
+            "x": 8,
+            "y": 18
+        },
+        "CRI": {
+            "x": 5,
+            "y": 15
+        },
+        "REG": {
+            "x": 8,
+            "y": 14
+        },
+        "HIT": {
+            "x": 100,
+            "y": 120
+        },
+        "RES_CC": {
+            "x": 0,
+            "y": 40
+        },
+        "RES_DEBUFF": {
+            "x": 0,
+            "y": 40
+        },
+        "RES_DOT": {
+            "x": 10,
+            "y": 50
+        },
+        "HIT_CC": {
+            "x": 5,
+            "y": 45
+        },
+        "HIT_DEBUFF": {
+            "x": 10,
+            "y": 50
+        },
+        "HIT_DOT": {
+            "x": -10,
+            "y": 30
+        },
+        "StatView_Atk": 3,
+        "StatView_Sup": 2,
+        "StatView_Def": 0,
+        "StatView_Debuff": 2,
+        "StatView_CC": 1,
+        "StatView_Difficult": 3,
+        "CampSD": [
+            "HoanMeirin\\HoanMeirinCampSD0.png",
+            "HoanMeirin\\HoanMeirinCampSD1.png",
+            "HoanMeirin\\HoanMeirinCampSD2.png",
+            "HoanMeirin\\HoanMeirinCampSD3.png"
+        ],
+        "CampSelectWord": "风和日丽，阳光明媚，正是睡觉的好天气啊！",
+        "Text_MasterTarget": "身后就是我要保护的人，我可不能临阵退缩啊！",
+        "Gender": 1,
+        "FirstSkill": "S_HoanMeirin_0",
+        "Text_Battle_ND": [
+            "好疼……背水阵！",
+            "远远还没结束！"
+        ],
+        "Text_Battle_Kill": [
+            "欸？已经结束了吗~",
+            "嘛~也就这种程度吗~"
+        ],
+        "Text_Battle_Idle": [
+            "哈~~~好困……"
+        ],
+        "Text_Battle_Cri": [
+            "到此为止！",
+            "这样就结束了！",
+            "这一击怎么样呢？"
+        ],
+        "Text_Battle_Healed": [
+            "反击开始！"
+        ],
+        "Text_Battle_Start": [
+            "不管是妖怪还是妖精，无论是谁我都会阻止的！",
+            "交给我吧~",
+            "那么——要上了！"
+        ],
+        "Text_Field_Idle": [
+            "幻想乡的黎明，真美丽啊~",
+            "幻想乡真是一个好地方啊~",
+            "呀……天气暖和的时候就开始困了……"
+        ],
+        "Text_Witch": [
+            "一想到身后有要保护的人，力量就涌出来了！",
+            "唔……还不是放弃的时候……"
+        ],
+        "Text_Battle_AllyND": [
+            "怎么会！",
+            "这样下去是不行的……"
+        ],
+        "Text_Field_GetItem": [
+            "准备是很重要的呢~"
+        ],
+        "Text_Field_Potion_P": [
+            "嗯~令人怀念的味道。"
+        ],
+        "Text_PharosLeader": [
+            "我知道了……你们都是太岁星君派来的妖怪走狗吧！",
+            "哇！这里是哪里！我不是在和太岁星君大战吗！",
+            "是我赢了，太岁星君！这样就能守护好幻想乡了！"
+        ],
+        "GoodGift": [
+            "Drink_Sa",
+            "Drink_Tea",
+            "Gift_Mugwort",
+            "Gift_Cartoon"
+        ],
+        "CanFriendShip": true
+    }
+}

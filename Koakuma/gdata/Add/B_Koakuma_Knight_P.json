@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_Knight_P": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "<color=#87CEFA>协奏</color>",
+        "Description": "部分技能会消耗<color=#87CEFA>[协奏]</color>增益触发额外效果。",
+        "Icon": "B_Koakuma_Knight_P\\B_Koakuma_Knight_P_Icon.png"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "B_Komachi_7": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Komachi.B_Komachi_7",
+        "BuffTag": "null",
+        "Name": "死神之眼",
+        "LifeTime": 4,
+        "Description": "攻击敌人时，根据敌人的已损失血量的百分比，增加造成的伤害（最多100%）。",
+        "Icon": "B_Komachi_7\\B_Komachi_7_Icon.png"
+    }
+}

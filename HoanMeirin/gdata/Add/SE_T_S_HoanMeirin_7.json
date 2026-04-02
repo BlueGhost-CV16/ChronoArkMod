@@ -1,0 +1,13 @@
+{
+    "SE_T_S_HoanMeirin_7": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 35,
+        "Buffs": [
+            "B_HoanMeirin_7_0_T"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

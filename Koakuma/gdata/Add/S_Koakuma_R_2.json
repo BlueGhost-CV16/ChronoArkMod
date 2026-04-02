@@ -1,0 +1,35 @@
+{
+    "S_Koakuma_R_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/SilverStein/SilverStein_4",
+        "Rare": true,
+        "Target": "all_enemy",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "「午夜魔法狂欢节」",
+        "Description": "<color=#ED8B9A>魔力3</color>：释放1次指向所有敌人的“魔法「杰克爆弹」”。重复进行直至<color=#ED8B9A>魔力</color>不够消耗。\n若只有一个目标，追加释放的“魔法「杰克爆弹」”将以暴击形式命中。",
+        "UseAp": 3,
+        "User": "Koakuma",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_R_2"
+        ],
+        "Effect_Target": "SE_T_S_Koakuma_R_2",
+        "PlusSkillView": "S_Koakuma_7",
+        "Image_0": "S_Koakuma_R_2\\S_Koakuma_R_2_Image_0.png",
+        "Image_1": "S_Koakuma_R_2\\S_Koakuma_R_2_Image_1.png",
+        "Image_2": "S_Koakuma_R_2\\S_Koakuma_R_2_Image_2.png"
+    }
+}

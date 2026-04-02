@@ -1,0 +1,2037 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|e:\\steamlibrary\\steamapps\\common\\chrono ark\\mod\\mod projects\\cirnoanddaiyousei\\cirnoanddaiyousei_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:cirnoanddaiyousei_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\cirnoanddaiyousei_daiyouseiskillchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:cirnoanddaiyousei_daiyouseiskillchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\cirnoanddaiyousei_moddefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:cirnoanddaiyousei_moddefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\cirnoanddaiyousei_moditemkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:cirnoanddaiyousei_moditemkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_s_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_s_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_s_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_s_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\cirnoanddaiyousei_campplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:cirnoanddaiyousei_campplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_blue_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_blue_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_lettywhiterock_p_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_lettywhiterock_p_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_lettywhiterock_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_lettywhiterock_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\enemy\\boss_lettywhiterock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:enemy\\boss_lettywhiterock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_r_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_r_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\cirnoanddaiyousei_skin_moddefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:cirnoanddaiyousei_skin_moddefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_lettywhiterock_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_lettywhiterock_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_lettywhiterock_t_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_lettywhiterock_t_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_lettywhiterock_gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_lettywhiterock_gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\randomevent\\re_lettywhiterockbattle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:randomevent\\re_lettywhiterockbattle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_s_r_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_s_r_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_lettywhiterock_r_s_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_lettywhiterock_r_s_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_lettywhiterock_s_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_lettywhiterock_s_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_lettywhiterock_trace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_lettywhiterock_trace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\item_passive\\lettywhiterockgift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:item_passive\\lettywhiterockgift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\randomevent\\cirnoanddaiyousei_fieldsystemplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:randomevent\\cirnoanddaiyousei_fieldsystemplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\randomevent\\lettywhiterockbossevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:randomevent\\lettywhiterockbossevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\randomevent\\lettywhiterockbossbattle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:randomevent\\lettywhiterockbossbattle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_lettywhiterock_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_lettywhiterock_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_lettywhiterock_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_lettywhiterock_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_lettywhiterock_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_lettywhiterock_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_lettywhiterock_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_lettywhiterock_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_lettywhiterock_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_lettywhiterock_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_t_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_t_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_s_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_s_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_s_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_s_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\cirnoanddaiyousei_cirnoskillchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:cirnoanddaiyousei_cirnoskillchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_lucy3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_lucy3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_lucy2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_lucy2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_explorer_r_3_record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_explorer_r_3_record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\skillextended_daiyousei.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\skillextended_daiyousei.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_t_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_t_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_t_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_t_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\ex_ability\\bv_daiyousei_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:ex_ability\\bv_daiyousei_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\item_passive\\daiyousei_hope_doll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:item_passive\\daiyousei_hope_doll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_blue_speek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_blue_speek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_boss_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_boss_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\cirnoanddaiyousei_skinpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:cirnoanddaiyousei_skinpatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\ex_ability\\custommethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:ex_ability\\custommethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_t_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_t_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_cirnospeek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_cirnospeek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_s_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_s_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_s_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_s_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_s_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_s_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_s_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_s_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\cirnoanddaiyousei_daiyouseiskillchange_rare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:cirnoanddaiyousei_daiyouseiskillchange_rare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\cirnoanddaiyousei_cirnoskillchange_rare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:cirnoanddaiyousei_cirnoskillchange_rare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_explorer_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_explorer_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\character\\p_cirno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:character\\p_cirno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_s_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_s_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\character\\p_daiyousei.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:character\\p_daiyousei.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_r_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_r_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skillextended\\skillen_daiyousei_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skillextended\\skillen_daiyousei_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skillextended\\skillen_daiyousei_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skillextended\\skillen_daiyousei_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skillextended\\skillen_daiyousei_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skillextended\\skillen_daiyousei_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skillextended\\skillen_cirno_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skillextended\\skillen_cirno_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skillextended\\skillen_cirno_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skillextended\\skillen_cirno_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skillextended\\skillextended_cirno_explorer_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skillextended\\skillextended_cirno_explorer_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\randomevent\\re_icesword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:randomevent\\re_icesword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\randomevent\\re_daiyouseihouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:randomevent\\re_daiyouseihouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_explorer_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_explorer_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\character\\p_cirno_explorer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:character\\p_cirno_explorer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_lucy1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_lucy1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\ex_ability\\ip_turnendsunked.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:ex_ability\\ip_turnendsunked.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\character\\p_daiyousei_hope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:character\\p_daiyousei_hope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_hope_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_hope_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_s_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_s_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_s_r_2_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_s_r_2_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\ex_ability\\ip_turnendsunked_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:ex_ability\\ip_turnendsunked_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_explorer_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_explorer_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\ex_ability\\daiyouseiskincustomvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:ex_ability\\daiyouseiskincustomvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\item_equip\\cirno_cirnosword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:item_equip\\cirno_cirnosword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\item_equip\\cirno_chocolatesword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:item_equip\\cirno_chocolatesword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\item_equip\\cirno_cookiesword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:item_equip\\cirno_cookiesword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_lunatic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_lunatic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_hope_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_hope_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\item_equip\\cirno_popsiclesticksword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:item_equip\\cirno_popsiclesticksword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\item_equip\\cirno_watermelonsword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:item_equip\\cirno_watermelonsword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_pink_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_pink_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_hope_tem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_hope_tem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_s_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_s_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\item_equip\\daiyousei_hope_hair_accessory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:item_equip\\daiyousei_hope_hair_accessory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_r_1_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_r_1_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_lucy1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_lucy1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_lucy2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_lucy2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_explorer_tem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_explorer_tem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_explorer_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_explorer_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_hope_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_hope_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_hope_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_hope_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_hope_r_3_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_hope_r_3_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skillextended\\skillextended_daiyousei_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skillextended\\skillextended_daiyousei_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_explorer_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_explorer_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_cirno_s_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_cirno_s_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_lucy3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_lucy3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_cirno_r_1_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_cirno_r_1_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\skill\\s_daiyousei_lucy3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:skill\\s_daiyousei_lucy3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\buff\\b_daiyousei_s_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3136D8B0-28F3-4388-A47A-375B5D2F337B}|CirnoAndDaiyousei.csproj|solutionrelative:buff\\b_daiyousei_s_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CirnoAndDaiyousei_Plugin.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_Plugin.cs",
+              "RelativeDocumentMoniker": "CirnoAndDaiyousei_Plugin.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_Plugin.cs",
+              "RelativeToolTip": "CirnoAndDaiyousei_Plugin.cs",
+              "ViewState": "AQIAAOwAAAAAAAAAAAAkwP8AAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T06:25:50.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CirnoAndDaiyousei_DaiyouseiSkillChange.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_DaiyouseiSkillChange.cs",
+              "RelativeDocumentMoniker": "CirnoAndDaiyousei_DaiyouseiSkillChange.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_DaiyouseiSkillChange.cs",
+              "RelativeToolTip": "CirnoAndDaiyousei_DaiyouseiSkillChange.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAADwvzAAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T14:25:05.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "S_Cirno_9.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_9.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_9.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_9.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_9.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAgwBQAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T16:30:17.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "S_Cirno_8.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_8.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_8.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_8.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_8.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAAACMAAABTAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T16:17:19.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "B_Cirno_S_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_S_6.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_S_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_S_6.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_S_6.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxcAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T15:55:16.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CirnoAndDaiyousei_ModItemKeys.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_ModItemKeys.cs",
+              "RelativeDocumentMoniker": "CirnoAndDaiyousei_ModItemKeys.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_ModItemKeys.cs",
+              "RelativeToolTip": "CirnoAndDaiyousei_ModItemKeys.cs",
+              "ViewState": "AQIAABICAAAAAAAAAAAAACICAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T16:02:22.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CirnoAndDaiyousei_ModDefinition.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_ModDefinition.cs",
+              "RelativeDocumentMoniker": "CirnoAndDaiyousei_ModDefinition.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_ModDefinition.cs",
+              "RelativeToolTip": "CirnoAndDaiyousei_ModDefinition.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAqwBcAAACJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T16:22:15.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "B_Cirno_S_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_S_4.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_S_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_S_4.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_S_4.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAADwvyIAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T11:53:52.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "B_Daiyousei_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_P.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_P.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_P.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAmwBsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T03:31:08.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "B_Daiyousei_Blue_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Blue_P.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_Blue_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Blue_P.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_Blue_P.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAiwBkAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-02T10:28:52.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "B_LettyWhiterock_P_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_P_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_LettyWhiterock_P_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_P_0.cs",
+              "RelativeToolTip": "Buff\\B_LettyWhiterock_P_0.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAACYAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-11T16:31:12.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CirnoAndDaiyousei_CampPlugin.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_CampPlugin.cs",
+              "RelativeDocumentMoniker": "CirnoAndDaiyousei_CampPlugin.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_CampPlugin.cs",
+              "RelativeToolTip": "CirnoAndDaiyousei_CampPlugin.cs",
+              "ViewState": "AQIAAFwAAAAAAAAAAAAAALYAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T07:28:44.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "B_Cirno_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_0.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_0.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAACAAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-28T08:02:24.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "B_LettyWhiterock_P_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_P_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_LettyWhiterock_P_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_P_1.cs",
+              "RelativeToolTip": "Buff\\B_LettyWhiterock_P_1.cs",
+              "ViewState": "AQIAAFEAAAAAAAAAAAAvwGgAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-11T17:44:17.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "S_Daiyousei_R_Ex.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_R_Ex.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_R_Ex.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_R_Ex.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_R_Ex.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-23T10:27:32.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Boss_LettyWhiterock.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Enemy\\Boss_LettyWhiterock.cs",
+              "RelativeDocumentMoniker": "Enemy\\Boss_LettyWhiterock.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Enemy\\Boss_LettyWhiterock.cs",
+              "RelativeToolTip": "Enemy\\Boss_LettyWhiterock.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAuwBQAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-12T08:16:23.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CirnoAndDaiyousei_Skin_ModDefinition.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_Skin_ModDefinition.cs",
+              "RelativeDocumentMoniker": "CirnoAndDaiyousei_Skin_ModDefinition.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_Skin_ModDefinition.cs",
+              "RelativeToolTip": "CirnoAndDaiyousei_Skin_ModDefinition.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAABYwG8AAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-08T06:36:50.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "B_LettyWhiterock_T_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_T_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_LettyWhiterock_T_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_T_0.cs",
+              "RelativeToolTip": "Buff\\B_LettyWhiterock_T_0.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAAwDgAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-11T14:13:45.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "B_LettyWhiterock_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_P.cs",
+              "RelativeDocumentMoniker": "Buff\\B_LettyWhiterock_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_P.cs",
+              "RelativeToolTip": "Buff\\B_LettyWhiterock_P.cs",
+              "ViewState": "AQIAAEAAAAAAAAAAAAA8wE4AAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-11T09:19:00.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "B_LettyWhiterock_Gift.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_Gift.cs",
+              "RelativeDocumentMoniker": "Buff\\B_LettyWhiterock_Gift.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_Gift.cs",
+              "RelativeToolTip": "Buff\\B_LettyWhiterock_Gift.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvyoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-16T07:07:29.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RE_LettyWhiterockBattle.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\RandomEvent\\RE_LettyWhiterockBattle.cs",
+              "RelativeDocumentMoniker": "RandomEvent\\RE_LettyWhiterockBattle.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\RandomEvent\\RE_LettyWhiterockBattle.cs",
+              "RelativeToolTip": "RandomEvent\\RE_LettyWhiterockBattle.cs",
+              "ViewState": "AQIAADQAAAAAAAAAAAAAwFEAAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T17:43:03.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "B_Daiyousei_S_R_Ex.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_R_Ex.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_S_R_Ex.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_R_Ex.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_S_R_Ex.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAqwC0AAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-23T09:31:26.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "B_LettyWhiterock_R_S_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_R_S_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_LettyWhiterock_R_S_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_R_S_0.cs",
+              "RelativeToolTip": "Buff\\B_LettyWhiterock_R_S_0.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAuwEAAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-12T09:56:11.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "B_LettyWhiterock_S_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_S_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_LettyWhiterock_S_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_S_0.cs",
+              "RelativeToolTip": "Buff\\B_LettyWhiterock_S_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-12T06:57:04.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "B_LettyWhiterock_Trace.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_Trace.cs",
+              "RelativeDocumentMoniker": "Buff\\B_LettyWhiterock_Trace.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_LettyWhiterock_Trace.cs",
+              "RelativeToolTip": "Buff\\B_LettyWhiterock_Trace.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAADwvxYAAACHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-12T06:26:29.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LettyWhiterockGift.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Passive\\LettyWhiterockGift.cs",
+              "RelativeDocumentMoniker": "Item_Passive\\LettyWhiterockGift.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Passive\\LettyWhiterockGift.cs",
+              "RelativeToolTip": "Item_Passive\\LettyWhiterockGift.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABQwCAAAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-16T06:48:08.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CirnoAndDaiyousei_FieldSystemPlugin.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\RandomEvent\\CirnoAndDaiyousei_FieldSystemPlugin.cs",
+              "RelativeDocumentMoniker": "RandomEvent\\CirnoAndDaiyousei_FieldSystemPlugin.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\RandomEvent\\CirnoAndDaiyousei_FieldSystemPlugin.cs",
+              "RelativeToolTip": "RandomEvent\\CirnoAndDaiyousei_FieldSystemPlugin.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABYwBYAAABsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T15:04:55.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LettyWhiterockBossEvent.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\RandomEvent\\LettyWhiterockBossEvent.cs",
+              "RelativeDocumentMoniker": "RandomEvent\\LettyWhiterockBossEvent.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\RandomEvent\\LettyWhiterockBossEvent.cs",
+              "RelativeToolTip": "RandomEvent\\LettyWhiterockBossEvent.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABAwCEAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T15:17:49.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LettyWhiterockBossBattle.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\RandomEvent\\LettyWhiterockBossBattle.cs",
+              "RelativeDocumentMoniker": "RandomEvent\\LettyWhiterockBossBattle.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\RandomEvent\\LettyWhiterockBossBattle.cs",
+              "RelativeToolTip": "RandomEvent\\LettyWhiterockBossBattle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvwoAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T15:09:50.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "S_LettyWhiterock_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_LettyWhiterock_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_LettyWhiterock_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_LettyWhiterock_5.cs",
+              "RelativeToolTip": "Skill\\S_LettyWhiterock_5.cs",
+              "ViewState": "AQIAACsAAAAAAAAAAAAcwBkAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-12T08:06:33.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "S_LettyWhiterock_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_LettyWhiterock_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_LettyWhiterock_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_LettyWhiterock_4.cs",
+              "RelativeToolTip": "Skill\\S_LettyWhiterock_4.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxQAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-12T07:38:28.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "S_LettyWhiterock_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_LettyWhiterock_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_LettyWhiterock_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_LettyWhiterock_3.cs",
+              "RelativeToolTip": "Skill\\S_LettyWhiterock_3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxsAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-12T07:13:37.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "S_LettyWhiterock_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_LettyWhiterock_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_LettyWhiterock_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_LettyWhiterock_2.cs",
+              "RelativeToolTip": "Skill\\S_LettyWhiterock_2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxMAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-12T07:00:18.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "S_LettyWhiterock_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_LettyWhiterock_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_LettyWhiterock_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_LettyWhiterock_0.cs",
+              "RelativeToolTip": "Skill\\S_LettyWhiterock_0.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAawBcAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-12T06:27:54.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "B_Cirno_T_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_T_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_T_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_T_1.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_T_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADQAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-28T08:23:20.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "B_Cirno_S_R_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_S_R_2.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_S_R_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_S_R_2.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_S_R_2.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAYwCgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-04T02:14:08.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "B_Cirno_S_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_S_R_3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_S_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_S_R_3.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_S_R_3.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAkwCEAAABmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T00:42:18.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CirnoAndDaiyousei_CirnoSkillChange.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_CirnoSkillChange.cs",
+              "RelativeDocumentMoniker": "CirnoAndDaiyousei_CirnoSkillChange.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_CirnoSkillChange.cs",
+              "RelativeToolTip": "CirnoAndDaiyousei_CirnoSkillChange.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAcwDAAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T15:22:51.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "B_Cirno_Lucy3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_Lucy3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_Lucy3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_Lucy3.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_Lucy3.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAcwCAAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T02:01:26.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "B_Daiyousei_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_0.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_0.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAAwCwAAAB0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T05:54:15.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "S_Cirno_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_5.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_5.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAADwvxcAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T15:34:48.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "S_Cirno_7.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_7.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_7.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_7.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_7.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAuwC4AAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T16:07:39.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "S_Cirno_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_6.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_6.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_6.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAswFEAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T15:44:33.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "S_Cirno_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_4.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_4.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAswBwAAABZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-02T09:44:41.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "S_Cirno_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_2.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_2.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAQwDoAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T10:24:03.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "S_Cirno_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_0.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_0.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAADwvx4AAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T13:38:51.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "S_Daiyousei_Lucy2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_Lucy2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_Lucy2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_Lucy2.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_Lucy2.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAADwvxcAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-27T04:41:25.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "B_Cirno_Explorer_R_3_Record.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_Explorer_R_3_Record.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_Explorer_R_3_Record.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_Explorer_R_3_Record.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_Explorer_R_3_Record.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAADwvxYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-10T11:33:39.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "B_Cirno_T_9.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_T_9.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_T_9.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_T_9.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_T_9.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAcwDAAAABtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T16:32:57.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "B_Cirno_T_8.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_T_8.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_T_8.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_T_8.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_T_8.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxgAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-29T16:15:09.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "SkillExtended_Daiyousei.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\SkillExtended_Daiyousei.cs",
+              "RelativeDocumentMoniker": "Skill\\SkillExtended_Daiyousei.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\SkillExtended_Daiyousei.cs",
+              "RelativeToolTip": "Skill\\SkillExtended_Daiyousei.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAQwBEAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T12:31:07.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "BV_Daiyousei_EX.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\EX_ability\\BV_Daiyousei_EX.cs",
+              "RelativeDocumentMoniker": "EX_ability\\BV_Daiyousei_EX.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\EX_ability\\BV_Daiyousei_EX.cs",
+              "RelativeToolTip": "EX_ability\\BV_Daiyousei_EX.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABIwHMAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T06:59:42.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "B_Daiyousei_EX.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_EX.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_EX.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_EX.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_EX.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAABYwFsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T08:15:42.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "S_Daiyousei_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_R_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_R_3.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_R_3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-23T10:05:57.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Daiyousei_Hope_Doll.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Passive\\Daiyousei_Hope_Doll.cs",
+              "RelativeDocumentMoniker": "Item_Passive\\Daiyousei_Hope_Doll.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Passive\\Daiyousei_Hope_Doll.cs",
+              "RelativeToolTip": "Item_Passive\\Daiyousei_Hope_Doll.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-27T06:52:00.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "S_Daiyousei_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_4.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_4.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAADwvxcAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T14:49:53.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "B_Daiyousei_Blue_Speek.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Blue_Speek.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_Blue_Speek.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Blue_Speek.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_Blue_Speek.cs",
+              "ViewState": "AQIAADcAAAAAAAAAAAAQwFIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-02T12:25:24.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "B_Daiyousei_Boss_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Boss_P.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_Boss_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Boss_P.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_Boss_P.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAowBkAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-02T09:55:29.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "S_Daiyousei_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_6.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_6.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_6.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAAAswHgAAABcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T16:22:50.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "S_Daiyousei_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_5.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_5.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAIwDcAAABbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T16:00:32.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "S_Daiyousei_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_3.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_3.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAqwDoAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T13:33:46.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "S_Daiyousei_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_2.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_2.cs",
+              "ViewState": "AQIAADcAAAAAAAAAAAAAwCIAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T11:07:11.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "S_Daiyousei_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_1.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T10:24:36.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "S_Daiyousei_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_0.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T06:43:05.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "CirnoAndDaiyousei_SkinPatch.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_SkinPatch.cs",
+              "RelativeDocumentMoniker": "CirnoAndDaiyousei_SkinPatch.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_SkinPatch.cs",
+              "RelativeToolTip": "CirnoAndDaiyousei_SkinPatch.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAABiwL0AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-04T09:11:14.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "CustomMethods.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\EX_ability\\CustomMethods.cs",
+              "RelativeDocumentMoniker": "EX_ability\\CustomMethods.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\EX_ability\\CustomMethods.cs",
+              "RelativeToolTip": "EX_ability\\CustomMethods.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAKBhwHQAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-02T06:31:25.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "B_Daiyousei_T_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_T_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_T_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_T_1.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_T_1.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAABiwCIAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T08:56:06.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "B_Daiyousei_CirnoSpeek.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_CirnoSpeek.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_CirnoSpeek.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_CirnoSpeek.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_CirnoSpeek.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAABiwC0AAACdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-03T15:48:00.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "B_Daiyousei_S_8.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_8.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_S_8.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_8.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_S_8.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAuwBMAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-27T01:37:09.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "B_Daiyousei_S_7.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_7.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_S_7.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_7.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_S_7.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-27T01:11:17.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "B_Daiyousei_S_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_5.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_S_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_5.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_S_5.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAkwCQAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T15:56:14.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "B_Daiyousei_S_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_4.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_S_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_4.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_S_4.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxQAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T14:52:03.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "CirnoAndDaiyousei_DaiyouseiSkillChange_Rare.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_DaiyouseiSkillChange_Rare.cs",
+              "RelativeDocumentMoniker": "CirnoAndDaiyousei_DaiyouseiSkillChange_Rare.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_DaiyouseiSkillChange_Rare.cs",
+              "RelativeToolTip": "CirnoAndDaiyousei_DaiyouseiSkillChange_Rare.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAADwv6EAAABcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T15:13:25.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "CirnoAndDaiyousei_CirnoSkillChange_Rare.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_CirnoSkillChange_Rare.cs",
+              "RelativeDocumentMoniker": "CirnoAndDaiyousei_CirnoSkillChange_Rare.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\CirnoAndDaiyousei_CirnoSkillChange_Rare.cs",
+              "RelativeToolTip": "CirnoAndDaiyousei_CirnoSkillChange_Rare.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAcwLUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T15:41:12.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "S_Cirno_Explorer_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_Explorer_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_Explorer_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_Explorer_1.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_Explorer_1.cs",
+              "ViewState": "AQIAAJUAAAAAAAAAAABiwCUAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-10T14:19:33.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "B_Daiyousei_S_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_R_3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_S_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_R_3.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_S_R_3.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvxkAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-27T03:32:47.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "P_Cirno.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Character\\P_Cirno.cs",
+              "RelativeDocumentMoniker": "Character\\P_Cirno.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Character\\P_Cirno.cs",
+              "RelativeToolTip": "Character\\P_Cirno.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAgwCsAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-28T07:39:34.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "P_Daiyousei.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Character\\P_Daiyousei.cs",
+              "RelativeDocumentMoniker": "Character\\P_Daiyousei.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Character\\P_Daiyousei.cs",
+              "RelativeToolTip": "Character\\P_Daiyousei.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAqwCMAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T03:25:54.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "S_Daiyousei_R_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_R_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_R_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_R_1.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_R_1.cs",
+              "ViewState": "AQIAAFMAAAAAAAAAAAAqwGsAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-27T02:10:24.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "S_Cirno_R_Ex.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_R_Ex.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_R_Ex.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_R_Ex.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_R_Ex.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAABiwCkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T12:52:01.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "SkillEn_Daiyousei_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\SkillExtended\\SkillEn_Daiyousei_1.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SkillEn_Daiyousei_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\SkillExtended\\SkillEn_Daiyousei_1.cs",
+              "RelativeToolTip": "SkillExtended\\SkillEn_Daiyousei_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvx0AAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-27T15:55:41.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "SkillEn_Daiyousei_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\SkillExtended\\SkillEn_Daiyousei_0.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SkillEn_Daiyousei_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\SkillExtended\\SkillEn_Daiyousei_0.cs",
+              "RelativeToolTip": "SkillExtended\\SkillEn_Daiyousei_0.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAiwCoAAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-27T05:01:52.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "SkillEn_Cirno_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\SkillExtended\\SkillEn_Cirno_0.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SkillEn_Cirno_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\SkillExtended\\SkillEn_Cirno_0.cs",
+              "RelativeToolTip": "SkillExtended\\SkillEn_Cirno_0.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvx4AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T14:42:40.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "SkillEn_Cirno_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\SkillExtended\\SkillEn_Cirno_1.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SkillEn_Cirno_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\SkillExtended\\SkillEn_Cirno_1.cs",
+              "RelativeToolTip": "SkillExtended\\SkillEn_Cirno_1.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAowCIAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-31T14:46:14.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "SkillEn_Daiyousei_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\SkillExtended\\SkillEn_Daiyousei_2.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SkillEn_Daiyousei_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\SkillExtended\\SkillEn_Daiyousei_2.cs",
+              "RelativeToolTip": "SkillExtended\\SkillEn_Daiyousei_2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAABTAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-02T14:45:18.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "SkillExtended_Cirno_Explorer_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\SkillExtended\\SkillExtended_Cirno_Explorer_R_3.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SkillExtended_Cirno_Explorer_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\SkillExtended\\SkillExtended_Cirno_Explorer_R_3.cs",
+              "RelativeToolTip": "SkillExtended\\SkillExtended_Cirno_Explorer_R_3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-10T10:54:21.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "RE_IceSword.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\RandomEvent\\RE_IceSword.cs",
+              "RelativeDocumentMoniker": "RandomEvent\\RE_IceSword.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\RandomEvent\\RE_IceSword.cs",
+              "RelativeToolTip": "RandomEvent\\RE_IceSword.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAgwCQAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-28T05:32:52.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "RE_DaiyouseiHouse.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\RandomEvent\\RE_DaiyouseiHouse.cs",
+              "RelativeDocumentMoniker": "RandomEvent\\RE_DaiyouseiHouse.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\RandomEvent\\RE_DaiyouseiHouse.cs",
+              "RelativeToolTip": "RandomEvent\\RE_DaiyouseiHouse.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAswB8AAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-03T17:36:06.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "B_Cirno_Explorer_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_Explorer_R_3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_Explorer_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_Explorer_R_3.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_Explorer_R_3.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAAwFAAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-10T09:02:25.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "P_Cirno_Explorer.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Character\\P_Cirno_Explorer.cs",
+              "RelativeDocumentMoniker": "Character\\P_Cirno_Explorer.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Character\\P_Cirno_Explorer.cs",
+              "RelativeToolTip": "Character\\P_Cirno_Explorer.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAADwvzAAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T13:54:45.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "S_Daiyousei_Lucy1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_Lucy1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_Lucy1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_Lucy1.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_Lucy1.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAqwEMAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-27T04:26:52.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "P_Daiyousei_Hope.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Character\\P_Daiyousei_Hope.cs",
+              "RelativeDocumentMoniker": "Character\\P_Daiyousei_Hope.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Character\\P_Daiyousei_Hope.cs",
+              "RelativeToolTip": "Character\\P_Daiyousei_Hope.cs",
+              "ViewState": "AQIAADQAAAAAAAAAAAAswFcAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T14:00:09.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "IP_TurnEndSunked.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\EX_ability\\IP_TurnEndSunked.cs",
+              "RelativeDocumentMoniker": "EX_ability\\IP_TurnEndSunked.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\EX_ability\\IP_TurnEndSunked.cs",
+              "RelativeToolTip": "EX_ability\\IP_TurnEndSunked.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-27T01:05:56.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "S_Daiyousei_Hope_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_Hope_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_Hope_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_Hope_0.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_Hope_0.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAgwBQAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-08T15:09:34.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "B_Daiyousei_S_R_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_R_2.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_S_R_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_R_2.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_S_R_2.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAmwCYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-27T03:01:11.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "B_Daiyousei_S_R_2_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_R_2_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_S_R_2_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_R_2_0.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_S_R_2_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxUAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-27T03:09:22.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "IP_TurnEndSunked_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\EX_ability\\IP_TurnEndSunked_1.cs",
+              "RelativeDocumentMoniker": "EX_ability\\IP_TurnEndSunked_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\EX_ability\\IP_TurnEndSunked_1.cs",
+              "RelativeToolTip": "EX_ability\\IP_TurnEndSunked_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvwoAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-16T10:30:48.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "B_Cirno_Explorer_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_Explorer_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_Explorer_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_Explorer_0.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_Explorer_0.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAADwvxIAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-10T15:13:19.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "DaiyouseiSkinCustomValue.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\EX_ability\\DaiyouseiSkinCustomValue.cs",
+              "RelativeDocumentMoniker": "EX_ability\\DaiyouseiSkinCustomValue.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\EX_ability\\DaiyouseiSkinCustomValue.cs",
+              "RelativeToolTip": "EX_ability\\DaiyouseiSkinCustomValue.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-23T07:54:41.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "Cirno_CirnoSword.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Equip\\Cirno_CirnoSword.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\Cirno_CirnoSword.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Equip\\Cirno_CirnoSword.cs",
+              "RelativeToolTip": "Item_Equip\\Cirno_CirnoSword.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABuwCgAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-27T16:19:31.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "Cirno_ChocolateSword.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Equip\\Cirno_ChocolateSword.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\Cirno_ChocolateSword.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Equip\\Cirno_ChocolateSword.cs",
+              "RelativeToolTip": "Item_Equip\\Cirno_ChocolateSword.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxsAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-27T14:56:58.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "Cirno_CookieSword.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Equip\\Cirno_CookieSword.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\Cirno_CookieSword.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Equip\\Cirno_CookieSword.cs",
+              "RelativeToolTip": "Item_Equip\\Cirno_CookieSword.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxIAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-27T14:37:25.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "B_Daiyousei_Lunatic.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Lunatic.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_Lunatic.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Lunatic.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_Lunatic.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAADwvxgAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-03T13:32:50.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "S_Daiyousei_Hope_P_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_Hope_P_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_Hope_P_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_Hope_P_0.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_Hope_P_0.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAYwCkAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-08T15:33:35.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "Cirno_WatermelonSword.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Equip\\Cirno_WatermelonSword.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\Cirno_WatermelonSword.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Equip\\Cirno_WatermelonSword.cs",
+              "RelativeToolTip": "Item_Equip\\Cirno_WatermelonSword.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxcAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-27T14:44:47.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "Cirno_PopsicleStickSword.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Equip\\Cirno_PopsicleStickSword.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\Cirno_PopsicleStickSword.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Equip\\Cirno_PopsicleStickSword.cs",
+              "RelativeToolTip": "Item_Equip\\Cirno_PopsicleStickSword.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAADwvykAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-27T15:03:24.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "B_Daiyousei_Pink_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Pink_P.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_Pink_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Pink_P.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_Pink_P.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxkAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-02T12:06:10.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "B_Daiyousei_S_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_2.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_S_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_2.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_S_2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAABkwCQAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T11:14:19.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "B_Daiyousei_Hope_Tem.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Hope_Tem.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_Hope_Tem.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Hope_Tem.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_Hope_Tem.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAIwB0AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-16T15:38:43.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "Daiyousei_Hope_Hair_Accessory.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Equip\\Daiyousei_Hope_Hair_Accessory.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\Daiyousei_Hope_Hair_Accessory.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Item_Equip\\Daiyousei_Hope_Hair_Accessory.cs",
+              "RelativeToolTip": "Item_Equip\\Daiyousei_Hope_Hair_Accessory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvyAAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-27T10:09:03.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "S_Cirno_R_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_R_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_R_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_R_2.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_R_2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxIAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-07T10:00:57.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "S_Cirno_R_1_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_R_1_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_R_1_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_R_1_1.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_R_1_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxcAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-16T04:58:46.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "S_Cirno_Lucy2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_Lucy2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_Lucy2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_Lucy2.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_Lucy2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxwAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T01:45:25.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "S_Cirno_Lucy1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_Lucy1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_Lucy1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_Lucy1.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_Lucy1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxkAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T01:36:16.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 115,
+              "Title": "S_Cirno_Explorer_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_Explorer_R_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_Explorer_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_Explorer_R_3.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_Explorer_R_3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxMAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-10T08:43:14.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "B_Cirno_Explorer_Tem.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_Explorer_Tem.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_Explorer_Tem.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_Explorer_Tem.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_Explorer_Tem.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAYwBMAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-16T14:53:00.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 116,
+              "Title": "B_Daiyousei_Hope_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Hope_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_Hope_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Hope_0.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_Hope_0.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAcwBIAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-08T15:07:32.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 117,
+              "Title": "B_Daiyousei_Hope_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Hope_R_3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_Hope_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Hope_R_3.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_Hope_R_3.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAAwEQAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-08T17:06:01.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 118,
+              "Title": "B_Daiyousei_Hope_R_3_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Hope_R_3_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_Hope_R_3_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_Hope_R_3_0.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_Hope_R_3_0.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAUwA4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T09:49:29.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 119,
+              "Title": "SkillExtended_Daiyousei_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\SkillExtended\\SkillExtended_Daiyousei_6.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SkillExtended_Daiyousei_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\SkillExtended\\SkillExtended_Daiyousei_6.cs",
+              "RelativeToolTip": "SkillExtended\\SkillExtended_Daiyousei_6.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-05T16:20:55.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 120,
+              "Title": "B_Cirno_Explorer_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_Explorer_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_Explorer_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_Explorer_1.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_Explorer_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvw8AAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-10T15:26:35.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 121,
+              "Title": "B_Cirno_S_R_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_S_R_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Cirno_S_R_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Cirno_S_R_1.cs",
+              "RelativeToolTip": "Buff\\B_Cirno_S_R_1.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAuwCIAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T00:11:23.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 122,
+              "Title": "S_Cirno_Lucy3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_Lucy3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_Lucy3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_Lucy3.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_Lucy3.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAswBwAAABtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T02:00:30.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 123,
+              "Title": "S_Cirno_R_1_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_R_1_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Cirno_R_1_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Cirno_R_1_0.cs",
+              "RelativeToolTip": "Skill\\S_Cirno_R_1_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-16T04:58:05.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 124,
+              "Title": "S_Daiyousei_Lucy3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_Lucy3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Daiyousei_Lucy3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Skill\\S_Daiyousei_Lucy3.cs",
+              "RelativeToolTip": "Skill\\S_Daiyousei_Lucy3.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAswCwAAAB6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-02T13:50:16.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 125,
+              "Title": "B_Daiyousei_S_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Daiyousei_S_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\CirnoAndDaiyousei\\Buff\\B_Daiyousei_S_3.cs",
+              "RelativeToolTip": "Buff\\B_Daiyousei_S_3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-26T11:36:00.571Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

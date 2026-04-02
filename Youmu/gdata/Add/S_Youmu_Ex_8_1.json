@@ -1,0 +1,24 @@
+{
+    "S_Youmu_Ex_8_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Target": "Misc",
+        "NotCount": true,
+        "Name": "狱神剑「业风神闪斩」",
+        "Description": "<color=#4D5AAF>符卡消耗：3</color>\n展示五张妖梦的专属技能，选择三张加入手卡，并使其附带费用消耗-1，放逐，两回合后弃牌。",
+        "UseAp": 1,
+        "Image_0": "Assets/Images/Skill/S_Youmu_Ex_8_1/S_Youmu_Ex_8_1_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_Ex_8_1/S_Youmu_Ex_8_1_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_Ex_8_1/S_Youmu_Ex_8_1_Image_2.png",
+        "SkillExtended": [
+            "Youmu.S_Youmu_Ex_8_1"
+        ],
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "PlusKeyWords": [
+            "SC_Cost",
+            "SC"
+        ]
+    }
+}

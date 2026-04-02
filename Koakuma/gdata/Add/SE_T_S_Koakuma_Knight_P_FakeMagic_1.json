@@ -1,0 +1,16 @@
+{
+    "SE_T_S_Koakuma_Knight_P_FakeMagic_1": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "Buffs": [
+            "B_Koakuma_Knight_P_FakeMagic_1_0",
+            "B_Koakuma_Knight_P_FakeMagic_1_1",
+            "B_Koakuma_Knight_P_FakeMagic_1_2"
+        ],
+        "BuffPlusTagPer": [
+            0,
+            0,
+            0
+        ]
+    }
+}

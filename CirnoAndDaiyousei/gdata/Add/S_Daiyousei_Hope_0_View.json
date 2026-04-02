@@ -1,0 +1,37 @@
+{
+    "S_Daiyousei_Hope_0_View": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Ilya/Ilya_5",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": true,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "希望「灼热的希望之力」",
+        "Description": "使用时如果自身有“<color=#00FA9A>希望</color>”增益，消耗1层并连锁治疗自己&a（39%治疗力）点体力。\n<color=#6A5ACD>再起</color>：本回合内，自身获得的“<color=#00FA9A>希望</color>”增益层数不少于2层。",
+        "UseAp": 1,
+        "Effect_Target": "SE_T_S_Daiyousei_Hope_0",
+        "Effect_Self": "SE_S_S_Daiyousei_Hope_0",
+        "Image_0": "S_Daiyousei_Hope_0\\S_Daiyousei_Hope_0_Image_0.png",
+        "Image_1": "S_Daiyousei_Hope_0\\S_Daiyousei_Hope_0_Image_1.png",
+        "Image_2": "S_Daiyousei_Hope_0\\S_Daiyousei_Hope_0_Image_2.png",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Daiyousei_Hope_0"
+        ],
+        "PlusKeyWords": [
+            "Redraw_End"
+        ]
+    }
+}

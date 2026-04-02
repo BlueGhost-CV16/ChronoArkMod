@@ -1,0 +1,17 @@
+{
+    "B_Youmu_2_S": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Youmu_2_S",
+        "BuffTag": "null",
+        "Name": "聚精会神",
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_2_S_Icon.png",
+        "Description": "生成拔刀斩时，解除1层该增益，并使生成的拔刀斩获得费用-1。",
+        "LifeTime": 1,
+        "MaxStack": 3,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

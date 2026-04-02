@@ -1,0 +1,42 @@
+{
+    "S_Youmu_5": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Lian/Lian_new_1",
+        "Target": "all_enemy",
+        "IgnoreTaunt": false,
+        "Track": false,
+        "NotCount": true,
+        "Except": false,
+        "Name": "断命剑「冥想斩」",
+        "Description": "<color=#EfC0CB>符卡升级：3——断迷剑「迷津慈航斩」</color>\n<color=#4D5AAF>符卡消耗：&b</color>\n这个技能的费用下降&b，下降的数值为妖梦当前拥有的符卡层数。",
+        "UseAp": 3,
+        "Effect_Target": "SE_T_S_Youmu_5",
+        "SkillExtended": [
+            "Youmu.S_Youmu_5"
+        ],
+        "Image_0": "Assets/Images/Skill/S_Youmu_5/S_Youmu_5_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_5/S_Youmu_5_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_5/S_Youmu_5_Image_2.png",
+        "PlusSkillView": "S_Youmu_Ex_5",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "User": "Youmu",
+        "PlusKeyWords": [
+            "Card",
+            "SC_Cost"
+        ],
+        "SKillExtendedItem": [
+            "SE_Youmu_5"
+        ]
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "S_Operator_Turbulence_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "Name": "直面未来",
+        "Description": "所有怪物获得防御力提升20%，受到的痛苦伤害减少20%的增益。\n每回合开始时，获得1次等待次数与交换次数。",
+        "Image_0": "S_Operator_Turbulence_4/S_Operator_Turbulence_4_Image_0.png"
+    }
+}

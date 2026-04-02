@@ -1,0 +1,14 @@
+{
+    "Item_Koakuma_Apatite": {
+        "_gdeSchema": "Item_Passive",
+        "name": "磷灰石",
+        "Description": "每回合开始时，获得1次等待次数和交换次数。\n\n<color=#919191>不知道为什么，你的身上有一颗似曾相识的宝石……</color>",
+        "image": "Item\\Item_Koakuma_Apatite_image.png",
+        "Unchangeable": false,
+        "Off": false,
+        "NoDrop": true,
+        "LastAreaNoDrop": true,
+        "LastBattleNoDrop": true,
+        "passive_script": "Koakuma.Item_Koakuma_Apatite"
+    }
+}

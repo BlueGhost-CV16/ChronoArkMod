@@ -1,0 +1,29 @@
+{
+    "S_HoanMeirin_6_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Target": "enemy",
+        "IgnoreTaunt": false,
+        "Fatal": false,
+        "Image_0": "S_HoanMeirin_6_0\\S_HoanMeirin_6_0_Image_0.png",
+        "Image_1": "S_HoanMeirin_6_0\\S_HoanMeirin_6_0_Image_1.png",
+        "Image_2": "S_HoanMeirin_6_0\\S_HoanMeirin_6_0_Image_2.png",
+        "Effect_Target": "SE_T_S_HoanMeirin_6_0",
+        "Name": "<color=#D1EEEE>沉睡</color>反击",
+        "NoDrop": true,
+        "NotCount": false,
+        "Particle": "Particle/Public/Public_3",
+        "Description": "",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

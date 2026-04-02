@@ -1,0 +1,14 @@
+{
+    "B_Daiyousei_Blue_Speek": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_Blue_Speek",
+        "BuffTag": "null",
+        "Icon": "B_Daiyousei_Blue_Speek\\B_Daiyousei_Blue_Speek_Icon.png",
+        "Name": "",
+        "Hide": true,
+        "Cantdisable": true,
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

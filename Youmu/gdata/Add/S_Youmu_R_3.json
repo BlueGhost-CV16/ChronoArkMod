@@ -1,0 +1,39 @@
+{
+    "S_Youmu_R_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Azar/Azar_new_1",
+        "Target": "enemy",
+        "NotCount": true,
+        "NoDrop": false,
+        "Name": "人符「现世斩」",
+        "Track": true,
+        "IgnoreTaunt": true,
+        "NoBasicSkill": true,
+        "PlusKeyWords": [
+            "Card"
+        ],
+        "UseAp": 1,
+        "Rare": true,
+        "User": "Youmu",
+        "Description": "<color=#EfC0CB>符卡升级：5——人鬼「未来永劫斩」</color>\n释放结束后，如果目标仍有行动，才会对目标施加保护结界干扰减益。",
+        "Fatal": true,
+        "Effect_Target": "SE_T_S_Youmu_R_3",
+        "Image_0": "Assets/Images/Skill/S_Youmu_R_3/S_Youmu_R_3_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_R_3/S_Youmu_R_3_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_R_3/S_Youmu_R_3_Image_2.png",
+        "PlusSkillView": "S_Youmu_Ex_R_3",
+        "SkillExtended": [
+            "Youmu.S_Youmu_R_3"
+        ],
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "Basic": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Effect_Self": "SE_S_S_Youmu_R_3"
+    }
+}

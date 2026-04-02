@@ -1,0 +1,38 @@
+{
+    "S_Koakuma_P_6": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Rare": false,
+        "Target": "choiceskill",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "「黑珍珠」——双发",
+        "UseAp": 0,
+        "Description": "选择\n&List\n<color=#1E8C62>解读</color>：使用时，抽取1个技能。",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_P_6"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Readed"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "PlusSkillView": "S_Koakuma_P_6_0",
+        "Image_0": "S_Koakuma_P_6\\S_Koakuma_P_6_Image_0.png",
+        "Image_1": "S_Koakuma_P_6\\S_Koakuma_P_6_Image_1.png"
+    }
+}

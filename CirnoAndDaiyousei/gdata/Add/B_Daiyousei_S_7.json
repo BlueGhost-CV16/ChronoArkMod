@@ -1,0 +1,11 @@
+{
+    "B_Daiyousei_S_7": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_S_7",
+        "BuffTag": "null",
+        "Name": "粼粼波光",
+        "Description": "如果自身拥有“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”，获得体力极限保护。",
+        "LifeTime": 2,
+        "Icon": "B_Daiyousei_S_7\\B_Daiyousei_S_7_Icon.png"
+    }
+}

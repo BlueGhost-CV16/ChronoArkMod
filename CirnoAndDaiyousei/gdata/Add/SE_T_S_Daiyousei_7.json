@@ -1,0 +1,22 @@
+{
+    "SE_T_S_Daiyousei_7": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "DMG_Per": 0,
+        "DMG_Base": 0,
+        "HEAL_MaxHpPer": 0,
+        "HEAL_Per": 39,
+        "HEAL_Base": 0,
+        "CRI": 0,
+        "ForceHeal": false,
+        "ChainHeal": true,
+        "Buffs": [
+            "B_Daiyousei_0",
+            "B_Daiyousei_S_7"
+        ],
+        "BuffPlusTagPer": [
+            0,
+            0
+        ]
+    }
+}

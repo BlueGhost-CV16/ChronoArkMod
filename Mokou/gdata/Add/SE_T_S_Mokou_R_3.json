@@ -1,0 +1,24 @@
+{
+    "SE_T_S_Mokou_R_3": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 200,
+        "DMG_Per": 700,
+        "DMG_Base": 0,
+        "Buffs": [
+            "B_Common_Rest",
+            "B_Mokou_T_1",
+            "B_Mokou_T_1",
+            "B_Mokou_T_1",
+            "B_Mokou_T_1",
+            "B_Mokou_T_1"
+        ],
+        "BuffPlusTagPer": [
+            900,
+            20,
+            20,
+            20,
+            20,
+            20
+        ]
+    }
+}

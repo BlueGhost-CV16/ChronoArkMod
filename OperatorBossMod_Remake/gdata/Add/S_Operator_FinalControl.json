@@ -1,0 +1,35 @@
+{
+    "S_Operator_FinalControl": {
+        "Target": "enemy",
+        "Particle": "Particle/impact",
+        "Effect_Target": "SE_Operator_FinalControl",
+        "Name": "时间停止",
+        "_gdeSchema": "Skill"
+    },
+    "SE_Operator_FinalControl": {
+        "Buffs": [
+            "B_Operator_FinalControl"
+        ],
+        "HIT": 100,
+        "BuffPlusTagPer": [
+            999
+        ],
+        "_gdeSchema": "SkillEffect"
+    },
+    "B_Operator_FinalControl": {
+        "Debuff": true,
+        "Name": "时间停止",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_FinalControl",
+        "Icon": "B_Operator_FinalControl/B_Operator_FinalControl_Icon.png",
+        "Cantdisable": true,
+        "Description": "无法行动",
+        "AllyBuffEffect": "BuffEffect/Ally/Effect_TimeFreeze",
+        "BuffTag": "null",
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "TagPer": 0
+    }
+}

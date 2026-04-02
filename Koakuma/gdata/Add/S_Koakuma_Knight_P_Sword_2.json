@@ -1,0 +1,40 @@
+{
+    "S_Koakuma_Knight_P_Sword_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Azar/Azar_S_0",
+        "Target": "enemy",
+        "Name": "剑技「绞剑迅击」",
+        "Description": "这个技能会以目标右边的敌人为对象再次释放，重复3次。若再次释放的目标等于当前的目标，只会造成77%的伤害。\n<color=#ED8B9A>魔力5</color>：每次再次释放后，使该技能的伤害增加37%。",
+        "UseAp": 2,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": true,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_Sword_2"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Magic"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_Sword"
+        ],
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_Sword_2",
+        "Image_0": "S_Koakuma_Knight_P_Sword_2\\S_Koakuma_Knight_P_Sword_2_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_Sword_2\\S_Koakuma_Knight_P_Sword_2_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_Sword_2\\S_Koakuma_Knight_P_Sword_2_Image_2.png"
+    }
+}

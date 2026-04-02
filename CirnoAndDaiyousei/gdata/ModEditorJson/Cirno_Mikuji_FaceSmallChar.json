@@ -1,0 +1,23 @@
+{
+    "myKey": "Cirno_Mikuji",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "Cirno_Mikuji\\Cirno_MikujiFaceSmallChar.png",
+        "offsetMax": {
+            "x": 231.651764,
+            "y": 178.519135
+        },
+        "offsetMin": {
+            "x": -294.088959,
+            "y": -610.0919
+        },
+        "pivot": {
+            "x": 0.5555151,
+            "y": 0.766540349
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

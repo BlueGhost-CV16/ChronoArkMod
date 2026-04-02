@@ -1,0 +1,39 @@
+{
+    "S_AkiMinoriko_P": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": false,
+        "Target": "ally",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "<color=#D1EEEE>「收实者的梨樱草」</color>",
+        "Description": "抽取1个技能。\r\n该技能因为交换而丢弃时，抽取1个技能。\r\n该技能被施加<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>后，向随机敌人施加1层<color=#42417B>[枯萎]</color>（优先选择<color=#42417B>[枯萎]</color>层数未满的敌人）。\r\n\r\n回合结束时，如果该技能有<sprite name=\"AkiSister_B_AkiSizuha_P_S\"><color=#FF3030>「红叶标记」</color>，丢弃该技能并抽取1个技能。（不触发下一个效果）\r\n回合结束时，如果该技能在手中，向随机敌人施加1层<color=#42417B>[枯萎]</color>（优先选择<color=#42417B>[枯萎]</color>层数未满的敌人）。",
+        "UseAp": 1,
+        "Image_0": "S_AkiMinoriko_P\\S_AkiMinoriko_P_Image_0.png",
+        "Image_1": "S_AkiMinoriko_P\\S_AkiMinoriko_P_Image_1.png",
+        "Image_2": "S_AkiMinoriko_P\\S_AkiMinoriko_P_Image_2.png",
+        "PlusKeyWords": [
+            "EX_AkiMinoriko_Potatoes"
+        ],
+        "SKillExtendedItem": [
+            "SE_AkiMinoriko_P"
+        ],
+        "Effect_Target": "SE_T_S_AkiMinoriko_P",
+        "SkillExtended": [
+            "AkiSister.S_AkiMinoriko_P"
+        ]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "SkillEn_AkiSizuha_2": {
+        "_gdeSchema": "SkillExtended",
+        "Drop": true,
+        "EnforceString": "1费及以上的技能",
+        "NeedCharacter": "AkiSizuha",
+        "Name": "费用消耗降低1点，使用后向牌库顶置入1张<color=#D1EEEE>「牧凋人的杏棠花」</color>。",
+        "ClassName": "AkiSister.SkillEn_AkiSizuha_2"
+    }
+}

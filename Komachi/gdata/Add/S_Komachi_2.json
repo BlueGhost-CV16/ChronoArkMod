@@ -1,0 +1,35 @@
+{
+    "S_Komachi_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Trisha/Trisha_new_3",
+        "Target": "enemy",
+        "Description": "将该技能的倒计时调整至当前最远的<color=#FF1493>距离</color>。\r\n此技能倒计时期间，额外视为处于该技能倒计时的<color=#FF1493>距离</color>，并且自身使用技能命中敌人后，使该技能的倒计时减少1点并额外对其追加释放1次镰符「催命体验版」。",
+        "Name": "镰符「催命体验版」",
+        "UseAp": 1,
+        "NotCount": true,
+        "Effect_Target": "SE_T_S_Komachi_2",
+        "Counting": 1,
+        "NoBasicSkill": true,
+        "User": "Komachi",
+        "IgnoreTaunt": false,
+        "SkillExtended": [
+            "Komachi.S_Komachi_2"
+        ],
+        "NoDrop": false,
+        "Image_0": "S_Komachi_2\\S_Komachi_2_Image_0.png",
+        "Image_1": "S_Komachi_2\\S_Komachi_2_Image_1.png",
+        "Image_2": "S_Komachi_2\\S_Komachi_2_Image_2.png",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

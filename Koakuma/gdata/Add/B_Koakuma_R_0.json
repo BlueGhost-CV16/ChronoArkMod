@@ -1,0 +1,15 @@
+{
+    "B_Koakuma_R_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Koakuma.B_Koakuma_R_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "无名的恶魔",
+        "Description": "每次<color=#46E178>阅读</color>后，如果选择放回牌库的技能附带放逐，改为将其释放。",
+        "Icon": "B_Koakuma_R_0\\B_Koakuma_R_0_Icon.png"
+    }
+}

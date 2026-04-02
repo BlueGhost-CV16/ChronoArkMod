@@ -1,0 +1,15 @@
+{
+    "B_Operator_TimeCore_P": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "OperatorBossMod_Remake.B_Operator_TimeCore_P",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "机械共生体",
+        "Description": "优先攻击生命最高的角色。\r\n死亡时对生命最高的角色造成50点痛苦伤害，回复3点法力值，从3个临时遗物中选择1个获得。\r\n造成伤害时，目标每持有一个病毒状态，造成的伤害减少50%。\n（当前目标为：&target）",
+        "Icon": "B_Operator_TimeCore_P/B_Operator_TimeCore_P_Icon.png"
+    }
+}

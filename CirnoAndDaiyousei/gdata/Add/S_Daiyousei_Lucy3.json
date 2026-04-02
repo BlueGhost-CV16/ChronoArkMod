@@ -1,0 +1,21 @@
+{
+    "S_Daiyousei_Lucy3": {
+        "_gdeSchema": "Skill",
+        "Category": "LucySkill",
+        "Particle": "Particle/impact",
+        "Target": "ally",
+        "Name": "妖精的闲暇时光",
+        "Description": "随机展示弃牌库中指向目标的3个技能（不包括稀有技能），可以从中选择1个技能，将其置于牌库底。\n随后，抽取2个技能。",
+        "Rare": false,
+        "NotCount": false,
+        "HealSkill": false,
+        "User": "LucyDraw",
+        "LucyPartyDraw": "Daiyousei",
+        "Image_0": "S_Daiyousei_Lucy3\\S_Daiyousei_Lucy3_Image_0.png",
+        "Image_1": "S_Daiyousei_Lucy3\\S_Daiyousei_Lucy3_Image_1.png",
+        "Image_2": "S_Daiyousei_Lucy3\\S_Daiyousei_Lucy3_Image_2.png",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Daiyousei_Lucy3"
+        ]
+    }
+}

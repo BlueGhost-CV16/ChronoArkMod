@@ -1,0 +1,7 @@
+{
+    "Redraw_End": {
+        "_gdeSchema": "SkillKeyword",
+        "Name": "<color=#6A5ACD>再起</color>",
+        "Desc": "回合结束时，如果满足后缀中的条件，会将弃牌库中的此卡重新抽取回手中。"
+    }
+}

@@ -1,0 +1,1013 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|e:\\steamlibrary\\steamapps\\common\\chrono ark\\mod\\mod projects\\hoanmeirin\\skill\\s_hoanmeirin_ex_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_ex_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_dragonstar_1_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_dragonstar_1_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_komachi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_komachi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_knife_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_knife_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_knife.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_knife.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_dragonstar_0_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_dragonstar_0_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\item_equip\\hoanmeirin_dragonstar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:item_equip\\hoanmeirin_dragonstar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skillextended\\se_hoanmeirin_dragonstar_0_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skillextended\\se_hoanmeirin_dragonstar_0_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\hoanmeirin_moddefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:hoanmeirin_moddefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_lucyd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_lucyd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\hoanmeirin_weaponplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:hoanmeirin_weaponplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\skill_extended_hoanmeirin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\skill_extended_hoanmeirin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\ex_ability\\bv_hoanmeirin_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:ex_ability\\bv_hoanmeirin_ex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\hoanmeirin_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:hoanmeirin_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_ex_1_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_ex_1_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_ex_1_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_ex_1_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\ex_ability\\custommethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:ex_ability\\custommethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skillextended\\se_hoanmeirin_dragonstar_1_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skillextended\\se_hoanmeirin_dragonstar_1_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_ex_r_3_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_ex_r_3_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_r_3_0_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_r_3_0_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_r_3_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_r_3_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_9_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_9_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_ex_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_ex_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_ex_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_ex_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_ex_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_ex_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_r_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_r_2_0_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_r_2_0_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_r_2_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_r_2_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_r_1_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_r_1_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skillextended\\se_hoanmeirin_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skillextended\\se_hoanmeirin_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skillextended\\se_hoanmeirin_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skillextended\\se_hoanmeirin_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_9_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_9_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_8_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_8_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_7_0_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_7_0_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_6_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_6_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_6_0_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_6_0_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_5_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_5_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_3_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_3_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_10_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_10_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_10_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_10_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_0_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_0_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\buff\\b_hoanmeirin_0_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:buff\\b_hoanmeirin_0_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_ex_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_ex_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_ex_r_3_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_ex_r_3_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_ex_r_3_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_ex_r_3_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\skill\\s_hoanmeirin_ex_r_3_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:skill\\s_hoanmeirin_ex_r_3_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\item_equip\\hoanmeirin_dragonstarknife.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:item_equip\\hoanmeirin_dragonstarknife.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\item_equip\\hoanmeirin_dragonstarknife_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B780F15-B1B5-4B35-A378-F41F22109053}|HoanMeirin.csproj|solutionrelative:item_equip\\hoanmeirin_dragonstarknife_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "S_HoanMeirin_8.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_8.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_8.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_8.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_8.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAAACAAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T09:32:38.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "S_HoanMeirin_7.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_7.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_7.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_7.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_7.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAADkAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T08:30:03.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "S_HoanMeirin_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_6.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_6.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_6.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAuwFAAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-21T14:29:47.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "S_HoanMeirin_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_5.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_5.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAACYAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-21T06:47:42.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "S_HoanMeirin_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_4.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_4.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAACwAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-20T08:52:24.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "S_HoanMeirin_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_3.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_3.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAswDMAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-20T08:19:59.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "S_HoanMeirin_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_2.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACYAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-20T06:24:01.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "S_HoanMeirin_Ex_8.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_8.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_Ex_8.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_8.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_Ex_8.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAACQAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T09:45:09.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "S_HoanMeirin_9.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_9.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_9.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_9.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_9.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAADwvxgAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-25T09:46:38.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "B_HoanMeirin_DragonStar_1_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_DragonStar_1_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_DragonStar_1_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_DragonStar_1_S.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_DragonStar_1_S.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAADwvxoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T19:07:38.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "B_HoanMeirin_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_P.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_P.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_P.cs",
+              "ViewState": "AQIAACoAAAAAAAAAAAAIwD4AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-19T09:32:43.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "B_HoanMeirin_Komachi.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_Komachi.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_Komachi.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_Komachi.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_Komachi.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABkAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T06:29:01.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "B_HoanMeirin_Knife_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_Knife_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_Knife_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_Knife_0.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_Knife_0.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvxkAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T10:29:34.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "B_HoanMeirin_Knife.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_Knife.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_Knife.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_Knife.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_Knife.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvyMAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T10:21:26.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "B_HoanMeirin_DragonStar_0_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_DragonStar_0_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_DragonStar_0_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_DragonStar_0_S.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_DragonStar_0_S.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T19:08:03.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HoanMeirin_DragonStar.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Item_Equip\\HoanMeirin_DragonStar.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\HoanMeirin_DragonStar.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Item_Equip\\HoanMeirin_DragonStar.cs",
+              "RelativeToolTip": "Item_Equip\\HoanMeirin_DragonStar.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAkwBwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T18:39:37.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SE_HoanMeirin_DragonStar_0_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\SkillExtended\\SE_HoanMeirin_DragonStar_0_S.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SE_HoanMeirin_DragonStar_0_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\SkillExtended\\SE_HoanMeirin_DragonStar_0_S.cs",
+              "RelativeToolTip": "SkillExtended\\SE_HoanMeirin_DragonStar_0_S.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACcAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T19:08:16.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HoanMeirin_WeaponPlugin.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\HoanMeirin_WeaponPlugin.cs",
+              "RelativeDocumentMoniker": "HoanMeirin_WeaponPlugin.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\HoanMeirin_WeaponPlugin.cs",
+              "RelativeToolTip": "HoanMeirin_WeaponPlugin.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAAF8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T14:10:49.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "S_HoanMeirin_LucyD.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_LucyD.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_LucyD.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_LucyD.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_LucyD.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAkwFkAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T06:31:26.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HoanMeirin_Plugin.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\HoanMeirin_Plugin.cs",
+              "RelativeDocumentMoniker": "HoanMeirin_Plugin.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\HoanMeirin_Plugin.cs",
+              "RelativeToolTip": "HoanMeirin_Plugin.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAAAwD8AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T06:44:37.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "S_HoanMeirin_Ex_1_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_1_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_Ex_1_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_1_1.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_Ex_1_1.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAcwBgAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-19T16:52:14.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HoanMeirin_ModDefinition.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\HoanMeirin_ModDefinition.cs",
+              "RelativeDocumentMoniker": "HoanMeirin_ModDefinition.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\HoanMeirin_ModDefinition.cs",
+              "RelativeToolTip": "HoanMeirin_ModDefinition.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxsAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T03:26:44.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "S_HoanMeirin_Ex_1_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_1_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_Ex_1_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_1_0.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_Ex_1_0.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAowC4AAABkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-19T16:29:40.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CustomMethods.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\EX_ability\\CustomMethods.cs",
+              "RelativeDocumentMoniker": "EX_ability\\CustomMethods.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\EX_ability\\CustomMethods.cs",
+              "RelativeToolTip": "EX_ability\\CustomMethods.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAAwEUAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-25T09:41:33.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Skill_Extended_HoanMeirin.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\Skill_Extended_HoanMeirin.cs",
+              "RelativeDocumentMoniker": "Skill\\Skill_Extended_HoanMeirin.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\Skill_Extended_HoanMeirin.cs",
+              "RelativeToolTip": "Skill\\Skill_Extended_HoanMeirin.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-19T09:46:11.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BV_HoanMeirin_EX.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\EX_ability\\BV_HoanMeirin_EX.cs",
+              "RelativeDocumentMoniker": "EX_ability\\BV_HoanMeirin_EX.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\EX_ability\\BV_HoanMeirin_EX.cs",
+              "RelativeToolTip": "EX_ability\\BV_HoanMeirin_EX.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAADwvxkAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T18:47:45.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SE_HoanMeirin_DragonStar_1_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\SkillExtended\\SE_HoanMeirin_DragonStar_1_S.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SE_HoanMeirin_DragonStar_1_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\SkillExtended\\SE_HoanMeirin_DragonStar_1_S.cs",
+              "RelativeToolTip": "SkillExtended\\SE_HoanMeirin_DragonStar_1_S.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAIwCUAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T19:09:11.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "B_HoanMeirin_R_3_0_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_R_3_0_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_R_3_0_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_R_3_0_S.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_R_3_0_S.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T04:28:05.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "B_HoanMeirin_R_3_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_R_3_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_R_3_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_R_3_S.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_R_3_S.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxcAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T04:22:47.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "S_HoanMeirin_Ex_R_3_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_R_3_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_Ex_R_3_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_R_3_3.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_Ex_R_3_3.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAiwCEAAABXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T04:25:23.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "B_HoanMeirin_9_T.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_9_T.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_9_T.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_9_T.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_9_T.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACEAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-25T09:30:14.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "S_HoanMeirin_Ex_7.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_7.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_Ex_7.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_7.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_Ex_7.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAiwBoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T09:17:16.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "S_HoanMeirin_Ex_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_Ex_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_4.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_Ex_4.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAcwBUAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-20T09:31:24.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "S_HoanMeirin_Ex_10.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_10.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_Ex_10.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_10.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_Ex_10.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAYwBwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T18:26:06.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "S_HoanMeirin_R_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_R_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_R_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_R_3.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_R_3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxYAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T19:13:58.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "S_HoanMeirin_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_1.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_1.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAxwD0AAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-19T14:01:18.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "S_HoanMeirin_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_0.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_0.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvxMAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-19T09:45:09.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "B_HoanMeirin_R_2_0_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_R_2_0_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_R_2_0_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_R_2_0_S.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_R_2_0_S.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxAAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-17T16:42:42.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "B_HoanMeirin_R_2_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_R_2_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_R_2_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_R_2_S.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_R_2_S.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvx0AAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T16:07:37.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "B_HoanMeirin_R_1_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_R_1_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_R_1_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_R_1_S.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_R_1_S.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T10:09:18.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SE_HoanMeirin_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\SkillExtended\\SE_HoanMeirin_0.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SE_HoanMeirin_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\SkillExtended\\SE_HoanMeirin_0.cs",
+              "RelativeToolTip": "SkillExtended\\SE_HoanMeirin_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxkAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-30T09:02:20.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SE_HoanMeirin_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\SkillExtended\\SE_HoanMeirin_1.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SE_HoanMeirin_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\SkillExtended\\SE_HoanMeirin_1.cs",
+              "RelativeToolTip": "SkillExtended\\SE_HoanMeirin_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxkAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-30T09:25:03.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "S_HoanMeirin_10.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_10.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_10.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_10.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_10.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAABIwCAAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T18:08:16.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "B_HoanMeirin_9_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_9_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_9_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_9_S.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_9_S.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAYwCIAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-25T08:39:59.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "B_HoanMeirin_8_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_8_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_8_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_8_S.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_8_S.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxQAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T17:26:12.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "B_HoanMeirin_7_0_T.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_7_0_T.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_7_0_T.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_7_0_T.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_7_0_T.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxcAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-21T19:24:41.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "B_HoanMeirin_6_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_6_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_6_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_6_S.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_6_S.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAQwBoAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-21T14:25:42.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "B_HoanMeirin_6_0_T.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_6_0_T.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_6_0_T.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_6_0_T.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_6_0_T.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAADwvxoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T05:41:02.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "B_HoanMeirin_5_T.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_5_T.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_5_T.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_5_T.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_5_T.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxEAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-21T06:36:09.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "B_HoanMeirin_3_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_3_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_3_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_3_S.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_3_S.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxwAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-20T08:18:40.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "B_HoanMeirin_10_T.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_10_T.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_10_T.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_10_T.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_10_T.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxwAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T17:59:08.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "B_HoanMeirin_10_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_10_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_10_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_10_S.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_10_S.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxgAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T18:23:57.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "B_HoanMeirin_0_T.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_0_T.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_0_T.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_0_T.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_0_T.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T03:36:00.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "B_HoanMeirin_0_S.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_0_S.cs",
+              "RelativeDocumentMoniker": "Buff\\B_HoanMeirin_0_S.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Buff\\B_HoanMeirin_0_S.cs",
+              "RelativeToolTip": "Buff\\B_HoanMeirin_0_S.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAADwvxwAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-19T09:41:29.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "S_HoanMeirin_Ex_R_3_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_R_3_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_Ex_R_3_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_R_3_1.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_Ex_R_3_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAABtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T20:21:29.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "S_HoanMeirin_Ex_R_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_R_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_Ex_R_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_R_2.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_Ex_R_2.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAAowDEAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T18:42:52.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "S_HoanMeirin_Ex_R_3_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_R_3_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_Ex_R_3_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_R_3_2.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_Ex_R_3_2.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAADwvxUAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T04:20:27.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "S_HoanMeirin_R_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_R_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_R_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_R_1.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_R_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxMAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T10:11:23.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "S_HoanMeirin_Ex_R_3_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_R_3_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_Ex_R_3_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_Ex_R_3_0.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_Ex_R_3_0.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAqwCsAAACxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T19:15:43.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "S_HoanMeirin_R_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_R_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_HoanMeirin_R_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Skill\\S_HoanMeirin_R_2.cs",
+              "RelativeToolTip": "Skill\\S_HoanMeirin_R_2.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAYwE0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T16:39:13.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "HoanMeirin_DragonStarKnife.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Item_Equip\\HoanMeirin_DragonStarKnife.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\HoanMeirin_DragonStarKnife.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Item_Equip\\HoanMeirin_DragonStarKnife.cs",
+              "RelativeToolTip": "Item_Equip\\HoanMeirin_DragonStarKnife.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAQwBQAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T09:56:26.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "HoanMeirin_DragonStarKnife_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Item_Equip\\HoanMeirin_DragonStarKnife_0.cs",
+              "RelativeDocumentMoniker": "Item_Equip\\HoanMeirin_DragonStarKnife_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\HoanMeirin\\Item_Equip\\HoanMeirin_DragonStarKnife_0.cs",
+              "RelativeToolTip": "Item_Equip\\HoanMeirin_DragonStarKnife_0.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAYwBEAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T10:08:43.859Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

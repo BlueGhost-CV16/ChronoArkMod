@@ -1,0 +1,28 @@
+{
+    "Boss_Daiyousei_Blue": {
+        "_gdeSchema": "Enemy",
+        "hit": 100,
+        "name": "蓝大妖精",
+        "Boss": false,
+        "NotCursed": true,
+        "atk": 13,
+        "reg": 10,
+        "cri": 8,
+        "dodge": 8,
+        "maxhp": 45,
+        "Skills": [
+            "S_Daiyousei_Blue_0",
+            "S_Daiyousei_Blue_1"
+        ],
+        "CollactionSprite_Cover": "Boss_Daiyousei_Blue\\Boss_Daiyousei_BlueCollactionSprite_Cover.png",
+        "CollactionEnemy": 1,
+        "SubName": "蓝大妖精",
+        "EnemyStory": "偶然路过的无名杂鱼。\n大妖精三人组中的老大，拥有少许操作冰的能力。",
+        "spd": 1,
+        "Passives": [
+            "B_Daiyousei_Blue_P",
+            "B_Daiyousei_Blue_Speek"
+        ],
+        "def": 0
+    }
+}

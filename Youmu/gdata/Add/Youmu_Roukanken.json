@@ -1,0 +1,10 @@
+{
+    "Youmu_Roukanken": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Legendary",
+        "name": "楼观剑",
+        "image": "Assets/Images/Item/Youmu_Roukanken_image.png",
+        "Description": "造成的伤害+2。\n造成伤害时额外造成伤害量30%的<color=purple>痛苦伤害</color>。\n\n同时装备楼观剑和白楼剑时，暴击率提升50%。造成暴击伤害时，造成的伤害量增加50%。\n\n<color=#919191>有着不适合普通人使用的长度，据说拥有一挥便可杀伤十只幽灵的威力。\n“斩不断的东西几乎不存在！”——魂魄妖梦。</color>",
+        "Equip_Script": "Youmu.Youmu_Roukanken"
+    }
+}

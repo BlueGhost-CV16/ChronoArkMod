@@ -1,0 +1,18 @@
+{
+    "Enemy_Koakuma_PatchouliGhost": {
+        "_gdeSchema": "Enemy",
+        "hit": 107,
+        "maxhp": 21,
+        "atk": 18,
+        "reg": 11,
+        "dodge": 1,
+        "RES_CC": 1,
+        "RES_DEBUFF": 1,
+        "RES_DOT": 1,
+        "Skills": [
+            "S_Idle"
+        ],
+        "NotCursed": true,
+        "name": "帕秋莉魔法少女"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "Item_Koakuma_Book": {
+        "_gdeSchema": "Item_Consume",
+        "itemClass": "Unique",
+        "active_battle": false,
+        "active_field": true,
+        "image": "Item\\Item_Koakuma_Book_image.png",
+        "Stack": 0,
+        "Price": 666,
+        "name": "普普通通的魔法书",
+        "Description": "使用后，获得遗物“磷灰石”。\n下次战斗将会遭遇一场<size=30><b><color=red>极其艰难</size></b></color>的战斗。",
+        "FieldUse": "Koakuma.Item_Koakuma_Book"
+    }
+}

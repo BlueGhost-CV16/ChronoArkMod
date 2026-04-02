@@ -1,0 +1,20 @@
+{
+    "B_Koakuma_Knight_P_MagicCard_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Knight_P_MagicCard_1",
+        "BuffTag": "DOT",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "魔力烧灼",
+        "Description": "解除时，使&a获得1点<color=#ED8B9A>魔力</color>。",
+        "MaxStack": 5,
+        "LifeTime": 3,
+        "Debuff": true,
+        "TagPer": 100,
+        "Tick": "SE_Tick_B_Koakuma_Knight_P_MagicCard_1",
+        "Icon": "B_Koakuma_Knight_P_MagicCard_1\\B_Koakuma_Knight_P_MagicCard_1_Icon.png"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "B_Youmu_R_EX": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Youmu.B_Youmu_R_EX",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "<color=red>「流 刃 似 火」</color>",
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_R_EX_Icon.png",
+        "Description": "每次对敌人造成非痛苦伤害时，额外施加一层<color=purple><sprite name=\"Youmu_B_Mokou_T_1\">烧伤</color>并立刻结算一次<color=purple><sprite name=\"Youmu_B_Mokou_T_1\">烧伤</color>。这次<color=purple><sprite name=\"Youmu_B_Mokou_T_1\">烧伤</color>只会造成三分之一的伤害。"
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "B_HoanMeirin_3_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "HoanMeirin.B_HoanMeirin_3_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7_buff (19)",
+        "Name": "蓄势",
+        "MaxStack": 2,
+        "LifeTime": 3,
+        "Debuff": false,
+        "TagPer": 0
+    }
+}

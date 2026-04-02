@@ -1,0 +1,23 @@
+{
+    "myKey": "Koakuma_GhostBook_Ally",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Koakuma_GhostBook_Ally\\Koakuma_GhostBook_AllyBattleChar.png",
+        "offsetMax": {
+            "x": 437.918945,
+            "y": -21.60904
+        },
+        "offsetMin": {
+            "x": -503.609863,
+            "y": -723.4759
+        },
+        "pivot": {
+            "x": 0.5348852,
+            "y": 1.030788
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

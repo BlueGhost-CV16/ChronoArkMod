@@ -1,0 +1,40 @@
+{
+    "S_HoanMeirin_R_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Rare": true,
+        "Target": "Misc",
+        "NotCount": true,
+        "Disposable": false,
+        "Name": "水形太极拳",
+        "UseAp": 2,
+        "Counting": 4,
+        "PlusKeyWords": [
+            "Charged"
+        ],
+        "Description": "该技能可以在无法行动状态下使用。\n倒计时期间，向所有友军施加霸体，并且倒计时期间每次敌人的行动倒计时归0时，使X增加1。\r\n倒计时结束时，根据X的大小依次实现效果：\r\n1及以上：向自身施加X层以柔克刚。\r\n2及以上：对随机敌人进行X次&a点伤害的追加攻击（100%攻击力）。\r\n3及以上：激活手中从上到下X个不同技能的<color=#EE3B3B>蓄势</color>。\r\n4及以上：将一张华符「彩光莲华掌」加入手中，附带放逐。\r\n<color=#EE3B3B>蓄势</color>：将该技能变为未<color=#EE3B3B>蓄势</color>状态，并使X增加1。\n当前的X值为：&b",
+        "Image_0": "S_HoanMeirin_R_2\\S_HoanMeirin_R_2_Image_0.png",
+        "Image_1": "S_HoanMeirin_R_2\\S_HoanMeirin_R_2_Image_1.png",
+        "Image_2": "S_HoanMeirin_R_2\\S_HoanMeirin_R_2_Image_2.png",
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_R_2"
+        ],
+        "PlusSkillView": "S_HoanMeirin_Ex_R_2",
+        "Effect_Self": "null",
+        "Effect_Target": "SE_T_S_HoanMeirin_R_2",
+        "User": "HoanMeirin"
+    }
+}

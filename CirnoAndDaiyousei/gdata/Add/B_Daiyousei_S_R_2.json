@@ -1,0 +1,16 @@
+{
+    "B_Daiyousei_S_R_2": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_S_R_2",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "妖精大战争！",
+        "Icon": "B_Daiyousei_S_R_2\\B_Daiyousei_S_R_2_Icon.png",
+        "Description": "",
+        "LifeTime": 6
+    }
+}

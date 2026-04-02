@@ -1,0 +1,23 @@
+{
+    "myKey": "AkiMinoriko",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "AkiMinoriko\\AkiMinorikoBattleChar.png",
+        "pivot": {
+            "x": 0.6367875,
+            "y": 0.7703813
+        },
+        "offsetMin": {
+            "x": -811.118958,
+            "y": -1353.49841
+        },
+        "offsetMax": {
+            "x": 462.648163,
+            "y": 403.421783
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "AkiSizuha_Leaves": {
+        "_gdeSchema": "Item_Passive",
+        "name": "飘飞的红叶",
+        "Description": "每回合第一次交换技能时，根据其的拥有者，将一张拥有者相同的<color=#D1EEEE>「牧凋人的杏棠花」</color>置入手中。",
+        "image": "Item\\AkiSizuha_Leaves_image.png",
+        "passive_script": "AkiSister.AkiSizuha_Leaves"
+    }
+}

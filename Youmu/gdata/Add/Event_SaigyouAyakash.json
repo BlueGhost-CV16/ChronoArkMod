@@ -1,0 +1,28 @@
+{
+    "Event_SaigyouAyakash": {
+        "_gdeSchema": "RandomEvent",
+        "Script": "Youmu.Event_SaigyouAyakash",
+        "RareEvent": true,
+        "SpecialAppearance": true,
+        "ItemSlotView": false,
+        "MainImage": "Assets/Images/Event_SaigyouAyakash/Event_SaigyouAyakashMainImage.png",
+        "MainImage_2Stage": "Assets/Images/Event_SaigyouAyakash/Event_SaigyouAyakashMainImage_2Stage.png",
+        "MainImage_3Stage": "Assets/Images/Event_SaigyouAyakash/Event_SaigyouAyakashMainImage_3Stage.png",
+        "UseItemSlot": 0,
+        "Name": "西行妖",
+        "EventDetails": "在红色荒野中，突兀地长着一棵樱花树。\n朵朵樱花如雪一般飘落，为这片红色的大地带来了一抹明快的色彩。\n在这棵樱花树之下，貌似有人在翩翩起舞。\n\n（可与特殊BOSS-“西行寺幽幽子”战斗\n“西行寺幽幽子”代替当前区域的BOSS出场。\n若已经和当前区域的BOSS结束战斗，此事件无效。）",
+        "UseButtonTooltip": [
+            "与特殊BOSS“西行寺幽幽子”战斗。",
+            "与特殊BOSS“西行寺幽幽子”战斗。"
+        ],
+        "UseButton": [
+            "向樱花树之下走去。",
+            "妖梦：“西行妖？为什么这棵树会在这里？我们过去看看吧。”"
+        ],
+        "OrderStrings": [
+            "走到跟前，樱花飘落得仿佛更加剧烈了。\n在雪一般的樱花中，有一个人在翩翩起舞。\n看起来她好像对我们的到来感到了不满\n准备战斗！",
+            "朵朵樱花仍然如雪一般飘散，这一场景依旧如梦如幻。\n然而，之前所见之人好像已然离去。\n没有时间可以浪费了，现在阻止阿扎尔才是最优先的事项。"
+        ],
+        "Desc": "可与特殊BOSS-“西行寺幽幽子”战斗\n“西行寺幽幽子”代替当前区域的BOSS出场。\n若已经和当前区域的BOSS结束战斗，此事件无效。"
+    }
+}

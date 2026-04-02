@@ -1,0 +1,10 @@
+{
+    "B_Koakuma_Knight_P_FakeMagic_5_0": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Koakuma.B_Koakuma_Knight_P_FakeMagic_5_0",
+        "BuffTag": "null",
+        "Name": "此身为盾",
+        "Icon": "Image/Buff/Skill_Icon_Pack/blue/blue_20",
+        "LifeTime": 2
+    }
+}

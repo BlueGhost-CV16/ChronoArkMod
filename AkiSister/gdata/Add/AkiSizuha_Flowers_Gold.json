@@ -1,0 +1,12 @@
+{
+    "AkiSizuha_Flowers_Gold": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Legendary",
+        "image": "Item\\AkiSizuha_Flowers_image.png",
+        "name": "秋福寿草",
+        "Description": "该角色的闪避率可以突破上限。\n受到痛苦伤害时，进行一次闪避判定，如果成功则使受到的伤害变为0。\n闪避判定失败后，额外进行一次闪避判定并以额外判定的结果作为最终的结果。（额外的闪避判定不会再次触发额外判定）\n\n<color=#00FFFF>嫩黄色的可爱小花，纪念勇于为他人献身之人。\n花语：替身</color>",
+        "NoDrop": true,
+        "Off": true,
+        "Equip_Script": "AkiSister.AkiSizuha_Flowers_Gold"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "B_AkiSizuha_P_S": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_AkiSizuha_P_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "秋意",
+        "MaxStack": 6,
+        "LifeTime": 3,
+        "Description": "成功闪避时减少1层。\r\n每当<color=#FF3030>[秋意]</color>的叠加层数减少1层或被施加超过上限的<color=#FF3030>[秋意]</color>时，向随机敌人施加1层<color=#42417B>[凋零]</color>（优先选择<color=#42417B>[凋零]</color>层数未满的敌人）。",
+        "Icon": "B_AkiSizuha_P_S\\B_AkiSizuha_P_S_Icon.png"
+    }
+}

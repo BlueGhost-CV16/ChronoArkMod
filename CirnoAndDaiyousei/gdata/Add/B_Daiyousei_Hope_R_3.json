@@ -1,0 +1,15 @@
+{
+    "B_Daiyousei_Hope_R_3": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_Hope_R_3",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "「希望乡」",
+        "Icon": "B_Daiyousei_Hope_R_3\\B_Daiyousei_Hope_R_3_Icon.png",
+        "Description": "其他友军释放技能指向单个敌人时，自身会对其进行一次视作被动反击的追击。该追击不会消耗“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”，同时也不会获得“<color=#00FA9A>希望</color>”。\n本场战斗内，被动的反击会连锁治疗自身相当于伤害量一半的治疗量。\n每回合将一张费用为0，附带放逐的希望「灼热的希望之力」置入手中。"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "B_Daiyousei_S_R_3": {
+        "_gdeSchema": "Buff",
+        "Cantdisable": true,
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_S_R_3",
+        "BuffTag": "null",
+        "Name": "「无名的妖精公主」",
+        "Description": "自身的所有治疗量固定增加1点。\n每回合开始时，给予所有友军1层“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”。",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_Daiyousei_S_R_3\\B_Daiyousei_S_R_3_Icon.png"
+    }
+}

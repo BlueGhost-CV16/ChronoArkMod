@@ -1,0 +1,31 @@
+{
+    "S_Youmu_P_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Twins/HeliaEffect_0",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "半灵撞击",
+        "Description": "",
+        "User": "",
+        "Image_0": "Assets/Images/Skill/S_Youmu_P/S_Youmu_P_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_P/S_Youmu_P_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_P/S_Youmu_P_Image_2.png",
+        "Effect_Target": "SE_T_S_Youmu_P",
+        "PlusSkillView": "S_Youmu_Ex_0"
+    }
+}

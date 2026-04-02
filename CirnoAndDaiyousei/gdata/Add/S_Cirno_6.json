@@ -1,0 +1,37 @@
+{
+    "S_Cirno_6": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/S2_MainBoss_1_2 Right",
+        "Target": "ally",
+        "IgnoreTaunt": false,
+        "Track": false,
+        "Name": "疗愈「冰冻疗法」",
+        "Description": "<color=#6A5ACD>探底</color>1次，选择的技能的拥有者于2回合内获得保护体力极限。\n释放时，同时向目标右边的角色释放。\n如果目标拥有痛苦减益，则随机解除1种痛苦减益。",
+        "UseAp": 1,
+        "User": "Cirno",
+        "Effect_Target": "SE_T_S_Cirno_6",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Cirno_6"
+        ],
+        "Image_0": "S_Cirno_6\\S_Cirno_6_Image_0.png",
+        "Image_1": "S_Cirno_6\\S_Cirno_6_Image_1.png",
+        "Image_2": "S_Cirno_6\\S_Cirno_6_Image_2.png",
+        "NotCount": false,
+        "NoBasicSkill": false,
+        "PlusKeyWords": [
+            "Dredge"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "Except": false,
+        "Basic": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

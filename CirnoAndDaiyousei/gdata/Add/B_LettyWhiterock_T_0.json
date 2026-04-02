@@ -1,0 +1,19 @@
+{
+    "B_LettyWhiterock_T_0": {
+        "_gdeSchema": "Buff",
+        "Cantdisable": false,
+        "ClassName": "CirnoAndDaiyousei.B_LettyWhiterock_T_0",
+        "BuffTag": "Debuff",
+        "Name": "寒气",
+        "MaxStack": 10,
+        "LifeTime": 2,
+        "Debuff": true,
+        "TagPer": 100,
+        "Icon": "B_LettyWhiterock_T_0\\B_LettyWhiterock_T_0_Icon.png",
+        "Description": "每次获得此效果时，各个属性的减少的幅度等同于当前层数（不包括速度）。\n如果拥有[<color=#FFFAFA>寒气</color>]的层数不小于8，且自身不处于[<color=#00BFFF>冻结</color>]状态，被施加[<color=#FFFAFA>寒气</color>]时同时被施加[<color=#00BFFF>冻结</color>]。",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

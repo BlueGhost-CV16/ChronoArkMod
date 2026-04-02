@@ -1,0 +1,23 @@
+{
+    "myKey": "Daiyousei",
+    "myField": "FaceOriginChar",
+    "myValues": {
+        "path": "Daiyousei\\DaiyouseiFaceOriginChar.png",
+        "pivot": {
+            "x": 0.5332909,
+            "y": 0.72740674
+        },
+        "offsetMin": {
+            "x": -410.967438,
+            "y": -878.262146
+        },
+        "offsetMax": {
+            "x": 357.032562,
+            "y": 321.7378
+        }
+    },
+    "MyChangeType": "FaceOriginChar",
+    "myKeys": [
+        
+    ]
+}

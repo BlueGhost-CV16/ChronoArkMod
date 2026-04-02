@@ -1,0 +1,20 @@
+{
+    "id": "OperatorBossMod_Remake",
+    "Title": "【CN】操纵者BossMod",
+    "DefaultAssetBundlePath": "operator_bossmod-modtheark.asset",
+    "Author": "设计：电脑\n程序：水中铃，BlueGhost",
+    "Cover": "OperatorBossMod_RemakeCover.png",
+    "Version": "1.0.3",
+    "Description": "一场史诗级的战斗拉开帷幕。\r\n操控露西与神秘的机械造物战斗。争夺时间控制权。\r\n该版本基于原版本重新修复，以及感谢原程序作者水中铃，为工坊带来这份匠心独创的mod，没有他，也就没有这份修复版。",
+    "Visibility": "Public",
+    "TagList": [
+        "Enemy"
+    ],
+    "Uploader": "BlueGhost",
+    "Dependencies": [
+        "BasicMethods"
+    ],
+    "WorkShopId": "3427625413",
+    "ChangeNote": "1.0.3\n修复了操纵者β病毒的刷新问题。",
+    "OnlyUploadFiles": true
+}

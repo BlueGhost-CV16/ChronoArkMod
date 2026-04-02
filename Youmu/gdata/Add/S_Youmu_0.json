@@ -1,0 +1,38 @@
+{
+    "S_Youmu_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Public/Public_3",
+        "Target": "enemy",
+        "Name": "柄击",
+        "Description": "作为固定能力时费用-1。",
+        "User": "",
+        "Effect_Target": "SE_T_S_Youmu_0",
+        "NotCount": true,
+        "Basic": false,
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Image_0": "Assets/Images/Skill/S_Youmu_0/S_Youmu_0_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_0/S_Youmu_0_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_0/S_Youmu_0_Image_2.png",
+        "Effect_Self": "SE_S_S_Youmu_0",
+        "SkillExtended": [
+            "Youmu.S_Youmu_0"
+        ],
+        "PlusSkillView": "S_Youmu_P",
+        "SKillExtendedItem": [
+            
+        ]
+    }
+}

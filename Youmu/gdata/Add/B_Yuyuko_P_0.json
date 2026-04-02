@@ -1,0 +1,11 @@
+{
+    "B_Yuyuko_P_0": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Yuyuko_P_0",
+        "BuffTag": "null",
+        "Name": "引诱死亡",
+        "Description": "每回合结束时，对所有角色施加1层[死亡的边界]。\r\n如果那个角色有剩余的体力极限，多施加1层[死亡的边界]。\r\n每有4只幽灵死亡，释放一次樱符「西行樱吹雪」。\nLunatic：每有3只幽灵死亡，释放一次樱符「西行樱吹雪」。\n死亡的幽灵数量：&a",
+        "Icon": "Assets/Images/Buff/Yuyuko/B_Yuyuko_P_0_Icon.png",
+        "Cantdisable": true
+    }
+}

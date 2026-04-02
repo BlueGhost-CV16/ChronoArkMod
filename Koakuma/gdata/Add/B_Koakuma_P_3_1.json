@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_P_3_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_P_3_1",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "紫水晶的怪异传说",
+        "Description": "闪避所有攻击。\n受到来自&a以外的伤害与治疗效果减半。",
+        "LifeTime": 1,
+        "Icon": "B_Koakuma_P_3_1\\B_Koakuma_P_3_1_Icon.png"
+    }
+}

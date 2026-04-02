@@ -1,0 +1,35 @@
+{
+    "S_AkiSizuha_R_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Joey/Joey_6",
+        "Rare": true,
+        "Target": "all_enemy",
+        "NotCount": true,
+        "Name": "凋零「红叶神的默许」",
+        "Description": "如果自身拥有[红叶神的默许]，额外施加1层<color=#42417B>[凋零]</color>。",
+        "Basic": false,
+        "Image_0": "S_AkiSizuha_R_2\\S_AkiSizuha_R_2_Image_0.png",
+        "Image_1": "S_AkiSizuha_R_2\\S_AkiSizuha_R_2_Image_1.png",
+        "Image_2": "S_AkiSizuha_R_2\\S_AkiSizuha_R_2_Image_2.png",
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "UseAp": 1,
+        "User": "AkiSizuha",
+        "Effect_Target": "SE_T_S_AkiSizuha_R_2",
+        "Effect_Self": "SE_S_S_AkiSizuha_R_2",
+        "SkillExtended": [
+            "AkiSister.S_AkiSizuha_R_2"
+        ]
+    }
+}

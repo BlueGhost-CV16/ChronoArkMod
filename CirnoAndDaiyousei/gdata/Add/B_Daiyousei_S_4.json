@@ -1,0 +1,12 @@
+{
+    "B_Daiyousei_S_4": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_S_4",
+        "BuffTag": "null",
+        "Name": "野花绽放",
+        "Icon": "B_Daiyousei_S_4\\B_Daiyousei_S_4_Icon.png",
+        "LifeTime": 2,
+        "MaxStack": 2,
+        "Description": ""
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "B_LettyWhiterock_P": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "CirnoAndDaiyousei.B_LettyWhiterock_P",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "永霜之躯",
+        "Icon": "B_LettyWhiterock_P\\B_LettyWhiterock_P_Icon.png",
+        "Description": "受到攻击后，向攻击者施加1层[<color=#FFFAFA>寒气</color>]。（每回合最多触发3次）\n受到伤害时，如果伤害来源拥有[<color=#FFFAFA>寒气</color>]减益，每拥有1层[<color=#FFFAFA>寒气</color>]减益，受到的伤害减少9.9%；如果伤害来源拥有[残阳]，改为每层减少6.6%。\n<Hard>即使伤害来源拥有[残阳]，拥有的每层[<color=#FFFAFA>寒气</color>]依旧提供9.9%的受到伤害降低。</Hard>\n每损失150点体力值，向所有调查员施加2层[<color=#FFFAFA>寒气</color>]。\n<Hard>改为每损失100点体力值，向所有调查员施加2层[<color=#FFFAFA>寒气</color>]。</Hard>\n当前已损失血量：&a"
+    }
+}

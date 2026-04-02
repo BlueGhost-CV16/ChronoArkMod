@@ -1,0 +1,649 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <AssemblyName>Koakuma2026120220725</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <ReferencePath>E:/SteamLibrary/steamapps/common/Chrono Ark/ChronoArk_Data/Managed</ReferencePath>
+    <ProjectGuid>{ABBEF3E7-BB2C-4B2B-B0D5-502C3FE2FF7A}</ProjectGuid>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp-firstpass">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="BasicMethods">
+      <HintPath>..\..\..\..\..\workshop\content\1188930\3345774100\Assemblies\BasicMethods.dll</HintPath>
+    </Reference>
+    <Reference Include="Beardy.BeardsGridLayoutGroup.Runtime">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DOTween">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Mono.Security">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="mscorlib">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="netstandard">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="NLog">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="RestSharp">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="spine-unity-examples">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="spine-unity">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="StovePCSDK.NET">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Configuration">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Configuration.Install">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.StackTrace">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.EnterpriseServices">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Globalization.Extensions">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IdentityModel">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IdentityModel.Selectors">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression.FileSystem">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Messaging">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Http">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Numerics">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.DurableInstancing">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Xml">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Discovery">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Internals">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Transactions">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.ApplicationServices">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Services">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xaml">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XPath.XDocument">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Common.Runtime">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.SpriteShape.Runtime">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Addressables">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Analytics.DataPrivacy">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Analytics.StandardEvents">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.InternalAPIEngineBridge.001">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.MemoryProfiler">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Postprocessing.Runtime">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.ResourceManager">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.ScriptableBuildPipeline">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AccessibilityModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AIModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ARModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.BaselibModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ClothModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ClusterInputModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ClusterRendererModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CrashReportingModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.FileSystemHttpModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GameCenterModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GridModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.HotReloadModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.LocalizationModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.Networking">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PerformanceReportingModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ProfilerModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.Purchasing">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ScreenCaptureModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SharedInternalsModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpatialTracking">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteMaskModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteShapeModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.StreamingModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.StyleSheetsModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SubstanceModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainPhysicsModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TilemapModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.Timeline">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TimelineModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TLSModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIElementsModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UmbraModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UNETModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityAnalyticsModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityConnectModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityTestProtocolModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAssetBundleModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAudioModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestTextureModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestWWWModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VehiclesModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VFXModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VideoModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VRModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.WindModule">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.XRModule">
+      <Private>False</Private>
+    </Reference>
+    <!-- Extra Reference Start-->
+    <Reference Include="0Harmony">
+      <HintPath>..\Assemblies\0Harmony.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Cecil">
+      <HintPath>..\Assemblies\Mono.Cecil.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Cecil.Mdb">
+      <HintPath>..\Assemblies\Mono.Cecil.Mdb.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Cecil.Pdb">
+      <HintPath>..\Assemblies\Mono.Cecil.Pdb.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Cecil.Rocks">
+      <HintPath>..\Assemblies\Mono.Cecil.Rocks.dll</HintPath>
+    </Reference>
+    <Reference Include="MonoMod.RuntimeDetour">
+      <HintPath>..\Assemblies\MonoMod.RuntimeDetour.dll</HintPath>
+    </Reference>
+    <Reference Include="MonoMod.Utils">
+      <HintPath>..\Assemblies\MonoMod.Utils.dll</HintPath>
+    </Reference>
+    <!-- Extra Reference End-->
+  </ItemGroup>
+  <!-- Compile ItemGroup Start-->
+  <ItemGroup>
+    <Compile Include="Buff\B_Koakuma_Knight_R_1.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_P_FakeMagic_5_1.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_P_FakeMagic_5_0.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_P_FakeMagic_2.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_P_FakeMagic_1_2.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_P_FakeMagic_1_1.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_P_FakeMagic_1_0.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_P_MagicDevice_5.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_P_MagicCard_4.cs" />
+    <Compile Include="EX_ability\BV_Koakuma_Knight_R_1.cs" />
+    <Compile Include="Koakuma_ModDefinition.cs" />
+    <Compile Include="Koakuma_ModItemKeys.cs" />
+    <Compile Include="Koakuma_Plugin.cs" />
+    <Compile Include="Buff\B_Koakuma_4.cs" />
+    <Compile Include="Buff\B_Koakuma_4_0.cs" />
+    <Compile Include="Buff\B_Koakuma_5.cs" />
+    <Compile Include="Buff\B_Koakuma_7.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_0.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_0_Heal.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_0_Lucy.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_4.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_7.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_8.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_9.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_Library.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_P.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_P_0.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_P_1.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_P_2.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_P_3.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_P_4.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_P_5.cs" />
+    <Compile Include="Buff\B_Koakuma_Boss_Speak.cs" />
+    <Compile Include="Buff\B_Koakuma_GhostBook.cs" />
+    <Compile Include="Buff\B_Koakuma_GhostBook_Ally_P.cs" />
+    <Compile Include="Buff\B_Koakuma_GhostBook_P.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_0_0.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_0_1.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_0_2.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_0_3.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_0_4.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_0_5.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_0_6.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_0_7.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_1.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_P_MagicCard_1.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_P_Music_3.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_P_Sword_4.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_P_Sword_4_0.cs" />
+    <Compile Include="Buff\B_Koakuma_Knight_P_Sword_5.cs" />
+    <Compile Include="Buff\B_Koakuma_P.cs" />
+    <Compile Include="Buff\B_Koakuma_P_0_0.cs" />
+    <Compile Include="Buff\B_Koakuma_P_0_1.cs" />
+    <Compile Include="Buff\B_Koakuma_P_11_0.cs" />
+    <Compile Include="Buff\B_Koakuma_P_11_1.cs" />
+    <Compile Include="Buff\B_Koakuma_P_1_1.cs" />
+    <Compile Include="Buff\B_Koakuma_P_2_0.cs" />
+    <Compile Include="Buff\B_Koakuma_P_2_1.cs" />
+    <Compile Include="Buff\B_Koakuma_P_3_0.cs" />
+    <Compile Include="Buff\B_Koakuma_P_3_1.cs" />
+    <Compile Include="Buff\B_Koakuma_P_3_1_0.cs" />
+    <Compile Include="Buff\B_Koakuma_P_4_1.cs" />
+    <Compile Include="Buff\B_Koakuma_P_5_0.cs" />
+    <Compile Include="Buff\B_Koakuma_P_5_1.cs" />
+    <Compile Include="Buff\B_Koakuma_P_5_2.cs" />
+    <Compile Include="Buff\B_Koakuma_P_6_0.cs" />
+    <Compile Include="Buff\B_Koakuma_P_6_1.cs" />
+    <Compile Include="Buff\B_Koakuma_P_7_1.cs" />
+    <Compile Include="Buff\B_Koakuma_P_R_0.cs" />
+    <Compile Include="Buff\B_Koakuma_R_0.cs" />
+    <Compile Include="Buff\B_Koakuma_R_2.cs" />
+    <Compile Include="Buff\B_Koakuma_R_P_0_0.cs" />
+    <Compile Include="Buff\B_Koakuma_R_P_0_1.cs" />
+    <Compile Include="Buff\B_Koakuma_R_P_1.cs" />
+    <Compile Include="Buff_Ex\BE_Koakuma_Boss_0.cs" />
+    <Compile Include="Character\P_Koakuma.cs" />
+    <Compile Include="Character\P_Koakuma_Doll.cs" />
+    <Compile Include="Character\P_Koakuma_GhostBook.cs" />
+    <Compile Include="Character\P_Koakuma_Knight.cs" />
+    <Compile Include="Enemy\Koakuma_Boss.cs" />
+    <Compile Include="EX_ability\AllySummon.cs" />
+    <Compile Include="EX_ability\BV_Koakuma_Boss.cs" />
+    <Compile Include="EX_ability\BV_Koakuma_Knight_P_Sword_2.cs" />
+    <Compile Include="EX_ability\BV_Koakuma_P_1_1.cs" />
+    <Compile Include="EX_ability\CustomMethods.cs" />
+    <Compile Include="EX_ability\CV_Koakuma_Boss.cs" />
+    <Compile Include="EX_ability\IP_BuffObject_Updata_Koakuma.cs" />
+    <Compile Include="EX_ability\IP_Collect_After_Koakuma.cs" />
+    <Compile Include="EX_ability\IP_Dodge_Koakuma.cs" />
+    <Compile Include="EX_ability\IP_Magic_Change.cs" />
+    <Compile Include="EX_ability\IP_Read_After_Koakuma.cs" />
+    <Compile Include="EX_ability\IP_Read_Draw_Koakuma.cs" />
+    <Compile Include="EX_ability\Koakuma_Save.cs" />
+    <Compile Include="Friendship\Koakuma_FriendShipPlugin.cs" />
+    <Compile Include="Item_Consume\Item_Koakuma_Book.cs" />
+    <Compile Include="Item_Consume\Item_Koakuma_SevenMagicStone.cs" />
+    <Compile Include="Item_Equip\Equip_Koakuma_GhostBook.cs" />
+    <Compile Include="Item_Equip\Equip_Koakuma_MagicBook.cs" />
+    <Compile Include="Item_Equip\Equip_Koakuma_SevenMagicBook.cs" />
+    <Compile Include="Item_Equip\Equip_Koakuma_Sword.cs" />
+    <Compile Include="Item_Passive\Item_Koakuma_Apatite.cs" />
+    <Compile Include="obj\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs" />
+    <Compile Include="SkillExtended\SE_Koakuma_Knight_0.cs" />
+    <Compile Include="SkillExtended\SE_Koakuma_Knight_1.cs" />
+    <Compile Include="SkillExtended\SE_Koakuma_Ethereal.cs" />
+    <Compile Include="SkillExtended\SE_Koakuma_Knight_APChange.cs" />
+    <Compile Include="Skill\Skill_Extended_Koakuma.cs" />
+    <Compile Include="Skill\Skill_Extended_Koakuma_Knight.cs" />
+    <Compile Include="Skill\Skill_Extended_MagicBook.cs" />
+    <Compile Include="Skill\Skill_Extended_SelectBook.cs" />
+    <Compile Include="Skill\S_Koakuma_0.cs" />
+    <Compile Include="Skill\S_Koakuma_1.cs" />
+    <Compile Include="Skill\S_Koakuma_2.cs" />
+    <Compile Include="Skill\S_Koakuma_3.cs" />
+    <Compile Include="Skill\S_Koakuma_4.cs" />
+    <Compile Include="Skill\S_Koakuma_4_0.cs" />
+    <Compile Include="Skill\S_Koakuma_5.cs" />
+    <Compile Include="Skill\S_Koakuma_6.cs" />
+    <Compile Include="Skill\S_Koakuma_7.cs" />
+    <Compile Include="Skill\S_Koakuma_7_0.cs" />
+    <Compile Include="Skill\S_Koakuma_8.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_10.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_11.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_12.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_13.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_2.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_4.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_5.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_6.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_6_0.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_8.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_9.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_P.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_P_0.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_P_1.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_P_12.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_P_3.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_P_4.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_P_5.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_P_6.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_P_7.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_P_7_0.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_P_8.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_P_9.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_P_R.cs" />
+    <Compile Include="Skill\S_Koakuma_Boss_P_R_0.cs" />
+    <Compile Include="Skill\S_Koakuma_GhostBook_Ally_P.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_R_2.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_FakeMagic_5.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_FakeMagic_4.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_FakeMagic_3.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_FakeMagic_2.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_FakeMagic_1.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_R_1.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_R_0.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_0.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_1.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_FakeMagic_0.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_MagicDevice_5.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_MagicDevice_4.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_MagicDevice_3.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_MagicDevice_2.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_MagicDevice_1.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_MagicDevice_0.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_MagicCard_0.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_MagicCard_4.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_MagicCard_5.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_MagicCard_3.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_MagicCard_2.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_MagicCard_1.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_Music_0.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_Music_1.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_Music_2.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_Music_4.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_Music_5.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_Sword_0.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_Sword_1.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_Sword_2.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_Sword_3.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_Sword_4.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_P_Sword_5.cs" />
+    <Compile Include="Skill\S_Koakuma_Knight_Lucy_0.cs" />
+    <Compile Include="Skill\S_Koakuma_Lucy_0.cs" />
+    <Compile Include="Skill\S_Koakuma_Lucy_1.cs" />
+    <Compile Include="Skill\S_Koakuma_P.cs" />
+    <Compile Include="Skill\S_Koakuma_P_0.cs" />
+    <Compile Include="Skill\S_Koakuma_P_0_0.cs" />
+    <Compile Include="Skill\S_Koakuma_P_0_1.cs" />
+    <Compile Include="Skill\S_Koakuma_P_1.cs" />
+    <Compile Include="Skill\S_Koakuma_P_10.cs" />
+    <Compile Include="Skill\S_Koakuma_P_10_0.cs" />
+    <Compile Include="Skill\S_Koakuma_P_10_1.cs" />
+    <Compile Include="Skill\S_Koakuma_P_11.cs" />
+    <Compile Include="Skill\S_Koakuma_P_12.cs" />
+    <Compile Include="Skill\S_Koakuma_P_12_0.cs" />
+    <Compile Include="Skill\S_Koakuma_P_12_1.cs" />
+    <Compile Include="Skill\S_Koakuma_P_1_0.cs" />
+    <Compile Include="Skill\S_Koakuma_P_1_1.cs" />
+    <Compile Include="Skill\S_Koakuma_P_2.cs" />
+    <Compile Include="Skill\S_Koakuma_P_2_0.cs" />
+    <Compile Include="Skill\S_Koakuma_P_2_1.cs" />
+    <Compile Include="Skill\S_Koakuma_P_3.cs" />
+    <Compile Include="Skill\S_Koakuma_P_3_1.cs" />
+    <Compile Include="Skill\S_Koakuma_P_4.cs" />
+    <Compile Include="Skill\S_Koakuma_P_4_0.cs" />
+    <Compile Include="Skill\S_Koakuma_P_5.cs" />
+    <Compile Include="Skill\S_Koakuma_P_6.cs" />
+    <Compile Include="Skill\S_Koakuma_P_7.cs" />
+    <Compile Include="Skill\S_Koakuma_P_7_0.cs" />
+    <Compile Include="Skill\S_Koakuma_P_7_1.cs" />
+    <Compile Include="Skill\S_Koakuma_P_8.cs" />
+    <Compile Include="Skill\S_Koakuma_P_8_0.cs" />
+    <Compile Include="Skill\S_Koakuma_P_8_1.cs" />
+    <Compile Include="Skill\S_Koakuma_P_9.cs" />
+    <Compile Include="Skill\S_Koakuma_P_9_0.cs" />
+    <Compile Include="Skill\S_Koakuma_P_9_1.cs" />
+    <Compile Include="Skill\S_Koakuma_P_R.cs" />
+    <Compile Include="Skill\S_Koakuma_R_0.cs" />
+    <Compile Include="Skill\S_Koakuma_R_1.cs" />
+    <Compile Include="Skill\S_Koakuma_R_2.cs" />
+    <Compile Include="Skill\S_Koakuma_R_P_0.cs" />
+    <Compile Include="Skill\S_Koakuma_R_P_1.cs" />
+    <Compile Include="Skill\S_Koakuma_R_P_2.cs" />
+    <Compile Include="Skill\S_Koakuma_TempSkill_0.cs" />
+    <Compile Include="SkillExtended\Ex_Koakuma_GhostBook.cs" />
+    <Compile Include="SkillExtended\SE_Koakuma_0.cs" />
+    <Compile Include="SkillExtended\SE_Koakuma_1.cs" />
+    <Compile Include="SkillExtended\SE_Koakuma_Boss_0.cs" />
+    <Compile Include="SkillExtended\SE_Koakuma_Boss_1.cs" />
+    <Compile Include="SkillExtended\SE_Koakuma_Except.cs" />
+    <Compile Include="SkillExtended\SE_Koakuma_Knight_P_Sword_2.cs" />
+    <Compile Include="SkillExtended\SE_Koakuma_P_5_2.cs" />
+    <Compile Include="SkillExtended\SE_Koakuma_R_1.cs" />
+  </ItemGroup>
+  <!-- Compile ItemGroup End-->
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

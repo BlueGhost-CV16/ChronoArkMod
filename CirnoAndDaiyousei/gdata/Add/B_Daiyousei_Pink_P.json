@@ -1,0 +1,15 @@
+{
+    "B_Daiyousei_Pink_P": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_Pink_P",
+        "BuffTag": "null",
+        "Name": "无名的妖精禁卫",
+        "Icon": "B_Daiyousei_Pink_P\\B_Daiyousei_Pink_P_Icon.png",
+        "Description": "受到攻击后，给予攻击者仅持续1回合的[浓雾笼罩]减益。",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

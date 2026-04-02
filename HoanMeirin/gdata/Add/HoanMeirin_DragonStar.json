@@ -1,0 +1,10 @@
+{
+    "HoanMeirin_DragonStar": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Unique",
+        "name": "<color=#F8F8FF>龙星</color>",
+        "Description": "造成暴击伤害后，使自身下一个使用的治疗技能的治疗量增加50%。\n造成暴击治疗后，使自身下一个使用的攻击技能的伤害量增加50%。\n\n<color=#919191>-神秘的银质五角星，仿佛蕴含着龙的力量。</color>",
+        "image": "Item\\HoanMeirin_DragonStar_image.png",
+        "Equip_Script": "HoanMeirin.HoanMeirin_DragonStar"
+    }
+}

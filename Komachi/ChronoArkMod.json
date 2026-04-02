@@ -1,0 +1,19 @@
+{
+    "id": "Komachi",
+    "Uploader": "BlueGhost",
+    "Visibility": "FriendsOnly",
+    "Title": "【CN】小野塚小町 ~ 东方花映塚",
+    "Author": "BlueGhost",
+    "Version": "1.0.3",
+    "Description": "小野塚小町，来自系列作品《东方project》。小町是担任三途河的摆渡人一职的死神。\n她性格阳光，好像江户子般爽朗大方，但也略显轻浮，喜欢与别人聊天打趣，说点笑话。尽管说话语气中透露着强烈的压迫感，但和她在一起会很开心。",
+    "Cover": "KomachiCover.png",
+    "TagList": [
+        "Characters"
+    ],
+    "Dependencies": [
+        "BasicMethods"
+    ],
+    "OnlyUploadFiles": true,
+    "ChangeNote": "1.0.3\n修复了小町被动不正常生效的问题，更改了小町皮肤的篝火立绘的位置。",
+    "WorkShopId": "3487339593"
+}

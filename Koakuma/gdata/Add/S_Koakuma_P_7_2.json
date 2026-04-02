@@ -1,0 +1,34 @@
+{
+    "S_Koakuma_P_7_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": false,
+        "Target": "self",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "「萤石的怠惰现象」",
+        "Description": "",
+        "SkillExtended": [
+            "Koakuma.Skill_Extended_SelectBook"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Effect_Self": "SE_S_S_Koakuma_P_7_1",
+        "Image_0": "S_Koakuma_P_7_2\\S_Koakuma_P_7_2_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png"
+    }
+}

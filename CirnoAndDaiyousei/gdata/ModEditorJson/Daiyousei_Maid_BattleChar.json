@@ -1,0 +1,23 @@
+{
+    "myKey": "Daiyousei_Maid",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Daiyousei_Maid\\Daiyousei_MaidBattleChar.png",
+        "offsetMax": {
+            "x": 505.147644,
+            "y": 363.7055
+        },
+        "offsetMin": {
+            "x": -566.6468,
+            "y": -1198.97107
+        },
+        "pivot": {
+            "x": 0.5286898,
+            "y": 0.76725477
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "B_Kaguya_LucyD_2_Bad": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Mokou.B_Kaguya_LucyD_2_Bad",
+        "BuffTag": "null",
+        "Name": "难题未完成",
+        "Description": "下个回合开始时，随机丢弃1个技能，法力值减少1点。",
+        "Icon": "Assets/Images/Buff/Kaguya/Bad_Icon.png",
+        "Debuff": true,
+        "TagPer": 0
+    }
+}

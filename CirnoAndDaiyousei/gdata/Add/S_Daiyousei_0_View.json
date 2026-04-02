@@ -1,0 +1,36 @@
+{
+    "S_Daiyousei_0_View": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Rare": false,
+        "Target": "ally",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "治愈「温婉的妖精之心」",
+        "Description": "<color=#6A5ACD>再起</color>：本回合内，触发了至少3次“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”。",
+        "UseAp": 1,
+        "Effect_Target": "SE_T_S_Daiyousei_0",
+        "Image_0": "S_Daiyousei_0\\S_Daiyousei_0_Image_0.png",
+        "Image_1": "S_Daiyousei_0\\S_Daiyousei_0_Image_1.png",
+        "Image_2": "S_Daiyousei_0\\S_Daiyousei_0_Image_2.png",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Daiyousei_0"
+        ],
+        "PlusKeyWords": [
+            "Redraw_End"
+        ]
+    }
+}

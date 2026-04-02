@@ -1,0 +1,12 @@
+{
+    "Cirno_Explorer_Passive": {
+        "_gdeType_Moded": "Bool",
+        "aModed": true,
+        "_gdeIsList_Sprites": 1,
+        "_gdeType_Sprites": "Sprite",
+        "Sprites": [
+            "Cirno_Explorer/Cirno_ExplorerPassiveIcon.png"
+        ],
+        "_gdeSchema": "ImageDatas"
+    }
+}

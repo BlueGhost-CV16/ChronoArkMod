@@ -1,0 +1,39 @@
+{
+    "S_HoanMeirin_10": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/SnowGiant_1",
+        "Target": "enemy",
+        "NotCount": false,
+        "NoDrop": false,
+        "Name": "气符「星脉弹」",
+        "Description": "该技能只能在<color=#D1EEEE>沉睡</color>状态下使用。\n如果暴击，额外施加一层[震星]。\n倒计时期间敌人行动倒计时变为0时，向其施放气符「星脉弹」。\n<color=#EE3B3B>蓄势</color>：升级为星气「星脉地转弹」。",
+        "UseAp": 3,
+        "Effect_Target": "SE_T_S_HoanMeirin_10",
+        "NoBasicSkill": true,
+        "IgnoreTaunt": true,
+        "PlusKeyWords": [
+            "Charged"
+        ],
+        "PlusSkillView": "S_HoanMeirin_Ex_10",
+        "Image_0": "S_HoanMeirin_10\\S_HoanMeirin_10_Image_0.png",
+        "Image_1": "S_HoanMeirin_10\\S_HoanMeirin_10_Image_1.png",
+        "Image_2": "S_HoanMeirin_10\\S_HoanMeirin_10_Image_2.png",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_10"
+        ],
+        "User": "HoanMeirin",
+        "Fatal": true,
+        "Counting": 3,
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "Basic": false,
+        "Track": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

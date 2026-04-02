@@ -1,0 +1,28 @@
+{
+    "myKey": "Enemy_Koakuma_PatchouliGhost",
+    "myField": "BattleObject",
+    "myValues": {
+        "path": "Enemy_Koakuma_PatchouliGhost\\Enemy_Koakuma_PatchouliGhostMainImage.png",
+        "Animation": "None",
+        "Pivot": {
+            "x": 0.518763661,
+            "y": 0.03348705
+        },
+        "Head": {
+            "x": 0.558938265,
+            "y": 0.83857435
+        },
+        "Center": {
+            "x": 0.566997766,
+            "y": 0.60180676
+        },
+        "UI": {
+            "x": 0.5777011,
+            "y": 0.220526427
+        }
+    },
+    "MyChangeType": "EnemyBattleObject",
+    "myKeys": [
+        
+    ]
+}

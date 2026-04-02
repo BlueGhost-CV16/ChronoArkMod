@@ -1,0 +1,15 @@
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\bin\Debug\System.Core.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\obj\Debug\AkiSister.csproj.AssemblyReference.cache
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\obj\Debug\AkiSister.csproj.CoreCompileInputs.cache
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\obj\Debug\AkiSister.csproj.Up2Date
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\bin\Debug\0Harmony.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\bin\Debug\Mono.Cecil.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\bin\Debug\Mono.Cecil.Mdb.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\bin\Debug\Mono.Cecil.Pdb.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\bin\Debug\Mono.Cecil.Rocks.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\bin\Debug\MonoMod.RuntimeDetour.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\bin\Debug\MonoMod.Utils.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\bin\Debug\AkiSister2025119171647.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\bin\Debug\AkiSister2025119171647.pdb
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\obj\Debug\AkiSister2025119171647.dll
+E:\SteamLibrary\steamapps\common\Chrono Ark\Mod\Mod Projects\AkiSister\obj\Debug\AkiSister2025119171647.pdb

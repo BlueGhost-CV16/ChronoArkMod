@@ -1,0 +1,41 @@
+{
+    "S_AkiMinoriko_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "ally",
+        "NotCount": false,
+        "Name": "秋符「秋水的离声」",
+        "Description": "消耗目标2层<color=#FFA500>[香气]</color>并解除目标的1个随机减益，重复解除直至<color=#FFA500>[香气]</color>层数不足。",
+        "UseAp": 1,
+        "User": "AkiMinoriko",
+        "Effect_Target": "SE_T_S_AkiMinoriko_3",
+        "SKillExtendedItem": [
+            "SE_AkiMinoriko_P"
+        ],
+        "PlusSkillView": "S_AkiMinoriko_P",
+        "SkillExtended": [
+            "AkiSister.S_AkiMinoriko_3"
+        ],
+        "Image_0": "S_AkiMinoriko_3\\S_AkiMinoriko_3_Image_0.png",
+        "Image_1": "S_AkiMinoriko_3\\S_AkiMinoriko_3_Image_1.png",
+        "Image_2": "S_AkiMinoriko_3\\S_AkiMinoriko_3_Image_2.png",
+        "PlusKeyWords": [
+            "EX_AkiMinoriko_Potatoes"
+        ],
+        "Basic": false,
+        "EnemyPreview": false,
+        "IgnoreTaunt": false,
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Track": false,
+        "Fatal": false,
+        "UnknownTarget": false
+    }
+}

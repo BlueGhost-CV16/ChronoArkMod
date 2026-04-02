@@ -1,0 +1,14 @@
+{
+    "B_Cirno_Explorer_1": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_Explorer_1",
+        "BuffTag": "CrowdControl",
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_2Newicons/Control_p",
+        "Debuff": true,
+        "TagPer": 200,
+        "LifeTime": 4,
+        "MaxStack": 3,
+        "Name": "探测！",
+        "Description": "无法攻击&target以外的目标。\n攻击目标时减少1层。"
+    }
+}

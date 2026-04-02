@@ -1,0 +1,41 @@
+{
+    "Koakuma_Boss": {
+        "_gdeSchema": "Enemy",
+        "hit": 107,
+        "name": "小恶魔剑士",
+        "Boss": true,
+        "NotCursed": true,
+        "Passives": [
+            "B_Koakuma_Boss_0",
+            "B_Koakuma_Boss_P",
+            "B_Koakuma_Boss_Speak"
+        ],
+        "AI": "Koakuma.Koakuma_Boss",
+        "atk": 17,
+        "maxhp": 777,
+        "reg": 14,
+        "cri": 3,
+        "dodge": 9,
+        "RES_CC": 21,
+        "RES_DEBUFF": 21,
+        "RES_DOT": 21,
+        "spd": 2,
+        "PlusActCount": [
+            2
+        ],
+        "Skills": [
+            "S_Koakuma_Boss_1",
+            "S_Koakuma_Boss_3",
+            "S_Koakuma_Boss_5",
+            "S_Koakuma_Boss_7",
+            "S_Koakuma_Boss_9",
+            "S_Koakuma_Boss_2",
+            "S_Koakuma_Boss_4",
+            "S_Koakuma_Boss_6",
+            "S_Koakuma_Boss_8",
+            "S_Koakuma_Boss_10",
+            "S_Koakuma_Boss_11",
+            "S_Koakuma_Boss_12"
+        ]
+    }
+}

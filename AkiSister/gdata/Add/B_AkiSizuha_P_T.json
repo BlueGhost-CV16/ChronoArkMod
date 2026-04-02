@@ -1,0 +1,19 @@
+{
+    "B_AkiSizuha_P_T": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "AkiSister.B_AkiSizuha_P_T",
+        "BuffTag": "DOT",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "凋零",
+        "MaxStack": 6,
+        "LifeTime": 4,
+        "Tick": "SE_Tick_B_AkiSizuha_P_T",
+        "Icon": "B_AkiSizuha_P_T\\B_AkiSizuha_P_T_Icon.png",
+        "Debuff": true,
+        "TagPer": 100
+    }
+}

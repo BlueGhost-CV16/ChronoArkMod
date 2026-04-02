@@ -1,0 +1,22 @@
+{
+    "S_Daiyousei_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "otherally",
+        "NotCount": true,
+        "HealSkill": false,
+        "Name": "无名「无名之叶的生长」",
+        "Image_0": "S_Daiyousei_3\\S_Daiyousei_3_Image_0.png",
+        "Image_1": "S_Daiyousei_3\\S_Daiyousei_3_Image_1.png",
+        "Image_2": "S_Daiyousei_3\\S_Daiyousei_3_Image_2.png",
+        "Effect_Target": "SE_T_S_Daiyousei_3",
+        "Description": "随机展示弃牌库中的目标的X个技能（不包括露西技能和稀有技能），可以从中选择1个技能，将其置于牌库底（X为拥有“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”的友军数量）。\n使目标以外的友军获得1层“<sprite name=\"CirnoAndDaiyousei_B_Daiyousei_P\"><color=#00FF7F>大酱的照料</color>”。\n现在的X值为：&a",
+        "UseAp": 1,
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Daiyousei_3"
+        ],
+        "User": "Daiyousei",
+        "NoBasicSkill": false
+    }
+}

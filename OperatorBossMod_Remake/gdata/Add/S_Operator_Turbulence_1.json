@@ -1,0 +1,11 @@
+{
+    "S_Operator_Turbulence_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "Name": "殊死搏斗",
+        "Description": "给予所有角色、怪物攻击力提升20%的增益。\n提高清算病毒时造成的伤害。",
+        "Image_0": "S_Operator_Turbulence_1/S_Operator_Turbulence_1_Image_0.png"
+    }
+}

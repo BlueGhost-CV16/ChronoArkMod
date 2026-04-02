@@ -1,0 +1,22 @@
+{
+    "S_Komachi_7": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Charon/ShadowPriest_9_0",
+        "Target": "otherally",
+        "IgnoreTaunt": false,
+        "Name": "死价「Price of Life」",
+        "UseAp": 0,
+        "Description": "造成等于目标当前生命值的痛苦伤害，并获得造成伤害量10倍的金币。",
+        "User": "Komachi",
+        "NotCount": true,
+        "Effect_Self": "SE_S_S_Komachi_7",
+        "SkillExtended": [
+            "Komachi.S_Komachi_7"
+        ],
+        "NoDrop": false,
+        "Image_0": "S_Komachi_7\\S_Komachi_7_Image_0.png",
+        "Image_1": "S_Komachi_7\\S_Komachi_7_Image_1.png",
+        "Image_2": "S_Komachi_7\\S_Komachi_7_Image_2.png"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "B_Koakuma_Boss_0_Lucy": {
+        "_gdeSchema": "Buff",
+        "Hide": true,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "Koakuma.B_Koakuma_Boss_0_Lucy",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Description": "",
+        "Name": "另一个世界的魔盒"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "AkiMinoriko_Potatoes": {
+        "_gdeSchema": "Item_Passive",
+        "name": "飘香的番薯",
+        "image": "Item\\AkiMinoriko_Potatoes_image.png",
+        "Description": "每回合第一次交换技能时，根据其的拥有者，将一张拥有者相同的<color=#D1EEEE>「收实者的梨樱草」</color>置入手中。",
+        "passive_script": "AkiSister.AkiMinoriko_Potatoes"
+    }
+}

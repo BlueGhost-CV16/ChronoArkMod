@@ -1,0 +1,23 @@
+{
+    "myKey": "Koakuma_Knight",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "Koakuma_Knight\\Koakuma_KnightFaceSmallChar.png",
+        "offsetMax": {
+            "x": 383.124176,
+            "y": 116.547333
+        },
+        "offsetMin": {
+            "x": -329.116364,
+            "y": -833.1067
+        },
+        "pivot": {
+            "x": 0.459232956,
+            "y": 0.871387839
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

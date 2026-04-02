@@ -1,0 +1,13 @@
+{
+    "B_Youmu_Roukanken_T": {
+        "_gdeSchema": "Buff",
+        "Hide": true,
+        "ClassName": "Youmu.B_Youmu_Roukanken_T",
+        "BuffTag": "null",
+        "Name": "楼观剑",
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_Roukanken_T_Icon.png",
+        "MaxStack": 8,
+        "Debuff": true,
+        "TagPer": 0
+    }
+}

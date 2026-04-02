@@ -1,0 +1,32 @@
+{
+    "HoanMeirin_Image0": {
+        "_gdeType_Moded": "Bool",
+        "aModed": true,
+        "_gdeIsList_Sprites": 1,
+        "_gdeType_Sprites": "Sprite",
+        "Sprites": [
+            "Assets/Meirin/HoanMeirin_sleep.png"
+        ],
+        "_gdeSchema": "ImageDatas"
+    },
+    "HoanMeirin_Image1": {
+        "_gdeType_Moded": "Bool",
+        "aModed": true,
+        "_gdeIsList_Sprites": 1,
+        "_gdeType_Sprites": "Sprite",
+        "Sprites": [
+            "Assets/Meirin/HoanMeirin_normal.png"
+        ],
+        "_gdeSchema": "ImageDatas"
+    },
+    "HoanMeirin_Image2": {
+        "_gdeType_Moded": "Bool",
+        "aModed": true,
+        "_gdeIsList_Sprites": 1,
+        "_gdeType_Sprites": "Sprite",
+        "Sprites": [
+            "Assets/Meirin/HoanMeirin_swin.png"
+        ],
+        "_gdeSchema": "ImageDatas"
+    }
+}

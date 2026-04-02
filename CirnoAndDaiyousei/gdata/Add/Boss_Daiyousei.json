@@ -1,0 +1,28 @@
+{
+    "Boss_Daiyousei": {
+        "_gdeSchema": "Enemy",
+        "hit": 100,
+        "name": "大妖精",
+        "Skills": [
+            "S_Daiyousei_Boss_0",
+            "S_Daiyousei_Boss_1"
+        ],
+        "reg": 16,
+        "atk": 13,
+        "RES_CC": 40,
+        "RES_DEBUFF": 40,
+        "RES_DOT": 40,
+        "dodge": 12,
+        "spd": -2,
+        "maxhp": 45,
+        "CollactionSprite_Cover": "Boss_Daiyousei\\Boss_DaiyouseiCollactionSprite_Cover.png",
+        "SubName": "大妖精",
+        "EnemyStory": "偶然路过的无名杂鱼。\n大妖精三人组中的老三（？），拥有温婉的妖精之心。",
+        "Boss": false,
+        "NotCursed": true,
+        "Passives": [
+            "B_Daiyousei_Boss_P"
+        ],
+        "CollactionEnemy": 1
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "Charged": {
+        "_gdeSchema": "SkillKeyword",
+        "Name": "<color=#EE3B3B>蓄势</color>",
+        "Desc": "按下回合结束时，若该技能位于手中，并且本回合内，自身未使用过攻击技能，则会激活后续的强化（无特殊说明，同一张卡的<color=#EE3B3B>蓄势</color>不会重复触发）。"
+    }
+}

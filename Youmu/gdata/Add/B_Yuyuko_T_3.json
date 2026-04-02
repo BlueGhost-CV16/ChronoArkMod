@@ -1,0 +1,14 @@
+{
+    "B_Yuyuko_T_3": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Yuyuko_T_3",
+        "BuffTag": "null",
+        "Name": "无寿之梦-伤害统计",
+        "Description": "",
+        "Icon": "Assets/Images/Buff/Yuyuko/B_Yuyuko_T_3_Icon.png",
+        "Hide": true,
+        "LifeTime": 3,
+        "Debuff": false,
+        "TagPer": 0
+    }
+}

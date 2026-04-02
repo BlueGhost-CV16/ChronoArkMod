@@ -1,0 +1,40 @@
+{
+    "P_Operator_Pillar_main": {
+        "Name": "机械共生体",
+        "ClassName": "OperatorBossMod_Remake.P_Operator_Pillar_main",
+        "Icon": "Assets/Operator_BossMod-ModtheArk/P_Operator_Pillar_main.png",
+        "Description": "当其他支撑柱存在时无敌。\n支撑柱被施加干扰减益后，同时向操纵者施加该减益。",
+        "EnemyBuffEffect": "BuffEffect/Enemy/KingBarriar",
+        "_gdeSchema": "Buff"
+    },
+    "P_Operator_Pillar_0": {
+        "Name": "机械共生体",
+        "ClassName": "OperatorBossMod_Remake.P_Operator_Pillar_0",
+        "Icon": "Assets/Operator_BossMod-ModtheArk/P_Operator_Pillar.png",
+        "Description": "死亡后会返回操纵者主体。\n回合结束时受到痛苦伤害，伤害量等于自身持有的减益的每回合伤害量。",
+        "_gdeSchema": "Buff"
+    },
+    "P_Operator_Pillar_1": {
+        "Name": "机械共生体",
+        "ClassName": "OperatorBossMod_Remake.P_Operator_Pillar_1",
+        "Icon": "Assets/Operator_BossMod-ModtheArk/P_Operator_Pillar.png",
+        "Description": "右前支撑柱存在时无敌且无法被选为技能目标，死亡后会返回操纵者主体。\n回合结束时受到痛苦伤害，伤害量等于自身持有的减益的每回合伤害量。",
+        "_gdeSchema": "Buff"
+    },
+    "P_Operator_Pillar_2": {
+        "Name": "机械共生体",
+        "ClassName": "OperatorBossMod_Remake.P_Operator_Pillar_2",
+        "Icon": "Assets/Operator_BossMod-ModtheArk/P_Operator_Pillar.png",
+        "Description": "左前支撑柱存在时无敌且无法被选为技能目标，死亡后会返回操纵者主体。\n回合结束时受到痛苦伤害，伤害量等于自身持有的减益的每回合伤害量。",
+        "_gdeSchema": "Buff"
+    },
+    "P_Operator_Pillar_3": {
+        "Name": "机械共生体",
+        "ClassName": "OperatorBossMod_Remake.P_Operator_Pillar_3",
+        "Icon": "Assets/Operator_BossMod-ModtheArk/P_Operator_Pillar.png",
+        "Description": "左后支撑柱存在时无敌且无法被选为技能目标，死亡后会返回操纵者主体。\n回合结束时受到痛苦伤害，伤害量等于自身持有的减益的每回合伤害量。",
+        "_gdeSchema": "Buff",
+        "Cantdisable": false,
+        "BuffTag": "null"
+    }
+}

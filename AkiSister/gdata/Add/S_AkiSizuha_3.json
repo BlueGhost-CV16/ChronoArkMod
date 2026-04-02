@@ -1,0 +1,41 @@
+{
+    "S_AkiSizuha_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/littleMaid_1",
+        "Target": "enemy",
+        "NotCount": false,
+        "NoBasicSkill": false,
+        "Description": "释放时，向1名其它友军施加1层<color=#FF3030>[秋意]</color>。\n每次释放后，消耗2层<color=#FF3030>[秋意]</color>重复释放1次，直至无法重复释放。",
+        "Name": "秋符「秋风的骑袭」",
+        "User": "AkiSizuha",
+        "UseAp": 1,
+        "Effect_Target": "SE_T_S_AkiSizuha_3",
+        "SKillExtendedItem": [
+            "SE_AkiSizuha_P"
+        ],
+        "SkillExtended": [
+            "AkiSister.S_AkiSizuha_3"
+        ],
+        "Image_0": "S_AkiSizuha_3\\S_AkiSizuha_3_Image_0.png",
+        "Image_1": "S_AkiSizuha_3\\S_AkiSizuha_3_Image_1.png",
+        "Image_2": "S_AkiSizuha_3\\S_AkiSizuha_3_Image_2.png",
+        "PlusKeyWords": [
+            "EX_AkiSizuha_Leaves"
+        ],
+        "Except": false,
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Effect_Self": "null"
+    }
+}

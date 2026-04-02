@@ -1,0 +1,39 @@
+{
+    "S_AkiSizuha_Boss_P": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": false,
+        "Target": "ally",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>",
+        "Description": "抽取1个技能。\r\n该技能因为交换而丢弃时，抽取1个技能。\r\n\r\n回合结束时，如果该技能在手中，向随机友方施加1层<color=#42417B>[凋零]</color>（优先选择<color=#42417B>[凋零]</color>层数未满的友军）。",
+        "UseAp": 1,
+        "Image_0": "S_AkiSizuha_P\\S_AkiSizuha_P_Image_0.png",
+        "Image_1": "S_AkiSizuha_P\\S_AkiSizuha_P_Image_1.png",
+        "Image_2": "S_AkiSizuha_P\\S_AkiSizuha_P_Image_2.png",
+        "PlusKeyWords": [
+            "EX_AkiSizuha_Leaves"
+        ],
+        "SKillExtendedItem": [
+            "SE_AkiSizuha_P"
+        ],
+        "Effect_Target": "SE_T_S_AkiSizuha_Boss_P",
+        "SkillExtended": [
+            "AkiSister.S_AkiSizuha_Boss_P"
+        ]
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "SkillEn_AkiSizuha_1": {
+        "_gdeSchema": "SkillExtended",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "Name": "「红叶共鸣」：根据目标持续时间最长的痛苦减益（持续时间无限视为6回合），对目标造成该减益每回合伤害量乘以剩余回合数（超过6回合时视为6回合）的额外伤害。",
+        "Drop": true,
+        "EnforceString": "1费及以上单体攻击技能",
+        "NeedCharacter": "AkiSizuha",
+        "ClassName": "AkiSister.SkillEn_AkiSizuha_1"
+    }
+}

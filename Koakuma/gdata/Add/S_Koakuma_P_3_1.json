@@ -1,0 +1,34 @@
+{
+    "S_Koakuma_P_3_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Target": "ally",
+        "NotCount": true,
+        "NoDrop": false,
+        "Except": true,
+        "Name": "「紫水晶的怪异传说」",
+        "Description": "可以选择无法战斗的友军。\n选择存活的友军时，展示其的所有专属技能，选择其中1个加入手中，附带放逐。\n选择无法战斗的友军时，解除其的无法战斗状态并恢复所有生命值，给予其幽灵虚弱减益。\n\n<color=#919191>想要填补欠缺的东西，却什么都没有填补。\n然而时间慢慢逝去，日常在继续。\n\n在灰色的故事中自称彼方色，\n然后幻想图书馆慢慢添加新的色彩。</color>",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "IgnoreTaunt": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_P_3_1"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Effect_Target": "SE_T_S_Koakuma_P_3_1",
+        "Image_0": "S_Koakuma_P_3_1\\S_Koakuma_P_3_1_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png"
+    }
+}

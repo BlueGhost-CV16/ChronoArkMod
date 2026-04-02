@@ -1,0 +1,34 @@
+{
+    "S_Koakuma_Boss_P": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": false,
+        "Target": "self",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "「谜之魔法书」",
+        "Description": "恢复1点法力值（不会超过最大法力值上限），在自身最后1个行动后，追加释放倒计时2的随机魔法书行动。",
+        "UseAp": 1,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Boss_P"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Image_0": "S_Koakuma_P\\S_Koakuma_P_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png"
+    }
+}

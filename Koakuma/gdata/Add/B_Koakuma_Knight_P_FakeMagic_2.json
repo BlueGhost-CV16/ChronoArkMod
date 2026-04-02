@@ -1,0 +1,11 @@
+{
+    "B_Koakuma_Knight_P_FakeMagic_2": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Koakuma.B_Koakuma_Knight_P_FakeMagic_2",
+        "BuffTag": "null",
+        "Name": "笛声悠悠",
+        "Description": "解除时，可以从放逐牌库中选择1个自己的技能加入弃牌库中。",
+        "LifeTime": 1,
+        "Icon": "B_Koakuma_Knight_P_FakeMagic_2\\B_Koakuma_Knight_P_FakeMagic_2_Icon.png"
+    }
+}

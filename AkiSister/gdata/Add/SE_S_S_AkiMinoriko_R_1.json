@@ -1,0 +1,11 @@
+{
+    "SE_S_S_AkiMinoriko_R_1": {
+        "_gdeSchema": "SkillEffect",
+        "Buffs": [
+            "B_AkiMinoriko_R_1_S"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

@@ -1,0 +1,117 @@
+{
+    "Komachi": {
+        "_gdeSchema": "Character",
+        "Role": "Role_DPS",
+        "PassiveClassName": "Komachi.P_Komachi",
+        "PassiveUnlockLV1": false,
+        "name": "小野塚小町",
+        "Gender": 1,
+        "SelectInfo": "小野塚小町是担任三途河的摆渡人一职的死神。与她一起负责三途河引渡工作的死神还有很多，不过多数时候她专门负责引渡幻想乡中人类的灵魂。因此她的身影经常在幻想乡中出现。\n小町脚着一双厚底木屐，手持一把极其巨大的镰刀，威严感十足。依然存活于世的生物尚且会被她的气势所压倒，失去肉体、变成存在稀薄的幽灵后更不必多说。\n\n小町是玩弄<color=#FF1493>距离</color>的灵活输出手。\n通过怨灵的帮助，小町可以更好地调整自己的距离；而通过在不同的<color=#FF1493>距离</color>释放合理的技能，小町可以爆发出高额的伤害。",
+        "face": "Komachi\\KomachiBattleFace.png",
+        "PassiveName": "三途河的引航人",
+        "PassiveDes": "操纵距离程度的能力——根据手中的技能数赋予自身<color=#FF1493>距离</color>。\r\n自身的技能在特定的<color=#FF1493>距离</color>使用时，会产生更加强大的效果。\r\n\r\n滥用职权的死神——使用技能命中敌人后，如果是本回合第1次命中，向其施加1种随机怨灵减益。\r",
+        "PassiveIcon": "Komachi\\KomachiPassiveIcon.png",
+        "CollectionSprite_Cover": "Komachi\\KomachiCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "Komachi\\KomachiCollectionSprite_SkillFace.png",
+        "StatView_Difficult": 2,
+        "StatView_Atk": 3,
+        "StatView_Debuff": 2,
+        "ATK": {
+            "x": 14,
+            "y": 26
+        },
+        "MAXHP": {
+            "x": 23,
+            "y": 42
+        },
+        "REG": {
+            "x": 7,
+            "y": 12
+        },
+        "CRI": {
+            "x": 0,
+            "y": 10
+        },
+        "HIT": {
+            "x": 100,
+            "y": 119
+        },
+        "DODGE": {
+            "x": 0,
+            "y": 10
+        },
+        "HIT_DEBUFF": {
+            "x": 10,
+            "y": 50
+        },
+        "HIT_CC": {
+            "x": 0,
+            "y": 40
+        },
+        "HIT_DOT": {
+            "x": -10,
+            "y": 30
+        },
+        "RES_DEBUFF": {
+            "x": 10,
+            "y": 50
+        },
+        "RES_CC": {
+            "x": 0,
+            "y": 40
+        },
+        "RES_DOT": {
+            "x": -10,
+            "y": 30
+        },
+        "SkinName": "小野塚小町",
+        "SkinDesc": "小野塚小町的日常穿着。蓝色的和风连衣裙，并不能体现出死神的威严。\n在三途川的船上，今天小町也在绝赞摸鱼中。",
+        "CampSD": [
+            "Komachi\\KomachiCampSD0.png",
+            "Komachi\\KomachiCampSD1.png",
+            "Komachi\\KomachiCampSD2.png",
+            "Komachi\\KomachiCampSD3.png"
+        ],
+        "CampSelectWord": "是的，咱就是爱哭的孩子见到也会闭嘴的死神啦~",
+        "Text_Field_Idle": [
+            "寂静又黑暗，很像三途河的感觉呢。有点无聊啊……"
+        ],
+        "Text_Battle_Start": [
+            "太阳不错，好想睡一觉啊……稍偷一点懒没关系吧……"
+        ],
+        "Text_Battle_ND": [
+            "你惹上了错误的人呢——"
+        ],
+        "Text_Battle_AllyND": [
+            "作为特别照顾咱会把你带去对岸的~"
+        ],
+        "Text_Battle_Idle": [
+            "啊~~~~好困啊……能不能早点结束工作呢……"
+        ],
+        "Text_Battle_Kill": [
+            "来吧，到欢乐的迎接寿命终结的时间了哦！"
+        ],
+        "Text_Battle_Cri": [
+            "破绽！"
+        ],
+        "Text_Battle_Healed": [
+            "啊啦，到时候我会少收你一点的~"
+        ],
+        "Text_Field_Potion_P": [
+            "喔、喔，闻到酒香的话，就没法再去工作了呢~"
+        ],
+        "Text_PharosLeader": [
+            "是的，咱就是爱哭的孩子见到也会闭嘴的死神啦！",
+            "啊哈哈，开玩笑啦，只是稍微来玩玩而已~",
+            "啊啊，如果你那么期待的话，那就没办法了！"
+        ],
+        "Text_Witch": [
+            "咱劝你为了自己好还是不要太小看死神了哦。",
+            "什么时候才有机会让咱为你驾一次船呢——"
+        ],
+        "Text_Field_GetItem": [
+            "看起来，不如我手上这把镰刀呢！"
+        ],
+        "Text_MasterTarget": "欲望将产生迷茫，迷茫会留下眷恋，我能做到忘记现世了吗……"
+    }
+}

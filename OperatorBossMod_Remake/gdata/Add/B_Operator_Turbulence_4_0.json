@@ -1,0 +1,15 @@
+{
+    "B_Operator_Turbulence_4_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "OperatorBossMod_Remake.B_Operator_Turbulence_4_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "防御力增加",
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7_buff (12)",
+        "Description": "受到的痛苦伤害减少20%。"
+    }
+}

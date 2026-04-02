@@ -1,0 +1,8 @@
+{
+    "SE_Koakuma_P_5_2": {
+        "_gdeSchema": "SkillExtended",
+        "AlwaysParticle": false,
+        "IsOnesInit": false,
+        "ClassName": "Koakuma.SE_Koakuma_P_5_2"
+    }
+}

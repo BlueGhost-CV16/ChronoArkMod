@@ -1,0 +1,18 @@
+{
+    "B_HoanMeirin_P": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "HoanMeirin.B_HoanMeirin_P",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_2Newicons/Control_2",
+        "Name": "<color=#D1EEEE>沉睡</color>",
+        "Description": "无法行动。\n受到伤害后解除。",
+        "LifeTime": 1,
+        "Debuff": false,
+        "TagPer": 0
+    }
+}

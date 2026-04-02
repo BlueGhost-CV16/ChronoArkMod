@@ -1,0 +1,10 @@
+{
+    "B_Yuyuko_S_10": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Yuyuko_S_10",
+        "BuffTag": "null",
+        "Icon": "Assets/Images/Buff/Yuyuko/B_Yuyuko_S_10_Icon.png",
+        "Name": "伤害统计",
+        "Hide": true
+    }
+}

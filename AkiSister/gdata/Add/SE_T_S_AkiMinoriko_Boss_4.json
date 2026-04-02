@@ -1,0 +1,13 @@
+{
+    "SE_T_S_AkiMinoriko_Boss_4": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 100,
+        "HEAL_Per": 44,
+        "Buffs": [
+            "B_AkiMinoriko_4_S"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

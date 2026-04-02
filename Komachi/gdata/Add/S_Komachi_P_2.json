@@ -1,0 +1,20 @@
+{
+    "S_Komachi_P_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Charon/ShadowPriest_9_0",
+        "Target": "enemy",
+        "NotCount": true,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "Name": "灵符「懒惰而生的浮游灵」",
+        "Description": "",
+        "Fatal": true,
+        "Effect_Target": "SE_T_S_Komachi_P_2",
+        "PlusSkillView": "S_Komachi_P_3",
+        "Image_0": "S_Komachi_P_2\\S_Komachi_P_2_Image_0.png",
+        "Image_1": "S_Komachi_P_2\\S_Komachi_P_2_Image_1.png",
+        "Image_2": "S_Komachi_P_2\\S_Komachi_P_2_Image_2.png"
+    }
+}

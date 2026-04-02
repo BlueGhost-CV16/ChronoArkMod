@@ -1,0 +1,23 @@
+{
+    "myKey": "Koakuma_Swim",
+    "myField": "FaceSmallChar",
+    "myValues": {
+        "path": "Koakuma_Swim\\Koakuma_SwimFaceSmallChar.png",
+        "offsetMax": {
+            "x": 178.062927,
+            "y": 119.73336
+        },
+        "offsetMin": {
+            "x": -175.366638,
+            "y": -402.5764
+        },
+        "pivot": {
+            "x": 0.490436018,
+            "y": 0.760059834
+        }
+    },
+    "MyChangeType": "FaceSmallChar",
+    "myKeys": [
+        
+    ]
+}

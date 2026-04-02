@@ -1,0 +1,34 @@
+{
+    "S_Koakuma_P_5_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Buff",
+        "Rare": false,
+        "Target": "ally",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": true,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "「芙蓉石的终焉轮回」",
+        "Description": "<color=#919191>仅当场上有友军死亡时才会出现。</color>",
+        "SkillExtended": [
+            "Koakuma.Skill_Extended_SelectBook"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Effect_Target": "SE_T_S_Koakuma_P_5_2",
+        "Image_0": "S_Koakuma_P_5_2\\S_Koakuma_P_5_2_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png"
+    }
+}

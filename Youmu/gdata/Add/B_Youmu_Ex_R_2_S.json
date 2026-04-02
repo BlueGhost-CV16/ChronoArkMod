@@ -1,0 +1,15 @@
+{
+    "B_Youmu_Ex_R_2_S": {
+        "_gdeSchema": "Buff",
+        "Hide": true,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Youmu.B_Youmu_Ex_R_2_S",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "空观剑「六根清净斩」",
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_Ex_R_2_S_Icon.png",
+        "LifeTime": 1
+    }
+}

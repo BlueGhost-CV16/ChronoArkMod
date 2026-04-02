@@ -1,0 +1,11 @@
+{
+    "S_Operator_Turbulence_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "Name": "时间膨胀",
+        "Description": "从3个临时遗物中选择1个获得，重复3次。\n将时间停滞减益变为使用3次等待机会后解除。",
+        "Image_0": "S_Operator_Turbulence_2/S_Operator_Turbulence_2_Image_0.png"
+    }
+}

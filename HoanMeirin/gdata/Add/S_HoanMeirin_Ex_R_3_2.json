@@ -1,0 +1,35 @@
+{
+    "S_HoanMeirin_Ex_R_3_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Public/hitorange",
+        "Rare": true,
+        "Target": "enemy",
+        "NoDrop": true,
+        "IgnoreTaunt": true,
+        "Fatal": true,
+        "Name": "炽击「大鹏坠击拳」-铁山靠",
+        "Description": "该技能的基础伤害值基于炽击「大鹏坠击拳」。\n倒计时期间不可行动并受到伤害变为0。\n释放后以倒计时1的形式释放炽击「大鹏坠击拳」-冲天炮。",
+        "UseAp": 2,
+        "NotCount": false,
+        "Disposable": false,
+        "Effect_Target": "SE_T_S_HoanMeirin_Ex_R_3_2",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_Ex_R_3_2"
+        ],
+        "PlusSkillView": "S_HoanMeirin_Ex_R_3_3",
+        "Image_0": "S_HoanMeirin_Ex_R_3_2\\S_HoanMeirin_Ex_R_3_2_Image_0.png",
+        "Image_1": "S_HoanMeirin_Ex_R_3_2\\S_HoanMeirin_Ex_R_3_2_Image_1.png",
+        "Image_2": "S_HoanMeirin_Ex_R_3_2\\S_HoanMeirin_Ex_R_3_2_Image_2.png",
+        "Counting": 1,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

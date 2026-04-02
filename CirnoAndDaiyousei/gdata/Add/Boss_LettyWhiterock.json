@@ -1,0 +1,42 @@
+{
+    "Boss_LettyWhiterock": {
+        "_gdeSchema": "Enemy",
+        "hit": 110,
+        "name": "蕾蒂·霍瓦特洛克",
+        "Boss": true,
+        "NotCursed": true,
+        "atk": 14,
+        "reg": 20,
+        "def": 12,
+        "dodge": 12,
+        "cri": 8,
+        "RES_CC": 44,
+        "RES_DEBUFF": 44,
+        "RES_DOT": 44,
+        "maxhp": 600,
+        "spd": 0,
+        "PlusActCount": [
+            1,
+            1
+        ],
+        "Passives": [
+            "B_LettyWhiterock_P",
+            "B_LettyWhiterock_P_0",
+            "B_LettyWhiterock_P_1",
+            "B_LettyWhiterock_Trace"
+        ],
+        "Skills": [
+            "S_LettyWhiterock_0",
+            "S_LettyWhiterock_1",
+            "S_LettyWhiterock_2",
+            "S_LettyWhiterock_3",
+            "S_LettyWhiterock_4",
+            "S_LettyWhiterock_5"
+        ],
+        "AI": "CirnoAndDaiyousei.Boss_LettyWhiterock",
+        "CollactionSprite_Cover": "Boss_LettyWhiterock\\Boss_LettyWhiterockCollactionSprite_Cover.png",
+        "CollactionEnemy": 3,
+        "SubName": "冬天的遗忘之物",
+        "EnemyStory": "在白色墓地见到的奇怪的人，是能将人冻结陷入战斗不能的可怕敌人。\n不知是由于她出现的缘故，还是和这个特殊的地方有关，她出现的时候总是伴随着十分强大的暴风雪。这种极端的寒冷会使得战意丧失吧。\n\n<color=#919191>和调查员战斗时，很明显她并没有使出全力。如果她真的使出全力，恐怕整片白色墓地都会为她咆哮吧……</color>"
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "B_Koakuma_P_11_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_P_11_1",
+        "BuffTag": "Debuff",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "LifeTime": 1,
+        "Name": "缟玛瑙的不在证明",
+        "Description": "每次该减益被解除时，对自身再次施加该减益，并使该减益的所有数值增大3%。",
+        "Icon": "B_Koakuma_P_11_1\\B_Koakuma_P_11_1_Icon.png",
+        "Debuff": true,
+        "TagPer": 150
+    }
+}

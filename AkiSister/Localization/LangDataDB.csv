@@ -1,0 +1,803 @@
+Key,Type,Desc,Korean,English,Japanese,Chinese,Chinese-TW [zh-tw]
+Buff/B_AkiMinoriko_4_S_Description,Text,,,,,,
+Buff/B_AkiMinoriko_4_S_Name,Text,,,Autumn Day,秋日,秋日,秋日
+Buff/B_AkiMinoriko_5_S_Description,Text,,,"When using a skill that will be discarded after X turns, &c receives &b (healing power &d) recovery from &a.",自身のXターン後に捨てられるを持つスキルを使用したとき、&cは&aから&b(治癒力の&d)の回復を受ける。,自身使用带有X回合后弃牌的技能时，&c受到&a的&b（&d治疗力）点治疗。,自身使用帶有X回合後棄牌的技能時，&c受到&a的&b（&d治療力）點治療。
+Buff/B_AkiMinoriko_5_S_Name,Text,,,Autumn Colors,秋色,秋色,秋色
+Buff/B_AkiMinoriko_6_S_Description,Text,,,,,,
+Buff/B_AkiMinoriko_6_S_Name,Text,,,Symbol of Harvest,収穫の象徴,丰收象征,豐收象徵
+Buff/B_AkiMinoriko_8_T_Description,Text,,,"The amount of damage received increases by a value equal to the duration of the debuff.
+Whenever you gain <color=#42417B>Drained</color> exceeding the stack limit, the duration of the debuff is extended by 1 turn.","ダメージを受けたとき、受けるダメージがデバフの持続時間に等しい値増加する。
+自身がスタックの上限を超える<color=#42417B>枯死</color>を得るたび、デバフの持続時間を1ターン延長する。","受到伤害量增加的幅度等同于该减益的持续时间。
+每当自身被施加超过层数上限的<color=#42417B>[枯萎]</color>时，使该减益的持续时间增加1回合。","受到傷害量增加的幅度等同於該減益的持續時間。
+每當自身被施加超過層數上限的<color=#42417B>[枯萎]</color>時，使該減益的持續時間增加1回合。"
+Buff/B_AkiMinoriko_8_T_Name,Text,,,Mold,カビ,霉变,黴變
+Buff/B_AkiMinoriko_Boss_P_Description,Text,,,"At the start of each turn, place 1 <color=#D1EEEE>「Sad Autumn·Harvester's Pear Blossom Grass」</color> at the bottom of the deck.
+<Hard>At the start of battle, place 1 <color=#D1EEEE>「Sad Autumn·Harvester's Pear Blossom Grass」</color> at the bottom of the deck.</Hard>
+At the start of each turn, add <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「Sweet Potato Mark」</color> (discarded after 2 turns) to the bottommost skill in hand. (If the target skill already has <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「Sweet Potato Mark」</color>, move up to the next skill).","毎ターン開始時、<color=#D1EEEE>「悲秋·収穫者と梨桜」</color>をデッキの一番下に1枚加える。
+<Hard>戦闘開始時、<color=#D1EEEE>「悲秋·収穫者と梨桜」</color>をデッキの一番下に1枚加える。</Hard>
+毎ターン開始時、手札の一番下にあるスキルに<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>(2ターン後に捨てられる)を与える。(既に<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つ場合、1つ上のスキルに与える)","每回合开始时，向牌库底置入1张<color=#D1EEEE>「悲秋·收实者的梨樱草」</color>。
+<Hard>战斗开始时，向牌库底置入1张<color=#D1EEEE>「悲秋·收实者的梨樱草」</color>。</Hard>
+每回合开始时，为手中最下面的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>（2回合后弃牌）。（若目标技能已附带<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>则向上顺延）","每回合開始時，向牌庫底置入1張<color=#D1EEEE>「悲秋·收實者的梨櫻草」</color>。
+<Hard>戰鬥開始時，向牌庫底置入1張<color=#D1EEEE>「悲秋·收實者的梨櫻草」</color>。</Hard>
+每回合開始時，為手中最下面的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>（2回合後棄牌）。（若目標技能已附帶<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>則向上順延）"
+Buff/B_AkiMinoriko_Boss_P_Name,Text,,,Symbol of Abundance and Plenty,豊かさと稔りの象徴,丰裕与收成的象征,豐裕與收成的象徵
+Buff/B_AkiMinoriko_P_0_S_Description,Text,,,"When drawing a skill next time, draw from the bottom of the deck and remove 1 layer of this buff.",次にスキルを引くとき、デッキの一番下から引く。その後これを除去する。,下次抽取技能时，优先从牌库底抽取并解除1层该增益。,下次抽取技能時，優先從牌庫底抽取並解除1層該增益。
+Buff/B_AkiMinoriko_P_0_S_Name,Text,,,Sweet Fragrance,懐かしい香り,甜香如故,甜香如故
+Buff/B_AkiMinoriko_P_S_Description,Text,,,"When receiving healing, reduce 1 stack.
+Whenever <color=#FFA500>Fragrance</color> stack decreases by 1, apply 1 stack of <color=#42417B>Drained</color> to a random enemy (prioritizing enemies with <color=#42417B>Drained</color> stacks not at maximum).","回復を受けたときに回復ゲージを持たない場合、ストックが1減少する。
+<color=#FFA500>香り</color>のストックが1減少するたび、ランダムな敵1体に<color=#42417B>枯死</color>を1ストック与える。(<color=#42417B>枯死</color>のストックが最大でない敵を優先する)","受到治疗时，如果自身不存在体力极限，减少1层。
+每当<color=#FFA500>[香气]</color>的叠加层数减少1层或被施加超过上限的<color=#FFA500>[香气]</color>时，向随机敌人施加1层<color=#42417B>[枯萎]</color>（优先选择<color=#42417B>[枯萎]</color>层数未满的敌人）。","受到治療時，如果自身不存在體力極限，減少1層。
+每當<color=#FFA500>[香氣]</color>的疊加層數減少1層時，向隨機敵人施加1層<color=#42417B>[枯萎]</color>（優先選擇<color=#42417B>[枯萎]</color>層數未滿的敵人）。"
+Buff/B_AkiMinoriko_P_S_Name,Text,,,Fragrance,香り,香气,香氣
+Buff/B_AkiMinoriko_P_T_Name,Text,,,Drained,枯死,枯萎,枯萎
+Buff/B_AkiMinoriko_R_1_S_Description,Text,,,"For each stack of <color=#FF3030>Fragrance</color> held by self, increase Received Healing increases by 8%.
+At the end of the turn, extend the duration of Autumn Day by 1 turn for allies with <color=#FFA500>Fragrance</color>.","自身が持つ<color=#FFA500>香り</color>のストック1ごとに、受ける回復量が8％増加する。
+ターン終了時，<color=#FFA500>香り</color>を持つ味方が持つ[秋日]の持続時間を1ターン延長する。","自身施加的<color=#FFA500>[香气]</color>每层将提供8%的受到治疗量提升。
+回合结束时，令拥有<color=#FFA500>[香气]</color>的所有友军，延长其拥有的[秋日]持续时间1回合。","自身施加的<color=#FFA500>[香氣]</color>每層將提供8%的受到治療量提升。
+回合結束時，令擁有<color=#FFA500>[香氣]</color>的所有友軍，延長其擁有的[秋日]持續時間1回合。"
+Buff/B_AkiMinoriko_R_1_S_Name,Text,,,Mellow Fragrance,芳醇な香り,香气渐醇,香氣漸醇
+Buff/B_AkiMinoriko_R_2_S_Description,Text,,,"During this battle, <color=#42417B>Drained</color> can be applied exceeding the stack limit.
+At the end of the turn, <color=#42417B>Drained</color> exceeding the limit will trigger with one-second damage, then remove <color=#42417B>Drained</color> exceeding the limit.","この戦闘中、<color=#42417B>枯死</color>をストックの上限を超えて与えることができるようになる。
+上限を超て与えた<color=#42417B>枯死</color>の命中率減少効果は2分の1になる。
+ターン終了時、上限を超えた<color=#42417B>枯死</color>は2分の1のダメージで発動し、その後上限を超えた<color=#42417B>枯死</color>を除去する。","本场战斗中，<color=#42417B>[枯萎]</color>的施加可以超过上限。
+超过层数上限的<color=#42417B>[枯萎]</color>降低的命中率变为二分之一。
+超过上限的<color=#42417B>[枯萎]</color>会在回合结束时以二分之一的伤害结算，随后移除超过上限的<color=#42417B>[枯萎]</color>。","本場戰鬥中，<color=#42417B>[枯萎]</color>的施加可以超過上限。
+超過層數上限的<color=#42417B>[枯萎]</color>降低的命中率變為二分之一。
+超過上限的<color=#42417B>[枯萎]</color>會在回合結束時以二分之一的傷害結算，隨後移除超過上限的<color=#42417B>[枯萎]</color>。"
+Buff/B_AkiMinoriko_R_2_S_Name,Text,,,Promise of the Wheat God,穀物神の約束,谷物神的允诺,穀物神的允諾
+Buff/B_AkiMinoriko_R_3_S_Description,Text,,,"Each turn, when drawing a skill without <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「Sweet Potato Mark」</color> for the first time, reduce its cost by 1 and add <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「Sweet Potato Mark」</color>.","毎ターン、初めて<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持たないスキルを引いたとき、そのコストを1減少して<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>紅葉マーク</color>を与える。","每回合中，第一次抽取不带有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>的技能时，使其费用消耗降低1点，并为其添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>。","每回合中，第一次抽取不帶有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>的技能時，使其費用消耗降低1點，並為其添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>。"
+Buff/B_AkiMinoriko_R_3_S_Name,Text,,,Golden Legend,黄金伝説,金色传说,金色傳說
+Buff/B_AkiSizuha_4_S_Name,Text,,,Autumn Moon,秋月,秋月,秋月
+Buff/B_AkiSizuha_5_T_Description,Text,,,"Hit rate decreases by a value equal to the duration of this debuff.
+Whenever <color=#42417B>Wither</color> exceeding the stack limit is applied, the duration of this debuff is extended by 1 turn.","命中率がこの持続時間に等しい値減少する。
+ストックの上限を超える<color=#42417B>枯れ</color>が与えられるたび、この持続時間は1ターン延長される。","命中率降低的幅度等同于该减益的持续时间。
+每当自身被施加超过层数上限的<color=#42417B>[凋零]</color>时，使该减益的持续时间增加1回合。","命中率降低的幅度等同於該減益的持續時間。
+每當自身被施加超過層數上限的<color=#42417B>[凋零]</color>時，使該減益的持續時間增加1回合。"
+Buff/B_AkiSizuha_5_T_Name,Text,,,Desolation,蕭瑟,萧瑟,蕭瑟
+Buff/B_AkiSizuha_6_S_Name,Text,,,Symbol of Red Leaves,紅葉の象徴,红叶象征,紅葉象徵
+Buff/B_AkiSizuha_Boss_2_T_Name,Text,,,,枯れ,凋零,凋零
+Buff/B_AkiSizuha_Boss_6_S_Name,Text,,,,「黄金伝説」,「金色传说」,「金色傳說」
+Buff/B_AkiSizuha_Boss_P_Description,Text,,,"At the start of each turn, place 1 <color=#D1EEEE>「Sad Autumn·Shepherd's Apricot Blossom」</color> at the top of the deck.
+<Hard>At the start of battle, place 1 <color=#D1EEEE>「Sad Autumn·Shepherd's Apricot Blossom」</color> at the top of the deck.</Hard>
+At the start of each turn, add <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「Red Leaf Mark」</color> (discarded after 2 turns) to the topmost skill in hand. (If the target skill already has <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「Red Leaf Mark」</color>, move down to the next skill).","毎ターン開始時、<color=#D1EEEE>「悲秋·羊飼いと杏の花」</color>をデッキの一番上に1枚加える。
+<Hard>戦闘開始時<color=#D1EEEE>「悲秋·牧羊飼いと杏の花」</color>デッキの一番上に1枚加える。</Hard>
+毎ターン開始時、手札の一番上にあるスキルに<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>(2ターン後に捨てられる)を与える。(既に<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>を持つ場合、1つ下のスキルに与える)","每回合开始时，向牌库顶置入1张<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>。
+<Hard>战斗开始时，向牌库顶置入1张<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>。</Hard>
+每回合开始时，为手中最上面的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>（2回合后弃牌）。（若目标技能已附带<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>则向下顺延）","每回合開始時，向牌庫頂置入1張<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>。
+<Hard>戰鬥開始時，向牌庫頂置入1張<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>。</Hard>
+每回合開始時，為手中最上面的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>（2回合後棄牌）。（若目標技能已附帶<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>則向下順延）"
+Buff/B_AkiSizuha_Boss_P_Name,Text,,,Symbol of Loneliness and Demise,寂しさと終焉の象徴,寂寞与终焉的象征,寂寞與終焉的象徵
+Buff/B_AkiSizuha_Boss_Speak_Name,Text,,,,ダイアログコントロール,对话控制,對話控制
+Buff/B_AkiSizuha_P_0_S_Description,Text,,,"At the end of the turn, move a number of cards equal to this stack count from the bottom of the discard pile to the bottom of the deck, then remove this buff.",ターン終了時、捨て札の一番下からこのストック数に等しい枚数をデッキの一番下に移す。その後これを除去する。,回合结束时，根据该增益的层数，将弃牌库底相应数量的技能洗入牌库底，随后解除该增益。,回合結束時，根據該增益的層數，將棄牌庫底相應數量的技能洗入牌庫底，隨後解除該增益。
+Buff/B_AkiSizuha_P_0_S_Name,Text,,,Falling to Earth,枯れ落ち土となる,零落成泥,零落成泥
+Buff/B_AkiSizuha_P_S_Description,Text,,,"When successfully dodging, reduce 1 stack.
+Whenever <color=#FF3030>Autumn Aura</color> stack decreases by 1, apply 1 stack of <color=#42417B>Wither</color> to a random enemy (prioritizing enemies with <color=#42417B>Wither</color> stacks not at maximum).","攻撃を回避したとき、ストックが1減少する。
+<color=#FF3030>秋気</color>のストックが1減少するたび、ランダムな敵1体に<color=#42417B>枯れ</color>を1ストック与える。(<color=#42417B>枯れ</color>のストックが最大でない敵を優先する)","成功闪避时减少1层。
+每当<color=#FF3030>[秋意]</color>的叠加层数减少1层或被施加超过上限的<color=#FF3030>[秋意]</color>时，向随机敌人施加1层<color=#42417B>[凋零]</color>（优先选择<color=#42417B>[凋零]</color>层数未满的敌人）。","成功閃避時減少1層。
+每當<color=#FF3030>[秋意]</color>的疊加層數減少1層時，向隨機敵人施加1層<color=#42417B>[凋零]</color>（優先選擇<color=#42417B>[凋零]</color>層數未滿的敵人）。"
+Buff/B_AkiSizuha_P_S_Name,Text,,,Autumn Aura,秋気,秋意,秋意
+Buff/B_AkiSizuha_P_T_Name,Text,,,Wither,枯れ,凋零,凋零
+Buff/B_AkiSizuha_R_1_S_Description,Text,,,"For each stack of <color=#FF3030>Autumn Aura</color> held by self, increase dodge rate by 8%.
+At the end of the turn, extend the duration of [Autumn Moon] by 1 turn for allies with <color=#FF3030>Autumn Aura</color>.","自身が持つ<color=#FF3030>秋気</color>のストック1ごとに、回避率が8%増加する。
+ターン終了時、<color=#FF3030>秋気</color>を持つ味方の[秋月]の持続時間を1ターン延長する。","自身施加的<color=#FF3030>[秋意]</color>每层将提供8%的闪避率。
+回合结束时，令拥有<color=#FF3030>[秋意]</color>的所有友军，延长其拥有的[秋月]持续时间1回合。","自身施加的<color=#FF3030>[秋意]</color>每層將提供6%的閃避率。
+回合結束時，令擁有<color=#FF3030>[秋意]</color>的所有友軍，延長其擁有的[秋月]持續時間1回合。"
+Buff/B_AkiSizuha_R_1_S_Name,Text,,,Deepening Autumn,秋が深まる,秋意渐浓,秋意漸濃
+Buff/B_AkiSizuha_R_2_S_Description,Text,,,"During this battle, <color=#42417B>Wither</color> can be applied exceeding the stack limit.
+At the end of the turn, <color=#42417B>Wither</color> exceeding the limit will trigger with one-second damage, then remove <color=#42417B>Wither</color> exceeding the limit.","この戦闘中、<color=#42417B>枯れ</color>をストックの上限を超えて与えることができるようになる。
+上限を超て与えた<color=#42417B>枯れ</color>の苦痛レジスト減少効果は2分の1になる。
+ターン終了時、上限を超えた<color=#42417B>枯れ</color>は2分の1のダメージで発動し、その後上限を超えた<color=#42417B>枯れ</color>を除去する。","本场战斗中，<color=#42417B>[凋零]</color>的施加可以超过上限。
+超过层数上限的<color=#42417B>[凋零]</color>降低的痛苦抗性变为二分之一。
+超过上限的<color=#42417B>[凋零]</color>会在回合结束时以二分之一的伤害结算，随后移除超过上限的<color=#42417B>[凋零]</color>。","本場戰鬥中，<color=#42417B>[凋零]</color>的施加可以超過上限。
+超過層數上限的<color=#42417B>[凋零]</color>降低的痛苦抗性變為二分之一。
+超過上限的<color=#42417B>[凋零]</color>會在回合結束時以二分之一的傷害結算，隨後移除超過上限的<color=#42417B>[凋零]</color>。"
+Buff/B_AkiSizuha_R_2_S_Name,Text,,,Silent Approval of the Red Leaf God,紅葉神の黙認,红叶神的默许,紅葉神的默許
+Buff/B_AkiSizuha_R_3_S_Description,Text,,,"Each turn, when drawing a skill without <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> for the first time, reduce its cost by 1 and add <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>.","毎ターン、初めて<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持たないスキルを引いたとき、そのコストを1減少させて<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を与える。","每回合中，第一次抽取不带有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>的技能时，使其费用消耗降低1点，并为其添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>。","每回合中，第一次抽取不帶有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>的技能時，使其費用消耗降低1點，並為其添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>。"
+Buff/B_AkiSizuha_R_3_S_Name,Text,,,Golden Legend,黄金伝説,金色传说,金色傳說
+Buff/B_Aki_R_1_Description,Text,,,"If self has [Autumn Day], [Autumn Moon], and [God Who Loves All Things], the effect is doubled and additional effects are gained from [Autumn Day] and [Autumn Moon].
+At the end of the turn, if self has both <color=#FF3030>[Autumn Aura]</color> and <color=#FFA500>[Fragrance]</color>, extend the duration of this buff by 1 turn.","自身が[秋日]、[秋月]と[万物を愛する神]をすべて持つ場合、この効果は2倍になり[秋日]と[秋月]から追加効果を得る。
+ターン終了時、自身が<color=#FF3030>秋気</color>と<color=#FFA500>香り</color>を持つ場合はこの持続時間を1ターン延長する。","若自身同时拥有[秋日]、[秋月]与[眷爱众生之神]，该增益提供的基础属性翻倍，并额外获得[秋日]与[秋月]提供的属性。
+回合结束时，若自身同时拥有<color=#FF3030>[秋意]</color>和<color=#FFA500>[香气]</color>，延长该增益的持续时间1回合。","若自身同時擁有[秋日]、[秋月]與[眷愛眾生之神]，該增益提供的基礎屬性翻倍，並額外獲得[秋日]與[秋月]提供的屬性。
+回合結束時，若自身同時擁有<color=#FF3030>[秋意]</color>和<color=#FFA500>[香氣]</color>，延長該增益的持續時間1回合。"
+Buff/B_Aki_R_1_Name,Text,,,A God That Misses People,万物を愛する神,眷爱众生之神,眷愛眾生之神
+Buff/B_Aki_R_2_0_Description,Text,,,"If self has [Autumn Day], when applying <color=#42417B>Drained</color>, additionally apply 1 stack of <color=#42417B>Wither</color>.",自身が[秋日]を持ち、自身が<color=#42417B>枯死</color>を与えるとき、さらに<color=#42417B>枯れ</color>を1ストック与える。,如果自身拥有[秋日]，自身施加<color=#42417B>[枯萎]</color>时，额外施加1层<color=#42417B>[凋零]</color>。,如果自身擁有[秋日]，自身施加<color=#42417B>[枯萎]</color>時，額外施加1層<color=#42417B>[凋零]</color>。
+Buff/B_Aki_R_2_0_Name,Text,,,End of Autumn Day,秋日の終わり,秋日的消亡,秋日的消亡
+Buff/B_Aki_R_2_1_Description,Text,,,"If self has [Autumn Moon], when applying <color=#42417B>Wither</color>, additionally apply 1 stack of <color=#42417B>Drained</color>.",自身が[秋月]を持ち、自身が<color=#42417B>枯れ</color>を与えるとき、さらに<color=#42417B>枯死</color>を1ストック与える。,如果自身拥有[秋月]，自身施加<color=#42417B>[凋零]</color>时，额外施加1层<color=#42417B>[枯萎]</color>。,如果自身擁有[秋月]，自身施加<color=#42417B>[凋零]</color>時，額外施加1層<color=#42417B>[枯萎]</color>。
+Buff/B_Aki_R_2_1_Name,Text,,,Passing of Autumn Moon,秋月が過ぎる,秋月的逝去,秋月的逝去
+Character/AkiMinoriko_CampSelectWord,Text,,,It's harvest season again!,また収穫の季節がやってきました！,又是一个丰收的季节呢！,又是一個豐收的季節呢！
+Character/AkiMinoriko_PassiveDes,Text,,,"At the start of each turn, add 1 <color=#D1EEEE>「Harvester and Pear Blossom」</color> to the bottom of the deck.
+At the start of each turn, add <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> (discarded after 2 turns) to the bottommost skill in hand. (If the target skill already has <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>, move up to the next skill).
+When using a skill with <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>, gain 1 stack of [Sweet Fragrance]. (When drawing a skill next time, draw from the bottom of the deck and remove 1 layer of this buff).
+When a skill with <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> is exchanged or discarded, apply 1 stack of <color=#FFA500>[Fragrance]</color> to a random ally (prioritizing allies with <color=#FFA500>[Fragrance]</color> stacks not at maximum).","毎ターンスキルを引く前に、<color=#D1EEEE>「収穫者と梨桜」</color>をデッキの一番下に1枚加える。
+毎ターンスキルを引く前に、手札の一番下にあるスキルに<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>(2ターン後に捨てられる)を与える。(既に<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つ場合、1つ上のスキルに与える)
+<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つスキルを使用したとき、[懐かしい香り]を1ストック得る。(次にスキルを引くとき、デッキの一番下から引く。その後これを除去する)
+<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つスキルが交換または捨てられたとき、ランダムな味方1人に<color=#FFA500>香り</color>を1ストック与える。(<color=#FFA500>香り</color>のストックが最大でない味方を優先する)","每回合抽取技能前，向牌库底置入1张<color=#D1EEEE>「收实者的梨樱草」</color>，获得1次等待次数，为手中最下面的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>（2回合后弃牌）。（若目标技能已附带<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>则向上顺延）
+使用带有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>的技能后，获得1层[甜香如故]（下次抽取技能时，优先从牌库底抽取并解除1层该增益）。
+当交换或丢弃带有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>的技能时，向随机友军施加1层<color=#FFA500>[香气]</color>（优先选择<color=#FFA500>[香气]</color>层数未满的友军）。
+<color=#919191>-等级达到5级后，展现自己的决心。</color>","每回合抽取技能前，向牌庫底置入1張<color=#D1EEEE>「收實者的梨櫻草」</color>。
+每回合抽取技能前，為手中最下麵的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>（2回合後棄牌）。（若目標技能已附帶<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>則向上順延）
+使用帶有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>的技能後，獲得1層[甜香如故]。（下次抽取技能時，優先從牌庫底抽取並解除1層該增益）
+當交換或丟棄帶有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>的技能時，向隨機友軍施加1層<color=#FFA500>[香氣]</color>（優先選擇<color=#FFA500>[香氣]</color>層數未滿的友軍）。
+昇到5級後，獲得裝備秋福壽草。"
+Character/AkiMinoriko_PassiveName,Text,,,Symbol of Abundance and Plenty,豊かさと稔りの象徴,丰裕与收成的象征,豐裕與收成的象徵
+Character/AkiMinoriko_SelectInfo,Text,,,"Aki Minoriko is one of the eight million gods who govern the autumn of Gensokyo, and is the god of harvest. As a symbol of abundance and harvest, she has a simple and cheerful personality, lacking the dignity of a god.
+
+Aki Minoriko is a support-type character who specializes in strengthening her allies with fragrant sweet potatoes. During battle, she generates a special skill <color=#D1EEEE>「Harvester and Pear Blossom」</color> and assigns <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「Sweet Potato Mark」</color> to her hand.
+<color=#D1EEEE>「Harvester and Pear Blossom」</color> can apply <color=#FFA500>[Fragrance]</color> to allies or <color=#42417B>[Drained]</color> to enemies. Although <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「Sweet Potato Mark」</color> causes skills in hand to be discarded quickly, through proper use, it can greatly enhance the success rate of pain debuffs for both Aki Minoriko and her allies.
+Judge the battle situation and flexibly use these two abilities to hold a charming festival like the fragrant sweet potatoes in the twisted land!
+
+As a price for her powerful support abilities, Aki Minoriko affects the retention of skills in hand and significantly slows down the deck's rotation speed, so be sure to pay attention to improving the deck's rotation ability!","秋穣子は幻想郷の秋を司る八百万の神の一人であり、豊穣を司る神である。豊穣の象徴であるが神としての威厳はあまりなく、どちらかというと素朴で明るい性格をしている。
+
+秋穣子は香ばしいサツマイモにより味方を強化する。戦闘中に専用スキルの<color=#D1EEEE>「収穫者と梨桜」</color>を生成し、手札のスキルに<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を与える。
+<color=#D1EEEE>「収穫者と梨桜」</color>は味方に<color=#FFA500>香り</color>を与え、敵には<color=#42417B>枯死</color>を与える。<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>が与えられたスキルはすぐに捨てられてしまうが、使い方を工夫することで自身や味方の苦痛デバフの成功率を飛躍的に強化することができる。
+戦況を見極め、この2つのアビリティを臨機応変に使い分けることで、香ばしいサツマイモのように魅力的なお祭りを開催しよう！
+
+強力な効果の代償として、手札のスキルの維持に影響を与え、デッキの回転を遅くするので、デッキの動きには注意が必要である！","秋穰子是掌管幻想乡秋天的八百万神之一，掌管着丰收，是丰收之神。作为丰裕与收成的象征，性格比较朴素开朗，没什么神的威严。
+
+秋穰子是擅长运用飘香的番薯为队友强化的支援型角色。她会战斗中生成特殊技能<color=#D1EEEE>「收实者的梨樱草」</color>并为手牌赋予<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>。
+<color=#D1EEEE>「收实者的梨樱草」</color>可以向队友施加<color=#FFA500>[香气]</color>或对敌人施加<color=#42417B>[枯萎]</color>。而<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>虽然会导致手中的技能无法长时间留存，但是通过合理的运用，可以大幅强化秋穰子自己和队友的痛苦成功率。
+判断战斗的局势，通过灵活运用这两种能力，在扭曲之地举办一场如这飘香的番薯一般迷人的祭典吧！
+
+作为强大的支援能力的代价，秋穰子会影响手中的技能的留存，并大幅拖慢牌库的运转速度，因此要特别注意提升卡组的运转能力哦！","秋穰子是掌管幻想鄉秋天的八百萬神之一，掌管著豐收，是豐收之神。作為豐裕與收成的象徵，性格比較樸素開朗，沒什麼神的威嚴。
+
+秋穰子是擅長運用飄香的番薯為隊友強化的支援型角色。她會戰鬥中生成特殊技能<color=#D1EEEE>「收實者的梨櫻草」</color>並為手牌賦予<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>。
+<color=#D1EEEE>「收實者的梨櫻草」</color>可以向隊友施加<color=#FFA500>[香氣]</color>或對敵人施加<color=#42417B>[枯萎]</color>。而<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>雖然會導致手中的技能無法長時間留存，但是通過合理的運用，可以大幅強化秋穰子自己和隊友的痛苦成功率。
+判斷戰鬥的局勢，通過靈活運用這兩種能力，在扭曲之地舉辦一場如這飄香的番薯一般迷人的祭典吧！
+
+作為強大的支援能力的代價，秋穰子會影響手中的技能的留存，並大幅拖慢牌庫的運轉速度，因此要特別注意提升卡組的運轉能力哦！"
+Character/AkiMinoriko_SkinDesc,Text,,,"Aki Minoriko's casual outfit. A wide-sleeved yellow jacket paired with an orange-red apron.
+""Although autumn is fleeting, let's enjoy this fragrant season.","秋穣子の普段着。袖の広い黄色の上着と赤橙色のエプロン。
+「紅葉は儚いけれど、香り豊かなこの季節を楽しもう。」","秋穰子的日常穿着。宽袖的黄色上衣搭配橙红色围裙。
+“纵使秋色易逝，也要好好享受这飘满香味的季节啊~”","秋穰子的日常穿著。寬袖的黃色上衣搭配橙紅色圍裙。
+“縱使秋色易逝，也要好好享受這飄滿香味的季節啊~”"
+Character/AkiMinoriko_Text_Battle_AllyND_0,Text,,,Want to eat a freshly picked apple? It'll make you feel better.,もぎたてのリンゴを食べない？気分が良くなるよ。,要吃一个刚摘的苹果吗？会好受一点。,要吃一個剛摘的蘋果嗎？會好受一點。
+Character/AkiMinoriko_Text_Battle_Cri_0,Text,,,Drained!,枯れて！,枯萎吧！,枯萎吧！
+Character/AkiMinoriko_Text_Battle_Healed_0,Text,,,As thanks... want to eat a roasted sweet potato?,お礼に焼き芋食べる？,作为感谢……要吃烤红薯吗？,作為感謝……要吃烤紅薯嗎？
+Character/AkiMinoriko_Text_Battle_Idle_0,Text,,,"If you're tired, take a break!",疲れたら、休憩！,感到累了的话，之后就先休息一下吧。,感到累了的話，之後就先休息一下吧。
+Character/AkiMinoriko_Text_Battle_Kill_0,Text,,,You should rest now too.,これで休めるでしょ？,你也好好休息一下怎么样？,你也好好休息一下怎麼樣？
+Character/AkiMinoriko_Text_Battle_ND_0,Text,,,Am I draining too...,私も枯れるの……,我也要枯萎了吗……,我也要枯萎了嗎……
+Character/AkiMinoriko_Text_Battle_Start_0,Text,,,"If you're going to destroy crops, I won't stand by and do nothing!",農作物を荒らすなら、黙ってないわ！,如果你们要破坏作物的话，我是不会坐视不管的！,如果你們要破壞作物的話，我是不會坐視不管的！
+Character/AkiMinoriko_Text_Field_GetItem_0,Text,,,Harvest brings joy!,収穫は幸せな気持ちにさせるわ！,丰收，让人感到喜悦呢！,豐收，讓人感到喜悅呢！
+Character/AkiMinoriko_Text_Field_Idle_0,Text,,,"During this season, the Youkai Mountain is filled with the aroma of roasted sweet potatoes.",この季節になると、妖怪の山は焼き芋の香りでいっぱいになるの。,现在这个季节，妖怪之山上会飘满烤红薯的香气，十分诱人呢。,現在這個季節，妖怪之山上會飄滿烤紅薯的香氣，十分誘人呢。
+Character/AkiMinoriko_Text_Field_Potion_P_0,Text,,,It tastes great with roasted sweet potatoes!,焼き芋と一緒に食べるとおいしい？,和烤红薯一起吃，味道真不错啊~,和烤紅薯一起吃，味道真不錯啊~
+Character/AkiMinoriko_Text_MasterTarget,Text,,,I'll leave this last sweet potato for you.......,この最後のサツマイモをあなたにあげる......,这最后一个番薯，就留给你了……,這最後一個番薯，就留給你了……
+Character/AkiMinoriko_Text_PharosLeader_0,Text,,,I'm more popular than my sister!,私はお姉ちゃんより人気があるんだから！,我就是比你更受大家的喜爱啊！,我就是比你更受大家的喜愛啊！
+Character/AkiMinoriko_Text_PharosLeader_1,Text,,,Even so... I envy my sister...,それでも......お姉ちゃんが羨ましい......,就算是这样……我也很羡慕姐姐的……,就算是這樣……我也很羡慕姐姐的……
+Character/AkiMinoriko_Text_PharosLeader_2,Text,,,"Those who oppose me, rot away!",私に逆らう者は腐り果てなさい！,反对我的人，都给我腐烂吧！,反對我的人，都給我腐爛吧！
+Character/AkiMinoriko_Text_Witch_0,Text,,,Cursing me won't do you any good.......,私を呪ったって、何の意味もないんだから......,就算诅咒我，也没有什么好处的哦……,就算詛咒我，也沒有什麼好處的哦……
+Character/AkiMinoriko_Text_Witch_1,Text,,,"I'll share some roasted sweet potatoes, so don't curse me.......",焼き芋を分けてあげるから、呪わないで......,我分你一点烤红薯，别诅咒我好吗……,我分你一點烤紅薯，別詛咒我好嗎……
+Character/AkiMinoriko_name,Text,,,Aki Minoriko,秋穣子,秋穰子,秋穰子
+Character/AkiSizuha_CampSelectWord,Text,,,"Although autumn leaves are melancholic, meeting you is a happy thing.",紅葉は寂しいけれど、あなたとの出会いは幸せなのよ。,虽然秋叶令人伤感，不过遇到你，应该算是件让人开心的事情吧。,雖然秋葉令人傷感，不過遇到你，應該算是件讓人開心的事情吧。
+Character/AkiSizuha_PassiveDes,Text,,,"At the start of each turn, add 1 <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> to the top of the deck.
+At the start of each turn, add <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> (discarded after 2 turns) to the topmost skill in hand. (If the target skill already has <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, move down to the next skill).
+When using a skill with <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, gain 1 stack of [Falling to Earth]. (At the end of the turn, move a number of cards equal to this stack count from the bottom of the discard pile to the bottom of the deck, then remove this buff).
+When a skill with <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> is exchanged or discarded, apply 1 stack of <color=#FF3030>[Autumn Aura]</color> to a random ally (if self's <color=#FF3030>[Autumn Aura]</color> is not at maximum, prioritize self).","毎ターンスキルを引く前に、<color=#D1EEEE>「羊飼いと杏の花」</color>をデッキの一番上に1枚加える。
+毎ターンスキルを引く前に、手札の一番上のスキルに<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>(2ターン後に捨てられる)を与える。(既に<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つ場合、1つ下のスキルに与える)
+<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つスキルを使用したとき、[枯れ落ち土となる]を1ストック得る。(ターン終了時、捨て札の一番下からこのストック数に等しい枚数をデッキの一番下に移す。その後これを除去する)
+<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つスキルが交換または捨てられたとき、ランダムな味方1人に<color=#FF3030>秋気</color>を1ストック与える。(自身が持つ<color=#FF3030>秋気</color>のストックが最大でない場合、自身を優先する)","每回合抽取技能前，向牌库顶置入1张<color=#D1EEEE>「牧凋人的杏棠花」</color>，获得1次等待次数，为手中最上面的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>（2回合后弃牌）。（若目标技能已附带<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>则向下顺延）
+使用带有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>的技能后，获得1层[零落成泥]（回合结束时，根据该增益的层数，将弃牌库底相应数量的技能洗入牌库底，随后解除该增益）。
+当交换或丢弃带有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>的技能时，向随机友军施加1层<color=#FF3030>[秋意]</color>（若自身<color=#FF3030>[秋意]</color>未达到最大层数，优先选择自身）。
+<color=#919191>-等级达到5级后，展现自己的决心。</color>","每回合抽取技能前，向牌庫頂置入1張<color=#D1EEEE>「牧凋人的杏棠花」</color>。
+每回合抽取技能前，為手中最上面的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>（2回合後棄牌）。（若目標技能已附帶<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>則向下順延）
+使用帶有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>的技能後，獲得1層[零落成泥]。（回合結束時，根據該增益的層數，將棄牌庫底相應數量的技能洗入牌庫底，隨後解除該增益）
+當交換或丟棄帶有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>的技能時，向隨機友軍施加1層<color=#FF3030>[秋意]</color>（若自身<color=#FF3030>[秋意]</color>未達到最大層數，優先選擇自身）。"
+Character/AkiSizuha_PassiveName,Text,,,Symbol of Loneliness and Demise,寂しさと終焉の象徴,寂寞与终焉的象征,寂寞與終焉的象徵
+Character/AkiSizuha_SelectInfo,Text,,,"Aki Shizuha is one of the eight million gods who govern the autumn of Gensokyo, and is the god of red leaves. As a symbol of loneliness and end, she has a pessimistic personality, always worrying that the end of the year is approaching.
+
+Aki Shizuha is a defensive character who specializes in dodging with fluttering red leaves. During battle, she generates a special skill <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> and assigns <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「Red Leaf Mark」</color> to her hand.
+<color=#D1EEEE>「Shepherd and Apricot Blossom」</color> can apply <color=#FF3030>[Autumn Aura]</color> to allies or <color=#42417B>[Wither]</color> to enemies. Although <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「Red Leaf Mark」</color> causes skills in hand to be discarded quickly, through proper use, it can greatly enhance the dodge rate for both Aki Shizuha and her allies.
+Judge the battle situation and flexibly use these two abilities to hold a dazzling festival like the fluttering red leaves in the twisted land!
+
+As a price for her powerful dodge abilities, Aki Shizuha affects the retention of skills in hand and significantly slows down the deck's rotation speed, so be sure to pay attention to improving the deck's rotation ability!","秋静葉は幻想郷の秋を司る八百万の神の一人であり、紅葉を司る神である。寂しさと終焉の象徴であり、悲観的な性格で、いつも終わり(一年の終わり)が来る、と思っている。
+
+秋静葉は「舞い散る紅葉」による回避型のディフェンダーである。戦闘中に専用スキルの<color=#D1EEEE>「羊飼いと杏の花」</color>を生成し、手札のスキルに<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を与える。
+<color=#D1EEEE>「羊飼いと杏の花」</color>は味方に<color=#FF3030>秋気</color>を与え、敵には<color=#42417B>枯れ</color>を与える。而<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>が与えられたスキルはすぐに捨てられてしまうが、使い方を工夫することで自身や味方の苦痛デバフの回避率を飛躍的に強化することができる。
+戦況を見極め、この2つのアビリティを臨機応変に使い分けることで、紅葉のように華やかな魅力的なお祭りを開催しよう！
+
+強力な効果の代償として、手札のスキルの維持に影響を与え、デッキの回転を遅くするので、デッキの動きには注意が必要である！","秋静叶是掌管幻想乡秋天的八百万神之一，掌管着红叶，是红叶之神。作为寂寞与终焉的象征，性格比较悲观，总是发愁年末马上就要到来。
+
+秋静叶是擅长运用飘飞的红叶进行闪避的防御型角色。她会战斗中生成特殊技能<color=#D1EEEE>「牧凋人的杏棠花」</color>并为手牌赋予<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>。
+<color=#D1EEEE>「牧凋人的杏棠花」</color>可以向队友施加<color=#FF3030>[秋意]</color>或对敌人施加<color=#42417B>[凋零]</color>。而<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>虽然会导致手中的技能无法长时间留存，但是通过合理的运用，可以大幅强化秋静叶自己和队友的闪避能力。
+判断战斗的局势，通过灵活运用这两种能力，在扭曲之地举办一场如这漫天的红叶一般华丽的祭典吧！
+
+作为强大的闪避能力的代价，秋静叶会影响手中的技能的留存，并大幅拖慢牌库的运转速度，因此要特别注意提升卡组的运转能力哦！","秋靜葉是掌管幻想鄉秋天的八百萬神之一，掌管著紅葉，是紅葉之神。作為寂寞與終焉的象徵，性格比較悲觀，總是發愁年末馬上就要到來。
+
+秋靜葉是擅長運用飄飛的紅葉進行閃避的防禦型角色。她會戰鬥中生成特殊技能<color=#D1EEEE>「牧凋人的杏棠花」</color>並為手牌賦予<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>。
+<color=#D1EEEE>「牧凋人的杏棠花」</color>可以向隊友施加<color=#FF3030>[秋意]</color>或對敵人施加<color=#42417B>[凋零]</color>。而<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>雖然會導致手中的技能無法長時間留存，但是通過合理的運用，可以大幅強化秋靜葉自己和隊友的閃避能力。
+判斷戰鬥的局勢，通過靈活運用這兩種能力，在扭曲之地舉辦一場如這漫天的紅葉一般華麗的祭典吧！
+
+作為強大的閃避能力的代價，秋靜葉會影響手中的技能的留存，並大幅拖慢牌庫的運轉速度，因此要特別注意提升卡組的運轉能力哦！"
+Character/AkiSizuha_SkinDesc,Text,,,"Aki Shizuha's casual outfit. A slim red shirt paired with a red leaf patterned skirt.
+""Even though autumn is short, let's enjoy the fluttering red leaves.""","秋静葉の普段着。細身の赤シャツと紅葉デザインスカート。
+「短い秋ですが、空に舞う紅葉を楽しんでください。」","秋静叶的日常穿着。收身的红衬衣配上红叶图案的裙子。
+“即使秋日短暂，也还是享受这漫天飘飞的红叶吧~”","秋靜葉的日常穿著。收身的紅襯衣配上紅葉圖案的裙子。
+“即使秋日短暫，也還是享受這漫天飄飛的紅葉吧~”"
+Character/AkiSizuha_Text_Battle_AllyND_0,Text,,,Let me cover your location with these fluttering red leaves.,空一面の紅葉であなたの居場所を覆いましょう。,就让我用这漫天的红叶，遮蔽你的行踪吧。,就讓我用這漫天的紅葉，遮蔽你的行蹤吧。
+Character/AkiSizuha_Text_Battle_Cri_0,Text,,,Falling leaves make people feel sad...,落ち葉は人を悲しい気持ちにさせます……,落叶，让人感到哀伤呢……,落葉，讓人感到哀傷呢……
+Character/AkiSizuha_Text_Battle_Healed_0,Text,,,Thank... thank you...,ありがとう……,谢…谢谢你……,謝…謝謝你……
+Character/AkiSizuha_Text_Battle_Idle_0,Text,,,What do the falling leaves dancing in the night sky want to express...,夜空に舞う落ち葉は何を表現したいのでしょう……,在夜空中飞舞的落叶，它们到底想表达什么呢……,在夜空中飛舞的落葉，它們到底想表達什麼呢……
+Character/AkiSizuha_Text_Battle_Idle_1,Text,,,Are you also enjoying the fluttering red leaves?,あなたも紅葉を楽しんでいますか？,你也在欣赏这漫天的红叶吗。,你也在欣賞這漫天的紅葉嗎。
+Character/AkiSizuha_Text_Battle_Kill_0,Text,,,Wither... fade... just like the fluttering red leaves...,色褪せ......枯れて......紅葉のように......,凋零……枯萎……正如这漫天的红叶一样……,凋零……枯萎……正如這漫天的紅葉一樣……
+Character/AkiSizuha_Text_Battle_ND_0,Text,,,Ah... am I withering too...,ああ......私も枯れてしまうのでしょうか......,啊……我也要凋零了吗……,啊……我也要凋零了嗎……
+Character/AkiSizuha_Text_Battle_Start_0,Text,,,Do you also like these fluttering falling leaves?,ひらひらと舞い散る落ち葉のように......,你也喜欢这飘舞摇曳的落叶吗？,你也喜歡這飄舞搖曳的落葉嗎？
+Character/AkiSizuha_Text_Field_GetItem_0,Text,,,This fluttering falling leaf... it's up to you to accept it.,舞い散る落ち葉......受け入れるかはあなた次第。,这片飘舞的落叶……就由你收下吧。,這片飄舞的落葉……就由你收下吧。
+Character/AkiSizuha_Text_Field_Idle_0,Text,,,Night wind and autumn wind are equally desolate. Is it because they both represent loneliness and end?,夜風も秋風も同じように悲しい。どちらも寂しさと終焉を表しているからでしょうか......,夜风和秋风，一样萧索呢。是因为都代表着寂寞和终焉吗……,夜風和秋風，一樣蕭索呢。是因為都代表著寂寞和終焉嗎……
+Character/AkiSizuha_Text_Field_Idle_1,Text,,,"During this season, if you go to the top of Youkai Mountain, you'll see the most beautiful scenery.",この時期、妖怪の山の頂上に行くと、一番美しい景色が見られます。,现在这个时节，去妖怪之山的山顶，你会看到最美的风景哦~,現在這個時節，去妖怪之山的山頂，你會看到最美的風景哦~
+Character/AkiSizuha_Text_Field_Potion_P_0,Text,,,"So sweet, it reminds me of my sister.",とても甘くて、妹のことを思い出します。,好甜啊，让我想起了我的妹妹。,好甜啊，讓我想起了我的妹妹。
+Character/AkiSizuha_Text_MasterTarget,Text,,,I entrust this last red leaf to you.......,この最後の紅い葉をあなたに託します......,这最后一片红叶，就留给你了……,這最後一片紅葉，就留給你了……
+Character/AkiSizuha_Text_PharosLeader_0,Text,,,Why... why are you so popular!,どうして......どうしてあなたの方が人気があるの？,为什么……为什么你会受到这么多人的喜爱！,為什麼……為什麼你會受到這麼多人的喜愛！
+Character/AkiSizuha_Text_PharosLeader_1,Text,,,"Ah, in the end, I'm still unpopular...",ああ、結局、私は人気がないのです......,唉，结果，我还是没有人气吗……,唉，結果，我還是沒有人氣嗎……
+Character/AkiSizuha_Text_PharosLeader_2,Text,,,I want to be popular too!,私も人気が欲しいの！,我也想，也想变得受欢迎啊！,我也想，也想變得受歡迎啊！
+Character/AkiSizuha_Text_Witch_0,Text,,,"If you dare to curse me, be careful not to be swallowed by the red leaves.",私を呪うなら、紅葉に飲み込まれないように気をつけなさい。,你敢诅咒我的话，小心被红叶吞没哦。,你敢詛咒我的話，小心被紅葉吞沒哦。
+Character/AkiSizuha_Text_Witch_1,Text,,,Can these falling leaves take my place.......,この落ち葉を私の代わりにして......,能让这一片片落叶代替我承受吗……,能讓這一片片落葉代替我承受嗎……
+Character/AkiSizuha_name,Text,,,Aki Shizuha,秋静葉,秋静叶,秋靜葉
+Character_Skin/AkiMinoriko_God_SkinDesc,Text,,,"The outfit Aki Minoriko wore during the harvest festival. It was her formal attire when she was the Grain God.
+""I'm glad the harvest festival ended safely.""","収穫祭で秋穣子が着ていた服。彼女が穀物神だった頃の正装。
+「収穫祭が無事に終わってよかった」","秋穰子参加收获祭时所穿的衣服，是她作为谷物神时的正装。
+“这次的收获祭圆满结束了，我也很开心呢。”","秋穰子參加收穫祭時所穿的衣服，是她作為穀物神時的正裝。
+“這次的收穫祭圓滿結束了，我也很開心呢。”"
+Character_Skin/AkiMinoriko_God_SkinName,Text,,,Golden Wind of Abundance - Aki Minoriko,豊穣の黄金の風-秋穰子,稔实金风-秋穰子,稔實金風-秋穰子
+Character_Skin/AkiSizuha_God_SkinDesc,Text,,,"The outfit Aki Shizuha wore during the harvest festival. It was her formal attire when she was the Red Leaf God.
+""I'm glad this year's harvest festival ended safely.""","収穫祭で秋静葉が着ていた服。紅葉神だった頃の正装。
+「今年の収穫祭も無事に終わり、うれしいわ」","秋静叶参加收获祭时所穿的衣服，是她作为红叶神时的正装。
+“这次的收获祭圆满结束了，我也很开心呢。”","秋靜葉參加收穫祭時所穿的衣服，是她作為紅葉神時的正裝。
+“這次的收穫祭圓滿結束了，我也很開心呢。”"
+Character_Skin/AkiSizuha_God_SkinName,Text,,,Melancholy Red Rain - Aki Shizuha,切なくなる紅い雨-秋静葉,傺叶红雨-秋静叶,傺葉紅雨-秋靜葉
+Character_Skin/AkiSizuha_Swim_SkinDesc,Text,,,,日々の余暇には、神様も適度にくつろぐ。幻想郷には海はないが、それでも秋静葉はお気に入りの水着に着替えるのを止めなかった。,在日常闲暇里，哪怕是神明也会适当地放松。虽然幻想乡里并没有大海，不过这并不影响秋静叶换上她喜欢的泳装。,
+Character_Skin/AkiSizuha_Swim_SkinName,Text,,,,秋の夕暮れ-秋静葉,秋日晚霞-秋静叶,
+Character_Skin/AkiSizuha_Swin_SkinDesc,Text,,,"Even gods need to relax during their daily leisure time. Although there is no sea in Gensokyo, that doesn't stop Aki Shizuha from changing into her favorite swimsuit.",日々の余暇には、神様も適度にくつろぐ。幻想郷には海はないが、それでも秋静葉はお気に入りの水着に着替えるのを止めなかった。,在日常闲暇里，哪怕是神明也会适当地放松。虽然幻想乡里并没有大海，不过这并不影响秋静叶换上她喜欢的泳装。,在日常閒暇裡，哪怕是神明也會適當地放鬆。雖然幻想鄉里並沒有大海，不過這並不影響秋靜葉換上她喜歡的泳裝。
+Character_Skin/AkiSizuha_Swin_SkinName,Text,,,Autumn Evening Glow - Aki Shizuha,秋の夕暮れ-秋静葉,秋日晚霞-秋静叶,秋日晚霞-秋靜葉
+Enemy/Boss_AkiMinoriko_SubName,Text,,,,豊かさと稔りの象徴,丰裕与收成的象征,豐裕與收成的象徵
+Enemy/Boss_AkiMinoriko_name,Text,,,,秋穣子,秋穰子,秋穰子
+Enemy/Boss_AkiSizuha_SubName,Text,,,Symbol of Loneliness and Demise,寂しさと終焉の象徴,寂寞与终焉的象征,寂寞與終焉的象徵
+Enemy/Boss_AkiSizuha_name,Text,,,Aki Shizuha,秋静葉,秋静叶,秋靜葉
+Item_Equip/AkiMinoriko_Flowers_Description,Text,,,,,"治疗友军时，如果其拥有体力极限，向其施加1层<color=#FFA500>[香气]</color>增益。
+对友军进行治疗时，进行一次判定：如果治疗的结果因目标身上的受到治疗量增加/减少发生改变，则额外进行一次治疗。
+此次治疗的治疗量为前述效果的改变量，且不会受到目标身上受到治疗量增加/减少效果的影响。
+
+<color=#00FFFF>所祝福之人具有纯净的特质。</color>",
+Item_Equip/AkiMinoriko_Flowers_Gold_Description,Text,,,,,"治疗友军时，向其施加1层<color=#FFA500>[香气]</color>增益。
+对友军进行治疗时，进行一次判定：如果治疗的结果因目标身上的受到治疗量增加/减少发生改变，则额外进行一次治疗。
+此次治疗的治疗量为前述效果的改变量，且不会受到目标身上受到治疗量增加/减少效果的影响。
+
+<color=#00FFFF>所祝福之人具有纯净的特质。
+花语：自然</color>",
+Item_Equip/AkiMinoriko_Flowers_Gold_name,Text,,,,,角罂粟花,
+Item_Equip/AkiMinoriko_Flowers_name,Text,,,,,角罂粟花,
+Item_Equip/AkiSizuha_Flowers_Description,Text,,,"When receiving pain damage, perform a dodge check. If successful, reduce the damage taken to 0.
+If the dodge check fails, perform an additional dodge check and use the result of the additional check as the final result. (The additional dodge check will not trigger another additional check)
+
+<color=#00FFFF>A cute pale yellow flower, commemorating those who bravely sacrifice themselves for others.</color>","苦痛ダメージを受けたとき、回避判定を1回行う。回避判定が成功した場合、そのダメージを0にする。
+回避判定が失敗したとき、さらに1回回避判定を行う。追加判定の結果を最終結果として扱う。(この追加判定はさらに追加判定を行わない)
+
+<color=#00FFFF>この愛らしい小さな黄色い花は、他人のために自分を犠牲にする勇気のある人を記念する。</color>","受到痛苦伤害时，进行一次闪避判定，如果成功则使受到的伤害变为0。
+闪避判定失败后，额外进行一次闪避判定并以额外判定的结果作为最终的结果。（额外的闪避判定不会再次触发额外判定）
+
+<color=#00FFFF>嫩黄色的可爱小花，纪念勇于为他人献身之人。</color>","受到痛苦傷害時，進行一次閃避判定，如果成功則使受到的傷害變為0。
+閃避判定失敗後，額外進行一次閃避判定並以額外判定的結果作為最終的結果。（額外的閃避判定不會再次觸發額外判定）
+
+<color=#00FFFF>嫩黃色的可愛小花，紀念勇於為他人獻身之人。</color>"
+Item_Equip/AkiSizuha_Flowers_Gold_Description,Text,,,"This character's dodge rate can exceed the limit.
+When receiving pain damage, perform a dodge check. If successful, reduce the damage taken to 0.
+If the dodge check fails, perform an additional dodge check and use the result of the additional check as the final result. (The additional dodge check will not trigger another additional check)
+
+<color=#00FFFF>A cute pale yellow flower, commemorating those who bravely sacrifice themselves for others.
+Flower language: Substitute</color>","回避率の上限が無くなる。
+苦痛ダメージを受けたとき、回避判定を1回行う。回避判定が成功した場合、そのダメージを0にする。
+回避判定が失敗したとき、さらに1回回避判定を行う。追加判定の結果を最終結果として扱う。(この追加判定はさらに追加判定を行わない)
+
+<color=#00FFFF>この愛らしい小さな黄色い花は、他人のために自分を犠牲にする勇気のある人を記念する。
+花言葉：身代わり</color>","该角色的闪避率可以突破上限。
+受到痛苦伤害时，进行一次闪避判定，如果成功则使受到的伤害变为0。
+闪避判定失败后，额外进行一次闪避判定并以额外判定的结果作为最终的结果。（额外的闪避判定不会再次触发额外判定）
+
+<color=#00FFFF>嫩黄色的可爱小花，纪念勇于为他人献身之人。
+花语：替身</color>","該角色的閃避率可以突破上限。
+受到痛苦傷害時，進行一次閃避判定，如果成功則使受到的傷害變為0。
+閃避判定失敗後，額外進行一次閃避判定並以額外判定的結果作為最終的結果。（額外的閃避判定不會再次觸發額外判定）
+
+<color=#00FFFF>嫩黃色的可愛小花，紀念勇於為他人獻身之人。
+花語：替身</color>"
+Item_Equip/AkiSizuha_Flowers_Gold_name,Text,,,Autumn Adonis,福寿草,秋福寿草,秋福壽草
+Item_Equip/AkiSizuha_Flowers_name,Text,,,Autumn Adonis,福寿草,秋福寿草,秋福壽草
+Item_Passive/AkiMinoriko_Potatoes_Description,Text,,,"The first time a skill is exchanged each turn, the owner of that skill adds 1 <color=#D1EEEE>「Harvester and Pear Blossom」</color> to their hand.",毎ターン初めてスキルを交換するとき、そのスキルの所有者は<color=#D1EEEE>「収穫者と梨桜」</color>を手札に1枚加える。,每回合第一次交换技能时，根据其的拥有者，将一张拥有者相同的<color=#D1EEEE>「收实者的梨樱草」</color>置入手中。,每回合第一次交換技能時，根據其的擁有者，將一張擁有者相同的<color=#D1EEEE>「收實者的梨櫻草」</color>置入手中。
+Item_Passive/AkiMinoriko_Potatoes_name,Text,,,Fragrant Sweet Potatoes,香ばしいサツマイモ,飘香的番薯,飄香的番薯
+Item_Passive/AkiSizuha_Leaves_Description,Text,,,"The first time a skill is exchanged each turn, the owner of that skill adds 1 <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> to their hand.",毎ターン初めてスキルを交換するとき、そのスキルの所有者は<color=#D1EEEE>「羊飼いと杏の花」</color>を手札に1枚加える。,每回合第一次交换技能时，根据其的拥有者，将一张拥有者相同的<color=#D1EEEE>「牧凋人的杏棠花」</color>置入手中。,每回合第一次交換技能時，根據其的擁有者，將一張擁有者相同的<color=#D1EEEE>「牧凋人的杏棠花」</color>置入手中。
+Item_Passive/AkiSizuha_Leaves_name,Text,,,Falling Red Leaves,舞い散る紅葉,飘飞的红叶,飄飛的紅葉
+RandomEvent/RE_AkiSister_Desc,Text,,,"Choosing this event will change the current area's BOSS to ""Aki Sisters"".
+If you have already finished the battle with the current area's BOSS, this event will be invalid.,","このイベントを選択した場合、現在のエリアのボスが「秋姉妹」に変更される。
+既にボスとの戦闘が終了している場合、本イベントは無効となる。","选择该事件后，根据不同的选项，当前区域的BOSS可变为“秋姐妹”。
+若已经和当前区域的BOSS结束战斗，此事件无效。","選擇該事件後，當前區域的BOSS變為“秋姐妹”。
+若已經和當前區域的BOSS結束戰鬥，此事件無效。"
+RandomEvent/RE_AkiSister_EventDetails,Text,,,"The scorching sunlight gradually becomes gentle, and golden wheat waves rise and fall in the Human Village.
+It's harvest season.
+The sweat of hard work soaks the sown seeds, eventually growing into abundant fruits.","灼熱の陽光も次第に穏やかになり、人里には黄金色の小麦の波が立ち込める。 
+収穫の季節がやってきた。 
+汗水たらして蒔かれた種は、やがて豊かな実を結んで育つ。 ","毒辣的阳光渐渐变得温顺，金色的麦浪在人间之里起伏。
+这是一个收获的季节。
+辛勤的汗水浸透了播下的种子，最终长出了累累硕果。","毒辣的陽光漸漸變得溫順，金色的麥浪在人間之裡起伏。
+這是一個收穫的季節。
+辛勤的汗水浸透了播下的種子，最終長出了累累碩果。"
+RandomEvent/RE_AkiSister_Name,Text,,,Golden Autumn Land,黄金の秋の地,金秋之地,金秋之地
+RandomEvent/RE_AkiSister_OrderStrings_0,Text,,,Go and talk to them.,近づいて会話をする。,上去搭话。,上去搭話。
+RandomEvent/RE_AkiSister_OrderStrings_1,Text,,,“Um...”,「あの......」,“那个……”,“那個……”
+RandomEvent/RE_AkiSister_OrderStrings_10,Text,,,“Is there anything we can help with?”,「何かお手伝いできることはありますか？」,“有什么我们能帮上忙的吗？”,“有什麼我們能幫上忙的嗎？”
+RandomEvent/RE_AkiSister_OrderStrings_11,Text,,,Give these things to you.,「これをどうぞ」,这些东西都给你。,這些東西都給你。
+RandomEvent/RE_AkiSister_OrderStrings_12,Text,,,Hand over 3 breads and 2 herbs.,パンを3つとハーブを2つ渡す。,交出3个面包和2个草药。,交出3個麵包和2個草藥。
+RandomEvent/RE_AkiSister_OrderStrings_13,Text,,,The surroundings are in a mess. It seems something happened while we were away.,周囲は散らかっていて、私たちがいない間に何かが起こったようだ。,四周一片狼藉，看来，在我们不在的时候，这里发生了什么事。,四周一片狼藉，看來，在我們不在的時候，這裡發生了什麼事。
+RandomEvent/RE_AkiSister_OrderStrings_2,Text,,,Leave.,離れる。,离开。,離開。
+RandomEvent/RE_AkiSister_OrderStrings_3,Text,,,Let's leave here first.,ここから離れる。,先离开这里吧。,先離開這裡吧。
+RandomEvent/RE_AkiSister_OrderStrings_4,Text,,,"The Harvest Goddess Aki Minoriko is playing in the wheat field, and children are dancing with her.
+Aki Shizuha is walking nearby, watching the falling red leaves.
+You bend down and pick up a herb.","豊穣の女神である秋穣子が麦畑で戯れ、子どもたちは彼女と一緒に踊る。
+秋静葉は近くを散歩し、散りゆく紅葉を眺めている。
+あなたはかがんでハーブの欠片を拾った。","丰收之神秋穰子在麦地中嬉闹，孩子们与她一同起舞。
+秋静叶在旁边漫步，望着飘落的红叶。
+你弯下腰，随手捡起了一片草药。","豐收之神秋穰子在麥地中嬉鬧，孩子們與她一同起舞。
+秋靜葉在旁邊漫步，望著飄落的紅葉。
+你彎下腰，隨手撿起了一片草藥。"
+RandomEvent/RE_AkiSister_OrderStrings_5,Text,,,"“The harvest festival is coming soon, and we're setting up the venue here. Outsiders are not allowed. Go away!”
+A nearby villager drives you away.","「収穫祭が近いので、ここで会場を設営している。部外者は立ち入り禁止だ。立ち去れ！」
+近くの村人たちがあなたを追い払う。","“马上就是收获祭了，这里要布置场地，闲杂人等禁止入内。一边去！”
+一旁的村民把你赶走了。","“馬上就是收穫祭了，這裡要佈置場地，閒雜人等禁止入內。一邊去！”
+一旁的村民把你趕走了。"
+RandomEvent/RE_AkiSister_OrderStrings_6,Text,,,"You return here, and the villager from before has left. Now you can go and talk to the Aki Sisters.",再びここに戻ると、先ほどの村人が去っている。ようやく秋姉妹と会話することができる。,你重新回到了这里，刚刚的村民已经离开了，现在你可以去和秋姐妹搭话了。,你重新回到了這裡，剛剛的村民已經離開了，現在你可以去和秋姐妹搭話了。
+RandomEvent/RE_AkiSister_OrderStrings_7,Text,,,"“Hello! We're preparing for the harvest festival, but it seems we're short on some things... Can you bring us 3 breads and 2 herbs? We won't treat you badly!”",「こんにちは！収穫祭の準備をしているのだけれど、いくつか足りないものがあるみたい…パンを3つとハーブを2つを貰えませんか？悪いようにはしませんので！」,“你好啊！我们现在筹备收获祭，但是有些东西好像不太够的样子……你能帮我们拿3个面包和2个草药来吗？我们不会亏待你的！”,“你好啊！我們現在籌備收穫祭，但是有些東西好像不太夠的樣子……你能幫我們拿3個麵包和2個草藥來嗎？我們不會虧待你的！”
+RandomEvent/RE_AkiSister_OrderStrings_8,Text,,,“Thank you! This flower is for you! Please take good care of it.”,「ありがとう！この花をあなたにあげます！大切にしてくださいね」,“谢谢你！这朵花就交给你了！请一定要爱护它哦。”,“謝謝你！這朵花就交給你了！請一定要愛護它哦。”
+RandomEvent/RE_AkiSister_OrderStrings_9,Text,,,Go and help.,助けに行く。,前去帮忙。,前去幫忙。
+RandomEvent/RE_AkiSister_UseButtonTooltip_0,Text,,,“This golden wheat field is so beautiful.”,「この黄金色の麦畑はとても美しい」,“这片金色的麦田，真是漂亮啊。”,“這片金色的麥田，真是漂亮啊。”
+RandomEvent/RE_AkiSister_UseButtonTooltip_1,Text,,,“Um...”,「あの......」,“那个……”,“那個……”
+RandomEvent/RE_AkiSister_UseButtonTooltip_2,Text,,,Let's leave here first.,ここから離れる。,先离开这里吧。,先離開這裡吧。
+RandomEvent/RE_AkiSister_UseButtonTooltip_3,Text,,,"“I'll help you prepare for the harvest festival!” (Not implemented yet, pressing won't do anything)",「収穫祭の準備を手伝わせてください！」(まだ準備中、押しても反応無し),“我来帮你们筹备收获祭吧！”（还没做喵，按了也没有反应）,“我來幫你們籌備收穫祭吧！”（還沒做喵，按了也沒有反應）
+RandomEvent/RE_AkiSister_UseButton_0,Text,,,Stop and watch.,立ち止まって見る。,驻足观看。,駐足觀看。
+RandomEvent/RE_AkiSister_UseButton_1,Text,,,Go and talk to them.,近づいて会話をする。,上去搭话。,上去搭話。
+RandomEvent/RE_AkiSister_UseButton_2,Text,,,Leave.,離れる。,离开。,離開。
+RandomEvent/RE_AkiSister_UseButton_3,Text,,,Go and help.,助けに行く。,前去帮忙。,前去幫忙。
+SimpleCampDialogue/CampDial_AkiMinoriko_AkiSizuha_Dialogues_0,Text,,,"[A] Sister, you seem to have been a bit too idle lately.",[A]姐姐啊，你最近是不是有点太闲了。,[A]姐姐啊，你最近是不是有点太闲了。,[A]姐姐啊，你最近是不是有點太閑了。
+SimpleCampDialogue/CampDial_AkiMinoriko_AkiSizuha_Dialogues_1,Text,,,[B] Really?,[B]有，有吗？,[B]有，有吗？,[B]有，有嗎？
+SimpleCampDialogue/CampDial_AkiMinoriko_AkiSizuha_Dialogues_2,Text,,,[A] You seem to have a lot of free time since you stopped collecting faith.,[A]不用收集信仰之后你好像闲了非常多啊。,[A]不用收集信仰之后你好像闲了非常多啊。,[A]不用收集信仰之後你好像閑了非常多啊。
+SimpleCampDialogue/CampDial_AkiMinoriko_Azar_Dialogues_0,Text,,,"[B] Strange, why is there a god in the Ark?",[B]奇怪，为什么方舟里会有神明出现？,[B]奇怪，为什么方舟里会有神明出现？,[B]奇怪，為什麼方舟裡會有神明出現？
+SimpleCampDialogue/CampDial_AkiMinoriko_Daiyousei_Dialogues_0,Text,,,[B] Miss Aki Minoriko's dishes are all so delicious.,[B]秋穰子小姐做的菜都好好吃啊。,[B]秋穰子小姐做的菜都好好吃啊。,[B]秋穰子小姐做的菜都好好吃啊。
+SimpleCampDialogue/CampDial_AkiMinoriko_Daiyousei_Dialogues_1,Text,,,[B] Can you teach me how to cook next time?,[B]下次教教我做好不好？,[B]下次教教我做好不好？,[B]下次教教我做好不好？
+SimpleCampDialogue/CampDial_AkiMinoriko_Daiyousei_Dialogues_2,Text,,,[A] No problem~,[A]没问题哦~,[A]没问题哦~,[A]沒問題哦~
+SimpleCampDialogue/CampDial_AkiMinoriko_HakureiReimu_Dialogues_0,Text,,,"[B] You won't go berserk again, right...",[B]你不会再暴走了吧……,[B]你不会再暴走了吧……,[B]你不會再暴走了吧……
+SimpleCampDialogue/CampDial_AkiMinoriko_HakureiReimu_Dialogues_1,Text,,,"[A] It was all the Amanojaku's fault, and I've already reflected on it.",[A]都是天邪鬼的问题啦，我也已经反省过了。,[A]都是天邪鬼的问题啦，我也已经反省过了。,[A]都是天邪鬼的問題啦，我也已經反省過了。
+SimpleCampDialogue/CampDial_AkiMinoriko_Joey_Dialogues_0,Text,,,[B] Hmm~ such fragrant sweet potatoes.,[B]嗯~好香的番薯啊。,[B]嗯~好香的番薯啊。,[B]嗯~好香的番薯啊。
+SimpleCampDialogue/CampDial_AkiMinoriko_Joey_Dialogues_1,Text,,,[B] Will it make potions sweeter if I use it?,[B]用它做药水的话，也会更甜吗？,[B]用它做药水的话，也会更甜吗？,[B]用它做藥水的話，也會更甜嗎？
+SimpleCampDialogue/CampDial_AkiMinoriko_Joey_Dialogues_2,Text,,,[A] You can try~,[A]你可以试试哦~,[A]你可以试试哦~,[A]你可以試試哦~
+SimpleCampDialogue/CampDial_AkiMinoriko_Miss_Dialogues_0,Text,,,[B] Such fragrant sweet potatoes! Did you roast them?,[B]好香的番薯！这是你烤的吗？,[B]好香的番薯！这是你烤的吗？,[B]好香的番薯！這是你烤的嗎？
+SimpleCampDialogue/CampDial_AkiMinoriko_Miss_Dialogues_1,Text,,,"[A] Hehehe, it's delicious, right~",[A]呵呵呵，很好吃吧~,[A]呵呵呵，很好吃吧~,[A]呵呵呵，很好吃吧~
+SimpleCampDialogue/CampDial_AkiMinoriko_Mokou_Dialogues_0,Text,,,"[B] Every time I roast sweet potatoes, they turn into charcoal...",[B]每次我烤番薯，都会把它烤成焦炭……,[B]每次我烤番薯，都会把它烤成焦炭……,[B]每次我烤番薯，都會把它烤成焦炭……
+SimpleCampDialogue/CampDial_AkiMinoriko_Mokou_Dialogues_1,Text,,,[A] It's because your fire is too strong.,[A]是因为你的火力太强啦。,[A]是因为你的火力太强啦。,[A]是因為你的火力太強啦。
+SimpleCampDialogue/CampDial_AkiMinoriko_Narhan_Dialogues_0,Text,,,"[B] Even gods think about the same things as ordinary people, huh.",[B]即使是神明，想的事情和一般人也没什么不同吗。,[B]即使是神明，想的事情和一般人也没什么不同吗。,[B]即使是神明，想的事情和一般人也沒什麼不同嗎。
+SimpleCampDialogue/CampDial_AkiMinoriko_Narhan_Dialogues_1,Text,,,[A] Huh? Isn't that normal?,[A]嗯？这难道不应该吗？,[A]嗯？这难道不应该吗？,[A]嗯？這難道不應該嗎？
+SimpleCampDialogue/CampDial_AkiMinoriko_Narhan_Dialogues_2,Text,,,[B] What's the difference between you and ordinary people?,[B]你和普通人又有什么不同呢。,[B]你和普通人又有什么不同呢。,[B]你和普通人又有什麼不同呢。
+SimpleCampDialogue/CampDial_AkiMinoriko_Patchouli_Dialogues_0,Text,,,[B] Although I stay in the library all day...,[B]虽然我天天窝在图书馆里……,[B]虽然我天天窝在图书馆里……,[B]雖然我天天窩在圖書館裡……
+SimpleCampDialogue/CampDial_AkiMinoriko_Patchouli_Dialogues_1,Text,,,[B] I've never seen such fragrant sweet potatoes before.,[B]但是这么香的番薯我确实没见过呢。,[B]但是这么香的番薯我确实没见过呢。,[B]但是這麼香的番薯我確實沒見過呢。
+SimpleCampDialogue/CampDial_AkiMinoriko_Patchouli_Dialogues_2,Text,,,[A] Then you should eat more~,[A]那就要多吃一点了呢~,[A]那就要多吃一点了呢~,[A]那就要多吃一點了呢~
+SimpleCampDialogue/CampDial_AkiMinoriko_Pheonix_Dialogues_0,Text,,,[B] This phoenix is hungry! I want to eat!,[B]本凤凰饿了！我要吃东西！,[B]本凤凰饿了！我要吃东西！,[B]本鳳凰餓了！我要吃東西！
+SimpleCampDialogue/CampDial_AkiMinoriko_Pheonix_Dialogues_1,Text,,,[A] Okay~ freshly roasted sweet potatoes! Want some?,[A]好~新鲜出炉的烤番薯！你要吃吗？,[A]好~新鲜出炉的烤番薯！你要吃吗？,[A]好~新鮮出爐的烤番薯！你要吃嗎？
+SimpleCampDialogue/CampDial_AkiMinoriko_Pheonix_Dialogues_2,Text,,,[B] So fragrant! You roast better than Lucy!,[B]真香！烤的比露西好多了！,[B]真香！烤的比露西好多了！,[B]真香！烤的比露西好多了！
+SimpleCampDialogue/CampDial_AkiMinoriko_Priest_Dialogues_0,Text,,,[B] Ah! The Lord truly exists in this world!,[B]啊！主果然是存在于这个世上的！,[B]啊！主果然是存在于这个世上的！,[B]啊！主果然是存在於這個世上的！
+SimpleCampDialogue/CampDial_AkiMinoriko_Priest_Dialogues_1,Text,,,"[B] After all, I've seen a god with my own eyes!",[B]毕竟我亲眼看到了神明！,[B]毕竟我亲眼看到了神明！,[B]畢竟我親眼看到了神明！
+SimpleCampDialogue/CampDial_AkiMinoriko_Priest_Dialogues_2,Text,,,[A] ...As long as you can accept it.,[A]……你觉得自己能接受就好。,[A]……你觉得自己能接受就好。,[A]……你覺得自己能接受就好。
+SimpleCampDialogue/CampDial_AkiMinoriko_RemiliaScarlet_Dialogues_0,Text,,,[B] Having such a fragrant sweet potato during snack time is a delight.,[B]点心时间来上一个这么香的番薯也是一件美事呢。,[B]点心时间来上一个这么香的番薯也是一件美事呢。,[B]點心時間來上一個這麼香的番薯也是一件美事呢。
+SimpleCampDialogue/CampDial_AkiMinoriko_SilverStein_Dialogues_0,Text,,,"[B] Smelling gunpowder every day, I wonder when was the last time I smelled such a fragrance...",[B]天天闻着火药味，上次闻到这股香味是什么时候了呢……,[B]天天闻着火药味，上次闻到这股香味是什么时候了呢……,[B]天天聞著火藥味，上次聞到這股香味是什麼時候了呢……
+SimpleCampDialogue/CampDial_AkiMinoriko_SilverStein_Dialogues_1,Text,,,[A] Then enjoy the moment now!,[A]那就好好享受现在的时光吧！,[A]那就好好享受现在的时光吧！,[A]那就好好享受現在的時光吧！
+SimpleCampDialogue/CampDial_AkiSizuha_AkiMinoriko_Dialogues_0,Text,,,"[A] Sister, can you share some faith with me...",[A]妹妹啊，分我一点信仰好不好啊……,[A]妹妹啊，分我一点信仰好不好啊……,[A]妹妹啊，分我一點信仰好不好啊……
+SimpleCampDialogue/CampDial_AkiSizuha_AkiMinoriko_Dialogues_1,Text,,,"[B] Go collect it yourself, everyone likes you too.",[B]你自己去收集啦，大家也很喜欢你的啦。,[B]你自己去收集啦，大家也很喜欢你的啦。,[B]你自己去收集啦，大家也很喜歡你的啦。
+SimpleCampDialogue/CampDial_AkiSizuha_Azar_Dialogues_0,Text,,,"[A] Dance with the wind, Phantom Blade! Just like these fluttering red leaves!",[A]随风起舞吧，幻影の刃！就像这漫天飘飞的红叶！,[A]随风起舞吧，幻影の刃！就像这漫天飘飞的红叶！,[A]隨風起舞吧，幻影の刃！就像這漫天飄飛的紅葉！
+SimpleCampDialogue/CampDial_AkiSizuha_Azar_Dialogues_1,Text,,,[B] ?,[B]？,[B]？,[B]？
+SimpleCampDialogue/CampDial_AkiSizuha_Charon_Dialogues_0,Text,,,[B] Do gods have souls?,[B]神明的话，也会有灵魂吗？,[B]神明的话，也会有灵魂吗？,[B]神明的話，也會有靈魂嗎？
+SimpleCampDialogue/CampDial_AkiSizuha_Charon_Dialogues_1,Text,,,[A] I don't know either.,[A]我也不懂哦。,[A]我也不懂哦。,[A]我也不懂哦。
+SimpleCampDialogue/CampDial_AkiSizuha_Daiyousei_Dialogues_0,Text,,,"[B] Miss Aki Shizuha, the bamboo shoot soup you made last time was really delicious.",[B]秋静叶小姐上次做的笋汤，很好喝呢。,[B]秋静叶小姐上次做的笋汤，很好喝呢。,[B]秋靜葉小姐上次做的筍湯，很好喝呢。
+SimpleCampDialogue/CampDial_AkiSizuha_Daiyousei_Dialogues_1,Text,,,"[A] Hehe, I'm glad you liked it.",[A]呵呵，你们喜欢就好。,[A]呵呵，你们喜欢就好。,[A]呵呵，你們喜歡就好。
+SimpleCampDialogue/CampDial_AkiSizuha_Daiyousei_Dialogues_2,Text,,,[B] Can you teach me how to make it? I want to learn.,[B]能不能教教我怎么做的？我也想学。,[B]能不能教教我怎么做的？我也想学。,[B]能不能教教我怎麼做的？我也想學。
+SimpleCampDialogue/CampDial_AkiSizuha_HakureiReimu_Dialogues_0,Text,,,"[B] Last time, you really helped a lot.",[B]上次的事情，真是帮大忙了。,[B]上次的事情，真是帮大忙了。,[B]上次的事情，真是幫大忙了。
+SimpleCampDialogue/CampDial_AkiSizuha_HakureiReimu_Dialogues_1,Text,,,"[A] I just happened to pass by, but you should keep your followers in check.",[A]偶然路过而已，倒是你要管好跟班啊。,[A]偶然路过而已，倒是你要管好跟班啊。,[A]偶然路過而已，倒是你要管好跟班啊。
+SimpleCampDialogue/CampDial_AkiSizuha_Hein_Dialogues_0,Text,,,[B] You say you're a god? Then I'll see what kind of power you have!,[B]你说你是神明？那我可要看看你有什么样的力量了！,[B]你说你是神明？那我可要看看你有什么样的力量了！,[B]你說你是神明？那我可要看看你有什麼樣的力量了！
+SimpleCampDialogue/CampDial_AkiSizuha_Hein_Dialogues_1,Text,,,"[A] I'm just a weak god, I don't have much power.",[A]我只是一个弱小的神明，没什么力量的啦。,[A]我只是一个弱小的神明，没什么力量的啦。,[A]我只是一個弱小的神明，沒什麼力量的啦。
+SimpleCampDialogue/CampDial_AkiSizuha_Huz_Dialogues_0,Text,,,[B] Drawing a god... this is a rare experience.,[B]抽神明吗……这可真是难得的体验呢。,[B]抽神明吗……这可真是难得的体验呢。,[B]抽神明嗎……這可真是難得的體驗呢。
+SimpleCampDialogue/CampDial_AkiSizuha_Huz_Dialogues_1,Text,,,[A] I'm no different from ordinary people.,[A]我和普通人没什么区别啦。,[A]我和普通人没什么区别啦。,[A]我和普通人沒什麼區別啦。
+SimpleCampDialogue/CampDial_AkiSizuha_Ilya_Dialogues_0,Text,,,"[B] Ah... these withering leaves are not needed by the tree, just like me...",[B]啊……这凋零的叶子，是不被树需要的，就像我一样……,[B]啊……这凋零的叶子，是不被树需要的，就像我一样……,[B]啊……這凋零的葉子，是不被樹需要的，就像我一樣……
+SimpleCampDialogue/CampDial_AkiSizuha_Iron_Dialogues_0,Text,,,[B] I'll stand in front of the team like a solid shield.,[B]我会像一面坚实的盾牌，挡在队伍前面。,[B]我会像一面坚实的盾牌，挡在队伍前面。,[B]我會像一面堅實的盾牌，擋在隊伍前面。
+SimpleCampDialogue/CampDial_AkiSizuha_Iron_Dialogues_1,Text,,,[A] Then let me confuse the enemy's vision with red leaves.,[A]那就让我用红叶迷乱敌人的视线吧。,[A]那就让我用红叶迷乱敌人的视线吧。,[A]那就讓我用紅葉迷亂敵人的視線吧。
+SimpleCampDialogue/CampDial_AkiSizuha_IzayoiSakuya_Dialogues_0,Text,,,[B] Although red leaves are beautiful...,[B]虽然红叶是很漂亮啦……,[B]虽然红叶是很漂亮啦……,[B]雖然紅葉是很漂亮啦……
+SimpleCampDialogue/CampDial_AkiSizuha_IzayoiSakuya_Dialogues_1,Text,,,[B] Cleaning the garden in autumn is always a hassle.,[B]但是秋天时打扫花园总是一件难事呢。,[B]但是秋天时打扫花园总是一件难事呢。,[B]但是秋天時打掃花園總是一件難事呢。
+SimpleCampDialogue/CampDial_AkiSizuha_Johan_Dialogues_0,Text,,,[B] These fluttering leaves are perfect for practicing my archery accuracy.,[B]这飘来飘去的叶子，正好能练练我射箭的准头呢。,[B]这飘来飘去的叶子，正好能练练我射箭的准头呢。,[B]這飄來飄去的葉子，正好能練練我射箭的準頭呢。
+SimpleCampDialogue/CampDial_AkiSizuha_Johan_Dialogues_1,Text,,,[A] Why doesn't anyone appreciate the beauty of red leaves...,[A]怎么就没有一个人懂得欣赏这红叶的美呢……。,[A]怎么就没有一个人懂得欣赏这红叶的美呢……。,[A]怎麼就沒有一個人懂得欣賞這紅葉的美呢……。
+SimpleCampDialogue/CampDial_AkiSizuha_Leryn_Dialogues_0,Text,,,[B] Gods... so gods really exist in this world.,[B]神明吗……这个世界上真的有神存在啊。,[B]神明吗……这个世界上真的有神存在啊。,[B]神明嗎……這個世界上真的有神存在啊。
+SimpleCampDialogue/CampDial_AkiSizuha_Leryn_Dialogues_1,Text,,,[A] I'm just a weak god.,[A]我只是一个弱小的神明啦。,[A]我只是一个弱小的神明啦。,[A]我只是一個弱小的神明啦。
+SimpleCampDialogue/CampDial_AkiSizuha_Miss_Dialogues_0,Text,,,[B] Collecting all these leaves is great for starting a fire.,[B]把这些叶子都收集起来，是生火的好材料啊。,[B]把这些叶子都收集起来，是生火的好材料啊。,[B]把這些葉子都收集起來，是生火的好材料啊。
+SimpleCampDialogue/CampDial_AkiSizuha_Miss_Dialogues_1,Text,,,[A] Although that's one use for fallen leaves...,[A]虽然这也是落叶的用途嘛……,[A]虽然这也是落叶的用途嘛……,[A]雖然這也是落葉的用途嘛……
+SimpleCampDialogue/CampDial_AkiSizuha_Mokou_Dialogues_0,Text,,,[B] So many leaves... I really want to burn them all.,[B]好多叶子啊……真想一把火全烧了。,[B]好多叶子啊……真想一把火全烧了。,[B]好多葉子啊……真想一把火全燒了。
+SimpleCampDialogue/CampDial_AkiSizuha_Mokou_Dialogues_1,Text,,,[A] Can't you just appreciate the beautiful scenery?,[A]能不能好好欣赏一下这漂亮的景色啊！,[A]能不能好好欣赏一下这漂亮的景色啊！,[A]能不能好好欣賞一下這漂亮的景色啊！
+SimpleCampDialogue/CampDial_AkiSizuha_SilverStein_Dialogues_0,Text,,,[B] These fluttering leaves... they're a bit of a hindrance to my shooting.,[B]乱飘的叶子……有点妨碍射击视线了呢。,[B]乱飘的叶子……有点妨碍射击视线了呢。,[B]亂飄的葉子……有點妨礙射擊視線了呢。
+SimpleCampDialogue/CampDial_AkiSizuha_SilverStein_Dialogues_1,Text,,,"[A] The enemy can't hit us either, so it's about the same.",[A]对面也打不到我们的，都差不多啦。,[A]对面也打不到我们的，都差不多啦。,[A]對面也打不到我們的，都差不多啦。
+SimpleCampDialogue/CampDial_AkiSizuha_Sizz_Dialogues_0,Text,,,[B] Such beautiful red leaves! Can I use them to decorate Eve?,[B]好漂亮的红叶！我能拿来给伊芙装扮吗？,[B]好漂亮的红叶！我能拿来给伊芙装扮吗？,[B]好漂亮的紅葉！我能拿來給伊芙裝扮嗎？
+SimpleCampDialogue/CampDial_AkiSizuha_Sizz_Dialogues_1,Text,,,[A] Of course! I have plenty more~,[A]当然！我还有很多呢~,[A]当然！我还有很多呢~,[A]當然！我還有很多呢~
+SimpleCampDialogue/CampDial_AkiSizuha_Youmu_Dialogues_0,Text,,,"[B] Miss Aki Shizuha, the bamboo shoot soup you made last time was really delicious.",[B]秋静叶小姐，你之前做的笋汤真美味呢。,[B]秋静叶小姐，你之前做的笋汤真美味呢。,[B]秋靜葉小姐，你之前做的筍湯真美味呢。
+SimpleCampDialogue/CampDial_AkiSizuha_Youmu_Dialogues_1,Text,,,"[B] Lady Yuyuko praised it endlessly, can you teach me how to make it?",[B]幽幽子大人喝了以后赞不绝口，能不能教教我怎么做的？,[B]幽幽子大人喝了以后赞不绝口，能不能教教我怎么做的？,[B]幽幽子大人喝了以後讚不絕口，能不能教教我怎麼做的？
+SimpleCampDialogue/CampDial_AkiSizuha_Youmu_Dialogues_2,Text,,,[A] Sure~ with pleasure!,[A]嘛~乐意至极！,[A]嘛~乐意至极！,[A]嘛~樂意至極！
+Skill/S_AkiMinoriko_1_Description,Text,,,"Add <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> to the bottommost skill in hand.
+If the target skill already has <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>, move up to the next skill.
+Add 1 <color=#D1EEEE>「Harvester and Pear Blossom」</color> to the bottom of the deck.","手札の一番下にあるスキルに<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を与える。
+既に<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つ場合、1つ上のスキルに与える。
+<color=#D1EEEE>「収穫者と梨桜」</color>をデッキの一番下に1枚加える。","为手中最下面的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>。
+若目标技能已附带<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>则向上顺延。
+向牌库底置入1张<color=#D1EEEE>「收实者的梨樱草」</color>。","為手中最下麵的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>。
+若目標技能已附帶<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>則向上順延。
+向牌庫底置入1張<color=#D1EEEE>「收實者的梨櫻草」</color>。"
+Skill/S_AkiMinoriko_1_Name,Text,,,Autumn Sign 「Resentment of Autumn Colors」,秋符「秋色リゼントメント」,秋符「秋色的恨挽」,秋符「秋色的恨挽」
+Skill/S_AkiMinoriko_2_Description,Text,,,"Randomly add <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> to 2 skills in hand.","手札にあるランダムなスキル2枚に<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を与える。","随机为2个手中的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>。","隨機為2個手中的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>。"
+Skill/S_AkiMinoriko_2_Name,Text,,,Autumn Sign 「Fruit of Abundance」,秋符「秋の豊穣」,秋符「秋实的丰穰」,秋符「秋實的豐穰」
+Skill/S_AkiMinoriko_3_Description,Text,,,"Consume 2 layers of<color=#FFA500>[Fragrance]</color>and remove 1 random debuff from the target, repeating the effect until the<color=#FFA500>[Fragrance]</color>layers are insufficient.",対象が持つ<color=#FFA500>香り</color>のストックを2消費して、対象が持つランダムなデバフを1つ除去する。これを<color=#FFA500>香り</color>のストックが足りなくなるまで繰り返す。,消耗目标2层<color=#FFA500>[香气]</color>并解除目标的1个随机减益，重复解除直至<color=#FFA500>[香气]</color>层数不足。,消耗目標2層<color=#FFA500>[香氣]</color>並解除目標的1個隨機減益，重複解除直至<color=#FFA500>[香氣]</color>層數不足。
+Skill/S_AkiMinoriko_3_Name,Text,,,Autumn Sign 「Sound of Autumn Water」,秋符「秋の水の音」,秋符「秋水的离声」,秋符「秋水的離聲」
+Skill/S_AkiMinoriko_4_Description,Text,,,"Add <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> to the bottommost skill in hand.
+If the target skill already has <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>, move up to the next skill.","手札の一番下にあるスキルに<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を与える。
+既に<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つ場合、1つ上のスキルに与える。","为手中最下面的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>。
+若目标技能已附带<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>则向上顺延。","為手中最下麵的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>。
+若目標技能已附帶<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>則向上順延。"
+Skill/S_AkiMinoriko_4_Name,Text,,,Autumn Sign 「Oath of Autumn Day」,秋符「秋日の誓い」,秋符「秋日的誓还」,秋符「秋日的誓還」
+Skill/S_AkiMinoriko_5_Description,Text,,,"Draw 1 <color=#D1EEEE>「Harvester and Pear Blossom」</color> to hand.
+If these have not 「Harvester and Pear Blossom」in desk, no draw and display all self unlearned exclusive skills (excluding one-time and exiled skills and Autumn Sign 「Autumn Sky」), then choose 1 to generate.
+The generated skill has its cost reduced by 1, and is given <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FF3030>Sweet Potato Mark</color> and Exile.","<color=#D1EEEE>「収穫者と梨桜」</color>を1枚引く。
+デッキに<color=#D1EEEE>「収穫者と梨桜」</color>がない場合、代わりに自身の未習得のスキル(単発か除外を持つスキルと「秋符-オータムスカイ」除く)をすべて提示し、1つ選んで生成する。
+生成するスキルは除外と<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つ。","抽取1张<color=#D1EEEE>「收实者的梨樱草」</color>。
+如果牌库中没有<color=#D1EEEE>「收实者的梨樱草」</color>，则改为查看自身所有的尚未学习的专属技能（不包括一次性和放逐技能与秋符「Autumn Sky」），选择其中1个生成。
+生成的技能附带<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>与放逐。","抽取1張<color=#D1EEEE>「收實者的梨櫻草」</color>。
+如果牌庫中沒有<color=#D1EEEE>「收實者的梨櫻草」</color>，則改為查看自身所有的尚未學習的專屬技能（不包括一次性和放逐技能與秋符「Autumn Sky」），選擇其中1個生成。
+生成的技能附帶<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>與放逐。"
+Skill/S_AkiMinoriko_5_Name,Text,,,Autumn Sign 「Autumn Sky」,秋符「オータムスカイ」,秋符「Autumn Sky」,秋符「Autumn Sky」
+Skill/S_AkiMinoriko_6_Description,Text,,,"Add 1 <color=#D1EEEE>「Harvester and Pear Blossom」</color> to hand.
+If the selected skill does not have <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>, add <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> and gain 1 stack of <color=#FFA500>[Fragrance]</color>.
+If the selected skill already has <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>, discard it and add 1 more <color=#D1EEEE>「Harvester and Pear Blossom」</color> to hand.","<color=#D1EEEE>「収穫者と梨桜」</color>を手札に1枚加える。
+スキルを1枚選び、選んだスキルが<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持たない場合、<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を与えてさらに<color=#FFA500>香り</color>を1ストック与える。
+選んだスキルが<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つ場合、それを捨ててさらに<color=#D1EEEE>「収穫者と梨桜」</color>を手札に1枚加える。","向手中置入1张<color=#D1EEEE>「收实者的梨樱草」</color>。
+若指向的技能未拥有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>，向其添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>并额外获得1层<color=#FFA500>[香气]</color>。
+若指向的技能已经拥有了<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>，将其弃置并额外向手中置入1张<color=#D1EEEE>「收实者的梨樱草」</color>。","向手中置入1張<color=#D1EEEE>「收實者的梨櫻草」</color>。
+若指向的技能未擁有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>，向其添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>並額外獲得1層<color=#FFA500>[香氣]</color>。
+若指向的技能已經擁有了<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>，將其棄置並額外向手中置入1張<color=#D1EEEE>「收實者的梨櫻草」</color>。"
+Skill/S_AkiMinoriko_6_Name,Text,,,Fruit Sign 「Warm Color Harvest」,実符「ウォームカラーハーヴェスト」,实符「Warm Color Harvest」,實符「Warm Color Harvest」
+Skill/S_AkiMinoriko_7_Description,Text,,,"「Sweet Potato Resonance」: Add <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> to all skills in hand.
+Show all skills in hand that have <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>,you can discard any skill you want, and add a number of <color=#D1EEEE>「Harvester and Pear Blossom」</color> to hand equal to the number of discarded skills +1.","「サツマイモの共鳴」：手札にあるすべてのスキルに<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を与える。
+<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つスキルをすべて提示し、その中から好きな枚数選んで捨てる。その後、捨てた枚数+1枚<color=#D1EEEE>「収穫者と梨桜」</color>を手札に加える。","「番薯共鸣」：为手中的所有技能增加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>。
+展示手牌中所有带有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>的技能，可以选择并丢弃其中的任意个技能，并将等于丢弃技能数量+1个<color=#D1EEEE>「收实者的梨樱草」</color>置入手中。","「番薯共鳴」：為手中的所有技能增加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>。
+展示手牌中所有帶有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>的技能，可以選擇並丟棄其中的任意個技能，並將等於丟棄技能數量+1個<color=#D1EEEE>「收實者的梨櫻草」</color>置入手中。"
+Skill/S_AkiMinoriko_7_Name,Text,,,Fruit Sign 「Indifference of the Wheat God」,実符「穀物神の無関心」,实符「谷物神的无动于衷」,實符「穀物神的無動於衷」
+Skill/S_AkiMinoriko_8_Description,Text,,,"If the target has [Mold], do not apply [Mold].
+On hit, for each skill in hand with <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>, apply 1 stack of <color=#42417B>Drained</color> to the target.","対象が[カビ]を持つ場合、[カビ]を与えない。
+命中時、手札にある<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つスキル1枚ごとに<color=#42417B>枯死</color>を1ストック与える。","如果目标已经拥有了[霉变]，不再施加[霉变]。
+命中后，手牌中每有一个技能拥有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>，向目标施加1层<color=#42417B>[枯萎]</color>。","如果目標已經擁有了[黴變]，不再施加[黴變]。
+命中後，手牌中每有一個技能擁有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>，向目標施加1層<color=#42417B>[枯萎]</color>。"
+Skill/S_AkiMinoriko_8_Name,Text,,,Abundance Sign 「Otoshi Harvester」,豊符「オヲトシハーベスター」,丰符「Otoshi Harvester」,豐符「Otoshi Harvester」
+Skill/S_AkiMinoriko_9_Description,Text,,,"Cannot be used.
+「Sweet Potato Resonance」: Can be used.
+Restore the HP limit of all allies.","使用不可。
+「サツマイモの共鳴」：使用可能になる。
+すべての味方の回復ゲージを回復する。","无法使用。
+「番薯共鸣」：可以使用。
+恢复所有友军的体力极限。","無法使用。
+「番薯共鳴」：可以使用。
+恢復所有友軍的體力極限。"
+Skill/S_AkiMinoriko_9_Name,Text,,,Roasted Sweet Potato 「Sweet Potato Room」,焼芋「スイートポテトルーム」,烧芋「Sweet Potato Room」,燒芋「Sweet Potato Room」
+Skill/S_AkiMinoriko_Boss_1_Description,Text,,,"Add <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> to the bottommost skill in hand.
+If the target skill already has <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>, move up to the next skill.
+Add 1 <color=#D1EEEE>「Sad Autumn·Harvester's Pear Blossom Grass」</color> to the bottom of the deck.","手札の一番下にあるスキルに<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を与える。
+既に<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つ場合、1つ上のスキルに与える。
+<color=#D1EEEE>「悲秋-収穫者と梨桜」</color>をデッキの一番下に1枚加える。","为手中最下面的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>。
+若目标技能已附带<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>则向上顺延。
+向牌库底置入1张<color=#D1EEEE>「悲秋·收实者的梨樱草」</color>。","為手中最下麵的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>。
+若目標技能已附帶<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>則向上順延。
+向牌庫底置入1張<color=#D1EEEE>「悲秋·收實者的梨櫻草」</color>。"
+Skill/S_AkiMinoriko_Boss_1_Name,Text,,,Autumn Sign 「Resentment of Autumn Colors」,秋符「秋色リゼントメント」,秋符「秋色的恨挽」,秋符「秋色的恨挽」
+Skill/S_AkiMinoriko_Boss_2_Description,Text,,,"Randomly add <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> to 2 skills in hand.","手札にあるランダムなスキル2枚に<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を与える。","随机为2个手中的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>。","隨機為2個手中的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>。"
+Skill/S_AkiMinoriko_Boss_2_Name,Text,,,Autumn Sign 「Fruit of Abundance」,秋符「秋の豊穣」,秋符「秋实的丰穰」,秋符「秋實的豐穰」
+Skill/S_AkiMinoriko_Boss_3_Description,Text,,,Repeat the effect for the number of <color=#D1EEEE>「Sad Autumn·Harvester's Pear Blossom Grass」</color> in hand.,手札にある<color=#D1EEEE>「悲秋-収穫者と梨桜」</color>の枚数に等しい回数繰り返し発動する。,重复释放手牌中<color=#D1EEEE>「悲秋·收实者的梨樱草」</color>的数量的次数。,重複釋放手牌中<color=#D1EEEE>「悲秋·收實者的梨櫻草」</color>的數量的次數。
+Skill/S_AkiMinoriko_Boss_3_Name,Text,,,Autumn Sign 「Sound of Autumn Water」,秋符「秋の水の音」,秋符「秋水的离声」,秋符「秋水的離聲」
+Skill/S_AkiMinoriko_Boss_4_Description,Text,,,"Add <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> to the bottommost skill in hand.
+If the target skill already has <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>, move up to the next skill.
+Add 1 <color=#D1EEEE>「Sad Autumn·Harvester's Pear Blossom Grass」</color> to hand.","手札の一番下にあるスキルに<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を与える。
+既に<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つ場合、1つ上のスキルに与える。
+<color=#D1EEEE>「悲秋-収穫者と梨桜」</color>を手札に1枚加える。","为手中最下面的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>。
+若目标技能已附带<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>则向上顺延。
+向手中置入1张<color=#D1EEEE>「悲秋·收实者的梨樱草」</color>。","為手中最下麵的技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>。
+若目標技能已附帶<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>則向上順延。
+向手中置入1張<color=#D1EEEE>「悲秋·收實者的梨櫻草」</color>。"
+Skill/S_AkiMinoriko_Boss_4_Name,Text,,,Autumn Sign 「Oath of Autumn Day」,秋符「秋日の誓い」,秋符「秋日的誓还」,秋符「秋日的誓還」
+Skill/S_AkiMinoriko_Boss_5_Description,Text,,,"Discard all skills in hand that have <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>, and add a number of <color=#D1EEEE>「Sad Autumn·Harvester's Pear Blossom Grass」</color> to hand equal to the number of discarded skills.","手札にある<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つスキルをすべて捨て、捨てた枚数に等しい枚数<color=#D1EEEE>「悲秋-収穫者と梨桜」</color>を手札に加える。","丢弃手中所有带有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>的技能，并将等于丢弃技能数量的<color=#D1EEEE>「悲秋·收实者的梨樱草」</color>置入手中。","丟棄手中所有帶有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>的技能，並將等於丟棄技能數量的<color=#D1EEEE>「悲秋·收實者的梨櫻草」</color>置入手中。"
+Skill/S_AkiMinoriko_Boss_5_Name,Text,,,Fruit Sign 「Indifference of the Wheat God」,実符「穀物神の無関心」,实符「谷物神的无动于衷」,實符「穀物神的無動於衷」
+Skill/S_AkiMinoriko_Boss_6_Description,Text,,,"This skill will deal pain damage.
+Each skill in hand with <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> increases the damage of this skill by 10%.
+After use, add <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> to all skills in hand.","このスキルは苦痛ダメージを与える。
+手札にある<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つスキル1枚につき、ダメージが10%増加する。
+その後、手札にあるスキルすべてに<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を与える。","该技能将造成痛苦伤害。
+手中每个带有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>的技能都会增加该技能10%的伤害量。
+使用后，为手中所有技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>。","該技能將造成痛苦傷害。
+手中每個帶有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>的技能都會增加該技能10%的傷害量。
+使用後，為手中所有技能添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>。"
+Skill/S_AkiMinoriko_Boss_6_Name,Text,,,「Golden Legend」,「黄金伝説」,「金色传说」,「金色傳說」
+Skill/S_AkiMinoriko_Boss_P_Description,Text,,,"Draw 1 skill.
+If this skill is discarded due to exchange, draw 1 skill.
+
+At the end of the turn, if this skill is in hand, apply 1 stack of <color=#42417B>Wither</color> to a random ally (prioritizing allies with <color=#42417B>Wither</color> stacks not at maximum).","スキルを1枚引く。
+このスキルが交換により捨てられた場合、スキルを1枚引く。
+
+ターン終了時にこのスキルが手札にある場合、ランダムな味方1人に<color=#42417B>[枯死]</color>を1ストック与える。(<color=#42417B>枯死</color>のストックが最大でない敵を優先する)","抽取1个技能。
+该技能因为交换而丢弃时，抽取1个技能。
+
+回合结束时，如果该技能在手中，向随机友方施加1层<color=#42417B>[枯萎]</color>（优先选择<color=#42417B>[枯萎]</color>层数未满的敌人）。","抽取1個技能。
+該技能因為交換而丟棄時，抽取1個技能。
+
+回合結束時，如果該技能在手中，向隨機友方施加1層<color=#42417B>[枯萎]</color>（優先選擇<color=#42417B>[枯萎]</color>層數未滿的敵人）。"
+Skill/S_AkiMinoriko_Boss_P_Name,Text,,,<color=#D1EEEE>「Sad Autumn·Harvester's Pear Blossom Grass」</color>,<color=#D1EEEE>「悲秋·収穫者と梨桜」</color>,<color=#D1EEEE>「悲秋·收实者的梨樱草」</color>,<color=#D1EEEE>「悲秋·收實者的梨櫻草」</color>
+Skill/S_AkiMinoriko_Lucy1_Description,Text,,,"Draw 2 skills and add <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> to them.
+If the drawn skills already have <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>, discard them and draw again (up to 2 times).","スキルを2枚引き、引いたスキルに<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を与える。
+引いたスキルが既に<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つ場合、それを捨てもう1枚引く。(最大で2回)","抽取2个技能，并为其添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>。
+如果抽取的技能已经拥有了<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>，将其丢弃并再次抽取技能（最多重复2次）。","抽取2個技能，並為其添加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>。
+如果抽取的技能已經擁有了<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>，將其丟棄並再次抽取技能（最多重複2次）。"
+Skill/S_AkiMinoriko_Lucy1_Name,Text,,,「Bumper Crop Waves」,「五穀豊穣波」,「五谷丰穰波」,「五穀豐穰波」
+Skill/S_AkiMinoriko_P_Description,Text,,,"Draw 1 skill.
+If this skill is discarded due to exchange, draw 1 skill.
+If this skill has <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, trigger the following additional effect at the end of the turn.
+
+At the end of the turn, if this skill is in hand, apply 1 stack of <color=#42417B>Drained</color> to a random enemy (prioritizing enemies with <color=#42417B>Drained</color> stacks not at maximum).
+At the end of the turn, if this skill has <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, discard it and draw 1 skill.","スキルを1枚引く。
+このスキルが交換により捨てられた場合、スキルを1枚引く。 
+このスキルに<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>が与えられたとき、ランダムな敵1体に<color=#42417B>枯死</color>を1ストック与える。(<color=#42417B>枯死</color>のストックが最大でない敵を優先する)
+
+ターン終了時にこのスキルが<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つ場合、捨ててスキルを1枚引く。この効果が発動した場合、以下の効果は発動しない。
+ターン終了時にこのスキルが手札にある場合、ランダムな敵1体に<color=#42417B>枯死</color>を1ストック与える。(<color=#42417B>枯死</color>のストックが最大でない敵を優先する)","抽取1个技能。
+该技能因为交换而丢弃时，抽取1个技能。
+该技能被施加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>后，向随机敌人施加1层<color=#42417B>[枯萎]</color>（优先选择<color=#42417B>[枯萎]</color>层数未满的敌人）。
+
+回合结束时，如果该技能有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>，丢弃该技能并抽取1个技能。（不触发下一个效果）
+回合结束时，如果该技能在手中，向随机敌人施加1层<color=#42417B>[枯萎]</color>（优先选择<color=#42417B>[枯萎]</color>层数未满的敌人）。","抽取1個技能。
+該技能因為交換而丟棄時，抽取1個技能。
+該技能被施加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>後，向隨機敵人施加1層<color=#42417B>[枯萎]</color>（優先選擇<color=#42417B>[枯萎]</color>層數未滿的敵人）。
+
+回合結束時，如果該技能有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>，丟棄該技能並抽取1個技能。（不觸發下一個效果）
+回合結束時，如果該技能在手中，向隨機敵人施加1層<color=#42417B>[枯萎]</color>（優先選擇<color=#42417B>[枯萎]</color>層數未滿的敵人）。"
+Skill/S_AkiMinoriko_P_Name,Text,,,<color=#D1EEEE>「Harvester and Pear Blossom」</color>,<color=#D1EEEE>「収穫者と梨桜」</color>,<color=#D1EEEE>「收实者的梨樱草」</color>,<color=#D1EEEE>「收實者的梨櫻草」</color>
+Skill/S_AkiMinoriko_R_1_Description,Text,,,"If self has [Mellow Fragrance], additionally apply 1 stack of <color=#FFA500>[Fragrance]</color>.",自身が[芳醇な香り]を持つ場合、さらに<color=#FFA500>香り</color>を1ストック与える。,如果自身拥有[香气渐醇]，额外施加1层<color=#FFA500>[香气]</color>。,如果自身擁有[香氣漸醇]，額外施加1層<color=#FFA500>[香氣]</color>。
+Skill/S_AkiMinoriko_R_1_Name,Text,,,Autumn Sign 「The Autumn Sky and a Maiden's Heart」,秋符「秋の空と乙女の心」,秋符「无常秋日与少女的心」,秋符「無常秋日與少女的心」
+Skill/S_AkiMinoriko_R_2_Description,Text,,,"If self has [Promise of the Wheat God], additionally apply 1 stack of <color=#42417B>Drained</color>.",自身が[穀物神の約束]を持つ場合、さらに<color=#42417B>枯死</color>を1ストック与える。,如果自身拥有[谷物神的允诺]，额外施加1层<color=#42417B>[枯萎]</color>。,如果自身擁有[穀物神的允諾]，額外施加1層<color=#42417B>[枯萎]</color>。
+Skill/S_AkiMinoriko_R_2_Name,Text,,,Drained「Promise of the Wheat God」,枯死 「穀物神の約束」,枯萎「谷物神的允诺」,枯萎「穀物神的允諾」
+Skill/S_AkiMinoriko_R_3_Description,Text,,,"「Sweet Potato Resonance」: Add <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> to all skills in hand.
+Reduce the cost of all skills in hand with <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color> by 1.","「サツマイモの共鳴」：手札にあるすべてのスキルに<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を与える。
+手札にある<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つスキルのコストが1減少する。","「番薯共鸣」：为手中的所有技能增加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>。
+减少手牌中所有带有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>的技能1点费用消耗。","「番薯共鳴」：為手中的所有技能增加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>。
+減少手牌中所有帶有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>的技能1點費用消耗。"
+Skill/S_AkiMinoriko_R_3_Name,Text,,,「Golden Legend」,「黄金伝説」,「金色传说」,「金色傳說」
+Skill/S_AkiSizuha_1_Description,Text,,,"Add <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> to the topmost skill in hand.
+If the target skill already has <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, move down to the next skill.","手札の一番上のスキルに<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を与える。
+既に<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つ場合、1つ下のスキルに与える。","为手中最上面的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>。
+若目标技能已附带<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>则向下顺延。","為手中最上面的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>。
+若目標技能已附帶<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>則向下順延。"
+Skill/S_AkiSizuha_1_Name,Text,,,Autumn Sign 「Glow of Autumn Sunset」,秋符「秋の夕日の輝き」,秋符「秋霞的芳彩」,秋符「秋霞的芳彩」
+Skill/S_AkiSizuha_2_Description,Text,,,"Randomly add <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> to 2 skills in hand.
+When used, apply 1 stack of <color=#FF3030>[Autumn Aura]</color> to all other allies.","手札にあるランダムなスキル2枚に<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を与える。
+他の全ての味方に<color=#FF3030>秋気</color>を1ストック与える。","随机为2个手中的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>。
+使用时，向其它所有友军施加1层<color=#FF3030>[秋意]</color>。","隨機為2個手中的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>。
+使用時，向其它所有友軍施加1層<color=#FF3030>[秋意]</color>。"
+Skill/S_AkiSizuha_2_Name,Text,,,Autumn Sign 「Promise of Red Leaves」,秋符「紅葉の約束」,秋符「秋叶的连契」,秋符「秋葉的連契」
+Skill/S_AkiSizuha_3_Description,Text,,,"Consume 2 layers of <color=#FFA500>[Autumn Aura]</color> from self, repeating the effect until the<color=#FFA500>[Autumn Aura]</color>layers are insufficient.","発動時、他の味方1人に<color=#FF3030>秋気</color>を1ストック与える。
+<color=#FF3030>秋気</color>のストックを2消費して、1回繰り返し発動する。これを<color=#FF3030>秋気</color>のストックが足りなくなるまで繰り返す。","释放时，向1名其它友军施加1层<color=#FF3030>[秋意]</color>。
+每次释放后，消耗2层<color=#FF3030>[秋意]</color>重复释放1次，直至无法重复释放。","釋放時，向1名其它友軍施加1層<color=#FF3030>[秋意]</color>。
+每次釋放後，消耗2層<color=#FF3030>[秋意]</color>重複釋放1次，直至無法重複釋放。"
+Skill/S_AkiSizuha_3_Name,Text,,,Autumn Sign 「Riding the Autumn Wind」,秋符「秋風に乗って」,秋符「秋风的骑袭」,秋符「秋風的騎襲」
+Skill/S_AkiSizuha_4_Description,Text,,,"Add <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> to the topmost skill in hand.
+If the target skill already has <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, move down to the next skill.
+Add 1 <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> to hand.","手札の一番上のスキルに<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を与える。
+既に<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つ場合、1つ下のスキルに与える。
+<color=#D1EEEE>「羊飼いと杏の花」</color>を手札に1枚加える。","为手中最上面的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>。
+若目标技能已附带<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>则向下顺延。
+向手中置入1张<color=#D1EEEE>「牧凋人的杏棠花」</color>。","為手中最上面的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>。
+若目標技能已附帶<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>則向下順延。
+向手中置入1張<color=#D1EEEE>「牧凋人的杏棠花」</color>。"
+Skill/S_AkiSizuha_4_Name,Text,,,Autumn Sign 「Awakening of Autumn Moon」,秋符「秋月の目覚め」,秋符「秋月的觉醒」,秋符「秋月的覺醒」
+Skill/S_AkiSizuha_5_Description,Text,,,"If the target has [Desolation], do not apply [Desolation].
+On hit, for each skill in hand with <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, apply 1 stack of <color=#42417B>Wither</color> to the target.","対象が[枯れ]を持つ場合、[枯れ]を与えない。
+命中時、手札にある<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つスキル1枚ごとに<color=#42417B>枯れ</color>を1ストック与える。","如果目标已经拥有了[萧瑟]，不再施加[萧瑟]。
+命中后，手牌中每有一个技能拥有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>，向目标施加1层<color=#42417B>[凋零]</color>。","如果目標已經擁有了[蕭瑟]，不再施加[蕭瑟]。
+命中後，手牌中每有一個技能擁有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>，向目標施加1層<color=#42417B>[凋零]</color>。"
+Skill/S_AkiSizuha_5_Name,Text,,,Autumn Sign 「Fall in Blast」,秋符「フォーリンブラスト」,秋符「Fall in Blast」,秋符「Fall in Blast」
+Skill/S_AkiSizuha_6_Description,Text,,,"Add 1 <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> to hand.
+If the selected skill does not have <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, add <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> and gain 1 stack of <color=#FF3030>[Autumn Aura]</color>.
+If the selected skill already has <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, discard it and add 1 more <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> to hand.","<color=#D1EEEE>「羊飼いと杏の花」</color>を手札に1枚加える。
+スキルを1枚選び、選んだスキルが<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持たない場合、<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を与えてさらに<color=#FFA500>秋気</color>を1ストック与える。
+選んだスキルが<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つ場合、それを捨ててさらに<color=#D1EEEE>「羊飼いと杏の花」</color>を手札に1枚加える。","向手中置入1张<color=#D1EEEE>「牧凋人的杏棠花」</color>。
+若指向的技能未拥有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>，向其添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>并额外获得1层<color=#FF3030>[秋意]</color>。
+若指向的技能已经拥有了<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>，将其弃置并额外向手中置入1张<color=#D1EEEE>「牧凋人的杏棠花」</color>。","向手中置入1張<color=#D1EEEE>「牧凋人的杏棠花」</color>。
+若指向的技能未擁有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>，向其添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>並額外獲得1層<color=#FF3030>[秋意]</color>。
+若指向的技能已經擁有了<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>，將其棄置並額外向手中置入1張<color=#D1EEEE>「牧凋人的杏棠花」</color>。"
+Skill/S_AkiSizuha_6_Name,Text,,,Leaf Sign 「Falling Leaves Herald Autumn」,葉符「落葉は秋の訪れを告げる」,叶符「一叶知秋」,葉符「一葉知秋」
+Skill/S_AkiSizuha_7_Description,Text,,,"When using, add only 2 turn [Autumn Moon] to other all ally.
+「Red Leaf Resonance」:Add 3 turn [Autumn Moon] to other all ally, and user receives a buff of perfect dodge 1 time.","他のすべての味方に2ターンの間、[秋月]を与える。
+「紅葉の共鳴」：[秋月]が2ターンではなく3ターン与えられ、自身は「次に受ける攻撃を回避する」を得る。","使用时，向其他所有友军施加仅持续2回合的[秋月]。
+「红叶共鸣」：向其他友军施加的[秋月]变为3回合，并使自身获得1次完美闪避。","使用時，向其他所有友軍施加僅持續2回合的[秋月]。
+「紅葉共鳴」：向其他友軍施加的[秋月]變為3回合，並使自身獲得1次完美閃避。"
+Skill/S_AkiSizuha_7_Name,Text,,,Leaf Sign 「Golden Autumn Land」,葉符「黄金の秋の地」,叶符「金秋之地」,葉符「金秋之地」
+Skill/S_AkiSizuha_8_Description,Text,,,"Select 1 ally and display all their unlearned exclusive skills (excluding one-time and exiled skills and Fallen Leaves 「Descent of the Red Leaf God」), then choose 1 to generate.
+The generated skill has its cost reduced by 1, and is given <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> and Exile.
+Add 1 <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> to the top of the deck.","味方を1人選び、選んだ味方の未習得の専用スキルをすべて提示(単発か除外を持つスキルと「落葉-紅葉神の降臨」は除く)し、1枚選んで生成する。
+生成したスキルはコストが1減少し、除外と<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つ。
+<color=#D1EEEE>「羊飼いと杏の花」</color>をデッキの一番上に1枚加える。","查看目标所有的尚未学习的专属技能（不包括一次性和放逐技能与落叶「红叶神的降临」），选择其中1个生成。
+生成的技能费用消耗降低1点，附带<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>与放逐。
+向牌库顶置入1张<color=#D1EEEE>「牧凋人的杏棠花」</color>。","查看目標所有的尚未學習的專屬技能（不包括一次性和放逐技能與落葉「紅葉神的降臨」），選擇其中1個生成。
+生成的技能費用消耗降低1點，附帶<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>與放逐。
+向牌庫頂置入1張<color=#D1EEEE>「牧凋人的杏棠花」</color>。"
+Skill/S_AkiSizuha_8_Name,Text,,,Fallen Leaves 「Descent of the Red Leaf God」,落葉「紅葉神の降臨」,落叶「红叶神的降临」,落葉「紅葉神的降臨」
+Skill/S_AkiSizuha_9_Description,Text,,,"「Red Leaf Resonance」: Add <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> to all skills in hand.
+Show all skills in hand that have <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, you can discard any skill you want, and add a number of <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> to hand equal to the number of discarded skills +1.","「紅葉の共鳴」：手札にあるすべてのスキルに<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を与える。
+<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つスキルをすべて提示し、その中から好きな枚数選んで捨てる。その後、捨てた枚数+1枚<color=#D1EEEE>「羊飼いと杏の花」</color>を手札に加える。","「红叶共鸣」：为手中的所有技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>。
+展示手牌中所有带有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>的技能，可以选择并丢弃其中的任意个技能，并将等于丢弃技能数量+1个<color=#D1EEEE>「牧凋人的杏棠花」</color>置入手中。","「紅葉共鳴」：為手中的所有技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>。
+展示手牌中所有帶有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>的技能，可以選擇並丟棄其中的任意個技能，並將等於丟棄技能數量+1個<color=#D1EEEE>「牧凋人的杏棠花」</color>置入手中。"
+Skill/S_AkiSizuha_9_Name,Text,,,Withered Path 「Lost Windrow」,枯道「ロストウィンドロウ」,枯道「Lost Windrow」,枯道「Lost Windrow」
+Skill/S_AkiSizuha_Boss_1_Description,Text,,,"Add <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> to the topmost skill in hand.
+If the target skill already has <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, move down to the next skill.
+Add 1 <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> to the top of the deck.","手札の一番上のスキルに<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を与える。
+既に<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つ場合、1つ下のスキルに与える。
+<color=#D1EEEE>「悲秋-羊飼いと杏の花」</color>をデッキの一番上に1枚加える。","为手中最上面的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>。
+若目标技能已附带<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>则向下顺延。
+向牌库顶置入1张<color=#D1EEEE>「牧凋人的杏棠花」</color>。","為手中最上面的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>。
+若目標技能已附帶<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>則向下順延。
+向牌庫頂置入1張<color=#D1EEEE>「牧凋人的杏棠花」</color>。"
+Skill/S_AkiSizuha_Boss_1_Name,Text,,,Autumn Sign 「Glow of Autumn Sunset」,秋符「秋の夕日の輝き」,秋符「秋霞的芳彩」,秋符「秋霞的芳彩」
+Skill/S_AkiSizuha_Boss_2_Description,Text,,,"Randomly add <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> to 2 skills in hand.","手札にあるランダムなスキル2枚に<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を与える。","随机为2个手中的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>。","隨機為2個手中的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>。"
+Skill/S_AkiSizuha_Boss_2_Name,Text,,,Autumn Sign 「Promise of Red Leaves」,秋符「紅葉の約束」,秋符「秋叶的连契」,秋符「秋葉的連契」
+Skill/S_AkiSizuha_Boss_3_Description,Text,,,Repeat the effect for the number of <color=#D1EEEE>「Sad Autumn·Shepherd's Apricot Blossom」</color> in hand.,手札にある<color=#D1EEEE>「悲秋-羊飼いと杏の花」</color>の枚数に等しい回数繰り返し発動する。,根据手牌中的<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>的数量，向随机敌人重复释放。,根據手牌中的<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>的數量，向隨機敵人重複釋放。
+Skill/S_AkiSizuha_Boss_3_Name,Text,,,Autumn Sign 「Riding the Autumn Wind」,秋符「秋風に乗って」,秋符「秋风的骑袭」,秋符「秋風的騎襲」
+Skill/S_AkiSizuha_Boss_4_Description,Text,,,"Add <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> to the topmost skill in hand.
+If the target skill already has <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, move down to the next skill.
+Add 1 <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> to hand.","手札の一番上のスキルに<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を与える。
+既に<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つ場合、1つ下のスキルに与える。
+<color=#D1EEEE>「悲秋-羊飼いと杏の花」</color>を手札に1枚加える。","为手中最上面的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>。
+若目标技能已附带<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>则向下顺延。
+向手中置入1张<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>。","為手中最上面的技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>。
+若目標技能已附帶<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>則向下順延。
+向手中置入1張<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>。"
+Skill/S_AkiSizuha_Boss_4_Name,Text,,,Autumn Sign 「Awakening of Autumn Moon」,秋符「秋月の目覚め」,秋符「秋月的觉醒」,秋符「秋月的覺醒」
+Skill/S_AkiSizuha_Boss_5_Description,Text,,,"Discard all skills in hand that have <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, and add a number of <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> to hand equal to the number of discarded skills.","手札にある<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つスキルをすべて捨て、捨てた枚数に等しい枚数<color=#D1EEEE>「悲秋-羊飼いと杏の花」</color>を手札に加える。","丢弃手中所有带有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>的技能，并将等于丢弃技能数量的<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>置入手中。","丟棄手中所有帶有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>的技能，並將等於丟棄技能數量的<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>置入手中。"
+Skill/S_AkiSizuha_Boss_5_Name,Text,,,Withered Path 「Lost Windrow」,枯道「ロストウィンドロウ」,枯道「Lost Windrow」,枯道「Lost Windrow」
+Skill/S_AkiSizuha_Boss_6_Description,Text,,,"Each skill in hand with <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> increases the healing of this skill by 20%.
+After use, add <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> to all skills in hand.","手札にある<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つスキル1枚につき、回復量が20％増加する。
+その後、手札にあるスキルすべてに<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を与える。","手中每个带有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>的技能都会增加该技能20%的治疗量。
+使用后，为手中所有技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>。","手中每個帶有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>的技能都會增加該技能20%的治療量。
+使用後，為手中所有技能添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>。"
+Skill/S_AkiSizuha_Boss_6_Name,Text,,,「Golden Legend」,「黄金伝説」,「金色传说」,「金色傳說」
+Skill/S_AkiSizuha_Boss_P_Description,Text,,,"Draw 1 skill.
+If this skill is discarded due to exchange, draw 1 skill.
+
+At the end of the turn, if this skill is in hand, apply 1 stack of <color=#42417B>Wither</color> to a random ally (prioritizing allies with <color=#42417B>Wither</color> stacks not at maximum).","スキルを1枚引く。
+このスキルが交換により捨てられた場合、スキルを1枚引く。
+
+ターン終了時にこのスキルが手札にある場合、ランダムな味方1人に<color=#42417B>枯れ</color>を1ストック与える。(<color=#42417B>枯れ</color>のストックが最大でない味方を優先する)","抽取1个技能。
+该技能因为交换而丢弃时，抽取1个技能。
+
+回合结束时，如果该技能在手中，向随机友方施加1层<color=#42417B>[凋零]</color>（优先选择<color=#42417B>[凋零]</color>层数未满的友军）。","抽取1個技能。
+該技能因為交換而丟棄時，抽取1個技能。
+
+回合結束時，如果該技能在手中，向隨機友方施加1層<color=#42417B>[凋零]</color>（優先選擇<color=#42417B>[凋零]</color>層數未滿的友軍）。"
+Skill/S_AkiSizuha_Boss_P_Name,Text,,,<color=#D1EEEE>「Shepherd and Apricot Blossom」</color>,<color=#D1EEEE>「悲秋·羊飼いと杏の花」</color>,<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>,<color=#D1EEEE>「悲秋·牧凋人的杏棠花」</color>
+Skill/S_AkiSizuha_Lucy1_Description,Text,,,"Draw 2 skills and add <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> to them.
+If the drawn skills already have <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, discard them and draw again (up to 2 times).","スキルを2枚引き、引いたスキルに<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を与える。
+引いたスキルが既に<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つ場合、それを捨てもう1枚引く。(最大で2回)","抽取2个技能，并为其添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>。
+如果抽取的技能已经拥有了<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>，将其丢弃并再次抽取技能（最多重复2次）。","抽取2個技能，並為其添加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>。
+如果抽取的技能已經擁有了<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>，將其丟棄並再次抽取技能（最多重複2次）。"
+Skill/S_AkiSizuha_Lucy1_Name,Text,,,「Maple's Crimson Leaves」,「楓の紅葉」,「枫叶红尽染」,「楓葉紅盡染」
+Skill/S_AkiSizuha_P_Description,Text,,,"Draw 1 skill.
+If this skill is discarded due to exchange, draw 1 skill.
+If this skill has <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>, trigger the following additional effect at the end of the turn.
+
+At the end of the turn, if this skill is in hand, apply 1 stack of <color=#42417B>Wither</color> to a random enemy (prioritizing enemies with <color=#42417B>Wither</color> stacks not at maximum).
+At the end of the turn, if this skill has <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>, discard it and draw 1 skill.","スキルを1枚引く。
+このスキルが交換により捨てられた場合、スキルを1枚引く。 
+このスキルに<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>が与えられたとき、ランダムな敵1体に<color=#42417B>枯れ</color>を1ストック与える。(<color=#42417B>枯れ</color>のストックが最大でない敵を優先する)
+
+ターン終了時にこのスキルが<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つ場合、捨ててスキルを1枚引く。この効果が発動した場合、以下の効果は発動しない。
+ターン終了時にこのスキルが手札にある場合、ランダムな敵1体に<color=#42417B>枯れ</color>を1ストック与える。(<color=#42417B>枯れ</color>のストックが最大でない敵を優先する)","抽取1个技能。
+该技能因为交换而丢弃时，抽取1个技能。
+该技能被施加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>后，向随机敌人施加1层<color=#42417B>[凋零]</color>（优先选择<color=#42417B>[凋零]</color>层数未满的敌人）。
+
+回合结束时，如果该技能有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>，丢弃该技能并抽取1个技能。（不触发下一个效果）
+回合结束时，如果该技能在手中，向随机敌人施加1层<color=#42417B>[凋零]</color>（优先选择<color=#42417B>[凋零]</color>层数未满的敌人）。","抽取1個技能。
+該技能因為交換而丟棄時，抽取1個技能。
+該技能被施加<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>後，向隨機敵人施加1層<color=#42417B>[凋零]</color>（優先選擇<color=#42417B>[凋零]</color>層數未滿的敵人）。
+
+回合結束時，如果該技能有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>（，丟棄該技能並抽取1個技能。（不觸發下一個效果）
+回合結束時，如果該技能在手中，向隨機敵人施加1層<color=#42417B>[凋零]</color>（優先選擇<color=#42417B>[凋零]</color>層數未滿的敵人）。"
+Skill/S_AkiSizuha_P_Name,Text,,,<color=#D1EEEE>「Shepherd and Apricot Blossom」</color>,<color=#D1EEEE>「羊飼いと杏の花」</color>,<color=#D1EEEE>「牧凋人的杏棠花」</color>,<color=#D1EEEE>「牧凋人的杏棠花」</color>
+Skill/S_AkiSizuha_R_1_Description,Text,,,"If self has [Deepening Autumn], additionally apply 1 stack of <color=#FF3030>[Autumn Aura]</color>.",自身が[秋が深まる]を持つ場合、さらに<color=#FF3030>秋気</color>を1ストック与える。,如果自身拥有[秋意渐浓]，额外施加1层<color=#FF3030>[秋意]</color>。,如果自身擁有[秋意漸濃]，額外施加1層<color=#FF3030>[秋意]</color>。
+Skill/S_AkiSizuha_R_1_Name,Text,,,Autumn Sign 「Melancholic Autumn Moon and the Maiden's Love」,秋符「切ない秋月と乙女の恋」,秋符「悲寂秋月与少女之情」,秋符「悲寂秋月與少女之情」
+Skill/S_AkiSizuha_R_2_Description,Text,,,"If self has [Silent Approval of the Red Leaf God], additionally apply 1 stack of <color=#42417B>Wither</color>.",自身が[紅葉神の黙認]を持つ場合、さらに<color=#42417B>枯れ</color>を1ストック与える。,如果自身拥有[红叶神的默许]，额外施加1层<color=#42417B>[凋零]</color>。,如果自身擁有[紅葉神的默許]，額外施加1層<color=#42417B>[凋零]</color>。
+Skill/S_AkiSizuha_R_2_Name,Text,,,Fallen Leaves 「Silent Approval of the Red Leaf God」,落葉「紅葉神の黙認」,凋零「红叶神的默许」,凋零「紅葉神的默許」
+Skill/S_AkiSizuha_R_3_Description,Text,,,"「Red Leaf Resonance」: Add <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> to all skills in hand.
+Reduce the cost of all skills in hand with <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color> by 1.","「紅葉の共鳴」：手札にあるすべてのスキルに<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を与える。
+手札にある<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つスキルのコストが1減少する。","「红叶共鸣」：为手中的所有技能增加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>。
+减少手牌中所有带有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>的技能1点费用消耗。","「紅葉共鳴」：為手中的所有技能增加<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>。
+減少手牌中所有帶有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>的技能1點費用消耗。"
+Skill/S_AkiSizuha_R_3_Name,Text,,,「Golden Legend」,「黄金伝説」,「金色传说」,「金色傳說」
+Skill/S_Aki_Lucy1_Description,Text,,,"Restore 3 MP.
+If Aki Shizuha is alive, add 1 <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> to hand.
+If Aki Minoriko is alive, add 1 <color=#D1EEEE>「Harvester and Pear Blossom」</color> to hand.","マナを3回復する。
+秋静葉が生存している場合、<color=#D1EEEE>「羊飼いと杏の花」</color>を手札に1枚加える。
+秋穣子が生存している場合、<color=#D1EEEE>「収穫者と梨桜」</color>を手札に1枚加える。","恢复3点法力值。
+如果秋静叶存活，向手中置入1张<color=#D1EEEE>「牧凋人的杏棠花」</color>。
+如果秋穰子存活，向手中置入1张<color=#D1EEEE>「收实者的梨樱草」</color>。","恢復3點法力值。
+如果秋靜葉存活，向手中置入1張<color=#D1EEEE>「牧凋人的杏棠花」</color>。
+如果秋穰子存活，向手中置入1張<color=#D1EEEE>「收實者的梨櫻草」</color>。"
+Skill/S_Aki_Lucy1_Name,Text,,,Autumn Sign 「Unpopular Goddess Sisters」,秋符「不人気な神姉妹」,秋符「不人气的神明姐妹」,秋符「不人氣的神明姐妹」
+Skill/S_Aki_Lucy2_Description,Text,,,"Restore 3 MP.
+If Aki Shizuha is alive, add 1 <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> to hand.
+If Aki Minoriko is alive, add 1 <color=#D1EEEE>「Harvester and Pear Blossom」</color> to hand.","マナを3回復する。
+秋静葉が生存している場合、<color=#D1EEEE>「羊飼いと杏の花」</color>を手札に1枚加える。
+秋穣子が生存している場合、<color=#D1EEEE>「収穫者と梨桜」</color>を手札に1枚加える。","恢复3点法力值。
+如果秋静叶存活，向手中置入1张<color=#D1EEEE>「牧凋人的杏棠花」</color>。
+如果秋穰子存活，向手中置入1张<color=#D1EEEE>「收实者的梨樱草」</color>。","恢復3點法力值。
+如果秋靜葉存活，向手中置入1張<color=#D1EEEE>「牧凋人的杏棠花」</color>。
+如果秋穰子存活，向手中置入1張<color=#D1EEEE>「收實者的梨櫻草」</color>。"
+Skill/S_Aki_Lucy2_Name,Text,,,Autumn Sign 「Unpopular Goddess Sisters」,秋符「不人気な神姉妹」,秋符「不人气的神明姐妹」,秋符「不人氣的神明姐妹」
+Skill/S_Aki_R_1_Description,Text,,,"Give [Passing of Autumn Moon] to Aki Shizuha.
+<color=#919191>This skill is added to the bottom of the deck at the start of battle if both ""Autumn Sign「Melancholic Autumn Moon and the Maiden's Love」"" and ""Autumn Sign「Autumn Sky and the Maiden's Heart」"" are learned.</color>","秋静葉に[秋月が過ぎる]を与える。
+<color=#919191>このスキルは「秋符-切ない秋月と乙女の恋」と「秋符-秋の空と乙女の心」を両方習得している場合、戦闘開始時にデッキの一番下に加えられる。</color>",<color=#919191>同时学习秋符「悲寂秋月与少女之情」与秋符「无常秋日与少女的心」后，在战斗开始时置入牌库底。</color>,<color=#919191>同時學習秋符「悲寂秋月與少女之情」與秋符「無常秋日與少女的心」後，在戰鬥開始時置入牌庫底。</color>
+Skill/S_Aki_R_1_Name,Text,,,Autumn Sign 「Ordinary Autumn and the Maiden's Vacation」,秋符「いつもの秋と乙女の休暇」,秋符「平淡秋季与少女闲暇」,秋符「平淡秋季與少女閒暇」
+Skill/S_Aki_R_2_Description,Text,,,"Give [End of Autumn Day] to Aki Minoriko.
+<color=#919191>This skill is added to the bottom of the deck at the start of battle if both ""Fallen Leaves 「Silent Approval of the Red Leaf God」"" and ""Drained「Promise of the Grain God」"" are learned.</color>,","秋穣子に[秋日の終わり]を与える、。
+<color=#919191>このスキルは「落葉-紅葉神の黙認」と「枯死-穀物神の約束」を両方習得している場合、戦闘開始時にデッキの一番下に加えられる。</color>","同时给予秋穰子[秋日的消亡]增益。
+<color=#919191>同时学习凋零「红叶神的默许」与枯萎「谷物神的允诺」后，在战斗开始时置入牌库底。</color>","同時給予秋穰子[秋日的消亡]增益。
+<color=#919191>同時學習凋零「紅葉神的默許」與枯萎「穀物神的允諾」後，在戰鬥開始時置入牌庫底。</color>"
+Skill/S_Aki_R_2_Name,Text,,,Extinction 「Indulgence of the Autumn Goddess Sisters」,消滅「秋神姉妹の放任」,消逝「秋神姐妹的放纵」,消逝「秋神姐妹的放縱」
+Skill/S_Aki_R_3_Description,Text,,,"Exile all skills with Exile in the deck, hand, and discard pile. Then, based on the number of exiled skills:
+1. Draw X skills (will not exceed hand limit).
+2. Restore X MP (will not exceed MP limit).
+3. Generate a barrier of X*4 points.
+4. Overheal all allies by X HP.
+(X is the number of exiled skills)
+<color=#919191>This skill is added to the bottom of the deck at the start of battle if both Aki Shizuha's ""「Golden Legend」"" and Aki Minoriko's ""「Golden Legend」"" are learned.</color>","デッキ、捨て札、手札にある除外を持つスキルをすべて除外する。その後、除外したスキルの枚数に応じて以下の効果が発動する。
+1.スキルをX枚引く。(手札の上限を超えない)
+2マナをX回復する。(マナの上限を超えない)
+3.X*4の防壁を生成する。
+4.すべての味方をXオーバーヒールする。
+(Xはこの効果によって除外したスキルの枚数)
+<color=#919191>このスキルは秋静葉の「黄金伝説」と秋穣子の「黄金伝説」を両方習得している場合、戦闘開始時にデッキの一番下に加えられる。</color>","放逐牌库、手牌、弃牌库中所有带有放逐的技能。随后，依据放逐的技能的数量：
+1.抽取X个技能（不会超过手牌上限）。
+2.恢复X点法力值（不会超过法力值上限）。
+3.生成X*4点的防护墙。
+4.超额治疗所有友军X点生命值。
+（X为放逐的技能的数量）
+<color=#919191>同时学习秋静叶的「金色传说」与秋穰子的「金色传说」后，在战斗开始时置入牌库底。</color>","放逐牌庫、手牌、棄牌庫中所有帶有放逐的技能。隨後，依據放逐的技能的數量：
+1.抽取X個技能（不會超過手牌上限）。
+2.恢復X點法力值（不會超過法力值上限）。
+3.生成X*4點的防護牆。
+4.超額治療所有友軍X點生命值。
+（X為放逐的技能的數量）
+<color=#919191>同時學習秋靜葉的「金色傳說」與秋穰子的「金色傳說」後，在戰鬥開始時置入牌庫底。</color>"
+Skill/S_Aki_R_3_Name,Text,,,Golden Autumn 「Dance of the Autumn Goddess Sisters」,金秋「秋神姉妹の舞踏」,金秋「秋神姐妹的共舞」,金秋「秋神姐妹的共舞」
+SkillExtended/SE_AkiMinoriko_P_Des,Text,,,Discarded after 2 turns.,2ターン後に捨てられる。,2回合后弃牌。,2回合後棄牌。
+SkillExtended/SE_AkiMinoriko_P_Name,Text,,,"<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>","<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>","<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>","<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>"
+SkillExtended/SE_AkiSizuha_P_Des,Text,,,Discarded after 2 turns.,2ターン後に捨てられる。,2回合后弃牌。,2回合後棄牌。
+SkillExtended/SE_AkiSizuha_P_EnforceString,Text,,,,,,
+SkillExtended/SE_AkiSizuha_P_Name,Text,,,"<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>","<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>"," <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>"," <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>"
+SkillExtended/SkillEn_AkiMinoriko_0_Des,Text,,,,,,
+SkillExtended/SkillEn_AkiMinoriko_0_EnforceString,Text,,,Skills with cost 1 or higher,コスト1以上のスキル,1费及以上的技能,1費及以上的技能
+SkillExtended/SkillEn_AkiMinoriko_0_Name,Text,,,Add a number of <color=#D1EEEE>「Harvester and Pear Blossom」</color> to hand equal to this skill's cost.,このスキルのコストに等しい枚数<color=#D1EEEE>「収穫者と梨桜」</color>を手札に加える。,根据支付的费用，向手中置入相应数量的<color=#D1EEEE>「收实者的梨樱草」</color>。,根據支付的費用，向手中置入相應數量的<color=#D1EEEE>「收實者的梨櫻草」</color>。
+SkillExtended/SkillEn_AkiMinoriko_1_Des,Text,,,,,,
+SkillExtended/SkillEn_AkiMinoriko_1_EnforceString,Text,,,Single-target attack skills with cost 1 or higher,コスト1以上の単体攻撃スキル,1费及以上单体攻击技能,1費及以上單體攻擊技能
+SkillExtended/SkillEn_AkiMinoriko_1_Name,Text,,,"「Sweet Potato Resonance」: Deal additional damage equal to ""the damage dealt per turn by the target's longest-lasting pain debuff × its remaining duration"". (Infinite duration is treated as 6 turns)",「サツマイモの共鳴」：「対象が持つ苦痛デバフの中で最も持続時間が長い苦痛デバフの持続時間×1ターンに苦痛デバフが与えるダメージ」を追加で与える。(持続時間が無限は6ターンとみなす),「番薯共鸣」：根据目标持续时间最长的痛苦减益（持续时间无限视为6回合），对目标造成该减益每回合伤害量乘以剩余回合数（超过6回合时视为6回合）的额外伤害。,「番薯共鳴」：根據目標持續時間最長的痛苦減益（持續時間無限視為6回合），對目標造成該減益每回合傷害量乘以剩餘回合數（超過6回合時視為6回合）的額外傷害。
+SkillExtended/SkillEn_AkiMinoriko_2_EnforceString,Text,,,Skills with cost 2 or higher,コスト2以上のスキル,2费及以上的技能,2費及以上的技能
+SkillExtended/SkillEn_AkiMinoriko_2_Name,Text,,,"Reduce cost by 1, and after use, add 1 <color=#D1EEEE>「Harvester and Pear Blossom」</color> to the bottom of the deck.",コストが1減少し、使用後<color=#D1EEEE>「収穫者と梨桜」</color>をデッキの一番下に1枚加える。,费用消耗降低1点，使用后向牌库底置入1张<color=#D1EEEE>「收实者的梨樱草」</color>。,費用消耗降低1點，使用後向牌庫底置入1張<color=#D1EEEE>「收實者的梨櫻草」</color>。
+SkillExtended/SkillEn_AkiSizuha_0_EnforceString,Text,,,Skills with cost 1 or higher,コスト1以上のスキル,1费及以上的技能,1費及以上的技能
+SkillExtended/SkillEn_AkiSizuha_0_Name,Text,,,Add a number of <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> to hand equal to this skill's cost.,このスキルのコストに等しい枚数<color=#D1EEEE>「羊飼いと杏の花」</color>を手札に加える。,根据支付的费用，向手中置入相应数量的<color=#D1EEEE>「牧凋人的杏棠花」</color>。,根據支付的費用，向手中置入相應數量的<color=#D1EEEE>「牧凋人的杏棠花」</color>。
+SkillExtended/SkillEn_AkiSizuha_1_EnforceString,Text,,,Single-target attack skills with cost 1 or higher,コスト1以上の単体攻撃スキル,1费及以上单体攻击技能,1費及以上單體攻擊技能
+SkillExtended/SkillEn_AkiSizuha_1_Name,Text,,,"「Red Leaf Resonance」: Deal additional damage equal to ""the damage dealt per turn by the target's longest-lasting pain debuff × its remaining duration""",「紅葉の共鳴」：「対象が持つ苦痛デバフの中で最も持続時間が長い苦痛デバフの持続時間×1ターンに苦痛デバフが与えるダメージ」を追加で与える。(持続時間が無限は6ターンとみなす),「红叶共鸣」：根据目标持续时间最长的痛苦减益（持续时间无限视为6回合），对目标造成该减益每回合伤害量乘以剩余回合数（超过6回合时视为6回合）的额外伤害。,「紅葉共鳴」：根據目標持續時間最長的痛苦減益（持續時間無限視為6回合），對目標造成該減益每回合傷害量乘以剩餘回合數（超過6回合時視為6回合）的額外傷害。
+SkillExtended/SkillEn_AkiSizuha_2_EnforceString,Text,,,Skills with cost 1 or higher,コスト1以上のスキル,1费及以上的技能,1費及以上的技能
+SkillExtended/SkillEn_AkiSizuha_2_Name,Text,,,"Reduce cost by 1, and after use, add 1 <color=#D1EEEE>「Shepherd and Apricot Blossom」</color> to the top of the deck.",コストが1減少し、使用後<color=#D1EEEE>「羊飼いと杏の花」</color>をデッキの一番上に1枚加える。,费用消耗降低1点，使用后向牌库顶置入1张<color=#D1EEEE>「牧凋人的杏棠花」</color>。,費用消耗降低1點，使用後向牌庫頂置入1張<color=#D1EEEE>「牧凋人的杏棠花」</color>。
+SkillKeyword/EX_AkiMinoriko_PotatoesNeed_Desc,Text,,,"If this skill has <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>, trigger the additional effect in the suffix.","このスキルは<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つ場合、追加効果が発動する。","该技能拥有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>时，触发后缀中的额外效果。","該技能擁有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>時，觸發尾碼中的額外效果。"
+SkillKeyword/EX_AkiMinoriko_PotatoesNeed_Name,Text,,,「Sweet Potato Resonance」,「サツマイモの共鳴」,「番薯共鸣」,「番薯共鳴」
+SkillKeyword/EX_AkiMinoriko_Potatoes_Desc,Text,,,"This skill always has <sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>.","このスキルは常に<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>を持つ。","该技能始终带有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>。","該技能始終帶有<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>。"
+SkillKeyword/EX_AkiMinoriko_Potatoes_Name,Text,,,"Innate-<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>Sweet Potato Mark</color>","固有-<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>サツマイモマーク</color>","固有-<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯标记」</color>","固有-<sprite name=""AkiSister_B_AkiMinoriko_P_S""><color=#FFA500>「番薯標記」</color>"
+SkillKeyword/EX_AkiSizuha_LeavesNeed_Desc,Text,,,"If this skill has <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>, trigger the additional effect in the suffix.","このスキルは<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つ場合、追加効果が発動する。","该技能拥有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>时，触发后缀中的额外效果。","該技能擁有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>時，觸發尾碼中的額外效果。"
+SkillKeyword/EX_AkiSizuha_LeavesNeed_Name,Text,,,「Red Leaf Mark」,「紅葉マーク」,「红叶共鸣」,「紅葉共鳴」
+SkillKeyword/EX_AkiSizuha_Leaves_Desc,Text,,,"This skill always has <sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>.","このスキルは常に<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>を持つ。","该技能始终带有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>。","該技能始終帶有<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>。"
+SkillKeyword/EX_AkiSizuha_Leaves_Name,Text,,,"Innate-<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>Red Leaf Mark</color>","固有-<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>紅葉マーク</color>","固有-<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「红叶标记」</color>","固有-<sprite name=""AkiSister_B_AkiSizuha_P_S""><color=#FF3030>「紅葉標記」</color>"

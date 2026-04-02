@@ -1,0 +1,10 @@
+{
+    "Daiyousei_Hope_Hair_Accessory": {
+        "_gdeSchema": "Item_Equip",
+        "Itemclass": "Legendary",
+        "name": "充满希望的发饰",
+        "Description": "受到治疗量大于0的治疗后，获得1层“希望”增益。",
+        "image": "Item\\Daiyousei_Hope_Hair_Accessory_image.png",
+        "Equip_Script": "CirnoAndDaiyousei.Daiyousei_Hope_Hair_Accessory"
+    }
+}

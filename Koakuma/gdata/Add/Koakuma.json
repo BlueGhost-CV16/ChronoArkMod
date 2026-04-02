@@ -1,0 +1,135 @@
+{
+    "Koakuma": {
+        "_gdeSchema": "Character",
+        "Role": "Role_Support",
+        "PassiveClassName": "Koakuma.P_Koakuma",
+        "PassiveUnlockLV1": false,
+        "name": "小恶魔",
+        "Gender": 1,
+        "PassiveDes": "每回合抽牌前，进行1次<color=#7A7AFF>魔法书收集</color>；每回合抽牌后，进行1次<color=#46E178>阅读</color>。\n放逐牌库中的技能每被移除1张，获得1点<color=#ED8B9A>魔力</color>。\n\n升到4级时，从小恶魔契约和司书契约中，选择并学习1条契约。\n\n<b><sprite name=\"Koakuma_MagicBook\"><color=#7A7AFF>魔法书收集</color></b> - 从放逐牌库中随机展示7个技能，从中移除最多3个技能。展示移除数量的<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>，从中选择1本<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>并将其洗入抽牌堆中。\n如果没有技能可以移除或者没有选择移除技能，改为洗入1本「谜之魔法书」。\n\n<b><color=#46E178>阅读</color></b> - 按顺序展示抽牌堆顶的3个技能，可以选择其中1个技能，将其抽取到手中。\n随后，如果选择了技能抽取，则将手中的1个技能置入抽牌堆底。",
+        "PassiveName": "大图书馆的司书",
+        "MAXHP": {
+            "x": 24,
+            "y": 42
+        },
+        "ATK": {
+            "x": 13,
+            "y": 24
+        },
+        "CRI": {
+            "x": 0,
+            "y": 10
+        },
+        "REG": {
+            "x": 10,
+            "y": 22
+        },
+        "DODGE": {
+            "x": 6,
+            "y": 16
+        },
+        "DEF": {
+            "x": 0,
+            "y": 0
+        },
+        "HIT": {
+            "x": 100,
+            "y": 120
+        },
+        "HIT_DOT": {
+            "x": 8,
+            "y": 48
+        },
+        "RES_DOT": {
+            "x": 6,
+            "y": 46
+        },
+        "RES_DEBUFF": {
+            "x": 6,
+            "y": 46
+        },
+        "RES_CC": {
+            "x": 6,
+            "y": 46
+        },
+        "HIT_CC": {
+            "x": 0,
+            "y": 40
+        },
+        "HIT_DEBUFF": {
+            "x": 0,
+            "y": 40
+        },
+        "SkinName": "小恶魔",
+        "SkinDesc": "小恶魔的日常穿着。白色衬衫搭配黑色马甲，简洁的服装能更方便地日常工作。\n在红色宅邸的地下，今天小恶魔也在辛勤工作。",
+        "face": "Koakuma\\KoakumaBattleFace.png",
+        "BattleChar": "Assets/ModAssets/Koakuma/Koakuma_SkeletonGraphic.prefab",
+        "FaceOriginChar": "Assets/ModAssets/Koakuma/Koakuma_Image.prefab",
+        "FaceSmallChar": "Assets/ModAssets/Koakuma/Koakuma_ImageFace.prefab",
+        "CollectionSprite_Cover": "Koakuma\\KoakumaCollectionSprite_Cover.png",
+        "CollectionSprite_SkillFace": "Koakuma\\KoakumaCollectionSprite_SkillFace.png",
+        "PassiveIcon": "Koakuma\\KoakumaPassiveIcon.png",
+        "CampSD": [
+            "Koakuma\\KoakumaCampSD0.png",
+            "Koakuma\\KoakumaCampSD1.png",
+            "Koakuma\\KoakumaCampSD2.png",
+            "Koakuma\\KoakumaCampSD3.png"
+        ],
+        "GoodGift": [
+            "Drink_Tea",
+            "Gift_Magazine",
+            "Gift_Novel",
+            "Gift_SFNovel",
+            "Gift_DVD"
+        ],
+        "StatView_Heal": 2,
+        "StatView_Sup": 3,
+        "StatView_Debuff": 1,
+        "StatView_Difficult": 3,
+        "FirstSkill": "S_Koakuma_0",
+        "SelectInfo": "小恶魔是力量较弱的恶魔，被帕秋莉召唤出来并成为了她的使魔。性格沉稳，负责安排帕秋莉日常作息。但是，她也有性格任性，喜欢恶作剧，不经过深思熟虑就展开行动的一面。目前担任红魔馆里大图书馆的管理员。\n\n小恶魔是灵活且全能的支援型角色。她会在战斗中收集不同的<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>，而解放了真名的<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>具有极其强大的力量；还可以通过<color=#46E178>阅读</color>调整手牌并<color=#1E8C62>解读</color>需要的技能以面对复杂多变的战斗。\n仔细挑选不同的<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>，灵活调整手中的技能，玩弄敌人吧！\n\n作为灵活且强大的支援能力的代价，如果使用不当<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>，会极大幅度的拖垮牌库，小心小恶魔的恶作剧哦~",
+        "Text_Field_Idle": [
+            "不知道扭曲之地里，有没有我还没见过的书呢~",
+            "要是累了的话，就休息一会儿吧，我正好看看书。"
+        ],
+        "Text_Battle_Start": [
+            "就让你们见识一下……魔法书的力量吧！"
+        ],
+        "Text_Battle_Kill": [
+            "在这绚烂的烟花下死去，不觉得是很浪漫的事吗？"
+        ],
+        "Text_Battle_Cri": [
+            "Magic Maximum drive!"
+        ],
+        "Text_Battle_ND": [
+            "魔力不足！需要紧急补充魔力！"
+        ],
+        "Text_Field_GetItem": [
+            "哦，得到了什么东西？是新的书吗！",
+            "什么嘛，原来不是书啊。那露西你就拿去吧。"
+        ],
+        "Text_Battle_Healed": [
+            "呼……刚刚真可怕啊。"
+        ],
+        "Text_Field_Potion_P": [
+            "没什么味道呢……想念咲夜小姐泡的红茶了。"
+        ],
+        "Text_Battle_Idle": [
+            "不知道做什么的话……不如我们先看看书吧！",
+            "等我看完这本书……欸！我们原来还在战斗中吗！"
+        ],
+        "Text_Battle_AllyND": [
+            "别怕！我马上就来帮你！"
+        ],
+        "Text_PharosLeader": [
+            "《黑珍珠的求爱信号》打开了呢……",
+            "哈哈哈！你不愿意做的事，就让我来做吧！",
+            "……这就是成为魔法书主角的感受吗。"
+        ],
+        "Text_Witch": [
+            "你要诅咒我的话，当然做好了心理准备吧~",
+            "即使是恶魔，也不是能无视诅咒啊……"
+        ],
+        "Text_MasterTarget": "契约到这就算结束了……去做你该做的事吧，露西！"
+    }
+}

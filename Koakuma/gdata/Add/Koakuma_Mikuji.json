@@ -1,0 +1,15 @@
+{
+    "Koakuma_Mikuji": {
+        "_gdeSchema": "Character_Skin",
+        "Character": "Koakuma",
+        "SkinName": "幻存神签-小恶魔",
+        "SkinDesc": "博丽灵梦在制作御神签时，给小恶魔画的全身像。\n“啊~今天不用在图书馆干活，好好放松放松吧！”",
+        "FaceSprite": "Koakuma_Mikuji\\Koakuma_MikujiBattleFace.png",
+        "CampSD": [
+            "Koakuma_Maid\\Koakuma_MaidCampSD0.png",
+            "Koakuma_Maid\\Koakuma_MaidCampSD1.png",
+            "Koakuma_Maid\\Koakuma_MaidCampSD2.png",
+            "Koakuma_Maid\\Koakuma_MaidCampSD3.png"
+        ]
+    }
+}

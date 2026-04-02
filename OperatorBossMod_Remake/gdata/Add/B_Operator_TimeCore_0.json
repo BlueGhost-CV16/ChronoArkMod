@@ -1,0 +1,15 @@
+{
+    "B_Operator_TimeCore_0": {
+        "_gdeSchema": "Buff",
+        "Hide": true,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "OperatorBossMod_Remake.B_Operator_TimeCore_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "击杀奖励：最大法力值增加",
+        "Description": "击杀奖励：本次战斗期间最大法力值增加1点。",
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_7_buff (15)"
+    }
+}

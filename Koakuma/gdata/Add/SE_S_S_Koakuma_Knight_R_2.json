@@ -1,0 +1,19 @@
+{
+    "SE_S_S_Koakuma_Knight_R_2": {
+        "_gdeSchema": "SkillEffect",
+        "Buffs": [
+            "B_Koakuma_Knight_0_0",
+            "B_Koakuma_Knight_0_1",
+            "B_Koakuma_Knight_0_2",
+            "B_Koakuma_Knight_0_3",
+            "B_Koakuma_Knight_0_4",
+            "B_Koakuma_Knight_0_5",
+            "B_Koakuma_Knight_0_6",
+            "B_Koakuma_Knight_0_7",
+            "B_Koakuma_Knight_1"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

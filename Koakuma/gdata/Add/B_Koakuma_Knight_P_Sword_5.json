@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_Knight_P_Sword_5": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_Knight_P_Sword_5",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "短兵相接",
+        "Description": "",
+        "Icon": "Image/Buff/Skill_Icon_Pack/1_5icon/1_5 (17)",
+        "LifeTime": 2
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "S_HoanMeirin_LucyD_H": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "ally",
+        "Name": "小憩",
+        "Image_0": "S_HoanMeirin_LucyD_H\\S_HoanMeirin_LucyD_H_Image_0.png",
+        "Image_1": "S_HoanMeirin_LucyD_H\\S_HoanMeirin_LucyD_H_Image_1.png",
+        "Image_2": "S_HoanMeirin_LucyD_H\\S_HoanMeirin_LucyD_H_Image_2.png",
+        "NoDrop": true,
+        "User": "",
+        "LucyPartyDraw": "",
+        "Description": "使指向的目标获得<color=#D1EEEE>沉睡</color>，并优先抽取其的3个技能。\n\n<color=#919191>这么好的天气，真是令人犯困。稍微小睡一下，也是没事的吧~</color>",
+        "PlusSkillView": "S_HoanMeirin_LucyD_K",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Effect_Target": "SE_T_S_HoanMeirin_LucyD_H"
+    }
+}

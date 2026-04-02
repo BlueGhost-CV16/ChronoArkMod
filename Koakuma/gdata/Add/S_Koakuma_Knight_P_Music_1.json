@@ -1,0 +1,37 @@
+{
+    "S_Koakuma_Knight_P_Music_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "skill",
+        "Name": "碑鸣「天琴座镇魂曲」",
+        "Description": "放逐目标技能，召唤1个「亡灵之书」，并使其以倒计时2释放同名技能。",
+        "UseAp": 1,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_Music_1"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_Music"
+        ],
+        "Effect_Self": "SE_S_S_Koakuma_Knight_P_Music_1",
+        "Image_0": "S_Koakuma_Knight_P_Music_1\\S_Koakuma_Knight_P_Music_1_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_Music_1\\S_Koakuma_Knight_P_Music_1_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_Music_1\\S_Koakuma_Knight_P_Music_1_Image_2.png"
+    }
+}

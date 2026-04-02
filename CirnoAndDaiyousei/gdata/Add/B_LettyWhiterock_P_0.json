@@ -1,0 +1,15 @@
+{
+    "B_LettyWhiterock_P_0": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "CirnoAndDaiyousei.B_LettyWhiterock_P_0",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "纷乱冰雨",
+        "Description": "每回合开始时，对所有调查员施加1层[<color=#FFFAFA>寒气</color>]。\n<Hard>自身的速度每比调查员方高出1，攻击力与治疗力增加5%。</Hard>",
+        "Icon": "B_LettyWhiterock_P_0\\B_LettyWhiterock_P_0_Icon.png"
+    }
+}

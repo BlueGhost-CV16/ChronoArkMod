@@ -1,0 +1,11 @@
+{
+    "B_HoanMeirin_R_3_0_S": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_R_3_0_S",
+        "BuffTag": "null",
+        "Name": "无敌",
+        "Icon": "Image/Buff/Skill_Icon_Pack/blue/blue_35",
+        "Description": "受到伤害变为0。",
+        "LifeTime": 1
+    }
+}

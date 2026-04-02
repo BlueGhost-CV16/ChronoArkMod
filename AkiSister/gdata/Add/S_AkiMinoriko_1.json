@@ -1,0 +1,41 @@
+{
+    "S_AkiMinoriko_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "ally",
+        "NotCount": true,
+        "Except": false,
+        "Name": "秋符「秋色的恨挽」",
+        "Description": "为手中最下面的技能添加<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>。\r\n若目标技能已附带<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>则向上顺延。\r\n向牌库底置入1张<color=#D1EEEE>「收实者的梨樱草」</color>。",
+        "UseAp": 1,
+        "User": "AkiMinoriko",
+        "PlusKeyWords": [
+            "EX_AkiMinoriko_Potatoes"
+        ],
+        "SKillExtendedItem": [
+            "SE_AkiMinoriko_P"
+        ],
+        "Effect_Target": "SE_T_S_AkiMinoriko_1",
+        "SkillExtended": [
+            "AkiSister.S_AkiMinoriko_1"
+        ],
+        "PlusSkillView": "S_AkiMinoriko_P",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Image_0": "S_AkiMinoriko_1\\S_AkiMinoriko_1_Image_0.png",
+        "Image_1": "S_AkiMinoriko_1\\S_AkiMinoriko_1_Image_1.png",
+        "Image_2": "S_AkiMinoriko_1\\S_AkiMinoriko_1_Image_2.png"
+    }
+}

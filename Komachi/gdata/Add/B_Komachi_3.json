@@ -1,0 +1,16 @@
+{
+    "B_Komachi_3": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "ClassName": "Komachi.B_Komachi_3",
+        "BuffTag": "null",
+        "Name": "入木三分",
+        "LifeTime": 3,
+        "Description": "造成的伤害增加&a%。\n每次有角色解除减益或受到超过层数上限的减益时，额外增加5%。",
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Icon": "B_Komachi_3\\B_Komachi_3_Icon.png"
+    }
+}

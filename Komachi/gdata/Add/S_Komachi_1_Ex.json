@@ -1,0 +1,13 @@
+{
+    "S_Komachi_1_Ex": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "Name": "镰符「死出之风」",
+        "Image_0": "S_Komachi_1_Ex\\S_Komachi_1_Ex_Image_0.png",
+        "Image_1": "S_Komachi_1_Ex\\S_Komachi_1_Ex_Image_1.png",
+        "Image_2": "S_Komachi_1_Ex\\S_Komachi_1_Ex_Image_2.png",
+        "NoDrop": true
+    }
+}

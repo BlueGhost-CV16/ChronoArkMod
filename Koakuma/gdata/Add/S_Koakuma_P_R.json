@@ -1,0 +1,24 @@
+{
+    "S_Koakuma_P_R": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Rare": true,
+        "Target": "self",
+        "NotCount": true,
+        "Disposable": false,
+        "NoDrop": true,
+        "Name": "「青金石之书」",
+        "Description": "无法使用。\n这个技能在手中时，揭露所有进入手中的<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>的真名，并使X回合后弃牌的回合计数减少1。\r\n\n&a",
+        "AutoDelete": 4,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_P_R"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_MagicBook"
+        ],
+        "Except": false,
+        "Image_0": "S_Koakuma_P_R\\S_Koakuma_P_R_Image_0.png",
+        "Image_1": "S_Koakuma_P_R\\S_Koakuma_P_R_Image_1.png"
+    }
+}

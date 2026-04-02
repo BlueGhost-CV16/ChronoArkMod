@@ -1,0 +1,37 @@
+{
+    "S_Cirno_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/S2_MainBoss_1_2 Right",
+        "Target": "ally",
+        "IgnoreTaunt": false,
+        "Name": "冰符「Sword Freezer」",
+        "UseAp": 1,
+        "NotCount": true,
+        "NoBasicSkill": false,
+        "Image_0": "S_Cirno_4\\S_Cirno_4_Image_0.png",
+        "Image_1": "S_Cirno_4\\S_Cirno_4_Image_1.png",
+        "Image_2": "S_Cirno_4\\S_Cirno_4_Image_2.png",
+        "Effect_Target": "SE_T_S_Cirno_4",
+        "User": "Cirno",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "Except": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Description": "<color=#6A5ACD>探底</color>1次，如果选择的技能的拥有者为该技能指向的目标，解除其的<color=#00BFFF>冻结</color>。",
+        "PlusKeyWords": [
+            "Dredge"
+        ],
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Cirno_4"
+        ]
+    }
+}

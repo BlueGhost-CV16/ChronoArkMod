@@ -1,0 +1,8 @@
+Key,Type,Desc,Korean,English,Japanese,Chinese,Chinese-TW [zh-tw]
+BattleDia/AkiSister/Normal/Start1,Text,,,就是你们……把收获祭破坏的吧！,収穫祭を台無しにしたのはあなたたちでしょう？,就是你们……把收获祭破坏的吧！,就是你們……把收穫祭破壞的吧！
+BattleDia/AkiSister/Normal/Start2,Text,,,不可饶恕……,許さない......,不可饶恕……,不可饒恕……
+BattleDia/AkiSister/Normal/Start3,Text,,,感受神明的怒火吧！,神々の怒りを受けなさい！,感受神明的怒火吧！,感受神明的怒火吧！
+BattleDia/AkiSizuha_Flowers/Dodge,Text,,,<color=#00FFFF>Dodge!</color>,<color=#00FFFF>回避！</color>,<color=#00FFFF>回避！</color>,<color=#00FFFF>回避！</color>
+Buff/Allally,Text,,,All ally,すべての味方,所有友军,所有友軍
+Buff/Self,Text,,,Self,自身,自身,自身
+Dia/Potatos,Text,,,我的烤番薯味道也不差的哦！,私の焼き芋もなかなか美味しいですよ！ ,我的烤番薯味道也不差的哦！,我的烤番薯味道也不差的哦！

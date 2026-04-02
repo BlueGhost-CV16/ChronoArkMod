@@ -1,0 +1,38 @@
+{
+    "S_Youmu_6": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/KitchenMaid_2",
+        "Target": "enemy",
+        "NotCount": true,
+        "Name": "折伏无间",
+        "Description": "<color=#4D5AAF>符卡消耗: 1</color>\n无视防御。",
+        "UseAp": 2,
+        "User": "Youmu",
+        "IgnoreTaunt": true,
+        "Effect_Target": "SE_T_S_Youmu_6",
+        "Except": false,
+        "Image_0": "Assets/Images/Skill/S_Youmu_6/S_Youmu_6_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_6/S_Youmu_6_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_6/S_Youmu_6_Image_2.png",
+        "SkillExtended": [
+            "Youmu.S_Youmu_6"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "PlusKeyWords": [
+            "SC",
+            "SC_Cost"
+        ]
+    }
+}

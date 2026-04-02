@@ -1,0 +1,34 @@
+{
+    "S_AkiMinoriko_Boss_5": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Rare": false,
+        "Target": "self",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Description": "丢弃手中所有带有<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>的技能，并将等于丢弃技能数量的<color=#D1EEEE>「悲秋·收实者的梨樱草」</color>置入手中。",
+        "User": "",
+        "Effect_Target": "null",
+        "Name": "实符「谷物神的无动于衷」",
+        "UseAp": 0,
+        "SkillExtended": [
+            "AkiSister.S_AkiMinoriko_Boss_5"
+        ],
+        "Image_0": "S_AkiMinoriko_7\\S_AkiMinoriko_7_Image_0.png",
+        "Image_1": "S_AkiMinoriko_7\\S_AkiMinoriko_7_Image_1.png",
+        "Image_2": "S_AkiMinoriko_7\\S_AkiMinoriko_7_Image_2.png",
+        "Particle": "Particle/Buff"
+    }
+}

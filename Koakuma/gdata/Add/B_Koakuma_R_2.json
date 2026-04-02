@@ -1,0 +1,16 @@
+{
+    "B_Koakuma_R_2": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Koakuma.B_Koakuma_R_2",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "魔法狂欢！",
+        "Description": "友军使用固定能力时，<color=#ED8B9A>魔力2</color>：释放1次指向所有敌人，没有倒计时的魔法「杰克爆弹」。",
+        "LifeTime": 2,
+        "Icon": "B_Koakuma_R_2\\B_Koakuma_R_2_Icon.png"
+    }
+}

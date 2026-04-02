@@ -1,0 +1,16 @@
+{
+    "B_Youmu_Ex_R_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "Youmu.B_Youmu_Ex_R_1",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "魂魄「幽明求闻持聪明之法」",
+        "Description": "持续时间内，妖梦使用的所有非符卡技能都会以倒计时1的方式重复释放一次。\n回合结束时解除。",
+        "LifeTime": 0,
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_Ex_R_1_Icon.png"
+    }
+}

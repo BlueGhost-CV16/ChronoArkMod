@@ -1,0 +1,40 @@
+{
+    "S_Youmu_Ex_9": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/ST4/King/S4_King_P1_2",
+        "Target": "enemy",
+        "Track": true,
+        "Name": "断灵剑「成佛得脱斩」",
+        "Description": "<color=#4D5AAF>符卡消耗：3</color>\n每消耗1层符卡层数，手中的这张牌费用-1。\n此技能如果没暴击时，将造成痛苦伤害。相反，将无视敌人的防御力并造成40%额外伤害。",
+        "UseAp": 4,
+        "Image_0": "Assets/Images/Skill/S_Youmu_Ex_9/S_Youmu_Ex_9_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_Ex_9/S_Youmu_Ex_9_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_Ex_9/S_Youmu_Ex_9_Image_2.png",
+        "Effect_Target": "SE_T_S_Youmu_Ex_9",
+        "SkillExtended": [
+            "Youmu.S_Youmu_Ex_9"
+        ],
+        "NotCount": true,
+        "NoDrop": true,
+        "PlusKeyWords": [
+            "SC_Cost",
+            "SC"
+        ],
+        "Fatal": true,
+        "IgnoreTaunt": true,
+        "Rare": false,
+        "NoBasicSkill": false,
+        "SKillExtendedItem": [
+            "SE_Youmu_9"
+        ],
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "Basic": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

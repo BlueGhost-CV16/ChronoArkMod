@@ -1,0 +1,11 @@
+{
+    "SE_S_S_Koakuma_P_2_1": {
+        "_gdeSchema": "SkillEffect",
+        "Buffs": [
+            "B_Koakuma_P_2_1"
+        ],
+        "BuffPlusTagPer": [
+            0
+        ]
+    }
+}

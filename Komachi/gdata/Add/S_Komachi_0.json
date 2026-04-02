@@ -1,0 +1,37 @@
+{
+    "S_Komachi_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/LastBoss/LBossFirst_2",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": true,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "镰刃斩击",
+        "Description": "<color=#FF1493>距离4~6</color>：拥有倒计时1。使用时，向指向的目标施加随机怨灵减益；释放后，将1张镰刃斩击加入手牌，附带1回合后弃牌与放逐。",
+        "UseAp": 1,
+        "User": "Komachi",
+        "Effect_Target": "SE_T_S_Komachi_0",
+        "SkillExtended": [
+            "Komachi.S_Komachi_0"
+        ],
+        "Image_0": "S_Komachi_0\\S_Komachi_0_Image_0.png",
+        "Image_1": "S_Komachi_0\\S_Komachi_0_Image_1.png",
+        "Image_2": "S_Komachi_0\\S_Komachi_0_Image_2.png",
+        "PlusKeyWords": [
+            "Komachi_Distance"
+        ]
+    }
+}

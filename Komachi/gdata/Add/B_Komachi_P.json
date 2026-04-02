@@ -1,0 +1,16 @@
+{
+    "B_Komachi_P": {
+        "_gdeSchema": "Buff",
+        "Cantdisable": true,
+        "ClassName": "Komachi.B_Komachi_P",
+        "BuffTag": "null",
+        "Name": "距离",
+        "Description": "当前距离：&a\n当前额外不计入距离的技能有：&b",
+        "Icon": "B_Komachi_P\\B_Komachi_P_Icon.png",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "LifeTime": 0
+    }
+}

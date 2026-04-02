@@ -1,0 +1,8 @@
+{
+    "SE_T_S_Youmu_Ex_R_2_1": {
+        "_gdeSchema": "SkillEffect",
+        "HIT": 150,
+        "DMG_Per": 200,
+        "CRI": 20
+    }
+}

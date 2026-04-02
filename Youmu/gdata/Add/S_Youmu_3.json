@@ -1,0 +1,38 @@
+{
+    "S_Youmu_3": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Hein/S_Hein_0",
+        "Target": "enemy",
+        "NotCount": false,
+        "Name": "结跏跗斩",
+        "Description": "<color=#EfC0CB>符卡升级：2——奥义「西行春风斩」</color>\n同时攻击除该目标外一个随机目标。\n如果只攻击一个目标，本次攻击必定暴击且本技能获得迅速。",
+        "UseAp": 1,
+        "User": "Youmu",
+        "Effect_Target": "SE_T_S_Youmu_3",
+        "NoDrop": false,
+        "PlusKeyWords": [
+            "Card"
+        ],
+        "PlusSkillView": "S_Youmu_Ex_3",
+        "SkillExtended": [
+            "Youmu.S_Youmu_3"
+        ],
+        "Image_0": "Assets/Images/Skill/S_Youmu_3/S_Youmu_3_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_3/S_Youmu_3_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_3/S_Youmu_3_Image_2.png",
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

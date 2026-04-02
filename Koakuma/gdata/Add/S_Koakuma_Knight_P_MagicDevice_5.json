@@ -1,0 +1,41 @@
+{
+    "S_Koakuma_Knight_P_MagicDevice_5": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Trisha/Trisha_new_3",
+        "Target": "all_ally",
+        "Name": "魔导「魔界辐射波动机构」",
+        "Description": "将指向目标的体力极限恢复至最大体力值，调整其的生命值直至1点。\n如果使不少于4个目标的生命值降低，召唤1个「亡灵之书」。\n<color=#87CEFA>协奏</color>：解除目标身上所有痛苦减益。\n<color=#ED8B9A>魔力4</color>：恢复目标&a点<color=#ABD553>（治疗力的77%）</color>生命值。",
+        "UseAp": 0,
+        "User": "Koakuma_Knight",
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_P_MagicDevice_5"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Knight_Concerto",
+            "Koakuma_Magic"
+        ],
+        "PlusCustomKeywords": [
+            "Koakuma_Knight_P_MagicDevice"
+        ],
+        "Image_0": "S_Koakuma_Knight_P_MagicDevice_5\\S_Koakuma_Knight_P_MagicDevice_5_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_P_MagicDevice_5\\S_Koakuma_Knight_P_MagicDevice_5_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_P_MagicDevice_5\\S_Koakuma_Knight_P_MagicDevice_5_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_Knight_P_MagicDevice_5"
+    }
+}

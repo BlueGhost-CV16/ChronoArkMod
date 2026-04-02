@@ -1,0 +1,13 @@
+{
+    "S_Operator_Turbulence_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Target": "Misc",
+        "Name": "时光回溯",
+        "Description": "将所有角色、怪物的生命值回复至上限。\n从放逐牌库中，将所有带有一次性的非露西技能洗入抽牌堆。",
+        "Image_0": "S_Operator_Turbulence_0/S_Operator_Turbulence_0_Image_0.png",
+        "NotCount": false,
+        "Disposable": false
+    }
+}

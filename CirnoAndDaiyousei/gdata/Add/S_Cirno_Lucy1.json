@@ -1,0 +1,33 @@
+{
+    "S_Cirno_Lucy1": {
+        "_gdeSchema": "Skill",
+        "Category": "LucySkill",
+        "Particle": "Particle/impact",
+        "Rare": false,
+        "Target": "Misc",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": true,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Image_0": "S_Cirno_Lucy1\\S_Cirno_Lucy1_Image_0.png",
+        "Image_1": "S_Cirno_Lucy1\\S_Cirno_Lucy1_Image_1.png",
+        "Image_2": "S_Cirno_Lucy1\\S_Cirno_Lucy1_Image_2.png",
+        "Name": "冻青蛙！",
+        "Description": "抽取1个技能。\n每有一个友军处于<color=#00BFFF>冻结</color>状态，优先抽取1个该友军的技能。",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Cirno_Lucy1"
+        ],
+        "User": "LucyDraw",
+        "LucyPartyDraw": "Cirno"
+    }
+}

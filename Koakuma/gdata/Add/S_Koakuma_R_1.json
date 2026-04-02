@@ -1,0 +1,37 @@
+{
+    "S_Koakuma_R_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Rare": true,
+        "Target": "skill",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "术符「强制术式介入」",
+        "User": "Koakuma",
+        "Description": "触发指向技能的<color=#1E8C62>解读</color>。\n如果指向的技能为<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>并且已经触发了<color=#1E8C62>解读</color>，则解放其的真名。\n<color=#ED8B9A>魔力1</color>：将1张费用消耗为1的术符「强制术式介入」置入手中，附带1回合后弃牌与放逐。",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_R_1"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Readed",
+            "Koakuma_MagicBook",
+            "Koakuma_Magic"
+        ],
+        "Image_0": "S_Koakuma_R_1\\S_Koakuma_R_1_Image_0.png",
+        "Image_1": "S_Koakuma_R_1\\S_Koakuma_R_1_Image_1.png",
+        "Image_2": "S_Koakuma_R_1\\S_Koakuma_R_1_Image_2.png"
+    }
+}

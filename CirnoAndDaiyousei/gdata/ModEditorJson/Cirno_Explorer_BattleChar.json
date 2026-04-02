@@ -1,0 +1,23 @@
+{
+    "myKey": "Cirno_Explorer",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Cirno_Explorer\\Cirno_ExplorerBattleChar.png",
+        "offsetMax": {
+            "x": 617.0111,
+            "y": 363.7469
+        },
+        "offsetMin": {
+            "x": -381.2389,
+            "y": -1206.83325
+        },
+        "pivot": {
+            "x": 0.381907225,
+            "y": 0.768399656
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

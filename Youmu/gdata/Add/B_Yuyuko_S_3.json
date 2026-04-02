@@ -1,0 +1,18 @@
+{
+    "B_Yuyuko_S_3": {
+        "_gdeSchema": "Buff",
+        "Cantdisable": false,
+        "ClassName": "Youmu.B_Yuyuko_S_3",
+        "BuffTag": "DOT",
+        "Description": "每当使用手中自己的技能时受到&a点痛苦伤害。\n&b受到&c点伤害后，解除该减益（当前已经受到&d点伤害）。",
+        "Icon": "Assets/Images/Buff/Yuyuko/B_Yuyuko_S_3_Icon.png",
+        "Name": "无寿之梦",
+        "LifeTime": 3,
+        "Debuff": true,
+        "TagPer": 0,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "UseSkillDebuff": true,
+        "Caution": false
+    }
+}

@@ -1,0 +1,629 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|e:\\steamlibrary\\steamapps\\common\\chrono ark\\mod\\komachi\\scripts\\skill\\s_komachi_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\s_komachi_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skill\\s_komachi_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\s_komachi_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skill\\s_komachi_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\s_komachi_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skill\\s_komachi_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\s_komachi_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skill\\s_komachi_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\s_komachi_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\buff\\b_komachi_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:buff\\b_komachi_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\buff\\b_komachi_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:buff\\b_komachi_7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\character\\p_komachi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:character\\p_komachi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\buff\\b_komachi_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:buff\\b_komachi_p_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\item_passive\\equip_komachi_whisky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:item_passive\\equip_komachi_whisky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\komachi_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:komachi_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\buff_ex\\be_komachi_whisky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:buff_ex\\be_komachi_whisky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skill\\s_komachi_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\s_komachi_8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\buff\\b_komachi_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:buff\\b_komachi_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skill\\skill_extended_komachi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\skill_extended_komachi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\ex_ability\\bv_komachi_distance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:ex_ability\\bv_komachi_distance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skill\\s_komachi_r_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\s_komachi_r_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skill\\s_komachi_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\s_komachi_r_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skillextended\\se_komachi_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skillextended\\se_komachi_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skillextended\\se_komachi_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skillextended\\se_komachi_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skill\\s_komachi_lucy_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\s_komachi_lucy_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skill\\s_komachi_lucy_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\s_komachi_lucy_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skill\\s_komachi_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\s_komachi_r_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\ex_ability\\ip_debuffstackdestroy_komachi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:ex_ability\\ip_debuffstackdestroy_komachi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\buff\\b_komachi_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:buff\\b_komachi_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\buff\\b_komachi_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:buff\\b_komachi_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skill\\s_komachi_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\s_komachi_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skill\\s_komachi_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\s_komachi_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\skill\\s_komachi_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:skill\\s_komachi_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\komachi_moddefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:komachi_moddefinition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\buff\\b_komachi_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:buff\\b_komachi_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\ex_ability\\custommethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:ex_ability\\custommethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\buff\\b_komachi_p_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:buff\\b_komachi_p_t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\buff\\b_komachi_p_t_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:buff\\b_komachi_p_t_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\buff\\b_komachi_p_t_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:buff\\b_komachi_p_t_3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\buff\\b_komachi_p_t_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:buff\\b_komachi_p_t_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\buff\\b_komachi_p_t_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:buff\\b_komachi_p_t_0.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\ex_ability\\ip_buffobject_updata_komachi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C1071C5-3081-4986-9AB4-A6FD807D0E4E}|Komachi.csproj|solutionrelative:ex_ability\\ip_buffobject_updata_komachi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "S_Komachi_5.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_5.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Komachi_5.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_5.cs",
+              "RelativeToolTip": "Skill\\S_Komachi_5.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAACgAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T16:51:15.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "S_Komachi_8.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_8.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Komachi_8.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_8.cs",
+              "RelativeToolTip": "Skill\\S_Komachi_8.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAB4AAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T02:35:54.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "B_Komachi_P_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_P_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Komachi_P_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_P_0.cs",
+              "RelativeToolTip": "Buff\\B_Komachi_P_0.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T09:32:39.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "B_Komachi_7.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_7.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Komachi_7.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_7.cs",
+              "RelativeToolTip": "Buff\\B_Komachi_7.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvwkAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T16:23:21.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "B_Komachi_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_6.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Komachi_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_6.cs",
+              "RelativeToolTip": "Buff\\B_Komachi_6.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAADwvxoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T15:58:25.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "S_Komachi_7.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_7.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Komachi_7.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_7.cs",
+              "RelativeToolTip": "Skill\\S_Komachi_7.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxoAAABTAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T02:18:45.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "S_Komachi_6.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_6.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Komachi_6.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_6.cs",
+              "RelativeToolTip": "Skill\\S_Komachi_6.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAuwEgAAABIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T01:57:56.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "S_Komachi_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Komachi_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_1.cs",
+              "RelativeToolTip": "Skill\\S_Komachi_1.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAB8AAABTAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T20:39:50.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "S_Komachi_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Komachi_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_0.cs",
+              "RelativeToolTip": "Skill\\S_Komachi_0.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAIwDoAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T16:43:12.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "P_Komachi.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Character\\P_Komachi.cs",
+              "RelativeDocumentMoniker": "Character\\P_Komachi.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Character\\P_Komachi.cs",
+              "RelativeToolTip": "Character\\P_Komachi.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAIwDoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T08:40:32.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "B_Komachi_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Komachi_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_1.cs",
+              "RelativeToolTip": "Buff\\B_Komachi_1.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAADwvyIAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T08:09:29.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Equip_Komachi_Whisky.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Item_Passive\\Equip_Komachi_Whisky.cs",
+              "RelativeDocumentMoniker": "Item_Passive\\Equip_Komachi_Whisky.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Item_Passive\\Equip_Komachi_Whisky.cs",
+              "RelativeToolTip": "Item_Passive\\Equip_Komachi_Whisky.cs",
+              "ViewState": "AQIAADQAAAAAAAAAAAAIwEYAAABfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T09:48:07.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Skill_Extended_Komachi.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\Skill_Extended_Komachi.cs",
+              "RelativeDocumentMoniker": "Skill\\Skill_Extended_Komachi.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\Skill_Extended_Komachi.cs",
+              "RelativeToolTip": "Skill\\Skill_Extended_Komachi.cs",
+              "ViewState": "AQIAAE8AAAAAAAAAAAAUwGMAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T19:05:45.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Komachi_Plugin.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Komachi_Plugin.cs",
+              "RelativeDocumentMoniker": "Komachi_Plugin.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Komachi_Plugin.cs",
+              "RelativeToolTip": "Komachi_Plugin.cs",
+              "ViewState": "AQIAAKEAAAAAAAAAAAAUwK8AAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T09:35:32.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BE_Komachi_Whisky.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff_Ex\\BE_Komachi_Whisky.cs",
+              "RelativeDocumentMoniker": "Buff_Ex\\BE_Komachi_Whisky.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff_Ex\\BE_Komachi_Whisky.cs",
+              "RelativeToolTip": "Buff_Ex\\BE_Komachi_Whisky.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T15:19:00.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BV_Komachi_Distance.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\EX_ability\\BV_Komachi_Distance.cs",
+              "RelativeDocumentMoniker": "EX_ability\\BV_Komachi_Distance.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\EX_ability\\BV_Komachi_Distance.cs",
+              "RelativeToolTip": "EX_ability\\BV_Komachi_Distance.cs",
+              "ViewState": "AQIAAGgAAAAAAAAAAAAQwBcAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T15:23:59.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "S_Komachi_R_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_R_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Komachi_R_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_R_0.cs",
+              "RelativeToolTip": "Skill\\S_Komachi_R_0.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAACEAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T02:47:37.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SE_Komachi_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\SkillExtended\\SE_Komachi_1.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SE_Komachi_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\SkillExtended\\SE_Komachi_1.cs",
+              "RelativeToolTip": "SkillExtended\\SE_Komachi_1.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAADwvwwAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T16:13:31.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SE_Komachi_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\SkillExtended\\SE_Komachi_0.cs",
+              "RelativeDocumentMoniker": "SkillExtended\\SE_Komachi_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\SkillExtended\\SE_Komachi_0.cs",
+              "RelativeToolTip": "SkillExtended\\SE_Komachi_0.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAADwvx8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T16:31:55.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "S_Komachi_Lucy_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_Lucy_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Komachi_Lucy_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_Lucy_1.cs",
+              "RelativeToolTip": "Skill\\S_Komachi_Lucy_1.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvwwAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T03:28:56.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "S_Komachi_R_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_R_1.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Komachi_R_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_R_1.cs",
+              "RelativeToolTip": "Skill\\S_Komachi_R_1.cs",
+              "ViewState": "AQIAAD8AAAAAAAAAAAAAwE4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T02:59:37.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "S_Komachi_R_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_R_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Komachi_R_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_R_2.cs",
+              "RelativeToolTip": "Skill\\S_Komachi_R_2.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvxUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T03:04:13.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "S_Komachi_Lucy_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_Lucy_0.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Komachi_Lucy_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_Lucy_0.cs",
+              "RelativeToolTip": "Skill\\S_Komachi_Lucy_0.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAQwCkAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T03:24:34.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IP_DeBuffStackDestroy_Komachi.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\EX_ability\\IP_DeBuffStackDestroy_Komachi.cs",
+              "RelativeDocumentMoniker": "EX_ability\\IP_DeBuffStackDestroy_Komachi.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\EX_ability\\IP_DeBuffStackDestroy_Komachi.cs",
+              "RelativeToolTip": "EX_ability\\IP_DeBuffStackDestroy_Komachi.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvw0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T08:49:09.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "B_Komachi_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_4.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Komachi_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_4.cs",
+              "RelativeToolTip": "Buff\\B_Komachi_4.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T15:44:57.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "B_Komachi_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Komachi_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_3.cs",
+              "RelativeToolTip": "Buff\\B_Komachi_3.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAIwDAAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T15:11:34.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "S_Komachi_4.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_4.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Komachi_4.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_4.cs",
+              "RelativeToolTip": "Skill\\S_Komachi_4.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABcAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T15:36:25.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Komachi_ModDefinition.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Komachi_ModDefinition.cs",
+              "RelativeDocumentMoniker": "Komachi_ModDefinition.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Komachi_ModDefinition.cs",
+              "RelativeToolTip": "Komachi_ModDefinition.cs",
+              "ViewState": "AQIAADoAAAAAAAAAAAAQwFoAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T08:27:58.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "B_Komachi_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_P.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Komachi_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_P.cs",
+              "RelativeToolTip": "Buff\\B_Komachi_P.cs",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAYwIkAAABeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T09:24:55.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "S_Komachi_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_3.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Komachi_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_3.cs",
+              "RelativeToolTip": "Skill\\S_Komachi_3.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAuwDIAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T12:54:43.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "S_Komachi_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_2.cs",
+              "RelativeDocumentMoniker": "Skill\\S_Komachi_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Skill\\S_Komachi_2.cs",
+              "RelativeToolTip": "Skill\\S_Komachi_2.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAAAuwE4AAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T10:19:54.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "B_Komachi_P_T.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_P_T.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Komachi_P_T.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_P_T.cs",
+              "RelativeToolTip": "Buff\\B_Komachi_P_T.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxIAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T08:03:42.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "B_Komachi_P_T_3.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_P_T_3.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Komachi_P_T_3.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_P_T_3.cs",
+              "RelativeToolTip": "Buff\\B_Komachi_P_T_3.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvxoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T19:04:25.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "B_Komachi_P_T_2.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_P_T_2.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Komachi_P_T_2.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_P_T_2.cs",
+              "RelativeToolTip": "Buff\\B_Komachi_P_T_2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvyAAAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T19:04:21.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CustomMethods.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\EX_ability\\CustomMethods.cs",
+              "RelativeDocumentMoniker": "EX_ability\\CustomMethods.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\EX_ability\\CustomMethods.cs",
+              "RelativeToolTip": "EX_ability\\CustomMethods.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAADwvxAAAABtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T06:05:35.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "B_Komachi_P_T_1.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_P_T_1.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Komachi_P_T_1.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_P_T_1.cs",
+              "RelativeToolTip": "Buff\\B_Komachi_P_T_1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvyAAAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T19:04:14.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "B_Komachi_P_T_0.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_P_T_0.cs",
+              "RelativeDocumentMoniker": "Buff\\B_Komachi_P_T_0.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\Buff\\B_Komachi_P_T_0.cs",
+              "RelativeToolTip": "Buff\\B_Komachi_P_T_0.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAADwvxUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T16:41:35.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IP_BuffObject_Updata_Komachi.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\EX_ability\\IP_BuffObject_Updata_Komachi.cs",
+              "RelativeDocumentMoniker": "EX_ability\\IP_BuffObject_Updata_Komachi.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Komachi\\Scripts\\EX_ability\\IP_BuffObject_Updata_Komachi.cs",
+              "RelativeToolTip": "EX_ability\\IP_BuffObject_Updata_Komachi.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvwkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T09:38:16.186Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

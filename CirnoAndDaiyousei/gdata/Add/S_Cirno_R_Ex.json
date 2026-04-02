@@ -1,0 +1,35 @@
+{
+    "S_Cirno_R_Ex": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Enemy/S_TheLight_4",
+        "Rare": true,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": true,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "奥义「超⑨武神霸斩」",
+        "Description": "使用时，\n将倒计时为1的[超⑨武神霸斩-饼干剑]、\n倒计时为2的[超⑨武神霸斩-饼干剑]、\n倒计时为3的[超⑨武神霸斩-巧克力刀]、\n倒计时为4的[超⑨武神霸斩-巧克力刀]、\n倒计时为5的[超⑨武神霸斩-西瓜刀]，\n依次添加到倒计时栏中。",
+        "UseAp": 3,
+        "Effect_Target": "SE_T_S_Cirno_R_Ex",
+        "Counting": 6,
+        "Image_0": "S_Cirno_R_Ex\\S_Cirno_R_Ex_Image_0.png",
+        "Image_1": "S_Cirno_R_Ex\\S_Cirno_R_Ex_Image_1.png",
+        "Image_2": "S_Cirno_R_Ex\\S_Cirno_R_Ex_Image_2.png",
+        "PlusSkillView": "S_Cirno_R_Ex_0",
+        "SkillExtended": [
+            "CirnoAndDaiyousei.S_Cirno_R_Ex"
+        ]
+    }
+}

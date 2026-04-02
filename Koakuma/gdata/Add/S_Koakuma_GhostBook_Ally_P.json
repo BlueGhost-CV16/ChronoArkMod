@@ -1,0 +1,36 @@
+{
+    "S_Koakuma_GhostBook_Ally_P": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/impact",
+        "Rare": false,
+        "Target": "Misc",
+        "NODOD": false,
+        "NotCount": true,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": true,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Name": "「谜之魔法书」·改",
+        "Description": "向牌库中置入1本随机的<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>。\n向放逐牌库中加入1个“「谜之魔法书」”。",
+        "UseAp": 0,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_GhostBook_Ally_P"
+        ],
+        "PlusCustomKeywords": [
+            "NoExceptDeck",
+            "Koakuma_MagicBook"
+        ],
+        "Image_0": "S_Koakuma_P\\S_Koakuma_P_Image_0.png",
+        "Image_1": "S_Koakuma_P\\S_Koakuma_P_Image_1.png",
+        "Image_2": "S_Koakuma_P\\S_Koakuma_P_Image_2.png"
+    }
+}

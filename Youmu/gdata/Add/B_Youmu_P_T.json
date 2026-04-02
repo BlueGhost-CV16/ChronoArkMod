@@ -1,0 +1,15 @@
+{
+    "B_Youmu_P_T": {
+        "_gdeSchema": "Buff",
+        "IsFieldBuff": false,
+        "ClassName": "Youmu.B_Youmu_P_T",
+        "BuffTag": "null",
+        "Name": "受伤统计",
+        "Hide": true,
+        "Cantdisable": true,
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_P_T_Icon.png",
+        "Description": "统计是否受到妖梦的伤害。",
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

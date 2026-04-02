@@ -1,0 +1,16 @@
+{
+    "B_Cirno_S_R_1": {
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "ClassName": "CirnoAndDaiyousei.B_Cirno_S_R_1",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "LifeTime": 3,
+        "Description": "每当敌人瞄准友军时，<b>抢先在敌人行动前</b>攻击，给予其1层<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益与&a（50%攻击力）点伤害；如果其的<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益层数不大于3层，改为给予其2层<sprite name=\"CirnoAndDaiyousei_B_Cirno_0\"><color=#B0E0E6>冻伤</color>减益与&b（80%攻击力）点伤害。",
+        "Name": "「Frost Columns」",
+        "Icon": "B_Cirno_S_R_1\\B_Cirno_S_R_1_Icon.png"
+    }
+}

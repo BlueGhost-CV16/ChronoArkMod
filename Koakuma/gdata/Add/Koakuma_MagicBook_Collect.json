@@ -1,0 +1,7 @@
+{
+    "Koakuma_MagicBook_Collect": {
+        "_gdeSchema": "SkillKeyword",
+        "Name": "<color=#7A7AFF>魔法书收集</color>",
+        "Desc": "从放逐牌库中随机展示7个技能，从中移除最多3个技能。展示移除数量的<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>，从中选择1本<sprite name=\"Koakuma_MagicBook\"><color=#4876FF>魔法书</color>并将其洗入抽牌堆中。\n如果没有技能可以移除或者没有选择移除技能，改为洗入1本「谜之魔法书」。"
+    }
+}

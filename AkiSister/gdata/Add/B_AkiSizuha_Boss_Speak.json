@@ -1,0 +1,14 @@
+{
+    "B_AkiSizuha_Boss_Speak": {
+        "_gdeSchema": "Buff",
+        "Hide": true,
+        "IsFieldBuff": false,
+        "Cantdisable": true,
+        "ClassName": "AkiSister.B_AkiSizuha_Boss_Speak",
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false,
+        "Name": "对话控制",
+        "Icon": "B_AkiSizuha_Boss_Speak\\B_AkiSizuha_Boss_Speak_Icon.png"
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "S_Koakuma_Knight_R_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Azar/Azar_new_1",
+        "Target": "enemy",
+        "Name": "剑技「失乐园」",
+        "Description": "抽取该技能时，刷新全队的固定能力。\n<color=#ED8B9A>魔力1</color>：以倒计时1的形式追加释放“剑技「迅捷剑技」”，重复X次，每次重复使倒计时增加1点。\n这个技能握在手中时，友军每使用过1次固定能力，令X的值增加1点（X初始为1）。\n当前的X值为：&a",
+        "UseAp": 2,
+        "User": "Koakuma_Knight",
+        "Rare": true,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": true,
+        "Except": false,
+        "NoBasicSkill": true,
+        "Basic": false,
+        "Track": true,
+        "Fatal": true,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Knight_R_0"
+        ],
+        "PlusKeyWords": [
+            "Koakuma_Magic"
+        ],
+        "Image_0": "S_Koakuma_Knight_R_0\\S_Koakuma_Knight_R_0_Image_0.png",
+        "Image_1": "S_Koakuma_Knight_R_0\\S_Koakuma_Knight_R_0_Image_1.png",
+        "Image_2": "S_Koakuma_Knight_R_0\\S_Koakuma_Knight_R_0_Image_2.png",
+        "AutoDelete": 3,
+        "Effect_Target": "SE_T_S_Koakuma_Knight_R_0",
+        "PlusSkillView": "S_Koakuma_Knight_P_Sword_1"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "B_HoanMeirin_DragonStar_0_S": {
+        "_gdeSchema": "Buff",
+        "ClassName": "HoanMeirin.B_HoanMeirin_DragonStar_0_S",
+        "BuffTag": "null",
+        "Name": "龙星-治疗！",
+        "Icon": "B_HoanMeirin_DragonStar_0_S\\B_HoanMeirin_DragonStar_0_S_Icon.png",
+        "Description": "下一个自身使用的治疗技能治疗量增加50%。\n触发后解除。",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

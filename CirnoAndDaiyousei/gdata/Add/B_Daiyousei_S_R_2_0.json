@@ -1,0 +1,15 @@
+{
+    "B_Daiyousei_S_R_2_0": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_S_R_2_0",
+        "BuffTag": "null",
+        "Name": "妖精们的守护者",
+        "Description": "本场战斗内，大妖精的被动还会在受到伤害时生效。",
+        "Cantdisable": true,
+        "Icon": "B_Daiyousei_S_R_2_0\\B_Daiyousei_S_R_2_0_Icon.png",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

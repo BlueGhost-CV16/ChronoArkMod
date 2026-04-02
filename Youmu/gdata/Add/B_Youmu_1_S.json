@@ -1,0 +1,17 @@
+{
+    "B_Youmu_1_S": {
+        "_gdeSchema": "Buff",
+        "ClassName": "Youmu.B_Youmu_1_S",
+        "BuffTag": "null",
+        "Icon": "Assets/Images/Buff/Youmu/B_Youmu_1_S_Icon.png",
+        "Name": "协同攻击",
+        "Description": "使用自身的固定能力时，追加释放1次“半灵冲撞”（不会积攒符卡能量）。",
+        "LifeTime": 1,
+        "MaxStack": 0,
+        "Hide": false,
+        "IsFieldBuff": false,
+        "Cantdisable": false,
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

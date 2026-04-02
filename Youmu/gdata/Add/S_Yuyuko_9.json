@@ -1,0 +1,33 @@
+{
+    "S_Yuyuko_9": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Charon/ShadowPriest_9_0",
+        "Target": "enemy",
+        "NoDrop": true,
+        "EnemyPreview": true,
+        "Name": "幽曲「埋骨于弘川 -神灵-」",
+        "Description": "如果有幽灵存活，重复释放一次。",
+        "Effect_Target": "SE_T_S_Yuyuko_9",
+        "Image_0": "Assets/Images/Skill/S_Yuyuko_9/S_Yuyuko_9_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Yuyuko_9/S_Yuyuko_9_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Yuyuko_9/S_Yuyuko_9_Image_2.png",
+        "SkillExtended": [
+            "Youmu.S_Yuyuko_9"
+        ],
+        "EnemySkillSpeed": 1,
+        "Rare": false,
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "UnknownTarget": false
+    }
+}

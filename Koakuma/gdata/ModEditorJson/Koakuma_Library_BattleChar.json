@@ -1,0 +1,23 @@
+{
+    "myKey": "Koakuma_Library",
+    "myField": "BattleChar",
+    "myValues": {
+        "path": "Koakuma_Library\\Koakuma_LibraryBattleChar.png",
+        "offsetMax": {
+            "x": 1135.87939,
+            "y": 571.4508
+        },
+        "offsetMin": {
+            "x": -812.8377,
+            "y": -1377.26636
+        },
+        "pivot": {
+            "x": 0.417114258,
+            "y": 0.7067554
+        }
+    },
+    "MyChangeType": "BattleChar",
+    "myKeys": [
+        
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "S_Koakuma_Boss_4": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Trisha/Trisha_new_3",
+        "Rare": false,
+        "Target": "enemy",
+        "NODOD": false,
+        "NotCount": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": true,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": true,
+        "UnknownTarget": false,
+        "Name": "魔导「足下致猝裂隙打击」",
+        "Description": "优先攻击治疗位角色，如果队伍中不存在治疗位角色则对所有敌人施加2层“重伤”。",
+        "SkillExtended": [
+            "Koakuma.S_Koakuma_Boss_4"
+        ],
+        "Image_0": "S_Koakuma_Boss_4\\S_Koakuma_Boss_4_Image_0.png",
+        "Image_1": "S_Koakuma_Boss_4\\S_Koakuma_Boss_4_Image_1.png",
+        "Image_2": "S_Koakuma_Boss_4\\S_Koakuma_Boss_4_Image_2.png",
+        "Effect_Target": "SE_T_S_Koakuma_Boss_4"
+    }
+}

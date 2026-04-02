@@ -1,0 +1,7 @@
+{
+    "BattleMap_Koakuma": {
+        "_gdeTyppe_MapPrefab": "GameObject",
+        "MapPrefab": "Assets/ModAssets/BattleMap_Koakuma/BattleMap_Koakuma.prefab",
+        "_gdeSchema": "BattleMaps"
+    }
+}

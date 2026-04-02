@@ -1,0 +1,10 @@
+{
+    "B_Daiyousei_Hope_R_3_0": {
+        "_gdeSchema": "Buff",
+        "ClassName": "CirnoAndDaiyousei.B_Daiyousei_Hope_R_3_0",
+        "BuffTag": "null",
+        "Icon": "B_Daiyousei_Hope_R_3_0\\B_Daiyousei_Hope_R_3_0_Icon.png",
+        "Name": "<color=#00FA9A>希望</color>",
+        "Hide": true
+    }
+}

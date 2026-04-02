@@ -1,0 +1,28 @@
+{
+    "myKey": "Koakuma_Boss",
+    "myField": "BattleObject",
+    "myValues": {
+        "path": "Koakuma_Boss\\Koakuma_BossMainImage.png",
+        "Animation": "None",
+        "Pivot": {
+            "x": 0.5150249,
+            "y": 0.0359352231
+        },
+        "Head": {
+            "x": 0.4716459,
+            "y": 0.876419663
+        },
+        "Center": {
+            "x": 0.471653074,
+            "y": 0.7059532
+        },
+        "UI": {
+            "x": 0.493629873,
+            "y": 0.2965595
+        }
+    },
+    "MyChangeType": "EnemyBattleObject",
+    "myKeys": [
+        
+    ]
+}

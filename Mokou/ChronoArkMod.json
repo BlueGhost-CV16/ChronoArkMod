@@ -1,0 +1,55 @@
+{
+    "id": "Mokou",
+    "Title": "【CN/EN/JP/KR】藤原妹红~东方永夜抄",
+    "DefaultAssetBundlePath": "mokou_main",
+    "Author": "BlueGhost",
+    "Cover": "MokouCover.png",
+    "OnlyUploadFiles": true,
+    "TagList": [
+        "Characters",
+        "Enemy"
+    ],
+    "WorkShopId": "3219892938",
+    "Uploader": "BlueGhost",
+    "Visibility": "Public",
+    "Version": "2.0.6",
+    "Description": "藤原妹红，来自系列作品《东方Project》。曾经是人类，吃下蓬莱之药后变得不老不死，受到人们的恐惧和排挤。",
+    "ChangeNote": "2.0.6\n修复了妹红新皮肤的战斗头像空白的问题。",
+    "ModSettingEntries": [
+        {
+            "SettingType": "ToggleSetting",
+            "SettingKey": "Kaguya_Music",
+            "DisplayName": "切换辉夜战的BGM",
+            "Description": "开启后，辉夜战的BGM会变更为 永夜のパレード 。\n虽然这首歌很符合辉夜，但是不符合BOSS战的气氛，所以默认关闭。",
+            "InitValue": false
+        },
+        {
+            "SettingType": "ToggleSetting",
+            "SettingKey": "Mokou_Music_Loop",
+            "DisplayName": "循环妹红复活BGM",
+            "Description": "开启后，妹红的BGM在一场战斗中会无限循环下去。\n现在妹红的BGM默认是不自动循环的了，但是可能自动循环很帅，所以保留这个选项。",
+            "InitValue": false
+        },
+        {
+            "SettingType": "ToggleSetting",
+            "SettingKey": "Kaguya_Speak",
+            "DisplayName": "关闭辉夜剧情演出",
+            "Description": "开启后，辉夜战中将不会在说话，稍微可以加快一点打辉夜的速度。",
+            "InitValue": false
+        },
+        {
+            "SettingType": "ToggleSetting",
+            "SettingKey": "Kaguya_Battle",
+            "DisplayName": "关闭辉夜事件的出现",
+            "Description": "开启后，将不会再碰到辉夜事件。\n因为辉夜事件会顶掉一个事件的位置，难度又较高，所以新增一个选项以关闭这个事件的出现。",
+            "InitValue": false
+        },
+        {
+            "SettingType": "ToggleSetting",
+            "SettingKey": "Kaguya_Event",
+            "DisplayName": "强制辉夜事件出现",
+            "Description": "（实验性功能）开启后，选择事件时，如果没有选过辉夜事件，会强制出现一个辉夜事件。",
+            "InitValue": false
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "S_AkiMinoriko_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/flare_lv1",
+        "Target": "all_ally",
+        "NotCount": false,
+        "Description": "随机为2个手中的技能添加<sprite name=\"AkiSister_B_AkiMinoriko_P_S\"><color=#FFA500>「番薯标记」</color>。",
+        "Name": "秋符「秋实的丰穰」",
+        "User": "AkiMinoriko",
+        "UseAp": 2,
+        "PlusKeyWords": [
+            "EX_AkiMinoriko_Potatoes"
+        ],
+        "SKillExtendedItem": [
+            "SE_AkiMinoriko_P"
+        ],
+        "Effect_Target": "SE_T_S_AkiMinoriko_2",
+        "Image_0": "S_AkiMinoriko_2\\S_AkiMinoriko_2_Image_0.png",
+        "Image_1": "S_AkiMinoriko_2\\S_AkiMinoriko_2_Image_1.png",
+        "Image_2": "S_AkiMinoriko_2\\S_AkiMinoriko_2_Image_2.png",
+        "SkillExtended": [
+            "AkiSister.S_AkiMinoriko_2"
+        ],
+        "Rare": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "NoDrop": false,
+        "IgnoreTaunt": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "Fatal": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "Effect_Self": "null"
+    }
+}

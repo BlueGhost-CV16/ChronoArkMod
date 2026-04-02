@@ -1,0 +1,37 @@
+{
+    "S_HoanMeirin_Ex_1_0": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Lian/Lian_7",
+        "Target": "all_enemy",
+        "Name": "彩符「彩光风铃」",
+        "Description": "如果只有一个目标，必定暴击。\r\n如果暴击，重复释放一次。\n<color=#EE3B3B>蓄势</color>：升级为极彩「彩光乱舞」。",
+        "PlusKeyWords": [
+            "Charged"
+        ],
+        "Effect_Target": "SE_T_S_HoanMeirin_Ex_1_0",
+        "Image_0": "S_HoanMeirin_Ex_1_0\\S_HoanMeirin_Ex_1_0_Image_0.png",
+        "Image_1": "S_HoanMeirin_Ex_1_0\\S_HoanMeirin_Ex_1_0_Image_1.png",
+        "Image_2": "S_HoanMeirin_Ex_1_0\\S_HoanMeirin_Ex_1_0_Image_2.png",
+        "SkillExtended": [
+            "HoanMeirin.S_HoanMeirin_Ex_1_0"
+        ],
+        "PlusSkillView": "S_HoanMeirin_Ex_1_1",
+        "UseAp": 1,
+        "NoDrop": true,
+        "Rare": false,
+        "IgnoreTaunt": false,
+        "Fatal": false,
+        "NotCount": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Except": false,
+        "NoBasicSkill": false,
+        "Basic": false,
+        "Track": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false
+    }
+}

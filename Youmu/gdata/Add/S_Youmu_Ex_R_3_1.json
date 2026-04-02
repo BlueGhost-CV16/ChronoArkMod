@@ -1,0 +1,23 @@
+{
+    "S_Youmu_Ex_R_3_1": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Azar/Azar_0_new",
+        "Rare": false,
+        "Target": "enemy",
+        "NotCount": true,
+        "NoDrop": true,
+        "IgnoreTaunt": true,
+        "NoBasicSkill": true,
+        "Track": true,
+        "Fatal": true,
+        "Name": "人鬼「未来永劫斩」-二式",
+        "Effect_Target": "SE_T_S_Youmu_Ex_R_3_1",
+        "Image_0": "Assets/Images/Skill/S_Youmu_Ex_R_3_1/S_Youmu_Ex_R_3_1_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_Ex_R_3_1/S_Youmu_Ex_R_3_1_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_Ex_R_3_1/S_Youmu_Ex_R_3_1_Image_2.png",
+        "SkillExtended": [
+            "Youmu.S_Youmu_Ex_R_3_1"
+        ]
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "B_Operator_Phase3": {
+        "Debuff": true,
+        "Name": "封闭空间",
+        "ClassName": "OperatorBossMod_Remake.B_Operator_Phase3",
+        "Icon": "Assets/Operator_BossMod-ModtheArk/B_Operator_Phase3.png",
+        "Description": "正在操纵者内部进行战斗，不会受到其他角色的伤害与治疗效果, 且只能对惩罚系统造成伤害。\n每回合使用自己的第一个技能时，返还其消耗的费用。\n当前状态：&a",
+        "AllyBuffEffect": "BuffEffect/Ally/King_P1_0",
+        "Cantdisable": true,
+        "_gdeSchema": "Buff",
+        "Hide": false,
+        "IsFieldBuff": false,
+        "BuffTag": "null",
+        "UseSkillDebuff": false,
+        "Caution": false
+    }
+}

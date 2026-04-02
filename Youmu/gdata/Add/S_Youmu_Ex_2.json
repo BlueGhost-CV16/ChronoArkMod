@@ -1,0 +1,39 @@
+{
+    "S_Youmu_Ex_2": {
+        "_gdeSchema": "Skill",
+        "Category": "null",
+        "Particle": "Particle/Public/Public_1",
+        "Target": "enemy",
+        "NotCount": true,
+        "Name": "樱花剑「闪闪散华」",
+        "Description": "<color=#4D5AAF>符卡消耗：&a</color>\n使用后将一张樱花剑「闪闪散华」加入卡牌，这张樱花剑「闪闪散华」的符卡消耗降为1，附带2回合后弃牌，放逐。",
+        "UseAp": 1,
+        "Effect_Target": "SE_T_S_Youmu_Ex_2",
+        "User": "",
+        "NoDrop": true,
+        "Image_0": "Assets/Images/Skill/S_Youmu_Ex_2/S_Youmu_Ex_2_Image_0.png",
+        "Image_1": "Assets/Images/Skill/S_Youmu_Ex_2/S_Youmu_Ex_2_Image_1.png",
+        "Image_2": "Assets/Images/Skill/S_Youmu_Ex_2/S_Youmu_Ex_2_Image_2.png",
+        "Except": false,
+        "Rare": false,
+        "IgnoreTaunt": false,
+        "NoBasicSkill": false,
+        "Track": false,
+        "Fatal": false,
+        "NODOD": false,
+        "NotChuck": false,
+        "HealSkill": false,
+        "Disposable": false,
+        "Basic": false,
+        "EnemyPreview": false,
+        "UnknownTarget": false,
+        "PlusKeyWords": [
+            "SC_Cost",
+            "SC"
+        ],
+        "Effect_Self": "SE_S_S_Youmu_Ex_2",
+        "SkillExtended": [
+            "Youmu.S_Youmu_Ex_2"
+        ]
+    }
+}
