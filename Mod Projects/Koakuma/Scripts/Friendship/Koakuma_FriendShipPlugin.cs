@@ -32,8 +32,10 @@ namespace Koakuma
                     gameObject.GetComponentInChildren<SkeletonAnimation>().AnimationName = "Idle";
                     //gameObject.GetComponentInChildren<SkeletonAnimation>()?.AnimationState?.SetAnimation(2, "Idle", true);
                     //gameObject.GetComponentInChildren<SkeletonAnimation>().loop = true;
-                    gameObject.GetComponent<Dialogue>().tree = AddressableLoadManager.LoadAsyncCompletion<DialogueTree>(ModManager.getModInfo("Koakuma").
-                      assetInfo.ObjectFromAsset<DialogueTree>("koakumaunityassetbundle", "Assets/ModAssets/ModDialogues/FS_Koakuma_Ark.asset"), AddressableLoadManager.ManageType.None);
+                    gameObject.GetComponent<Dialogue>().tree = AddressableLoadManager.LoadAsyncCompletion<DialogueTree>(
+                        ModManager.getModInfo("Koakuma").assetInfo.ObjectFromAsset<DialogueTree>(
+                            "koakumaunityassetbundle", "Assets/ModAssets/ModDialogues/FS_Koakuma_Ark.asset"),
+                        AddressableLoadManager.ManageType.None);
                     gameObject.transform.position = new Vector3(-2.55f, 6.85f, 0);
                     gameObject.transform.localScale = new Vector3(1f, 1f, 1f);
                     gameObject.name = "Koakuma";

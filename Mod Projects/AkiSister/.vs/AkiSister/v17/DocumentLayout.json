@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|e:\\steamlibrary\\steamapps\\common\\chrono ark\\mod\\mod projects\\akisister\\akisister_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|solutionrelative:akisister_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\character\\p_akisizuha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|solutionrelative:character\\p_akisizuha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|e:\\steamlibrary\\steamapps\\common\\chrono ark\\mod\\mod projects\\akisister\\character\\p_akisizuha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|solutionrelative:character\\p_akisizuha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|e:\\steamlibrary\\steamapps\\common\\chrono ark\\mod\\mod projects\\akisister\\skill\\s_akiminoriko_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|solutionrelative:skill\\s_akiminoriko_p.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|e:\\steamlibrary\\steamapps\\common\\chrono ark\\mod\\mod projects\\akisister\\akisister_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|solutionrelative:akisister_plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C234168E-22D9-4048-944A-B97CB68D5AD7}|AkiSister.csproj|E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\character\\p_akiminoriko.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -30,37 +34,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "S_AkiMinoriko_P.cs",
+              "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Skill\\S_AkiMinoriko_P.cs",
+              "RelativeDocumentMoniker": "Skill\\S_AkiMinoriko_P.cs",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Skill\\S_AkiMinoriko_P.cs",
+              "RelativeToolTip": "Skill\\S_AkiMinoriko_P.cs",
+              "ViewState": "AQIAADIAAAAAAAAAAAAUwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T08:29:49.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "AkiSister_Plugin.cs",
               "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\AkiSister_Plugin.cs",
               "RelativeDocumentMoniker": "AkiSister_Plugin.cs",
-              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\AkiSister_Plugin.cs*",
-              "RelativeToolTip": "AkiSister_Plugin.cs*",
-              "ViewState": "AQIAAKIAAAAAAAAAAAA5wOsAAAARAAAA",
+              "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\AkiSister_Plugin.cs",
+              "RelativeToolTip": "AkiSister_Plugin.cs",
+              "ViewState": "AQIAAKMAAAAAAAAAAAAiwLcAAAANAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-22T14:15:32.946Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "P_AkiSizuha.cs",
               "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Character\\P_AkiSizuha.cs",
               "RelativeDocumentMoniker": "Character\\P_AkiSizuha.cs",
               "ToolTip": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Character\\P_AkiSizuha.cs",
               "RelativeToolTip": "Character\\P_AkiSizuha.cs",
-              "ViewState": "AQIAAGkAAAAAAAAAAAAcwIMAAAABAAAA",
+              "ViewState": "AQIAADAAAAAAAAAAAAAQwIMAAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-09T09:11:11.477Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "P_AkiMinoriko.cs",
               "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Character\\P_AkiMinoriko.cs",
               "RelativeDocumentMoniker": "Character\\P_AkiMinoriko.cs",
@@ -72,7 +89,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "B_AkiSizuha_P_0_S.cs",
               "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Buff\\B_AkiSizuha_P_0_S.cs",
               "RelativeDocumentMoniker": "Buff\\B_AkiSizuha_P_0_S.cs",
@@ -84,7 +101,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "B_AkiMinoriko_P_S.cs",
               "DocumentMoniker": "E:\\SteamLibrary\\steamapps\\common\\Chrono Ark\\Mod\\Mod Projects\\AkiSister\\Buff\\B_AkiMinoriko_P_S.cs",
               "RelativeDocumentMoniker": "Buff\\B_AkiMinoriko_P_S.cs",
